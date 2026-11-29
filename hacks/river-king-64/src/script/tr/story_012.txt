@@ -1,0 +1,83 @@
+@story_1325
+Every spring a report card arrives. It tells you how you got along with the fish, animals, and bugs over the past year. It's pretty handy, but nobody knows where it comes from.
+
+@story_1326
+My little sister keeps begging to see a rare butterfly called the Poplar Admiral!! If you don't mind, could you catch one for me?
+
+@story_1327
+Oh, you caught a Poplar Admiral for me! But, sorry... I actually found one the other day. Now she keeps begging to see a butterfly called the Green Hairstreak!
+
+@story_1328
+If you don't mind, could you catch one for me? A Green Hairstreak... But when and where can you find one, I wonder?
+
+@story_1329
+Oh, you caught a Green Hairstreak for me! Thanks for everything, as always. As thanks, I'll give you this coral!
+
+@story_1330
+Got the Pretty Coral.
+
+@story_1331
+Thanks for the other day!
+
+@story_1333
+Haven't you found a Green Hairstreak yet?
+
+@story_1334
+I wanna see it, I wanna see it, I wanna see it!!!
+
+@story_1335
+Wow, what a pretty butterfly!!
+
+@story_1336
+Thanks for the other day!
+
+@story_1337
+I'm friends with the animals, so I carry food with me when I go into the mountains.
+
+@story_1338
+Maybe I'll go pick some wild greens.
+
+@story_1339
+When I went to the dango shop the other day, they gave me more dango than I could carry.
+
+@story_1340
+I think it's best to leave the wild animals in peace.
+
+@story_1341
+I'm going over the names of the bugs I've caught in my Bug Note.
+
+@story_1342
+I forgot to feed the fish in my tank.
+
+@story_1344
+I'll be waiting, meow.
+
+@story_1345
+Well, anyway, I'm glad you're feeling better.
+
+@story_1346
+Still, that was some impressive eating.
+
+@story_1347
+I'm so busy with work at the dam that we hardly get to see each other, but my feelings for you will never change.
+
+@story_1348
+Your sea bream was so fresh and delicious, {name}-san. Particular about the ingredients and not just the cooking... You'd put a pro to shame.
+
+@story_1349
+I just love red sea bream.
+
+@story_1350
+Your dish was delicious, {name}-san, but Naomi-san's was really delicious too.
+
+@story_1351
+You beat me. Let's have another match sometime. Next time I'll gather my own ingredients too.
+
+@story_0051
+{name} set out to catch the River King!
+
+@story_0072
+{name} set out to catch the River King!
+
+@story_1102
+Meow, meow.

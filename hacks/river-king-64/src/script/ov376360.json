@@ -1,0 +1,18 @@
+{
+ "block": "ov376360",
+ "segment": "ov376360",
+ "entries": [
+  {
+   "id": "ov376360_0000",
+   "offset": "0x376450",
+   "ram": "0x801E1EE0",
+   "length": 5,
+   "refs": [
+    "word:0x37BEF0"
+   ],
+   "jp": "[08][07]コハ",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  }
+ ]
+}

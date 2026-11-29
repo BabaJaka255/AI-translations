@@ -1,0 +1,269 @@
+{
+ "block": "ov6d5cd0",
+ "segment": "ov6D5CD0",
+ "entries": [
+  {
+   "id": "ov6d5cd0_0000",
+   "offset": "0x6D6D24",
+   "ram": "0x801E2E44",
+   "length": 5,
+   "refs": [
+    "word:0x7CE698"
+   ],
+   "jp": "[08][07]ゴゼ",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "ov6d5cd0_0001",
+   "offset": "0x6D6DC4",
+   "ram": "0x801E2EE4",
+   "length": 3,
+   "refs": [
+    "word:0x7CE6A0"
+   ],
+   "jp": "グル",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "ov6d5cd0_0002",
+   "offset": "0x6D6DE8",
+   "ram": "0x801E2F08",
+   "length": 3,
+   "refs": [
+    "word:0x7CE6A4",
+    "word:0x7CE6AC",
+    "word:0x7CE6B0",
+    "word:0x7CE6B4",
+    "word:0x7CE6B8",
+    "word:0x7CE6C0"
+   ],
+   "jp": "グル",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "ov6d5cd0_0003",
+   "offset": "0x6D6E0C",
+   "ram": "0x801E2F2C",
+   "length": 3,
+   "refs": [
+    "word:0x7CE6A8",
+    "word:0x7CE6BC",
+    "word:0x7CE6C4"
+   ],
+   "jp": "グル",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "ov6d5cd0_0004",
+   "offset": "0x713A12",
+   "ram": "0x8021FB32",
+   "length": 9,
+   "refs": [
+    "word:0x71077C"
+   ],
+   "jp": "ガケ威へ3ずャ",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "ov6d5cd0_0005",
+   "offset": "0x71477F",
+   "ram": "0x8022089F",
+   "length": 10,
+   "refs": [],
+   "jp": "㎝ウドほろにぬまね",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "ov6d5cd0_0006",
+   "offset": "0x7190F5",
+   "ram": "0x80225215",
+   "length": 8,
+   "refs": [
+    "word:0x723DA4"
+   ],
+   "jp": "ＤそＤはＤめＤ",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "ov6d5cd0_0007",
+   "offset": "0x71CC27",
+   "ram": "0x80228D47",
+   "length": 6,
+   "refs": [],
+   "jp": "せもああさ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "ov6d5cd0_0008",
+   "offset": "0x721181",
+   "ram": "0x8022D2A1",
+   "length": 17,
+   "refs": [],
+   "jp": "にふぽふをふゴふテふヘふリふァふ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "ov6d5cd0_0009",
+   "offset": "0x721ED3",
+   "ram": "0x8022DFF3",
+   "length": 17,
+   "refs": [],
+   "jp": "のふむふェふシふドふホふロふ）ふ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "ov6d5cd0_0010",
+   "offset": "0x738B43",
+   "ram": "0x80244C63",
+   "length": 17,
+   "refs": [],
+   "jp": "ぞふばふもふイふスふニふポふヲふ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "ov6d5cd0_0011",
+   "offset": "0x73F0FB",
+   "ram": "0x8024B21B",
+   "length": 7,
+   "refs": [
+    "word:0x7C3D5C"
+   ],
+   "jp": "ほホガ[04]5ざ",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "ov6d5cd0_0012",
+   "offset": "0x73F3EE",
+   "ram": "0x8024B50E",
+   "length": 17,
+   "refs": [],
+   "jp": "だふひふやふエふセふネふミふ・ふ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "ov6d5cd0_0013",
+   "offset": "0x75168B",
+   "ram": "0x8025D7AB",
+   "length": 10,
+   "refs": [],
+   "jp": "㎝ウドほろにぬまね",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "ov6d5cd0_0014",
+   "offset": "0x76C3FF",
+   "ram": "0x8027851F",
+   "length": 11,
+   "refs": [],
+   "jp": "っと勉なせなあそか",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "ov6d5cd0_0015",
+   "offset": "0x7717C4",
+   "ram": "0x8027D8E4",
+   "length": 14,
+   "refs": [],
+   "jp": "にぽほへ<br>るンどえきらゆあ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "ov6d5cd0_0016",
+   "offset": "0x778DD1",
+   "ram": "0x80284EF1",
+   "length": 6,
+   "refs": [],
+   "jp": "ろぼぼべロ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "ov6d5cd0_0017",
+   "offset": "0x785A9F",
+   "ram": "0x80291BBF",
+   "length": 8,
+   "refs": [],
+   "jp": "ぬぼぽろれに㎜",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "ov6d5cd0_0018",
+   "offset": "0x792D97",
+   "ram": "0x8029EEB7",
+   "length": 17,
+   "refs": [],
+   "jp": "うふずふぬふまふんふサふデふベふ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "ov6d5cd0_0019",
+   "offset": "0x794079",
+   "ram": "0x802A0199",
+   "length": 10,
+   "refs": [],
+   "jp": "にヨなずすせにぽク",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "ov6d5cd0_0020",
+   "offset": "0x796BB0",
+   "ram": "0x802A2CD0",
+   "length": 17,
+   "refs": [],
+   "jp": "ぞふばふもふイふスふニふポふヲふ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "ov6d5cd0_0021",
+   "offset": "0x79A869",
+   "ram": "0x802A6989",
+   "length": 17,
+   "refs": [],
+   "jp": "うふずふぬふまふんふサふデふベふ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "ov6d5cd0_0022",
+   "offset": "0x7A6E74",
+   "ram": "0x802B2F94",
+   "length": 26,
+   "refs": [
+    "word:0x6E97B8"
+   ],
+   "jp": "滋9＜ょゥムＴく1しＤぅぺポぷタ5ぽヒＦえろろノ",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "ov6d5cd0_0023",
+   "offset": "0x7A9B74",
+   "ram": "0x802B5C94",
+   "length": 17,
+   "refs": [],
+   "jp": "のふむふェふシふドふホふロふ）ふ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  }
+ ]
+}

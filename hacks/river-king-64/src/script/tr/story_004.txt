@@ -1,0 +1,240 @@
+@story_0177
+Thank you very much!
+
+@story_0178
+No money, huh! Well, can't be helped!
+
+@story_0179
+I'm afraid that's not enough money.
+
+@story_0180
+Oh! You've got something in your Flower Basket.
+
+@story_0181
+I'll buy the lot for {num} yen. Will you sell?
+
+@story_0182
+By the way, a night's stay is {num} yen. Is that all right?
+
+@story_0183
+Can't understand a word young folks say these days.
+
+@story_0186
+Young folks these days are so blasé.
+
+@story_0187
+After you catch a fish, check your Fishing Note. You can see not just the fish you caught, but where you caught it and what rig you used.
+
+@story_0188
+Meow, meow!!
+
+@story_0189
+Mrrow!!
+
+@story_0192
+We're right by the sea, so we always get fresh fish. That's why we don't buy fish. If you really want to sell, try our sister shop by the Lake. They'll pay you well.
+
+@story_0193
+Welcome!! I'm still an apprentice!! If you don't mind, would you try the first sushi I ever made?!
+
+@story_0194
+That Japanese Lates has left us short on fish to make sushi with.
+
+@story_0195
+Welcome!! We're by the sea, so we don't take fish you've caught!! The sushi shop at the Lake will take them!!
+
+@story_0197
+Welcome!! If you want to sell the fish you caught, try the sushi shop at the Lake!
+
+@story_0199
+Welcome!! If you bring us fish you caught, we can't take them. It'd only cause us trouble!!
+
+@story_0201
+If you want to put a straw hat on the Jizo statue, try going to the Lake.
+
+@story_0202
+Someone like you, who's caught a River King before... maybe you could catch the Japanese Lates.
+
+@story_0207
+I felt bad for the Jizo statue at the Creek, all buried in snow, but going back and forth between the souvenir shop and the Creek is such a hassle.
+
+@story_0209
+I saw a kappa and its kid at the big plunge pool at Alpine Lake!! They were looking for something!
+
+@story_0210
+I'd love to try Japanese Lates nigiri, too.
+
+@story_0211
+I saw a kappa at Alpine Lake, but it didn't have a plate on its head. Was it a fake?
+
+@story_0213
+They say there are people in this world who can talk to cats.
+
+@story_0215
+I hear someone called the Catfish Master lives somewhere in the woods upriver from the Stream. But it's only a rumor. I've never heard of anyone who's actually met him.
+
+@story_0217
+I don't believe in kappa!
+
+@story_0218
+You fool! Don't talk such nonsense!
+
+@story_0219
+How should I know?!!
+
+@story_0220
+Are you stupid?
+
+@story_0221
+The Catfish Master!! Oh, I know him!! You see, he's... ...zzz... zzz...
+
+@story_0222
+There's a big dam at Alpine Lake.
+
+@story_0223
+Japanese Lates this, Japanese Lates that. Everyone's making such a fuss. It's just a fish!
+
+@story_0224
+A feeding frenzy is when fish bite the instant your bait hits the water.
+
+@story_0226
+My, you're particular!
+
+@story_0228
+But straw hats aren't cheap, you know!
+
+@story_0230
+Lots of the regulars at this shop are anglers, so they often share their fish with me, meow.
+
+@story_0232
+What are you looking for?
+
+@story_0233
+Please come again.
+
+@story_0234
+Should I make curry? Or maybe...
+
+@story_0235
+I've got {name}-chan, and I've made friends. I'm so happy.
+
+@story_0236
+{name}-chan, be careful.
+
+@story_0237
+{name}-chan, your fishing skills are famous even among the cats!
+
+@story_0238
+Whaaat, you ATE the Redspot Salmon? I wanted to see it too!
+
+@story_0239
+If you catch the Japanese Lates, you'll be the village hero!
+
+@story_0240
+I wanted to eat the Japanese Lates, but you let it go...
+
+@story_0241
+Welcome hooome! Next time you go fishing, take me with you, okay?
+
+@story_0242
+I had no idea Lates-chan was such a brute.
+
+@story_0243
+Letting Lates-chan go... You really are kind, big brother.
+
+@story_0244
+The Redspot Salmon Master? Is there really someone like that?
+
+@story_0245
+Don't tell me you're going to say you'll take on the Japanese Lates next.
+
+@story_0246
+With skills like that, you could go pro.
+
+@story_0247
+What!! You caught a Redspot Salmon? But you ate it, so it's gone now?! ......{name}, stop telling fibs.
+
+@story_0248
+Even a grown man might not be able to haul in that Japanese Lates. I don't care how great an angler you are, you won't catch that one.
+
+@story_0249
+Just the other day you didn't even know how to bait a hook, and look at you now! Your old man's proud!
+
+@story_0250
+What! Yoshie-san made you dinner? Then I'll have to thank her.
+
+@story_0251
+{name}, I hear that Japanese Lates in the sea is a real brute. You might set out to beat it and end up being its dinner instead. The sea is a scary place.
+
+@story_0252
+From now on, forget all this River King business and catch us some fish for dinner, okay?
+
+@story_0253
+Let's go fishing together next time!
+
+@story_0254
+You want to catch the Japanese Lates too, {name}? Then we're rivals!
+
+@story_0255
+Aww, you beat me to it.
+
+@story_0256
+Dad, you're the worst!!
+
+@story_0259
+So there really was a white Rainbow Trout.
+
+@story_0260
+I hear the Japanese Lates that's running wild now is way bigger than your average one.
+
+@story_0261
+You even beat the Japanese Lates! You're amazing, {name}. Your big brother's impressed!
+
+@story_0262
+{name}, your daddy was so worried when you didn't come home, he couldn't sleep a wink. By the way, it seemed a waste, so I ate that trout! How about it, is my skin any whiter?
+
+@story_0263
+If anything happened to you, {name}, your daddy could never rest in peace. Don't do anything reckless.
+
+@story_0264
+Just the other day you didn't even know how to bait a hook, and look at you now! Daddy's proud!
+
+@story_0265
+Dear!! You ate the white Rainbow Trout {name} worked so hard to catch?! No dinner for you!!
+
+@story_0268
+Sis, next time you go to Taku-san's, take me with you, okay?
+
+@story_0269
+Sis, are you going after the Japanese Lates too? Then we're rivals!
+
+@story_0271
+Liking sticklebacks... Taku-san's kind of an odd guy.
+
+@story_0273
+You even beat the Japanese Lates! Sis, you're amazing. I really look up to you!
+
+@story_0274
+Ahh, Alpine Lake was a great place. I'd like to go back sometime.
+
+@story_0276
+Falling behind {name} at fishing... I must be getting old.
+
+@story_0277
+You know, Taku-san looks just like your father did when he was young.
+
+@story_0280
+I hear the females are the tougher ones among sticklebacks.
+
+@story_0282
+Letting Lates-chan go... You really are kind, Sis.
+
+@story_0283
+Dad's sure to win the next tournament too!
+
+@story_0284
+Dad, are you after the Japanese Lates too? Then we're rivals!
+
+@story_0285
+Aww, you beat me to it. Dad, you're the best!
+

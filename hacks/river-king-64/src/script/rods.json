@@ -1,0 +1,810 @@
+{
+ "block": "rods",
+ "segment": "ov0F3C80",
+ "entries": [
+  {
+   "id": "rods_0000",
+   "offset": "0x0F3D80",
+   "ram": "0x8037D100",
+   "length": 13,
+   "refs": [
+    "word:0x0F4144"
+   ],
+   "jp": "本流竿カーボン8ｍ",
+   "en": "Carbon Main River Rod 8m",
+   "notes": ""
+  },
+  {
+   "id": "rods_0001",
+   "offset": "0x0F3D90",
+   "ram": "0x8037D110",
+   "length": 13,
+   "refs": [
+    "word:0x0F4158"
+   ],
+   "jp": "源流竿カーボン6ｍ",
+   "en": "Carbon Headwater Rod 6m",
+   "notes": ""
+  },
+  {
+   "id": "rods_0002",
+   "offset": "0x0F3DA0",
+   "ram": "0x8037D120",
+   "length": 13,
+   "refs": [
+    "word:0x0F416C"
+   ],
+   "jp": "渓流竿カーボン5ｍ",
+   "en": "Carbon Stream Rod 5m",
+   "notes": ""
+  },
+  {
+   "id": "rods_0003",
+   "offset": "0x0F3DB0",
+   "ram": "0x8037D130",
+   "length": 14,
+   "refs": [
+    "word:0x0F4180"
+   ],
+   "jp": "渓流竿6本継5ｍ",
+   "en": "Stream Rod 6-pc 5m",
+   "notes": ""
+  },
+  {
+   "id": "rods_0004",
+   "offset": "0x0F3DC0",
+   "ram": "0x8037D140",
+   "length": 7,
+   "refs": [
+    "word:0x0F4194"
+   ],
+   "jp": "清流竿",
+   "en": "Creek Rod",
+   "notes": ""
+  },
+  {
+   "id": "rods_0005",
+   "offset": "0x0F3DC8",
+   "ram": "0x8037D148",
+   "length": 11,
+   "refs": [
+    "word:0x0F41A8"
+   ],
+   "jp": "長尺ハヤ竿5ｍ",
+   "en": "Long Dace Rod 5m",
+   "notes": ""
+  },
+  {
+   "id": "rods_0006",
+   "offset": "0x0F3DD4",
+   "ram": "0x8037D154",
+   "length": 7,
+   "refs": [
+    "word:0x0F41BC"
+   ],
+   "jp": "万能竿",
+   "en": "All-Round Rod",
+   "notes": ""
+  },
+  {
+   "id": "rods_0007",
+   "offset": "0x0F3DDC",
+   "ram": "0x8037D15C",
+   "length": 10,
+   "refs": [
+    "word:0x0F41D0"
+   ],
+   "jp": "万能リール竿",
+   "en": "All-Round Reel Rod",
+   "notes": ""
+  },
+  {
+   "id": "rods_0008",
+   "offset": "0x0F3DE8",
+   "ram": "0x8037D168",
+   "length": 8,
+   "refs": [
+    "word:0x0F41E4"
+   ],
+   "jp": "竹延べ竿",
+   "en": "Bamboo Pole",
+   "notes": ""
+  },
+  {
+   "id": "rods_0009",
+   "offset": "0x0F3DF0",
+   "ram": "0x8037D170",
+   "length": 15,
+   "refs": [
+    "word:0x0F41F8"
+   ],
+   "jp": "ヤマメ竿8本継4.5ｍ",
+   "en": "Masu Rod 8-pc 4.5m",
+   "notes": ""
+  },
+  {
+   "id": "rods_0010",
+   "offset": "0x0F3E00",
+   "ram": "0x8037D180",
+   "length": 15,
+   "refs": [
+    "word:0x0F420C"
+   ],
+   "jp": "ヤマベ竿6本継3.9ｍ",
+   "en": "Chub Rod 6-pc 3.9m",
+   "notes": ""
+  },
+  {
+   "id": "rods_0011",
+   "offset": "0x0F3E10",
+   "ram": "0x8037D190",
+   "length": 12,
+   "refs": [
+    "word:0x0F4220"
+   ],
+   "jp": "ヘラ竿3本継3ｍ",
+   "en": "Herabuna Rod 3-pc 3m",
+   "notes": ""
+  },
+  {
+   "id": "rods_0012",
+   "offset": "0x0F3E1C",
+   "ram": "0x8037D19C",
+   "length": 13,
+   "refs": [
+    "word:0x0F4234"
+   ],
+   "jp": "ヘラ竿カーボン2.5ｍ",
+   "en": "Carbon Herabuna Rod 2.5m",
+   "notes": ""
+  },
+  {
+   "id": "rods_0013",
+   "offset": "0x0F3E2C",
+   "ram": "0x8037D1AC",
+   "length": 11,
+   "refs": [
+    "word:0x0F4248"
+   ],
+   "jp": "ヘラ竿カーボン7ｍ",
+   "en": "Carbon Herabuna Rod 7m",
+   "notes": ""
+  },
+  {
+   "id": "rods_0014",
+   "offset": "0x0F3E38",
+   "ram": "0x8037D1B8",
+   "length": 12,
+   "refs": [
+    "word:0x0F425C"
+   ],
+   "jp": "コイ竿8本継5ｍ",
+   "en": "Carp Rod 8-pc 5m",
+   "notes": ""
+  },
+  {
+   "id": "rods_0015",
+   "offset": "0x0F3E44",
+   "ram": "0x8037D1C4",
+   "length": 15,
+   "refs": [
+    "word:0x0F4270"
+   ],
+   "jp": "マブナ竿9本継3.3ｍ",
+   "en": "Crucian Rod 9-pc 3.3m",
+   "notes": ""
+  },
+  {
+   "id": "rods_0016",
+   "offset": "0x0F3E54",
+   "ram": "0x8037D1D4",
+   "length": 14,
+   "refs": [
+    "word:0x0F4284"
+   ],
+   "jp": "タナゴ竿10本継2ｍ",
+   "en": "Bitterling Rod 10-pc 2m",
+   "notes": ""
+  },
+  {
+   "id": "rods_0017",
+   "offset": "0x0F3E64",
+   "ram": "0x8037D1E4",
+   "length": 8,
+   "refs": [
+    "word:0x0F4298"
+   ],
+   "jp": "穴釣り竿",
+   "en": "Ice-Hole Rod",
+   "notes": ""
+  },
+  {
+   "id": "rods_0018",
+   "offset": "0x0F3E6C",
+   "ram": "0x8037D1EC",
+   "length": 12,
+   "refs": [
+    "word:0x0F42AC"
+   ],
+   "jp": "アユ竿カーボン10ｍ",
+   "en": "Carbon Sweetfish Rod 10m",
+   "notes": ""
+  },
+  {
+   "id": "rods_0019",
+   "offset": "0x0F3E78",
+   "ram": "0x8037D1F8",
+   "length": 12,
+   "refs": [
+    "word:0x0F42C0"
+   ],
+   "jp": "アユ竿6本継7ｍ",
+   "en": "Sweetfish Rod 6-pc 7m",
+   "notes": ""
+  },
+  {
+   "id": "rods_0020",
+   "offset": "0x0F3E84",
+   "ram": "0x8037D204",
+   "length": 10,
+   "refs": [
+    "word:0x0F42D4"
+   ],
+   "jp": "投げ竿2.7ｍ",
+   "en": "Surf Rod 2.7m",
+   "notes": ""
+  },
+  {
+   "id": "rods_0021",
+   "offset": "0x0F3E90",
+   "ram": "0x8037D210",
+   "length": 10,
+   "refs": [
+    "word:0x0F42E8"
+   ],
+   "jp": "投げ竿3.5ｍ",
+   "en": "Surf Rod 3.5m",
+   "notes": ""
+  },
+  {
+   "id": "rods_0022",
+   "offset": "0x0F3E9C",
+   "ram": "0x8037D21C",
+   "length": 14,
+   "refs": [
+    "word:0x0F42FC"
+   ],
+   "jp": "両手投げ竿4.5ｍ",
+   "en": "Two-Hand Surf Rod 4.5m",
+   "notes": ""
+  },
+  {
+   "id": "rods_0023",
+   "offset": "0x0F3EAC",
+   "ram": "0x8037D22C",
+   "length": 10,
+   "refs": [
+    "word:0x0F4310"
+   ],
+   "jp": "投げ竿マスター",
+   "en": "Surf Rod Master",
+   "notes": ""
+  },
+  {
+   "id": "rods_0024",
+   "offset": "0x0F3EB8",
+   "ram": "0x8037D238",
+   "length": 13,
+   "refs": [
+    "word:0x0F4324"
+   ],
+   "jp": "テンカラ竹竿3.5ｍ",
+   "en": "Bamboo Tenkara Rod 3.5m",
+   "notes": ""
+  },
+  {
+   "id": "rods_0025",
+   "offset": "0x0F3EC8",
+   "ram": "0x8037D248",
+   "length": 14,
+   "refs": [
+    "word:0x0F4338"
+   ],
+   "jp": "テンカラロッドカーボン4ｍ",
+   "en": "Carbon Tenkara Rod 4m",
+   "notes": "real text (was false junk SKIP; hardware test 2026-11-23)"
+  },
+  {
+   "id": "rods_0026",
+   "offset": "0x0F3ED8",
+   "ram": "0x8037D258",
+   "length": 12,
+   "refs": [
+    "word:0x0F434C"
+   ],
+   "jp": "フライロッド5フィート",
+   "en": "Fly Rod 5ft",
+   "notes": "real text (was false junk SKIP; hardware test 2026-11-23)"
+  },
+  {
+   "id": "rods_0027",
+   "offset": "0x0F3EE4",
+   "ram": "0x8037D264",
+   "length": 12,
+   "refs": [
+    "word:0x0F4360"
+   ],
+   "jp": "フライロッド7フィート",
+   "en": "Fly Rod 7ft",
+   "notes": "real text (was false junk SKIP; hardware test 2026-11-23)"
+  },
+  {
+   "id": "rods_0028",
+   "offset": "0x0F3EF0",
+   "ram": "0x8037D270",
+   "length": 13,
+   "refs": [
+    "word:0x0F4374"
+   ],
+   "jp": "フライロッド11フィート",
+   "en": "Fly Rod 11ft",
+   "notes": "real text (was false junk SKIP; hardware test 2026-11-23)"
+  },
+  {
+   "id": "rods_0029",
+   "offset": "0x0F3F00",
+   "ram": "0x8037D280",
+   "length": 14,
+   "refs": [
+    "word:0x0F4388"
+   ],
+   "jp": "スピニングルアーロッド6Ｆ",
+   "en": "Spinning Rod 6ft",
+   "notes": "real text (was false junk SKIP; hardware test 2026-11-23)"
+  },
+  {
+   "id": "rods_0030",
+   "offset": "0x0F3F10",
+   "ram": "0x8037D290",
+   "length": 14,
+   "refs": [
+    "word:0x0F439C"
+   ],
+   "jp": "スピニングルアーロッド9Ｆ",
+   "en": "Spinning Rod 9ft",
+   "notes": "real text (was false junk SKIP; hardware test 2026-11-23)"
+  },
+  {
+   "id": "rods_0031",
+   "offset": "0x0F3F20",
+   "ram": "0x8037D2A0",
+   "length": 15,
+   "refs": [
+    "word:0x0F43B0"
+   ],
+   "jp": "スピニングルアーロッド12Ｆ",
+   "en": "Spinning Rod 12ft",
+   "notes": "real text (was false junk SKIP; hardware test 2026-11-23)"
+  },
+  {
+   "id": "rods_0032",
+   "offset": "0x0F3F30",
+   "ram": "0x8037D2B0",
+   "length": 16,
+   "refs": [
+    "word:0x0F43C4"
+   ],
+   "jp": "ベイトキャストルアーロッド6Ｆ",
+   "en": "Baitcasting Rod 6ft",
+   "notes": "real text (was false junk SKIP; hardware test 2026-11-23)"
+  },
+  {
+   "id": "rods_0033",
+   "offset": "0x0F3F40",
+   "ram": "0x8037D2C0",
+   "length": 16,
+   "refs": [
+    "word:0x0F43D8"
+   ],
+   "jp": "ベイトキャストルアーロッド9Ｆ",
+   "en": "Baitcasting Rod 9ft",
+   "notes": "real text (was false junk SKIP; hardware test 2026-11-23)"
+  },
+  {
+   "id": "rods_0034",
+   "offset": "0x0F3F50",
+   "ram": "0x8037D2D0",
+   "length": 17,
+   "refs": [
+    "word:0x0F43EC"
+   ],
+   "jp": "ベイトキャストルアーロッド12Ｆ",
+   "en": "Baitcasting Rod 12ft",
+   "notes": "real text (was false junk SKIP; hardware test 2026-11-23)"
+  },
+  {
+   "id": "rods_0035",
+   "offset": "0x0F3F64",
+   "ram": "0x8037D2E4",
+   "length": 19,
+   "refs": [
+    "word:0x0F4400"
+   ],
+   "jp": "大物用ルアーロッド12フィート",
+   "en": "Big-Game Lure Rod 12ft",
+   "notes": ""
+  },
+  {
+   "id": "rods_0036",
+   "offset": "0x0F3F78",
+   "ram": "0x8037D2F8",
+   "length": 9,
+   "refs": [
+    "word:0x0F4414"
+   ],
+   "jp": "小物竿5ｍ",
+   "en": "Small-Fish Rod 5m",
+   "notes": ""
+  },
+  {
+   "id": "rods_0037",
+   "offset": "0x0F3F84",
+   "ram": "0x8037D304",
+   "length": 16,
+   "refs": [
+    "word:0x0F4428"
+   ],
+   "jp": "磯上物竿1号5.3ｍ",
+   "en": "Shore Float Rod #1 5.3m",
+   "notes": ""
+  },
+  {
+   "id": "rods_0038",
+   "offset": "0x0F3F94",
+   "ram": "0x8037D314",
+   "length": 16,
+   "refs": [
+    "word:0x0F443C"
+   ],
+   "jp": "磯上物竿3号5.3ｍ",
+   "en": "Shore Float Rod #3 5.3m",
+   "notes": ""
+  },
+  {
+   "id": "rods_0039",
+   "offset": "0x0F3FA4",
+   "ram": "0x8037D324",
+   "length": 16,
+   "refs": [
+    "word:0x0F4450"
+   ],
+   "jp": "磯上物竿5号5.3ｍ",
+   "en": "Shore Float Rod #5 5.3m",
+   "notes": ""
+  },
+  {
+   "id": "rods_0040",
+   "offset": "0x0F3FB4",
+   "ram": "0x8037D334",
+   "length": 16,
+   "refs": [
+    "word:0x0F4464"
+   ],
+   "jp": "磯底物竿1号5.3ｍ",
+   "en": "Shore Bottom Rod #1 5.3m",
+   "notes": ""
+  },
+  {
+   "id": "rods_0041",
+   "offset": "0x0F3FC4",
+   "ram": "0x8037D344",
+   "length": 16,
+   "refs": [
+    "word:0x0F4478"
+   ],
+   "jp": "磯底物竿3号5.3ｍ",
+   "en": "Shore Bottom Rod #3 5.3m",
+   "notes": ""
+  },
+  {
+   "id": "rods_0042",
+   "offset": "0x0F3FD4",
+   "ram": "0x8037D354",
+   "length": 16,
+   "refs": [
+    "word:0x0F448C"
+   ],
+   "jp": "磯底物竿5号5.3ｍ",
+   "en": "Shore Bottom Rod #5 5.3m",
+   "notes": ""
+  },
+  {
+   "id": "rods_0043",
+   "offset": "0x0F3FE4",
+   "ram": "0x8037D364",
+   "length": 11,
+   "refs": [
+    "word:0x0F44A0"
+   ],
+   "jp": "イシダイ竿5.2ｍ",
+   "en": "Beakfish Rod 5.2m",
+   "notes": ""
+  },
+  {
+   "id": "rods_0044",
+   "offset": "0x0F3FF0",
+   "ram": "0x8037D370",
+   "length": 8,
+   "refs": [
+    "word:0x0F44B4"
+   ],
+   "jp": "モロコ竿5ｍ",
+   "en": "Kelp Grouper Rod 5m",
+   "notes": ""
+  },
+  {
+   "id": "rods_0045",
+   "offset": "0x0F3FF8",
+   "ram": "0x8037D378",
+   "length": 5,
+   "refs": [
+    "word:0x0F44C8"
+   ],
+   "jp": "チヌ竿",
+   "en": "Black Porgy Rod",
+   "notes": ""
+  },
+  {
+   "id": "rods_0046",
+   "offset": "0x0F4000",
+   "ram": "0x8037D380",
+   "length": 12,
+   "refs": [
+    "word:0x0F44DC"
+   ],
+   "jp": "落とし込み竿3ｍ",
+   "en": "Wall-Drop Rod 3m",
+   "notes": ""
+  },
+  {
+   "id": "rods_0047",
+   "offset": "0x0F400C",
+   "ram": "0x8037D38C",
+   "length": 10,
+   "refs": [
+    "word:0x0F44F0"
+   ],
+   "jp": "前打ち竿5ｍ",
+   "en": "Front-Cast Rod 5m",
+   "notes": ""
+  },
+  {
+   "id": "rods_0048",
+   "offset": "0x0F4018",
+   "ram": "0x8037D398",
+   "length": 17,
+   "refs": [
+    "word:0x0F4504"
+   ],
+   "jp": "船小物先調子2.5ｍ",
+   "en": "Light Boat Rod Fast 2.5m",
+   "notes": ""
+  },
+  {
+   "id": "rods_0049",
+   "offset": "0x0F402C",
+   "ram": "0x8037D3AC",
+   "length": 17,
+   "refs": [
+    "word:0x0F4518"
+   ],
+   "jp": "船小物胴調子2.5ｍ",
+   "en": "Light Boat Rod Slow 2.5m",
+   "notes": ""
+  },
+  {
+   "id": "rods_0050",
+   "offset": "0x0F4040",
+   "ram": "0x8037D3C0",
+   "length": 11,
+   "refs": [
+    "word:0x0F452C"
+   ],
+   "jp": "船中物3.2ｍ",
+   "en": "Medium Boat Rod 3.2m",
+   "notes": ""
+  },
+  {
+   "id": "rods_0051",
+   "offset": "0x0F404C",
+   "ram": "0x8037D3CC",
+   "length": 14,
+   "refs": [
+    "word:0x0F4540"
+   ],
+   "jp": "船電動リール2.5ｍ",
+   "en": "Electric-Reel Boat Rod 2.5m",
+   "notes": ""
+  },
+  {
+   "id": "rods_0052",
+   "offset": "0x0F405C",
+   "ram": "0x8037D3DC",
+   "length": 18,
+   "refs": [
+    "word:0x0F4554"
+   ],
+   "jp": "船大型電動リール3.2ｍ",
+   "en": "Big Electric-Reel Rod 3.2m",
+   "notes": ""
+  },
+  {
+   "id": "rods_0053",
+   "offset": "0x0F4070",
+   "ram": "0x8037D3F0",
+   "length": 15,
+   "refs": [
+    "word:0x0F4568"
+   ],
+   "jp": "船付き電動リール3ｍ",
+   "en": "Boat Rod + E-Reel 3m",
+   "notes": ""
+  },
+  {
+   "id": "rods_0054",
+   "offset": "0x0F4080",
+   "ram": "0x8037D400",
+   "length": 13,
+   "refs": [
+    "word:0x0F457C"
+   ],
+   "jp": "船大物用2.7ｍ",
+   "en": "Big-Game Boat Rod 2.7m",
+   "notes": ""
+  },
+  {
+   "id": "rods_0055",
+   "offset": "0x0F4090",
+   "ram": "0x8037D410",
+   "length": 13,
+   "refs": [
+    "word:0x0F4590"
+   ],
+   "jp": "船深海用2.3ｍ",
+   "en": "Deep-Sea Boat Rod 2.3m",
+   "notes": ""
+  },
+  {
+   "id": "rods_0056",
+   "offset": "0x0F40A0",
+   "ram": "0x8037D420",
+   "length": 11,
+   "refs": [
+    "word:0x0F45A4"
+   ],
+   "jp": "船泳がせ2.4ｍ",
+   "en": "Live-Bait Boat Rod 2.4m",
+   "notes": ""
+  },
+  {
+   "id": "rods_0057",
+   "offset": "0x0F40AC",
+   "ram": "0x8037D42C",
+   "length": 15,
+   "refs": [
+    "word:0x0F45B8"
+   ],
+   "jp": "船コマセ釣り用3.6ｍ",
+   "en": "Komase Boat Rod 3.6m",
+   "notes": ""
+  },
+  {
+   "id": "rods_0058",
+   "offset": "0x0F40BC",
+   "ram": "0x8037D43C",
+   "length": 14,
+   "refs": [
+    "word:0x0F45CC"
+   ],
+   "jp": "船イカ釣り用2.4ｍ",
+   "en": "Squid Boat Rod 2.4m",
+   "notes": ""
+  },
+  {
+   "id": "rods_0059",
+   "offset": "0x0F40CC",
+   "ram": "0x8037D44C",
+   "length": 21,
+   "refs": [
+    "word:0x0F45E0"
+   ],
+   "jp": "トローリングロッド軽量級30ポンド",
+   "en": "Trolling Rod Light 30 lb",
+   "notes": ""
+  },
+  {
+   "id": "rods_0060",
+   "offset": "0x0F40E4",
+   "ram": "0x8037D464",
+   "length": 21,
+   "refs": [
+    "word:0x0F45F4"
+   ],
+   "jp": "トローリングロッド中量級50ポンド",
+   "en": "Trolling Rod Medium 50 lb",
+   "notes": ""
+  },
+  {
+   "id": "rods_0061",
+   "offset": "0x0F40FC",
+   "ram": "0x8037D47C",
+   "length": 21,
+   "refs": [
+    "word:0x0F4608"
+   ],
+   "jp": "トローリングロッド重量級80ポンド",
+   "en": "Trolling Rod Heavy 80 lb",
+   "notes": ""
+  },
+  {
+   "id": "rods_0062",
+   "offset": "0x0F4114",
+   "ram": "0x8037D494",
+   "length": 24,
+   "refs": [
+    "word:0x0F461C"
+   ],
+   "jp": "トローリングロッド超重量級130ポンド",
+   "en": "Trolling Rod X-Heavy 130 lb",
+   "notes": ""
+  },
+  {
+   "id": "rods_0063",
+   "offset": "0x0F412C",
+   "ram": "0x8037D4AC",
+   "length": 8,
+   "refs": [
+    "word:0x0F4630"
+   ],
+   "jp": "銛　基本",
+   "en": "Spear: Basic",
+   "notes": ""
+  },
+  {
+   "id": "rods_0064",
+   "offset": "0x0F4134",
+   "ram": "0x8037D4B4",
+   "length": 8,
+   "refs": [
+    "word:0x0F4644"
+   ],
+   "jp": "銛　二股",
+   "en": "Spear: Two-Prong",
+   "notes": ""
+  },
+  {
+   "id": "rods_0065",
+   "offset": "0x0F413C",
+   "ram": "0x8037D4BC",
+   "length": 8,
+   "refs": [
+    "word:0x0F4658"
+   ],
+   "jp": "銛　三叉",
+   "en": "Spear: Trident",
+   "notes": ""
+  },
+  {
+   "id": "rods_0066",
+   "offset": "0x0F4144",
+   "ram": "0x8037D4C4",
+   "length": 4,
+   "refs": [
+    "word:0x0F466C"
+   ],
+   "jp": "エきｍ",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  }
+ ]
+}

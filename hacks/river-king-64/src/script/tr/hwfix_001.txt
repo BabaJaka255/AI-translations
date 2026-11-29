@@ -1,0 +1,50 @@
+@rods_0025
+Carbon Tenkara Rod 4m
+
+@rods_0026
+Fly Rod 5ft
+
+@rods_0027
+Fly Rod 7ft
+
+@rods_0028
+Fly Rod 11ft
+
+@rods_0029
+Spinning Rod 6ft
+
+@rods_0030
+Spinning Rod 9ft
+
+@rods_0031
+Spinning Rod 12ft
+
+@rods_0032
+Baitcasting Rod 6ft
+
+@rods_0033
+Baitcasting Rod 9ft
+
+@rods_0034
+Baitcasting Rod 12ft
+
+@lures_0061
+Grub + Jig Head
+
+@lures_0062
+Worm + Jig Head
+
+@lures_0063
+Worm + Jig Head
+
+@lures_0070
+Grub + Jig Head
+
+@lures_0071
+Grub + Jig Head
+
+@animals_0182
+Black-tailed Gull
+
+@animals_0173
+Common Gull

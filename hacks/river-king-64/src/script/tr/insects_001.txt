@@ -1,0 +1,711 @@
+@insects_0000
+Common Bluebottle
+
+@insects_0001
+Smallish, with lovely blue-green markings. Also called the black swallowtail.
+
+@insects_0002
+Red Dragonfly
+
+@insects_0003
+Common at ponds and marshes. The summer and autumn darters are separate species.
+
+@insects_0004
+Swallowtail
+
+@insects_0005
+The common swallowtail. Like the yellow swallowtail, but not found up high.
+
+@insects_0007
+23-28 mm long. There are many horseflies; this is the ushi-abu.
+
+@insects_0008
+Paper Wasp
+
+@insects_0009
+Nests in shrubs and under eaves; drawn to sap and fruit. Unlike bees, it can sting again and again.
+
+@insects_0010
+Large Brown Cicada
+
+@insects_0011
+The cicada everyone knows. Its summer buzz makes the heat feel worse.
+
+@insects_0012
+Water Strider
+
+@insects_0013
+Seen in puddles after rain and in ponds. It grabs insects and sucks them dry.
+
+@insects_0015
+Properly the Japanese carpenter ant. Found all over Japan. Lives in colonies in dry ground.
+
+@insects_0016
+Shore Crab
+
+@insects_0017
+Common in bays and on open coasts. Used as fish bait.
+
+@insects_0018
+Rice Grasshopper
+
+@insects_0019
+Properly the small-winged rice grasshopper. South of Honshu; eaten as tsukudani.
+
+@insects_0020
+Slug Moth
+
+@insects_0021
+Its caterpillar's sting is very painful and swells up, so be careful.
+
+@insects_0022
+Ezo Cicada
+
+@insects_0023
+Common on Hokkaido's plains; south of there it's a large mountain cicada.
+
+@insects_0024
+Field Cricket
+
+@insects_0025
+Said to be Japan's biggest cricket. An omnivore with a lovely song.
+
+@insects_0026
+Giant Mantis
+
+@insects_0027
+Common from Honshu south. A predator with sickle forelegs. Black spots on its hind wings.
+
+@insects_0028
+Giant Stag Beetle
+
+@insects_0029
+The classic big stag beetle. Now rare, and highly prized by collectors.
+
+@insects_0030
+Whirligig Beetle
+
+@insects_0031
+A predatory water beetle of ponds and marshes. It has 4 eyes to see above and below water.
+
+@insects_0032
+Bagworm Moth
+
+@insects_0033
+Its larva, the bagworm, is more famous than the adult. Often seen on twigs.
+
+@insects_0034
+Great Purple Emperor
+
+@insects_0035
+A beloved national butterfly of Japan, but sharply declining lately.
+
+@insects_0036
+Golden-Ringed Dragonfly
+
+@insects_0037
+A favorite, and the biggest dragonfly. Declining as its habitat worsens.
+
+@insects_0038
+Pointed Grasshopper
+
+@insects_0039
+Like the long-headed grasshopper but smaller. Males sometimes ride on females.
+
+@insects_0040
+Snail
+
+@insects_0041
+Common in damp places. Also called dendenmushi.
+
+@insects_0042
+Rhino Beetle (M)
+
+@insects_0043
+In summer adults gather at oak sap and lights. A hugely popular insect.
+
+@insects_0044
+Rhino Beetle (F)
+
+@insects_0045
+Common on sawtooth oaks. No horn like the male; a bit rounder.
+
+@insects_0046
+Mantis
+
+@insects_0047
+Properly the small mantis, a small member of its family. Gray-brown or black-brown.
+
+@insects_0048
+Stink Bug
+
+@insects_0049
+Most stink, hence the nickname "fart bug." This one is the thick-mouthed stink bug.
+
+@insects_0050
+Yellow Swallowtail
+
+@insects_0051
+Like the swallowtail, but yellower. Its blue spots are lovely too.
+
+@insects_0052
+Gifu Butterfly
+
+@insects_0053
+Appears in early spring; found only in Japan. Called the "goddess of spring."
+
+@insects_0054
+Katydid
+
+@insects_0055
+Green or brown; lives in sunny grassland.
+
+@insects_0056
+Green Darner
+
+@insects_0057
+Breeds in sunny ponds and marshes. Found all over Japan.
+
+@insects_0058
+Bear Cicada
+
+@insects_0059
+60-65 mm to the wingtips; looks powerful. Named shasha-zemi for its "shaa shaa" song.
+
+@insects_0060
+Carpenter Bee
+
+@insects_0061
+A black bee with yellow marks here and there. Nests in dead branches.
+
+@insects_0062
+Black Swallowtail
+
+@insects_0063
+Varies a lot between individuals. Flies even in shady forest.
+
+@insects_0064
+Hummingbird Moth
+
+@insects_0065
+A hawk moth found from Honshu south. Often mistaken for a bee.
+
+@insects_0066
+Stag Beetle (F)
+
+@insects_0067
+Its jaws are small next to the male's; shaped more like a chafer.
+
+@insects_0068
+Mole Cricket
+
+@insects_0069
+An omnivore that tunnels in damp soil and sings a long, low "jiii."
+
+@insects_0070
+Diving Beetle
+
+@insects_0071
+Cute looking, but a fierce predator that even eats big dragonflies by the water.
+
+@insects_0072
+Genji Firefly
+
+@insects_0073
+Japan's biggest firefly, at clean waters. Eggs, larvae and pupae glow as well as adults.
+
+@insects_0074
+Orb Weaver
+
+@insects_0075
+Lives around houses and field ditches. Some regions train females for spider fights.
+
+@insects_0076
+Chafer Beetle
+
+@insects_0077
+Common on oaks, a beautiful glossy green. Eats many kinds of plants.
+
+@insects_0078
+Cockroach
+
+@insects_0079
+A despised bug with a glossy black-brown body. Found all over Japan.
+
+@insects_0080
+Citrus Longhorn
+
+@insects_0081
+A pest that ravages citrus trees. Found all over Japan.
+
+@insects_0082
+Freshwater Crab
+
+@insects_0083
+Lives in clean rivers. Edible, but it carries parasites, so cook it well.
+
+@insects_0084
+Skimmer
+
+@insects_0085
+Common at ponds, marshes and fields. Mature males turn black and powdery white.
+
+@insects_0086
+Long-Headed Grasshopper
+
+@insects_0087
+A slender grasshopper of many colors. It bobs as if pounding rice, hence "rice-pounder."
+
+@insects_0088
+Golden Silk Spider
+
+@insects_0089
+A spider with a silvery body. Common around houses out of direct sun.
+
+@insects_0090
+Termite
+
+@insects_0091
+Properly the Formosan termite. Does great damage to wooden buildings.
+
+@insects_0092
+White-Striped Longhorn
+
+@insects_0093
+A pest of oak, chestnut and willow. A fairly big longhorn beetle.
+
+@insects_0094
+Bell Cricket
+
+@insects_0095
+A cricket with a beautiful "riin riin" song. Kept in tanks.
+
+@insects_0096
+Hornet
+
+@insects_0097
+Japan's biggest wasp. Aggressive, with lots of strong venom. If stung, see a doctor at once.
+
+@insects_0098
+Giant Water Bug
+
+@insects_0099
+Grabs fish and insects with its forelegs and sucks them dry. Hit hard by pesticides.
+
+@insects_0100
+Jewel Beetle
+
+@insects_0101
+A beautiful beetle that eats cherry wood. Treasured as lucky in some regions.
+
+@insects_0102
+Butterfly Dragonfly
+
+@insects_0103
+Found all over Japan except Hokkaido. Its deep indigo wings are lovely.
+
+@insects_0104
+Tsukutsuku Cicada
+
+@insects_0105
+Sings "tsuku-tsuku-boshi." Its body has fine golden hairs.
+
+@insects_0106
+Tarantula
+
+@insects_0107
+Lives in the tropics and subtropics. Calmer than it looks, and its venom isn't deadly.
+
+@insects_0108
+Migratory Locust
+
+@insects_0109
+When young are crowded, they grow into long-range swarmers that ravage crops.
+
+@insects_0110
+Wasp Spider
+
+@insects_0111
+Builds webs in fields and paddies. The male's colors aren't pretty.
+
+@insects_0112
+7-Spot Ladybug
+
+@insects_0113
+Adults and larvae both eat aphids. Found all over Japan.
+
+@insects_0114
+Asian Ladybug
+
+@insects_0115
+Its spots vary a lot. Adults and larvae eat aphids. Winters in groups.
+
+@insects_0116
+Japanese Brown Frog
+
+@insects_0117
+Bright orange-red; common in grass, wetlands and paddies. Eats small land insects.
+
+@insects_0118
+Kaempfer Cicada
+
+@insects_0119
+A smallish cicada found all over Japan. Adults appear as the rainy season ends.
+
+@insects_0120
+Saw Stag Beetle
+
+@insects_0121
+The most popular stag beetle. Its red-brown body is so cool.
+
+@insects_0123
+Properly the green bottle fly. It has a strong blue-green or yellow-green sheen.
+
+@insects_0124
+Earwig
+
+@insects_0125
+The mother lays eggs in winter and guards them. The hatchlings later eat their mother.
+
+@insects_0126
+Tiger Beetle
+
+@insects_0127
+A beautiful predator. It flies just ahead of hikers and lands, so it's called "guide."
+
+@insects_0128
+Evening Cicada
+
+@insects_0129
+Long-bodied for its wings. Sings at dawn and dusk; deeply evocative.
+
+@insects_0130
+Pygmy Grasshopper
+
+@insects_0131
+A small grasshopper found all over Japan. Colors vary a great deal.
+
+@insects_0132
+Softshell Turtle
+
+@insects_0133
+Widely farmed for food and medicine. A meat eater.
+
+@insects_0134
+Sea Slater
+
+@insects_0135
+Roams breakwaters and rocks in groups, scavenging. Bears live young. Also fish bait.
+
+@insects_0136
+Dung Beetle
+
+@insects_0137
+Properly the five-horned dung beetle. Loves cow and deer dung.
+
+@insects_0138
+Heike Firefly
+
+@insects_0139
+Smaller than the Genji firefly; all stages glow. Its numbers are falling fast.
+
+@insects_0140
+Dobsonfly
+
+@insects_0141
+Its centipede-like larva is a folk cure for children's tantrums.
+
+@insects_0142
+Snail-Eater Beetle
+
+@insects_0143
+Maimai means snail, and snails are mainly what it eats.
+
+@insects_0144
+Pine Cricket
+
+@insects_0145
+Lives in dry grass and sings a sharp, lovely "chin-chirorin." A cricket.
+
+@insects_0146
+Fall Webworm Moth
+
+@insects_0147
+A moth found on cherry and persimmon trees. White and pretty, but it gives a rash.
+
+@insects_0148
+Water Stick Insect
+
+@insects_0149
+A water bug that breathes through a long tube from its tail. Found from Kyushu north.
+
+@insects_0150
+Honeybee
+
+@insects_0151
+Nests in hollows and gaps in the ground, in colonies. It dies after stinging once.
+
+@insects_0152
+Alpine Swallowtail
+
+@insects_0153
+A butterfly with a lovely green sheen; often confused with the Chinese peacock.
+
+@insects_0154
+Miyama Stag Beetle
+
+@insects_0155
+A popular stag beetle like the saw stag. Gathers on oak trees.
+
+@insects_0156
+Robust Cicada
+
+@insects_0157
+Sings "miin min-min." Short and stout, bright green with black spots.
+
+@insects_0158
+Relict Dragonfly
+
+@insects_0159
+Called a "living fossil." Lays its eggs inside plants.
+
+@insects_0160
+Centipede
+
+@insects_0161
+Lives in damp soil and under dead grass. Its bite is very painful; be careful.
+
+@insects_0162
+Mayfly
+
+@insects_0163
+Larvae grow in riverbed sand. Adults die once they have bred.
+
+@insects_0164
+Clouded Yellow
+
+@insects_0165
+Common around clover and other legumes. Also called otsunen-cho.
+
+@insects_0166
+Cabbage White
+
+@insects_0167
+Its caterpillar is a hated cabbage pest. Likes sunny places.
+
+@insects_0169
+A water bug, the larva of a dragonfly. A predator that grabs prey with sharp jaws.
+
+@insects_0170
+Mosquito
+
+@insects_0171
+Properly the Asian tiger mosquito. Found all over Japan. Its bite itches.
+
+@insects_0172
+Rhino Beetle Larva
+
+@insects_0173
+Even the larva has big jaws; it munches compost and leaf mold.
+
+@insects_0174
+Rhino Beetle Pupa
+
+@insects_0175
+Male pupae already have horns. It rests head-up in the soil.
+
+@insects_0176
+Rhino Beetle Egg
+
+@insects_0178
+Silver-Studded Blue
+
+@insects_0179
+Once widespread from plains to mountains, now endangered.
+
+@insects_0180
+Clouded Apollo
+
+@insects_0181
+Found all over Japan; drifts slowly over grassy clearings by woods.
+
+@insects_0182
+Green Hairstreak
+
+@insects_0183
+One of Japan's most admired butterflies, known as the Zephyrus.
+
+@insects_0184
+Silver Fritillary
+
+@insects_0185
+Its caterpillars eat violets. Found all over Japan.
+
+@insects_0186
+Damselfly
+
+@insects_0187
+Widespread; the larvae eat water insects. Common in upper streams.
+
+@insects_0188
+Rice Skipper
+
+@insects_0189
+Common all over Japan; the classic skipper. Larvae eat grasses.
+
+@insects_0190
+Hamadryad
+
+@insects_0191
+Adults appear twice a year, seen May to August. Found all over Japan.
+
+@insects_0192
+Red Hermit Crab
+
+@insects_0193
+A hermit crab about 2 cm long, living 10-100 m deep. Red-brown.
+
+@insects_0204
+Tortoise Ladybug
+
+@insects_0205
+Seen May to October. A fierce predator that eats walnut leaf beetle larvae.
+
+@insects_0206
+Mulberry Longhorn
+
+@insects_0207
+Found from Honshu to Kyushu. Its larvae ravage walnut and fig trees.
+
+@insects_0208
+Chestnut Tiger
+
+@insects_0209
+Migrates long distances as it warms, then moves south as it cools.
+
+@insects_0210
+Butterfly Egg
+
+@insects_0212
+Poplar Admiral
+
+@insects_0213
+Lives in valleys on Honshu. Endangered and in need of protection.
+
+@insects_0214
+Pond Frog
+
+@insects_0215
+Common in ponds and paddies. Eats small insects. Looks like the Daruma frog.
+
+@insects_0216
+Tree Frog
+
+@insects_0217
+Eats small insects; common in paddies and wetlands. Changes color to match its surroundings.
+
+@insects_0218
+Reeves' Turtle
+
+@insects_0219
+Lives in the mud of ponds and marshes. A predator of shrimp and small fish.
+
+@insects_0220
+Frog Jumping
+
+@insects_0222
+Swallowtail Larva
+
+@insects_0223
+It can't move fast, so if attacked it shows smelly horns from behind its head.
+
+@insects_0224
+Yellow Swallowtail Larva
+
+@insects_0225
+Grown larvae turn green with stripes across them.
+
+@insects_0226
+Cabbage White Larva
+
+@insects_0227
+Likes sunny cabbage fields. It gets greener with each molt.
+
+@insects_0228
+Swallowtail Pupa
+
+@insects_0229
+The larva holds itself with silk and molts into a pupa.
+
+@insects_0230
+Yellow Swallowtail Pupa
+
+@insects_0231
+In summer it becomes an adult in about 2 weeks; fall pupae may overwinter.
+
+@insects_0232
+Japanese Skink
+
+@insects_0233
+A skink that eats small insects. Breeds in burrows under rocks and on slopes.
+
+@insects_0234
+Salamander
+
+@insects_0235
+Once nearly extinct; seen rarely in upper rivers.
+
+@insects_0236
+Red-Eared Slider
+
+@insects_0237
+Lives in the mud of ponds and marshes. Kept as pets; now wild all over Japan.
+
+@insects_0238
+Toad
+
+@insects_0239
+Found from coastal lowlands to high mountains. Eats small insects.
+
+@insects_0001
+Smallish, with lovely blue-green marks. Also called the black swallowtail.
+
+@insects_0019
+Properly the small-winged rice grasshopper. Eaten as tsukudani.
+
+@insects_0027
+Common from Honshu south. Hunts with sickle forelegs. Black spots on its hind wings.
+
+@insects_0079
+A despised bug with a glossy black-brown body. Found everywhere.
+
+@insects_0085
+Common at ponds and fields. Mature males turn black with white powder.
+
+@insects_0089
+A silvery spider. Common around houses, out of direct sun.
+
+@insects_0091
+Properly the Formosan termite. Very harmful to wooden houses.
+
+@insects_0123
+Properly the green bottle fly. Shiny blue-green or yellow-green.
+
+@insects_0149
+A water bug that breathes through a long tail tube. Kyushu and north.
+
+@insects_0153
+A lovely green-sheened butterfly, often mixed up with its cousin.
+
+@insects_0169
+A dragonfly larva living in water. Grabs prey with sharp jaws.
+@insects_0001
+Smallish, with lovely blue-green marks. Also known as the black swallowtail.
+
+@insects_0079
+A despised bug, glossy and black-brown. Found everywhere in Japan.
+@insects_0001
+Small, with lovely blue-green marks. Also called the black swallowtail.
+
+@insects_0079
+A hated bug with a glossy black-brown body. Found all over Japan.

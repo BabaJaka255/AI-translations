@@ -1,0 +1,260 @@
+@story_0103
+Shigesato:
+......!? What's wrong, {name}?
+
+@story_0104
+Shigesato:
+Mom, come quick!!
+
+@story_0105
+Shigesato:
+What're you talking about? You just ate it yourself!
+
+@story_0106
+Yoshie:
+Oh my, fishing until you're in a state like this! Honestly! I'll make you something right now, so stay and eat. Oh, what a tasty-looking Redspot Salmon. Perfect, I'll bake it in foil.
+
+@story_0107
+Yoshie:
+{name}-chan, dinner's ready!
+
+@story_0108
+Yoshie:
+Just a little longer, dear.
+
+@story_0109
+Yoshie:
+Come over here, quick!
+
+@story_0110
+{name}:
+Zappa, I caught it! A white Rainbow Trout!!!
+
+@story_0111
+{name}:
+If you eat this, you'll turn into a white cat. But what's going on? So many friends...
+
+@story_0112
+{name}:
+So that's it! I'm so happy for you, Zappa! But now what? I went to all the trouble of catching it... Want to try the trout anyway?
+
+@story_0113
+{name}:
+Yeah, I think so too. Still, you sure know how to make a girl worry.
+
+@story_0114
+{name}:
+Hey, Zappa, wait! Wait for meee... Aww, she's gone.
+
+@story_0115
+Zappa:
+{name}-chan! You really caught it for me!
+
+@story_0116
+Zappa:
+While you were gone, I figured moping wouldn't help, so I tried talking to all kinds of cats. And even though our fur's a different color, we became friends.
+
+@story_0117
+Zappa:
+Thanks, but I'll pass. If I turned white, I feel like I wouldn't be me anymore.
+
+@story_0118
+Zappa:
+Oh, you only just noticed? Cats are like that. Well, now that {name}-chan's home, I'm off to play!
+
+@story_0119
+Good work, that must've been tough. Still, I never thought a white Rainbow Trout really existed.
+
+@story_0120
+Welcome home, {name}. Zappa was so worried about you she could hardly eat a bite. She must really love you.
+
+@story_0121
+{name}:
+Taku-san...
+
+@story_0122
+{name}:
+The truth is, after I read your letter, I just had to see that fish... I've been looking for it all this time. And I finally found out its name.
+
+@story_0123
+{name}:
+It's called a Stickleback. But... I felt sorry for it, and I couldn't bring myself to catch it.
+
+@story_0124
+{name}:
+Mm-hm.
+
+@story_0125
+Taku:
+{name}-san?! What are you doing here...
+
+@story_0126
+Taku:
+Really! So what's it called?
+
+@story_0127
+Taku:
+I see... I like that about you, {name}-san. Let's go see that stickleback together sometime.
+
+@story_0128
+Dad:
+Hey there, Taku-kun! Nice place you've got out here!
+
+@story_0129
+Dad:
+These guys all of a sudden wanted to come visit you, Taku-kun.
+
+@story_0130
+Dad:
+Oh, good idea. Let's all do some fishing before we head home!
+
+@story_0131
+Mom:
+Oh my, are we interrupting?
+
+@story_0132
+Mom:
+We shouldn't intrude too much, so we'll be going...
+
+@story_0133
+Lil Bro:
+Taku-saaan, let's go fishiiing! Fishiiing! Taku-saaan!
+
+@story_0134
+Lil Bro:
+Awww! I wanted to go fishing with Taku-san!
+
+@story_0135
+Lil Sis:
+Dad's the one who said we should come!
+
+@story_0136
+Lil Sis:
+Yeah, yeah!
+
+@story_0137
+Bro:
+Now, now.
+
+@story_0138
+Bro:
+Idiot! Read the room.
+
+@story_0139
+See ya! Bye-byeee!
+
+@story_0140
+Head Judge:
+We will now begin the cooking contest. The theme is "a festive dish." You have 30 minutes. Please do your best to make something delicious!
+
+@story_0141
+Head Judge:
+Three minutes left!
+
+@story_0142
+Head Judge:
+Time's up!!
+
+@story_0143
+Head Judge:
+First, let's taste the dish from our last champion, Naomi-san.
+
+@story_0144
+Head Judge:
+Next, the dish from our challenger, {name}-san.
+
+@story_0145
+Head Judge:
+Now for the judging. If you think Naomi-san's dish was better, raise the white flag. If you think {name}-san's dish was better, raise the red flag.
+
+@story_0146
+Head Judge:
+Go ahead!
+
+@story_0147
+Head Judge:
+............Red!! {name}-san is the winner!!!
+
+@story_0148
+Head Judge:
+One red, one white, it's a tie! Hmm... Then I'll make the final call.
+
+@story_0149
+Naomi:
+I won't lose to you, {name}-san!!
+
+@story_0150
+{name}:
+Big words, Naomi-san. Just you watch!!
+
+@story_0151
+Judge:
+*munch munch* Now this is quite something. Not too sweet, not too salty...
+
+@story_0152
+Judge:
+This fish is... a Red Sea Bream! Mm, how festive! *munch munch, munch munch*...
+
+@story_0153
+Dad:
+Congratulations, Mom! Bringing home a sea bream that huge... You've still got it!
+
+@story_0154
+Okay, Mom, now come home and cook for us. I'm so hungry I could die.
+
+@story_0155
+Lil Bro:
+Mom's cooking is the best in the world!
+
+@story_0156
+We finally get real food again! Sis made nothing but curry every single day!
+
+@story_0157
+Lil Sis:
+Yaaay! Yaaay!
+
+@story_0158
+Teach me how to cook sometime, okay?
+
+@story_0159
+I'm going out with my boyfriend, okaaay? To see the cherry blossoms, okaaay? Don't bother me!
+
+@story_0160
+My boyfriend's going out, okaaay? To catch the Japanese Lates, okaaay? Don't bother me!
+
+@story_0161
+I'm going out with my boyfriend, okaaay? Fishing, okaaay? Got a problem with that?
+
+@story_0162
+I'm going out with my boyfriend, okaaay? To the sushi place, okaaay? The sushi place, okaaay?
+
+@story_0163
+Me and my boyfriend, like, broke up, okaaay? Can you introduce me to someone?
+
+@story_0164
+I just can't handle my daughter lately.
+
+@story_0165
+Ever since that Japanese Lates started showing up, we've had hardly any guests.
+
+@story_0166
+Oh, busy, busy! Excuse me, you're in the way!!
+
+@story_0168
+Thank you for always staying at our inn!
+
+@story_0172
+Welcome!
+
+@story_0173
+A night's stay is {num} yen. Is that all right?
+
+@story_0174
+Please make yourself at home.
+
+@story_0175
+That's a shame.
+
+@story_0176
+It's morning, sir! Time to get up.
+

@@ -1,0 +1,386 @@
+@fish_guide_0000
+Rainbow Trout
+
+@fish_guide_0003
+Black Carp
+
+@fish_guide_0006
+Torrent Catfish
+
+@fish_guide_0011
+Big Japanese Lates
+
+@fish_guide_0014
+Minnow
+
+@fish_guide_0017
+Redspot Trout
+
+@fish_guide_0020
+Sea-run Char
+
+@fish_guide_0023
+Big Sea-run Char
+
+@fish_guide_0029
+Itomoroko
+
+@fish_guide_0032
+Char
+
+@fish_guide_0035
+Big Char
+
+@fish_guide_0038
+Dace
+
+@fish_guide_0041
+Eel
+
+@fish_guide_0044
+Pale Chub
+
+@fish_guide_0047
+Giant Eel
+
+@fish_guide_0050
+Dolly Varden
+
+@fish_guide_0053
+Big Dolly Varden
+
+@fish_guide_0056
+Aucha Perch
+
+@fish_guide_0059
+Sculpin
+
+@fish_guide_0062
+Pike Gudgeon
+
+@fish_guide_0065
+Brook Trout
+
+@fish_guide_0068
+Dark Chub
+
+@fish_guide_0071
+Porcupinefish
+
+@fish_guide_0077
+Gold Crucian
+
+@fish_guide_0083
+Big Carp
+
+@fish_guide_0086
+Bighead Carp
+
+@fish_guide_0089
+Big Bighead Carp
+
+@fish_guide_0092
+Masu Salmon
+
+@fish_guide_0095
+Big Masu Salmon
+
+@fish_guide_0098
+Redspot Salmon
+
+@fish_guide_0101
+Crayfish
+
+@fish_guide_0104
+Spined Loach
+
+@fish_guide_0107
+Grass Carp
+
+@fish_guide_0110
+Big Grass Carp
+
+@fish_guide_0113
+Bitterling
+
+@fish_guide_0116
+Tamoroko
+
+@fish_guide_0119
+False Gudgeon
+
+@fish_guide_0122
+River Prawn
+
+@fish_guide_0125
+Loach
+
+@fish_guide_0128
+Ninespine
+
+@fish_guide_0131
+Dark Sleeper
+
+@fish_guide_0134
+Catfish
+
+@fish_guide_0137
+Big Catfish
+
+@fish_guide_0140
+Barbel Steed
+
+@fish_guide_0146
+Big Rainbow Trout
+
+@fish_guide_0149
+Silver Carp
+
+@fish_guide_0152
+Big Silver Carp
+
+@fish_guide_0158
+Stickleback
+
+@fish_guide_0161
+Higai
+
+@fish_guide_0164
+Kokanee
+
+@fish_guide_0167
+Big Kokanee
+
+@fish_guide_0170
+Brown Trout
+
+@fish_guide_0173
+Big Brown Trout
+
+@fish_guide_0176
+Black Bass
+
+@fish_guide_0179
+Big Black Bass
+
+@fish_guide_0182
+Bluegill
+
+@fish_guide_0185
+White Crucian
+
+@fish_guide_0188
+Big White Crucian
+
+@fish_guide_0191
+Biwa Gudgeon
+
+@fish_guide_0194
+Crucian Carp
+
+@fish_guide_0197
+Mugitsuku
+
+@fish_guide_0200
+Ricefish
+
+@fish_guide_0203
+Stone Moroko
+
+@fish_guide_0206
+Rough Sculpin
+
+@fish_guide_0209
+Masu Trout
+
+@fish_guide_0212
+Snakehead
+
+@fish_guide_0215
+Big Snakehead
+
+@fish_guide_0218
+Pond Smelt
+
+@fish_guide_0221
+Wataka
+
+@fish_guide_0224
+Greenling
+
+@fish_guide_0230
+Conger Eel
+
+@fish_guide_0233
+Sea Sculpin
+
+@fish_guide_0236
+Rice Octopus
+
+@fish_guide_0239
+Grunt
+
+@fish_guide_0242
+Spot Beakfish
+
+@fish_guide_0245
+Stone Flounder
+
+@fish_guide_0248
+Beakfish
+
+@fish_guide_0251
+Brassy Chub
+
+@fish_guide_0254
+Dogtooth Tuna
+
+@fish_guide_0257
+Jr. Yellowtail
+
+@fish_guide_0260
+Sardine
+
+@fish_guide_0263
+Moray Eel
+
+@fish_guide_0266
+Surfperch
+
+@fish_guide_0269
+Lizardfish
+
+@fish_guide_0272
+Trevally
+
+@fish_guide_0275
+Scorpionfish
+
+@fish_guide_0278
+Bonito
+
+@fish_guide_0281
+Black Trevally
+
+@fish_guide_0284
+Filefish
+
+@fish_guide_0287
+Skate
+
+@fish_guide_0290
+Amberjack
+
+@fish_guide_0293
+Yellowfin Tuna
+
+@fish_guide_0296
+Alfonsino
+
+@fish_guide_0299
+Grass Puffer
+
+@fish_guide_0302
+Blackmouth
+
+@fish_guide_0305
+Whitemouth
+
+@fish_guide_0308
+Blue Marlin
+
+@fish_guide_0311
+Black Porgy
+
+@fish_guide_0314
+Bluefin Tuna
+
+@fish_guide_0317
+Cuttlefish
+
+@fish_guide_0323
+Gizzard Shad
+
+@fish_guide_0326
+Sardinella
+
+@fish_guide_0332
+Halfbeak
+
+@fish_guide_0335
+Seerfish
+
+@fish_guide_0338
+Mahi-mahi
+
+@fish_guide_0341
+Mantis Shrimp
+
+@fish_guide_0344
+White Tilefish
+
+@fish_guide_0347
+Whiting
+
+@fish_guide_0350
+Pollock
+
+@fish_guide_0353
+Sea Bass
+
+@fish_guide_0356
+Razorfish
+
+@fish_guide_0359
+Bullhead Shark
+
+@fish_guide_0362
+Sailfish
+
+@fish_guide_0371
+Ponyfish
+
+@fish_guide_0374
+Kingfish
+
+@fish_guide_0377
+Flounder
+
+@fish_guide_0380
+Parrotfish
+
+@fish_guide_0395
+Red Sea Bream
+
+@fish_guide_0398
+Octopus
+
+@fish_guide_0401
+Lionfish
+
+@fish_guide_0404
+Bigeye Bream
+
+@fish_guide_0407
+Dragonet
+
+@fish_guide_0410
+Opaleye
+
+@fish_guide_0413
+Rockfish
+
+@fish_guide_0416
+Kelp Grouper
+
+@fish_guide_0419
+Yellowtail Fry
+
+@fish_guide_0422
+Big Yellowtail
+
+@fish_guide_0425
+Flatfish
+
+@fish_guide_0428
+Mandarinfish

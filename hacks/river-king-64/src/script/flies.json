@@ -1,0 +1,926 @@
+{
+ "block": "flies",
+ "segment": "ov0EBDA0",
+ "entries": [
+  {
+   "id": "flies_0000",
+   "offset": "0x0EBE90",
+   "ram": "0x8037D0F0",
+   "length": 11,
+   "refs": [
+    "word:0x0EC2BC"
+   ],
+   "jp": "メイフライ　ウェット",
+   "en": "Mayfly: Wet",
+   "notes": ""
+  },
+  {
+   "id": "flies_0001",
+   "offset": "0x0EBE9C",
+   "ram": "0x8037D0FC",
+   "length": 11,
+   "refs": [
+    "word:0x0EC2CC"
+   ],
+   "jp": "メイフライ　ウェット",
+   "en": "Mayfly: Wet",
+   "notes": ""
+  },
+  {
+   "id": "flies_0002",
+   "offset": "0x0EBEA8",
+   "ram": "0x8037D108",
+   "length": 11,
+   "refs": [
+    "word:0x0EC2DC"
+   ],
+   "jp": "メイフライ　ウェット",
+   "en": "Mayfly: Wet",
+   "notes": ""
+  },
+  {
+   "id": "flies_0003",
+   "offset": "0x0EBEB4",
+   "ram": "0x8037D114",
+   "length": 11,
+   "refs": [
+    "word:0x0EC2EC"
+   ],
+   "jp": "メイフライ　ウェット",
+   "en": "Mayfly: Wet",
+   "notes": ""
+  },
+  {
+   "id": "flies_0004",
+   "offset": "0x0EBEC0",
+   "ram": "0x8037D120",
+   "length": 11,
+   "refs": [
+    "word:0x0EC2FC"
+   ],
+   "jp": "メイフライ　ウェット",
+   "en": "Mayfly: Wet",
+   "notes": ""
+  },
+  {
+   "id": "flies_0005",
+   "offset": "0x0EBECC",
+   "ram": "0x8037D12C",
+   "length": 11,
+   "refs": [
+    "word:0x0EC30C"
+   ],
+   "jp": "メイフライ　ウェット",
+   "en": "Mayfly: Wet",
+   "notes": ""
+  },
+  {
+   "id": "flies_0006",
+   "offset": "0x0EBED8",
+   "ram": "0x8037D138",
+   "length": 11,
+   "refs": [
+    "word:0x0EC31C"
+   ],
+   "jp": "メイフライ　ウェット",
+   "en": "Mayfly: Wet",
+   "notes": ""
+  },
+  {
+   "id": "flies_0007",
+   "offset": "0x0EBEE4",
+   "ram": "0x8037D144",
+   "length": 11,
+   "refs": [
+    "word:0x0EC32C"
+   ],
+   "jp": "メイフライ　ウェット",
+   "en": "Mayfly: Wet",
+   "notes": ""
+  },
+  {
+   "id": "flies_0008",
+   "offset": "0x0EBF2C",
+   "ram": "0x8037D18C",
+   "length": 10,
+   "refs": [
+    "word:0x0EC42C"
+   ],
+   "jp": "メイフライ　ドライ",
+   "en": "Mayfly: Dry",
+   "notes": ""
+  },
+  {
+   "id": "flies_0009",
+   "offset": "0x0EBF38",
+   "ram": "0x8037D198",
+   "length": 10,
+   "refs": [
+    "word:0x0EC43C"
+   ],
+   "jp": "メイフライ　ドライ",
+   "en": "Mayfly: Dry",
+   "notes": ""
+  },
+  {
+   "id": "flies_0010",
+   "offset": "0x0EBF44",
+   "ram": "0x8037D1A4",
+   "length": 10,
+   "refs": [
+    "word:0x0EC44C"
+   ],
+   "jp": "メイフライ　ドライ",
+   "en": "Mayfly: Dry",
+   "notes": ""
+  },
+  {
+   "id": "flies_0011",
+   "offset": "0x0EBF50",
+   "ram": "0x8037D1B0",
+   "length": 10,
+   "refs": [
+    "word:0x0EC45C"
+   ],
+   "jp": "メイフライ　ドライ",
+   "en": "Mayfly: Dry",
+   "notes": ""
+  },
+  {
+   "id": "flies_0012",
+   "offset": "0x0EBF5C",
+   "ram": "0x8037D1BC",
+   "length": 10,
+   "refs": [
+    "word:0x0EC46C"
+   ],
+   "jp": "メイフライ　ドライ",
+   "en": "Mayfly: Dry",
+   "notes": ""
+  },
+  {
+   "id": "flies_0013",
+   "offset": "0x0EBF68",
+   "ram": "0x8037D1C8",
+   "length": 10,
+   "refs": [
+    "word:0x0EC47C"
+   ],
+   "jp": "メイフライ　ドライ",
+   "en": "Mayfly: Dry",
+   "notes": ""
+  },
+  {
+   "id": "flies_0014",
+   "offset": "0x0EBF74",
+   "ram": "0x8037D1D4",
+   "length": 10,
+   "refs": [
+    "word:0x0EC48C"
+   ],
+   "jp": "メイフライ　ドライ",
+   "en": "Mayfly: Dry",
+   "notes": ""
+  },
+  {
+   "id": "flies_0015",
+   "offset": "0x0EBFB0",
+   "ram": "0x8037D210",
+   "length": 10,
+   "refs": [
+    "word:0x0EC55C"
+   ],
+   "jp": "カディス　ウェット",
+   "en": "Caddis: Wet",
+   "notes": ""
+  },
+  {
+   "id": "flies_0016",
+   "offset": "0x0EBFBC",
+   "ram": "0x8037D21C",
+   "length": 10,
+   "refs": [
+    "word:0x0EC56C"
+   ],
+   "jp": "カディス　ウェット",
+   "en": "Caddis: Wet",
+   "notes": ""
+  },
+  {
+   "id": "flies_0017",
+   "offset": "0x0EBFC8",
+   "ram": "0x8037D228",
+   "length": 10,
+   "refs": [
+    "word:0x0EC57C"
+   ],
+   "jp": "カディス　ウェット",
+   "en": "Caddis: Wet",
+   "notes": ""
+  },
+  {
+   "id": "flies_0018",
+   "offset": "0x0EBFD4",
+   "ram": "0x8037D234",
+   "length": 10,
+   "refs": [
+    "word:0x0EC58C"
+   ],
+   "jp": "カディス　ウェット",
+   "en": "Caddis: Wet",
+   "notes": ""
+  },
+  {
+   "id": "flies_0019",
+   "offset": "0x0EBFE0",
+   "ram": "0x8037D240",
+   "length": 10,
+   "refs": [
+    "word:0x0EC59C"
+   ],
+   "jp": "カディス　ウェット",
+   "en": "Caddis: Wet",
+   "notes": ""
+  },
+  {
+   "id": "flies_0020",
+   "offset": "0x0EBFEC",
+   "ram": "0x8037D24C",
+   "length": 10,
+   "refs": [
+    "word:0x0EC5AC"
+   ],
+   "jp": "カディス　ウェット",
+   "en": "Caddis: Wet",
+   "notes": ""
+  },
+  {
+   "id": "flies_0021",
+   "offset": "0x0EBFF8",
+   "ram": "0x8037D258",
+   "length": 10,
+   "refs": [
+    "word:0x0EC5BC"
+   ],
+   "jp": "カディス　ウェット",
+   "en": "Caddis: Wet",
+   "notes": ""
+  },
+  {
+   "id": "flies_0022",
+   "offset": "0x0EC004",
+   "ram": "0x8037D264",
+   "length": 10,
+   "refs": [
+    "word:0x0EC5CC"
+   ],
+   "jp": "カディス　ウェット",
+   "en": "Caddis: Wet",
+   "notes": ""
+  },
+  {
+   "id": "flies_0023",
+   "offset": "0x0EC010",
+   "ram": "0x8037D270",
+   "length": 10,
+   "refs": [
+    "word:0x0EC5DC"
+   ],
+   "jp": "カディス　ウェット",
+   "en": "Caddis: Wet",
+   "notes": ""
+  },
+  {
+   "id": "flies_0024",
+   "offset": "0x0EC034",
+   "ram": "0x8037D294",
+   "length": 9,
+   "refs": [
+    "word:0x0EC64C"
+   ],
+   "jp": "カディス　ケース",
+   "en": "Caddis: Case",
+   "notes": ""
+  },
+  {
+   "id": "flies_0025",
+   "offset": "0x0EC040",
+   "ram": "0x8037D2A0",
+   "length": 9,
+   "refs": [
+    "word:0x0EC65C"
+   ],
+   "jp": "カディス　ケース",
+   "en": "Caddis: Case",
+   "notes": ""
+  },
+  {
+   "id": "flies_0026",
+   "offset": "0x0EC04C",
+   "ram": "0x8037D2AC",
+   "length": 9,
+   "refs": [
+    "word:0x0EC66C"
+   ],
+   "jp": "カディス　ケース",
+   "en": "Caddis: Case",
+   "notes": ""
+  },
+  {
+   "id": "flies_0027",
+   "offset": "0x0EC05C",
+   "ram": "0x8037D2BC",
+   "length": 9,
+   "refs": [
+    "word:0x0EC68C"
+   ],
+   "jp": "カディス　ドライ",
+   "en": "Caddis: Dry",
+   "notes": ""
+  },
+  {
+   "id": "flies_0028",
+   "offset": "0x0EC068",
+   "ram": "0x8037D2C8",
+   "length": 9,
+   "refs": [
+    "word:0x0EC69C"
+   ],
+   "jp": "カディス　ドライ",
+   "en": "Caddis: Dry",
+   "notes": ""
+  },
+  {
+   "id": "flies_0029",
+   "offset": "0x0EC074",
+   "ram": "0x8037D2D4",
+   "length": 9,
+   "refs": [
+    "word:0x0EC6AC"
+   ],
+   "jp": "カディス　ドライ",
+   "en": "Caddis: Dry",
+   "notes": ""
+  },
+  {
+   "id": "flies_0030",
+   "offset": "0x0EC080",
+   "ram": "0x8037D2E0",
+   "length": 9,
+   "refs": [
+    "word:0x0EC6BC"
+   ],
+   "jp": "カディス　ドライ",
+   "en": "Caddis: Dry",
+   "notes": ""
+  },
+  {
+   "id": "flies_0031",
+   "offset": "0x0EC08C",
+   "ram": "0x8037D2EC",
+   "length": 9,
+   "refs": [
+    "word:0x0EC6CC"
+   ],
+   "jp": "カディス　ドライ",
+   "en": "Caddis: Dry",
+   "notes": ""
+  },
+  {
+   "id": "flies_0032",
+   "offset": "0x0EC0B8",
+   "ram": "0x8037D318",
+   "length": 11,
+   "refs": [
+    "word:0x0EC75C"
+   ],
+   "jp": "ディプテラ　ウェット",
+   "en": "Diptera: Wet",
+   "notes": ""
+  },
+  {
+   "id": "flies_0033",
+   "offset": "0x0EC0C4",
+   "ram": "0x8037D324",
+   "length": 11,
+   "refs": [
+    "word:0x0EC76C"
+   ],
+   "jp": "ディプテラ　ウェット",
+   "en": "Diptera: Wet",
+   "notes": ""
+  },
+  {
+   "id": "flies_0034",
+   "offset": "0x0EC0D0",
+   "ram": "0x8037D330",
+   "length": 10,
+   "refs": [
+    "word:0x0EC77C"
+   ],
+   "jp": "ユスリカ　ウェット",
+   "en": "Midge: Wet",
+   "notes": ""
+  },
+  {
+   "id": "flies_0035",
+   "offset": "0x0EC0DC",
+   "ram": "0x8037D33C",
+   "length": 11,
+   "refs": [
+    "word:0x0EC78C"
+   ],
+   "jp": "ディプテラ　ウェット",
+   "en": "Diptera: Wet",
+   "notes": ""
+  },
+  {
+   "id": "flies_0036",
+   "offset": "0x0EC0E8",
+   "ram": "0x8037D348",
+   "length": 11,
+   "refs": [
+    "word:0x0EC79C"
+   ],
+   "jp": "ディプテラ　ウェット",
+   "en": "Diptera: Wet",
+   "notes": ""
+  },
+  {
+   "id": "flies_0037",
+   "offset": "0x0EC10C",
+   "ram": "0x8037D36C",
+   "length": 10,
+   "refs": [
+    "word:0x0EC80C"
+   ],
+   "jp": "ディプテラ　ドライ",
+   "en": "Diptera: Dry",
+   "notes": ""
+  },
+  {
+   "id": "flies_0038",
+   "offset": "0x0EC118",
+   "ram": "0x8037D378",
+   "length": 10,
+   "refs": [
+    "word:0x0EC81C"
+   ],
+   "jp": "ディプテラ　ドライ",
+   "en": "Diptera: Dry",
+   "notes": ""
+  },
+  {
+   "id": "flies_0039",
+   "offset": "0x0EC124",
+   "ram": "0x8037D384",
+   "length": 10,
+   "refs": [
+    "word:0x0EC82C"
+   ],
+   "jp": "ディプテラ　ドライ",
+   "en": "Diptera: Dry",
+   "notes": ""
+  },
+  {
+   "id": "flies_0040",
+   "offset": "0x0EC130",
+   "ram": "0x8037D390",
+   "length": 10,
+   "refs": [
+    "word:0x0EC83C"
+   ],
+   "jp": "ディプテラ　ドライ",
+   "en": "Diptera: Dry",
+   "notes": ""
+  },
+  {
+   "id": "flies_0041",
+   "offset": "0x0EC154",
+   "ram": "0x8037D3B4",
+   "length": 13,
+   "refs": [
+    "word:0x0EC8AC"
+   ],
+   "jp": "ストーンフライ　ウェット",
+   "en": "Stonefly: Wet",
+   "notes": ""
+  },
+  {
+   "id": "flies_0042",
+   "offset": "0x0EC164",
+   "ram": "0x8037D3C4",
+   "length": 13,
+   "refs": [
+    "word:0x0EC8BC"
+   ],
+   "jp": "ストーンフライ　ウェット",
+   "en": "Stonefly: Wet",
+   "notes": ""
+  },
+  {
+   "id": "flies_0043",
+   "offset": "0x0EC174",
+   "ram": "0x8037D3D4",
+   "length": 13,
+   "refs": [
+    "word:0x0EC8CC"
+   ],
+   "jp": "ストーンフライ　ウェット",
+   "en": "Stonefly: Wet",
+   "notes": ""
+  },
+  {
+   "id": "flies_0044",
+   "offset": "0x0EC184",
+   "ram": "0x8037D3E4",
+   "length": 13,
+   "refs": [
+    "word:0x0EC8DC"
+   ],
+   "jp": "ストーンフライ　ウェット",
+   "en": "Stonefly: Wet",
+   "notes": ""
+  },
+  {
+   "id": "flies_0045",
+   "offset": "0x0EC194",
+   "ram": "0x8037D3F4",
+   "length": 13,
+   "refs": [
+    "word:0x0EC8EC"
+   ],
+   "jp": "ストーンフライ　ウェット",
+   "en": "Stonefly: Wet",
+   "notes": ""
+  },
+  {
+   "id": "flies_0046",
+   "offset": "0x0EC1A4",
+   "ram": "0x8037D404",
+   "length": 13,
+   "refs": [
+    "word:0x0EC8FC"
+   ],
+   "jp": "ストーンフライ　ウェット",
+   "en": "Stonefly: Wet",
+   "notes": ""
+  },
+  {
+   "id": "flies_0047",
+   "offset": "0x0EC1B4",
+   "ram": "0x8037D414",
+   "length": 4,
+   "refs": [
+    "word:0x0EC90C"
+   ],
+   "jp": "リーチ",
+   "en": "Leech",
+   "notes": ""
+  },
+  {
+   "id": "flies_0048",
+   "offset": "0x0EC1B8",
+   "ram": "0x8037D418",
+   "length": 4,
+   "refs": [
+    "word:0x0EC91C"
+   ],
+   "jp": "リーチ",
+   "en": "Leech",
+   "notes": ""
+  },
+  {
+   "id": "flies_0049",
+   "offset": "0x0EC1CC",
+   "ram": "0x8037D42C",
+   "length": 12,
+   "refs": [
+    "word:0x0EC96C"
+   ],
+   "jp": "ストーンフライ　ドライ",
+   "en": "Stonefly: Dry",
+   "notes": ""
+  },
+  {
+   "id": "flies_0050",
+   "offset": "0x0EC1D8",
+   "ram": "0x8037D438",
+   "length": 12,
+   "refs": [
+    "word:0x0EC97C"
+   ],
+   "jp": "ストーンフライ　ドライ",
+   "en": "Stonefly: Dry",
+   "notes": ""
+  },
+  {
+   "id": "flies_0051",
+   "offset": "0x0EC1E4",
+   "ram": "0x8037D444",
+   "length": 12,
+   "refs": [
+    "word:0x0EC98C"
+   ],
+   "jp": "ストーンフライ　ドライ",
+   "en": "Stonefly: Dry",
+   "notes": ""
+  },
+  {
+   "id": "flies_0052",
+   "offset": "0x0EC1F0",
+   "ram": "0x8037D450",
+   "length": 12,
+   "refs": [
+    "word:0x0EC99C"
+   ],
+   "jp": "ストーンフライ　ドライ",
+   "en": "Stonefly: Dry",
+   "notes": ""
+  },
+  {
+   "id": "flies_0053",
+   "offset": "0x0EC218",
+   "ram": "0x8037D478",
+   "length": 4,
+   "refs": [
+    "word:0x0ECA1C"
+   ],
+   "jp": "アント",
+   "en": "Ant",
+   "notes": ""
+  },
+  {
+   "id": "flies_0054",
+   "offset": "0x0EC21C",
+   "ram": "0x8037D47C",
+   "length": 4,
+   "refs": [
+    "word:0x0ECA2C"
+   ],
+   "jp": "アント",
+   "en": "Ant",
+   "notes": ""
+  },
+  {
+   "id": "flies_0055",
+   "offset": "0x0EC220",
+   "ram": "0x8037D480",
+   "length": 5,
+   "refs": [
+    "word:0x0ECA3C"
+   ],
+   "jp": "ビートル",
+   "en": "Beetle",
+   "notes": ""
+  },
+  {
+   "id": "flies_0056",
+   "offset": "0x0EC228",
+   "ram": "0x8037D488",
+   "length": 4,
+   "refs": [
+    "word:0x0ECA4C"
+   ],
+   "jp": "アント",
+   "en": "Ant",
+   "notes": ""
+  },
+  {
+   "id": "flies_0057",
+   "offset": "0x0EC22C",
+   "ram": "0x8037D48C",
+   "length": 4,
+   "refs": [
+    "word:0x0ECA5C"
+   ],
+   "jp": "アント",
+   "en": "Ant",
+   "notes": ""
+  },
+  {
+   "id": "flies_0058",
+   "offset": "0x0EC230",
+   "ram": "0x8037D490",
+   "length": 5,
+   "refs": [
+    "word:0x0ECA6C"
+   ],
+   "jp": "ビートル",
+   "en": "Beetle",
+   "notes": ""
+  },
+  {
+   "id": "flies_0059",
+   "offset": "0x0EC238",
+   "ram": "0x8037D498",
+   "length": 5,
+   "refs": [
+    "word:0x0ECA7C"
+   ],
+   "jp": "ビートル",
+   "en": "Beetle",
+   "notes": ""
+  },
+  {
+   "id": "flies_0060",
+   "offset": "0x0EC240",
+   "ram": "0x8037D4A0",
+   "length": 5,
+   "refs": [
+    "word:0x0ECA8C"
+   ],
+   "jp": "ビートル",
+   "en": "Beetle",
+   "notes": ""
+  },
+  {
+   "id": "flies_0061",
+   "offset": "0x0EC248",
+   "ram": "0x8037D4A8",
+   "length": 5,
+   "refs": [
+    "word:0x0ECA9C"
+   ],
+   "jp": "ビートル",
+   "en": "Beetle",
+   "notes": ""
+  },
+  {
+   "id": "flies_0062",
+   "offset": "0x0EC250",
+   "ram": "0x8037D4B0",
+   "length": 4,
+   "refs": [
+    "word:0x0ECAAC"
+   ],
+   "jp": "ワーム",
+   "en": "Worm",
+   "notes": ""
+  },
+  {
+   "id": "flies_0063",
+   "offset": "0x0EC254",
+   "ram": "0x8037D4B4",
+   "length": 4,
+   "refs": [
+    "word:0x0ECABC"
+   ],
+   "jp": "ワーム",
+   "en": "Worm",
+   "notes": ""
+  },
+  {
+   "id": "flies_0064",
+   "offset": "0x0EC258",
+   "ram": "0x8037D4B8",
+   "length": 4,
+   "refs": [
+    "word:0x0ECACC"
+   ],
+   "jp": "ワーム",
+   "en": "Worm",
+   "notes": ""
+  },
+  {
+   "id": "flies_0065",
+   "offset": "0x0EC25C",
+   "ram": "0x8037D4BC",
+   "length": 5,
+   "refs": [
+    "word:0x0ECADC"
+   ],
+   "jp": "ホッパー",
+   "en": "Hopper",
+   "notes": ""
+  },
+  {
+   "id": "flies_0066",
+   "offset": "0x0EC264",
+   "ram": "0x8037D4C4",
+   "length": 5,
+   "refs": [
+    "word:0x0ECAEC"
+   ],
+   "jp": "ホッパー",
+   "en": "Hopper",
+   "notes": ""
+  },
+  {
+   "id": "flies_0067",
+   "offset": "0x0EC26C",
+   "ram": "0x8037D4CC",
+   "length": 5,
+   "refs": [
+    "word:0x0ECAFC"
+   ],
+   "jp": "ホッパー",
+   "en": "Hopper",
+   "notes": ""
+  },
+  {
+   "id": "flies_0068",
+   "offset": "0x0EC274",
+   "ram": "0x8037D4D4",
+   "length": 6,
+   "refs": [
+    "word:0x0ECB0C"
+   ],
+   "jp": "スパイダー",
+   "en": "Spider",
+   "notes": ""
+  },
+  {
+   "id": "flies_0069",
+   "offset": "0x0EC27C",
+   "ram": "0x8037D4DC",
+   "length": 9,
+   "refs": [
+    "word:0x0ECB1C"
+   ],
+   "jp": "テンカラ毛バリ",
+   "en": "Tenkara Fly",
+   "notes": ""
+  },
+  {
+   "id": "flies_0070",
+   "offset": "0x0EC288",
+   "ram": "0x8037D4E8",
+   "length": 9,
+   "refs": [
+    "word:0x0ECB2C"
+   ],
+   "jp": "テンカラ毛バリ",
+   "en": "Tenkara Fly",
+   "notes": ""
+  },
+  {
+   "id": "flies_0071",
+   "offset": "0x0EC294",
+   "ram": "0x8037D4F4",
+   "length": 9,
+   "refs": [
+    "word:0x0ECB3C"
+   ],
+   "jp": "テンカラ毛バリ",
+   "en": "Tenkara Fly",
+   "notes": ""
+  },
+  {
+   "id": "flies_0072",
+   "offset": "0x0EC2A0",
+   "ram": "0x8037D500",
+   "length": 9,
+   "refs": [
+    "word:0x0ECB4C"
+   ],
+   "jp": "テンカラ毛バリ",
+   "en": "Tenkara Fly",
+   "notes": ""
+  },
+  {
+   "id": "flies_0073",
+   "offset": "0x0EC2AC",
+   "ram": "0x8037D50C",
+   "length": 9,
+   "refs": [
+    "word:0x0ECB5C"
+   ],
+   "jp": "テンカラ毛バリ",
+   "en": "Tenkara Fly",
+   "notes": ""
+  },
+  {
+   "id": "flies_0074",
+   "offset": "0x0EC2BC",
+   "ram": "0x8037D51C",
+   "length": 7,
+   "refs": [
+    "word:0x0ECB7C"
+   ],
+   "jp": "エき㎝種[0A]",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "flies_0075",
+   "offset": "0x0ED067",
+   "ram": "0x8037E2C7",
+   "length": 12,
+   "refs": [],
+   "jp": "ほひひひトほワほワぶと",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "flies_0076",
+   "offset": "0x0EE2BE",
+   "ram": "0x8037F51E",
+   "length": 5,
+   "refs": [],
+   "jp": "くをガけ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  }
+ ]
+}

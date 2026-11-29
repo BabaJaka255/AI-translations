@@ -1,0 +1,6337 @@
+{
+ "block": "system",
+ "segment": "boot",
+ "entries": [
+  {
+   "id": "system_0000",
+   "offset": "0x001037",
+   "ram": "0x80000437",
+   "length": 6,
+   "refs": [
+    "word:0x0E1570"
+   ],
+   "jp": "[08]7ユいゥ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0001",
+   "offset": "0x004158",
+   "ram": "0x80003558",
+   "length": 7,
+   "refs": [
+    "word:0x0BBC68",
+    "word:0x0BBC6C",
+    "word:0x0BBC70",
+    "word:0x0BBC74",
+    "word:0x0BBC78"
+   ],
+   "jp": "[03]ラ］1ジヨ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0002",
+   "offset": "0x0080E4",
+   "ram": "0x800074E4",
+   "length": 7,
+   "refs": [
+    "word:0x0BBDEC"
+   ],
+   "jp": "[03]ラ］1ジヨ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0003",
+   "offset": "0x018C9B",
+   "ram": "0x8001809B",
+   "length": 7,
+   "refs": [
+    "word:0x0A63D8"
+   ],
+   "jp": "1フ3ゅＴ[08]",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0004",
+   "offset": "0x018FAF",
+   "ram": "0x800183AF",
+   "length": 4,
+   "refs": [
+    "word:0x0A7454"
+   ],
+   "jp": "ぶ[03]ゥ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0005",
+   "offset": "0x018FBF",
+   "ram": "0x800183BF",
+   "length": 12,
+   "refs": [
+    "word:0x0A9ED8"
+   ],
+   "jp": "ソヘョ<br>ス[03]ド雑バラ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0006",
+   "offset": "0x019187",
+   "ram": "0x80018587",
+   "length": 4,
+   "refs": [],
+   "jp": "メバル",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0007",
+   "offset": "0x01918F",
+   "ram": "0x8001858F",
+   "length": 4,
+   "refs": [],
+   "jp": "ポバル",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0008",
+   "offset": "0x019363",
+   "ram": "0x80018763",
+   "length": 4,
+   "refs": [],
+   "jp": "メダル",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0009",
+   "offset": "0x019373",
+   "ram": "0x80018773",
+   "length": 4,
+   "refs": [],
+   "jp": "ポダル",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0010",
+   "offset": "0x01943B",
+   "ram": "0x8001883B",
+   "length": 4,
+   "refs": [],
+   "jp": "パグロ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0011",
+   "offset": "0x01945F",
+   "ram": "0x8001885F",
+   "length": 4,
+   "refs": [],
+   "jp": "ポバル",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0012",
+   "offset": "0x01C97B",
+   "ram": "0x8001BD7B",
+   "length": 4,
+   "refs": [
+    "word:0x0A8C44"
+   ],
+   "jp": "ラ4[03]",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0013",
+   "offset": "0x01CBFB",
+   "ram": "0x8001BFFB",
+   "length": 4,
+   "refs": [
+    "word:0x0A48CC"
+   ],
+   "jp": "ラ4[03]",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0014",
+   "offset": "0x01D3EF",
+   "ram": "0x8001C7EF",
+   "length": 8,
+   "refs": [
+    "word:0x0A7C14"
+   ],
+   "jp": "1ネ3あルグル",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0015",
+   "offset": "0x01F401",
+   "ram": "0x8001E801",
+   "length": 4,
+   "refs": [
+    "word:0x0A8558"
+   ],
+   "jp": "ざ01",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0016",
+   "offset": "0x01F9EF",
+   "ram": "0x8001EDEF",
+   "length": 4,
+   "refs": [
+    "word:0x0A2C80"
+   ],
+   "jp": "ラジレ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0017",
+   "offset": "0x01FAFF",
+   "ram": "0x8001EEFF",
+   "length": 8,
+   "refs": [
+    "word:0x0A2A6C",
+    "word:0x0A3838",
+    "word:0x0AA334"
+   ],
+   "jp": "1ネ3ゅ］グル",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0018",
+   "offset": "0x01FB01",
+   "ram": "0x8001EF01",
+   "length": 6,
+   "refs": [
+    "word:0x0A3698"
+   ],
+   "jp": "3ゅ］グル",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0019",
+   "offset": "0x01FB03",
+   "ram": "0x8001EF03",
+   "length": 4,
+   "refs": [
+    "word:0x0A72AC"
+   ],
+   "jp": "］グル",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0020",
+   "offset": "0x01FB77",
+   "ram": "0x8001EF77",
+   "length": 8,
+   "refs": [
+    "word:0x0A4F04"
+   ],
+   "jp": "1ネ3ゅ］グル",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0021",
+   "offset": "0x01FBED",
+   "ram": "0x8001EFED",
+   "length": 5,
+   "refs": [
+    "word:0x0ABED4"
+   ],
+   "jp": "3ゅＴ[08]",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0022",
+   "offset": "0x01FBFD",
+   "ram": "0x8001EFFD",
+   "length": 4,
+   "refs": [
+    "word:0x0A3C20"
+   ],
+   "jp": "ざ01",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0023",
+   "offset": "0x0203DB",
+   "ram": "0x8001F7DB",
+   "length": 4,
+   "refs": [
+    "word:0x0A566C"
+   ],
+   "jp": "ラグレ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0024",
+   "offset": "0x0209BF",
+   "ram": "0x8001FDBF",
+   "length": 8,
+   "refs": [
+    "word:0x0A2FBC",
+    "word:0x0A3C94",
+    "word:0x0A925C",
+    "word:0x0AA474"
+   ],
+   "jp": "1ネ3ゅ］グル",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0025",
+   "offset": "0x02409F",
+   "ram": "0x8002349F",
+   "length": 4,
+   "refs": [],
+   "jp": "ガガル",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0026",
+   "offset": "0x0240E3",
+   "ram": "0x800234E3",
+   "length": 4,
+   "refs": [],
+   "jp": "パガロ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0027",
+   "offset": "0x0242FB",
+   "ram": "0x800236FB",
+   "length": 4,
+   "refs": [],
+   "jp": "ガガル",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0028",
+   "offset": "0x028D03",
+   "ram": "0x80028103",
+   "length": 4,
+   "refs": [],
+   "jp": "メジレ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0029",
+   "offset": "0x0316CB",
+   "ram": "0x80030ACB",
+   "length": 8,
+   "refs": [
+    "word:0x0FD5A0"
+   ],
+   "jp": "1スべめた、へ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0030",
+   "offset": "0x043144",
+   "ram": "0x80042544",
+   "length": 5,
+   "refs": [
+    "word:0x0BC320",
+    "word:0x0BC37C",
+    "word:0x0BC380",
+    "word:0x0BC390",
+    "word:0x0BC394",
+    "word:0x0BC3A0",
+    "word:0x0BC3A4",
+    "word:0x0BC3B0",
+    "word:0x0BC3B4"
+   ],
+   "jp": "[08]<br>4ヘ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0031",
+   "offset": "0x043804",
+   "ram": "0x80042C04",
+   "length": 3,
+   "refs": [
+    "word:0x0BC43C",
+    "word:0x0BC448",
+    "word:0x0BC44C"
+   ],
+   "jp": "バラ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0032",
+   "offset": "0x043820",
+   "ram": "0x80042C20",
+   "length": 3,
+   "refs": [
+    "word:0x0BC42C"
+   ],
+   "jp": "バラ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0033",
+   "offset": "0x043B7C",
+   "ram": "0x80042F7C",
+   "length": 3,
+   "refs": [
+    "word:0x0BC48C"
+   ],
+   "jp": "バラ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0034",
+   "offset": "0x043B90",
+   "ram": "0x80042F90",
+   "length": 3,
+   "refs": [
+    "word:0x0BC3E4"
+   ],
+   "jp": "グル",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0035",
+   "offset": "0x043FB0",
+   "ram": "0x800433B0",
+   "length": 5,
+   "refs": [
+    "word:0x0BC418",
+    "word:0x0BC41C",
+    "word:0x0BC420",
+    "word:0x0BC424",
+    "word:0x0BC440",
+    "word:0x0BC450",
+    "word:0x0BC454",
+    "word:0x0BC458",
+    "word:0x0BC45C",
+    "word:0x0BC460",
+    "word:0x0BC464",
+    "word:0x0BC46C",
+    "word:0x0BC470",
+    "word:0x0BC474",
+    "word:0x0BC480",
+    "word:0x0BC484",
+    "word:0x0BC488"
+   ],
+   "jp": "[08]<br>4ヘ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0036",
+   "offset": "0x048118",
+   "ram": "0x80047518",
+   "length": 3,
+   "refs": [
+    "word:0x0BC4C4"
+   ],
+   "jp": "グル",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0037",
+   "offset": "0x048130",
+   "ram": "0x80047530",
+   "length": 3,
+   "refs": [
+    "word:0x0BC4C8",
+    "word:0x0BC4CC",
+    "word:0x0BC4D0",
+    "word:0x0BC4DC",
+    "word:0x0BC4E0",
+    "word:0x0BC4E4"
+   ],
+   "jp": "グル",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0038",
+   "offset": "0x04A37C",
+   "ram": "0x8004977C",
+   "length": 3,
+   "refs": [
+    "word:0x0BC630"
+   ],
+   "jp": "ジル",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0039",
+   "offset": "0x04A39C",
+   "ram": "0x8004979C",
+   "length": 3,
+   "refs": [
+    "word:0x0BC644"
+   ],
+   "jp": "ジル",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0040",
+   "offset": "0x04A3BC",
+   "ram": "0x800497BC",
+   "length": 3,
+   "refs": [
+    "word:0x0BC634"
+   ],
+   "jp": "ジル",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0041",
+   "offset": "0x04A3D0",
+   "ram": "0x800497D0",
+   "length": 3,
+   "refs": [
+    "word:0x0BC638"
+   ],
+   "jp": "ジル",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0042",
+   "offset": "0x04A4A8",
+   "ram": "0x800498A8",
+   "length": 3,
+   "refs": [
+    "word:0x0BC648"
+   ],
+   "jp": "ジル",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0043",
+   "offset": "0x04A4BC",
+   "ram": "0x800498BC",
+   "length": 3,
+   "refs": [
+    "word:0x0BC64C"
+   ],
+   "jp": "ジル",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0044",
+   "offset": "0x04A4D0",
+   "ram": "0x800498D0",
+   "length": 3,
+   "refs": [
+    "word:0x0BC650"
+   ],
+   "jp": "ジル",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0045",
+   "offset": "0x04A4E4",
+   "ram": "0x800498E4",
+   "length": 3,
+   "refs": [
+    "word:0x0BC654"
+   ],
+   "jp": "ジル",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0046",
+   "offset": "0x04A4F8",
+   "ram": "0x800498F8",
+   "length": 3,
+   "refs": [
+    "word:0x0BC658"
+   ],
+   "jp": "ジル",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0047",
+   "offset": "0x04A50C",
+   "ram": "0x8004990C",
+   "length": 3,
+   "refs": [
+    "word:0x0BC65C"
+   ],
+   "jp": "ジル",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0048",
+   "offset": "0x051134",
+   "ram": "0x80050534",
+   "length": 7,
+   "refs": [
+    "word:0x097774"
+   ],
+   "jp": "サじオポスす",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0049",
+   "offset": "0x053030",
+   "ram": "0x80052430",
+   "length": 5,
+   "refs": [
+    "word:0x0BCA68",
+    "word:0x0BCA6C",
+    "word:0x0BCA70",
+    "word:0x0BCA84",
+    "word:0x0BCAB0",
+    "word:0x0BCAB4",
+    "word:0x0BCAB8",
+    "word:0x0BCABC",
+    "word:0x0BCB90"
+   ],
+   "jp": "[08]<br>たＢ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0050",
+   "offset": "0x0544F8",
+   "ram": "0x800538F8",
+   "length": 5,
+   "refs": [
+    "word:0x0BCBA8",
+    "word:0x0BCBB0",
+    "word:0x0BCBD0",
+    "word:0x0BCC04",
+    "word:0x0BCC28",
+    "word:0x0BCC78"
+   ],
+   "jp": "[08]<br>つざ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0051",
+   "offset": "0x05C9AC",
+   "ram": "0x8005BDAC",
+   "length": 5,
+   "refs": [
+    "word:0x0BCE3C"
+   ],
+   "jp": "[08]<br>ゅゃ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0052",
+   "offset": "0x05E9E0",
+   "ram": "0x8005DDE0",
+   "length": 5,
+   "refs": [
+    "word:0x0BCFDC",
+    "word:0x0BCFE0",
+    "word:0x0BCFE4",
+    "word:0x0BCFE8",
+    "word:0x0BCFFC",
+    "word:0x0BD008",
+    "word:0x0BD010",
+    "word:0x0BD014",
+    "word:0x0BD018",
+    "word:0x0BD01C",
+    "word:0x0BD020",
+    "word:0x0BD024",
+    "word:0x0BD028",
+    "word:0x0BD02C",
+    "word:0x0BD038",
+    "word:0x0BD03C",
+    "word:0x0BD040",
+    "word:0x0BD044",
+    "word:0x0BD048",
+    "word:0x0BD04C",
+    "word:0x0BD050",
+    "word:0x0BD054",
+    "word:0x0BD058",
+    "word:0x0BD05C",
+    "word:0x0BD060",
+    "word:0x0BD064",
+    "word:0x0BD068",
+    "word:0x0BD06C",
+    "word:0x0BD070",
+    "word:0x0BD074",
+    "word:0x0BD078",
+    "word:0x0BD07C",
+    "word:0x0BD080",
+    "word:0x0BD084",
+    "word:0x0BD088",
+    "word:0x0BD08C",
+    "word:0x0BD090"
+   ],
+   "jp": "[08]<br>ろん",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0053",
+   "offset": "0x05EE60",
+   "ram": "0x8005E260",
+   "length": 5,
+   "refs": [
+    "word:0x0BD0A4",
+    "word:0x0BD0A8",
+    "word:0x0BD0AC",
+    "word:0x0BD0B0",
+    "word:0x0BD0C4",
+    "word:0x0BD0D0",
+    "word:0x0BD0D8",
+    "word:0x0BD0DC",
+    "word:0x0BD0E0",
+    "word:0x0BD0E4",
+    "word:0x0BD0E8",
+    "word:0x0BD0EC",
+    "word:0x0BD0F0",
+    "word:0x0BD0F4",
+    "word:0x0BD100",
+    "word:0x0BD104",
+    "word:0x0BD108",
+    "word:0x0BD10C",
+    "word:0x0BD110",
+    "word:0x0BD114",
+    "word:0x0BD118",
+    "word:0x0BD11C",
+    "word:0x0BD120",
+    "word:0x0BD124",
+    "word:0x0BD128",
+    "word:0x0BD12C",
+    "word:0x0BD130",
+    "word:0x0BD134",
+    "word:0x0BD138",
+    "word:0x0BD13C",
+    "word:0x0BD140",
+    "word:0x0BD144",
+    "word:0x0BD148",
+    "word:0x0BD14C",
+    "word:0x0BD150",
+    "word:0x0BD154",
+    "word:0x0BD158"
+   ],
+   "jp": "[08]<br>わッ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0054",
+   "offset": "0x061BA4",
+   "ram": "0x80060FA4",
+   "length": 5,
+   "refs": [
+    "word:0x0BD178"
+   ],
+   "jp": "[08]<br>ガＦ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0055",
+   "offset": "0x07373B",
+   "ram": "0x80072B3B",
+   "length": 4,
+   "refs": [],
+   "jp": "ロヘル",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0056",
+   "offset": "0x073AFB",
+   "ram": "0x80072EFB",
+   "length": 4,
+   "refs": [],
+   "jp": "メダル",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0057",
+   "offset": "0x073F0C",
+   "ram": "0x8007330C",
+   "length": 3,
+   "refs": [
+    "word:0x0B5884"
+   ],
+   "jp": "スハ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0058",
+   "offset": "0x073F3C",
+   "ram": "0x8007333C",
+   "length": 3,
+   "refs": [
+    "word:0x0B5888"
+   ],
+   "jp": "スニ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0059",
+   "offset": "0x073F5C",
+   "ram": "0x8007335C",
+   "length": 3,
+   "refs": [
+    "word:0x0B588C"
+   ],
+   "jp": "ドエ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0060",
+   "offset": "0x073F68",
+   "ram": "0x80073368",
+   "length": 3,
+   "refs": [
+    "word:0x0B5890"
+   ],
+   "jp": "スハ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0061",
+   "offset": "0x074174",
+   "ram": "0x80073574",
+   "length": 3,
+   "refs": [
+    "word:0x0B589C"
+   ],
+   "jp": "スニ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0062",
+   "offset": "0x074188",
+   "ram": "0x80073588",
+   "length": 3,
+   "refs": [
+    "word:0x0B5898"
+   ],
+   "jp": "スヌ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0063",
+   "offset": "0x0741AC",
+   "ram": "0x800735AC",
+   "length": 3,
+   "refs": [
+    "word:0x0B58A0"
+   ],
+   "jp": "スニ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0064",
+   "offset": "0x0742A0",
+   "ram": "0x800736A0",
+   "length": 3,
+   "refs": [
+    "word:0x0B58B4"
+   ],
+   "jp": "スニ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0065",
+   "offset": "0x0742C0",
+   "ram": "0x800736C0",
+   "length": 3,
+   "refs": [
+    "word:0x0B58BC"
+   ],
+   "jp": "スヌ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0066",
+   "offset": "0x074388",
+   "ram": "0x80073788",
+   "length": 3,
+   "refs": [
+    "word:0x0B58C8"
+   ],
+   "jp": "ドエ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0067",
+   "offset": "0x0743A4",
+   "ram": "0x800737A4",
+   "length": 3,
+   "refs": [
+    "word:0x0B58D0"
+   ],
+   "jp": "ドエ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0068",
+   "offset": "0x074510",
+   "ram": "0x80073910",
+   "length": 3,
+   "refs": [
+    "word:0x0B58DC"
+   ],
+   "jp": "スニ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0069",
+   "offset": "0x074538",
+   "ram": "0x80073938",
+   "length": 3,
+   "refs": [
+    "word:0x0B58E0"
+   ],
+   "jp": "ドエ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0070",
+   "offset": "0x074554",
+   "ram": "0x80073954",
+   "length": 3,
+   "refs": [
+    "word:0x0B58E8"
+   ],
+   "jp": "ドエ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0071",
+   "offset": "0x074560",
+   "ram": "0x80073960",
+   "length": 3,
+   "refs": [
+    "word:0x0B58EC"
+   ],
+   "jp": "スニ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0072",
+   "offset": "0x074574",
+   "ram": "0x80073974",
+   "length": 3,
+   "refs": [
+    "word:0x0B58F0"
+   ],
+   "jp": "スニ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0073",
+   "offset": "0x074588",
+   "ram": "0x80073988",
+   "length": 3,
+   "refs": [
+    "word:0x0B58F4"
+   ],
+   "jp": "[03]ゥ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0074",
+   "offset": "0x074590",
+   "ram": "0x80073990",
+   "length": 3,
+   "refs": [
+    "word:0x0B58F8"
+   ],
+   "jp": "サガ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0075",
+   "offset": "0x0745B8",
+   "ram": "0x800739B8",
+   "length": 3,
+   "refs": [
+    "word:0x0B58FC"
+   ],
+   "jp": "フエ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0076",
+   "offset": "0x0745C4",
+   "ram": "0x800739C4",
+   "length": 3,
+   "refs": [
+    "word:0x0B5900"
+   ],
+   "jp": "[03]ゥ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0077",
+   "offset": "0x0745CC",
+   "ram": "0x800739CC",
+   "length": 3,
+   "refs": [
+    "word:0x0B5904"
+   ],
+   "jp": "スハ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0078",
+   "offset": "0x0746D7",
+   "ram": "0x80073AD7",
+   "length": 4,
+   "refs": [],
+   "jp": "ポジヨ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0079",
+   "offset": "0x074727",
+   "ram": "0x80073B27",
+   "length": 4,
+   "refs": [],
+   "jp": "マジヨ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0080",
+   "offset": "0x075DA3",
+   "ram": "0x800751A3",
+   "length": 4,
+   "refs": [],
+   "jp": "メスネ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0081",
+   "offset": "0x07606B",
+   "ram": "0x8007546B",
+   "length": 4,
+   "refs": [],
+   "jp": "ササガ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0082",
+   "offset": "0x0767DF",
+   "ram": "0x80075BDF",
+   "length": 4,
+   "refs": [],
+   "jp": "セネル",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0083",
+   "offset": "0x0767FB",
+   "ram": "0x80075BFB",
+   "length": 4,
+   "refs": [],
+   "jp": "パネル",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0084",
+   "offset": "0x0778EF",
+   "ram": "0x80076CEF",
+   "length": 4,
+   "refs": [],
+   "jp": "ケンポ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0085",
+   "offset": "0x07813F",
+   "ram": "0x8007753F",
+   "length": 5,
+   "refs": [],
+   "jp": "わずセゆ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0086",
+   "offset": "0x078DCF",
+   "ram": "0x800781CF",
+   "length": 5,
+   "refs": [],
+   "jp": "ゆずクラ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0087",
+   "offset": "0x078F0F",
+   "ram": "0x8007830F",
+   "length": 5,
+   "refs": [],
+   "jp": "あずクラ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0088",
+   "offset": "0x07FDB7",
+   "ram": "0x8007F1B7",
+   "length": 4,
+   "refs": [],
+   "jp": "サジポ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0089",
+   "offset": "0x088074",
+   "ram": "0x80087474",
+   "length": 3,
+   "refs": [
+    "word:0x0BDAA0"
+   ],
+   "jp": "サカ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0090",
+   "offset": "0x088098",
+   "ram": "0x80087498",
+   "length": 3,
+   "refs": [
+    "word:0x0BDAA4"
+   ],
+   "jp": "サカ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0091",
+   "offset": "0x0880BC",
+   "ram": "0x800874BC",
+   "length": 3,
+   "refs": [
+    "word:0x0BDAAC"
+   ],
+   "jp": "サガ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0092",
+   "offset": "0x0880D8",
+   "ram": "0x800874D8",
+   "length": 3,
+   "refs": [
+    "word:0x0BDAA8"
+   ],
+   "jp": "サガ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0093",
+   "offset": "0x0880F4",
+   "ram": "0x800874F4",
+   "length": 3,
+   "refs": [
+    "word:0x0BDAB0"
+   ],
+   "jp": "サガ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0094",
+   "offset": "0x09642E",
+   "ram": "0x8009582E",
+   "length": 12,
+   "refs": [],
+   "jp": "だホちふばヲちふとジち",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0095",
+   "offset": "0x098BB2",
+   "ram": "0x80097FB2",
+   "length": 5,
+   "refs": [],
+   "jp": "をういめ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0096",
+   "offset": "0x099D94",
+   "ram": "0x80099194",
+   "length": 5,
+   "refs": [
+    "word:0x09AD14"
+   ],
+   "jp": "オ6キ<br>",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0097",
+   "offset": "0x099F4C",
+   "ram": "0x8009934C",
+   "length": 10,
+   "refs": [
+    "word:0x09AD4C"
+   ],
+   "jp": "オオ。キ<br>ウ<br>ウチ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0098",
+   "offset": "0x09A2A4",
+   "ram": "0x800996A4",
+   "length": 6,
+   "refs": [
+    "word:0x09ADE0"
+   ],
+   "jp": "オエ氏<br>",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0099",
+   "offset": "0x09A2CC",
+   "ram": "0x800996CC",
+   "length": 6,
+   "refs": [
+    "word:0x09ADE8"
+   ],
+   "jp": "オエ＜キ<br>",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0100",
+   "offset": "0x09A4C4",
+   "ram": "0x800998C4",
+   "length": 6,
+   "refs": [
+    "word:0x09AF68"
+   ],
+   "jp": "オエ）キ<br>",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0101",
+   "offset": "0x09A4D8",
+   "ram": "0x800998D8",
+   "length": 9,
+   "refs": [
+    "word:0x09AE34"
+   ],
+   "jp": "バエダオオうキ<br>",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0102",
+   "offset": "0x09A7A8",
+   "ram": "0x80099BA8",
+   "length": 10,
+   "refs": [
+    "word:0x09AEBC"
+   ],
+   "jp": "オオがキ<br>ウ8ウ[04]",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0103",
+   "offset": "0x09A878",
+   "ram": "0x80099C78",
+   "length": 13,
+   "refs": [
+    "word:0x09AED8"
+   ],
+   "jp": "バエツオエーキ[05]ウぺウ[04]",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0104",
+   "offset": "0x09A890",
+   "ram": "0x80099C90",
+   "length": 10,
+   "refs": [
+    "word:0x09AF7C"
+   ],
+   "jp": "オエーキ[05]ウぺウ[04]",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0105",
+   "offset": "0x09AA0C",
+   "ram": "0x80099E0C",
+   "length": 10,
+   "refs": [
+    "word:0x09AEF4"
+   ],
+   "jp": "オエ々キ<br>ウばウう",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0106",
+   "offset": "0x09AA74",
+   "ram": "0x80099E74",
+   "length": 16,
+   "refs": [
+    "word:0x09AF08"
+   ],
+   "jp": "バエハバエバオエヲキ<br>ウ8ウ[04]",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0107",
+   "offset": "0x09AAB4",
+   "ram": "0x80099EB4",
+   "length": 16,
+   "refs": [
+    "word:0x09AF0C"
+   ],
+   "jp": "バエパバエヒオエ！キ<br>ウ8ウ[04]",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0108",
+   "offset": "0x09AB5C",
+   "ram": "0x80099F5C",
+   "length": 19,
+   "refs": [
+    "word:0x09AF24"
+   ],
+   "jp": "バエビバエピバエフオエヌキ<br>ウ8ウ[04]",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0109",
+   "offset": "0x09AC10",
+   "ram": "0x8009A010",
+   "length": 6,
+   "refs": [
+    "word:0x09AF2C"
+   ],
+   "jp": "オオすキ<br>",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0110",
+   "offset": "0x09AC24",
+   "ram": "0x8009A024",
+   "length": 31,
+   "refs": [
+    "word:0x09AF30"
+   ],
+   "jp": "バエベバエペバエホバエボバエポバエマバエミオオいキ<br>ェ[04]ウ[08]",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0111",
+   "offset": "0x09BA63",
+   "ram": "0x8009AE63",
+   "length": 7,
+   "refs": [],
+   "jp": "賞種賞",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0112",
+   "offset": "0x09BA6B",
+   "ram": "0x8009AE6B",
+   "length": 7,
+   "refs": [],
+   "jp": "賞種賞",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0113",
+   "offset": "0x09BA9B",
+   "ram": "0x8009AE9B",
+   "length": 5,
+   "refs": [],
+   "jp": "種賞",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0114",
+   "offset": "0x09BABB",
+   "ram": "0x8009AEBB",
+   "length": 5,
+   "refs": [],
+   "jp": "種賞",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0115",
+   "offset": "0x09BC4F",
+   "ram": "0x8009B04F",
+   "length": 5,
+   "refs": [],
+   "jp": "種種",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0116",
+   "offset": "0x09BDAB",
+   "ram": "0x8009B1AB",
+   "length": 7,
+   "refs": [],
+   "jp": "賞種種",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0117",
+   "offset": "0x09C213",
+   "ram": "0x8009B613",
+   "length": 5,
+   "refs": [],
+   "jp": "種賞",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0118",
+   "offset": "0x09C22B",
+   "ram": "0x8009B62B",
+   "length": 5,
+   "refs": [],
+   "jp": "種賞",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0119",
+   "offset": "0x09C24B",
+   "ram": "0x8009B64B",
+   "length": 5,
+   "refs": [],
+   "jp": "種賞",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0120",
+   "offset": "0x09C267",
+   "ram": "0x8009B667",
+   "length": 5,
+   "refs": [],
+   "jp": "種賞",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0121",
+   "offset": "0x09C287",
+   "ram": "0x8009B687",
+   "length": 5,
+   "refs": [],
+   "jp": "種賞",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0122",
+   "offset": "0x09C2A7",
+   "ram": "0x8009B6A7",
+   "length": 5,
+   "refs": [],
+   "jp": "種賞",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0123",
+   "offset": "0x09C2F5",
+   "ram": "0x8009B6F5",
+   "length": 5,
+   "refs": [],
+   "jp": "種賞",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0124",
+   "offset": "0x09C53F",
+   "ram": "0x8009B93F",
+   "length": 5,
+   "refs": [],
+   "jp": "種種",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0125",
+   "offset": "0x09C6E7",
+   "ram": "0x8009BAE7",
+   "length": 5,
+   "refs": [],
+   "jp": "種種",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0126",
+   "offset": "0x09C838",
+   "ram": "0x8009BC38",
+   "length": 81,
+   "refs": [
+    "word:0x09CD8C"
+   ],
+   "jp": "ぷへべぺほぼまみるれらやゅよゃぁめもわんおえういかがきぎくあぶ1ぽむゆょをりろ、せぜそぞちぢつづてとどにぬのばざだっぐねたはしじすず7な2　。こでふぇさ89ぱび",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0127",
+   "offset": "0x09CE10",
+   "ram": "0x8009C210",
+   "length": 4,
+   "refs": [
+    "word:0x09CF74"
+   ],
+   "jp": "ててて",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0128",
+   "offset": "0x09CE18",
+   "ram": "0x8009C218",
+   "length": 4,
+   "refs": [
+    "word:0x09CF6C"
+   ],
+   "jp": "・・・",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0129",
+   "offset": "0x09D030",
+   "ram": "0x8009C430",
+   "length": 4,
+   "refs": [
+    "word:0x09D194"
+   ],
+   "jp": "ててて",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0130",
+   "offset": "0x09D038",
+   "ram": "0x8009C438",
+   "length": 4,
+   "refs": [
+    "word:0x09D18C"
+   ],
+   "jp": "・・・",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0131",
+   "offset": "0x09F81E",
+   "ram": "0x8009EC1E",
+   "length": 8,
+   "refs": [],
+   "jp": "みぼホぽめえベ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0132",
+   "offset": "0x09F9D4",
+   "ram": "0x8009EDD4",
+   "length": 3,
+   "refs": [
+    "word:0x0A2534"
+   ],
+   "jp": "<br>と",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0133",
+   "offset": "0x09F9DC",
+   "ram": "0x8009EDDC",
+   "length": 3,
+   "refs": [
+    "word:0x09FC08"
+   ],
+   "jp": "ナず",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0134",
+   "offset": "0x09FDB4",
+   "ram": "0x8009F1B4",
+   "length": 3,
+   "refs": [
+    "word:0x0A253C"
+   ],
+   "jp": "<br>パ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0135",
+   "offset": "0x09FDBC",
+   "ram": "0x8009F1BC",
+   "length": 3,
+   "refs": [
+    "word:0x09FF84"
+   ],
+   "jp": "1ず",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0136",
+   "offset": "0x09FF80",
+   "ram": "0x8009F380",
+   "length": 3,
+   "refs": [
+    "word:0x0A2540"
+   ],
+   "jp": "<br>レ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0137",
+   "offset": "0x09FF88",
+   "ram": "0x8009F388",
+   "length": 3,
+   "refs": [
+    "word:0x0A01C8"
+   ],
+   "jp": "ズず",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0138",
+   "offset": "0x0A05A0",
+   "ram": "0x8009F9A0",
+   "length": 3,
+   "refs": [
+    "word:0x0A254C"
+   ],
+   "jp": "<br>ュ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0139",
+   "offset": "0x0A05A8",
+   "ram": "0x8009F9A8",
+   "length": 3,
+   "refs": [
+    "word:0x0A07A0"
+   ],
+   "jp": "ーず",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0140",
+   "offset": "0x0A079C",
+   "ram": "0x8009FB9C",
+   "length": 4,
+   "refs": [
+    "word:0x0A2550"
+   ],
+   "jp": "<br>丈",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0141",
+   "offset": "0x0A07A4",
+   "ram": "0x8009FBA4",
+   "length": 3,
+   "refs": [
+    "word:0x0A09E8"
+   ],
+   "jp": "ぷず",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0142",
+   "offset": "0x0A0BB0",
+   "ram": "0x8009FFB0",
+   "length": 3,
+   "refs": [
+    "word:0x0A2558"
+   ],
+   "jp": "<br>ル",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0143",
+   "offset": "0x0A0BB8",
+   "ram": "0x8009FFB8",
+   "length": 3,
+   "refs": [
+    "word:0x0A0D68"
+   ],
+   "jp": "1ず",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0144",
+   "offset": "0x0A0D64",
+   "ram": "0x800A0164",
+   "length": 3,
+   "refs": [
+    "word:0x0A255C"
+   ],
+   "jp": "<br>フ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0145",
+   "offset": "0x0A0D6C",
+   "ram": "0x800A016C",
+   "length": 3,
+   "refs": [
+    "word:0x0A0F7C"
+   ],
+   "jp": "ナず",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0146",
+   "offset": "0x0A159C",
+   "ram": "0x800A099C",
+   "length": 3,
+   "refs": [
+    "word:0x0A256C"
+   ],
+   "jp": "<br>フ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0147",
+   "offset": "0x0A15A4",
+   "ram": "0x800A09A4",
+   "length": 3,
+   "refs": [
+    "word:0x0A178C"
+   ],
+   "jp": "1ず",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0148",
+   "offset": "0x0A1788",
+   "ram": "0x800A0B88",
+   "length": 3,
+   "refs": [
+    "word:0x0A2570"
+   ],
+   "jp": "<br>ぅ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0149",
+   "offset": "0x0A1790",
+   "ram": "0x800A0B90",
+   "length": 3,
+   "refs": [
+    "word:0x0A19BC"
+   ],
+   "jp": "ナず",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0150",
+   "offset": "0x0A2154",
+   "ram": "0x800A1554",
+   "length": 3,
+   "refs": [
+    "word:0x0A2584"
+   ],
+   "jp": "<br>め",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0151",
+   "offset": "0x0A215C",
+   "ram": "0x800A155C",
+   "length": 3,
+   "refs": [
+    "word:0x0A2360"
+   ],
+   "jp": "ナず",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0152",
+   "offset": "0x0B32C8",
+   "ram": "0x800B26C8",
+   "length": 4,
+   "refs": [
+    "pair:0x047370",
+    "pair:0x049664",
+    "pair:0x0498A4",
+    "pair:0x0499B4"
+   ],
+   "jp": "[03]円",
+   "en": "{num} yen",
+   "notes": ""
+  },
+  {
+   "id": "system_0153",
+   "offset": "0x0B32CC",
+   "ram": "0x800B26CC",
+   "length": 6,
+   "refs": [
+    "pair:0x008ED0"
+   ],
+   "jp": "[04]<br>[03]円",
+   "en": "{s4}\n{num} yen",
+   "notes": ""
+  },
+  {
+   "id": "system_0154",
+   "offset": "0x0B32D4",
+   "ram": "0x800B26D4",
+   "length": 6,
+   "refs": [
+    "pair:0x008E24"
+   ],
+   "jp": "どうする？",
+   "en": "What will you do?",
+   "notes": ""
+  },
+  {
+   "id": "system_0155",
+   "offset": "0x0B32DC",
+   "ram": "0x800B26DC",
+   "length": 14,
+   "refs": [
+    "pair:0x022D58"
+   ],
+   "jp": "笠は品切れ中です。",
+   "en": "Straw hats are sold out.",
+   "notes": ""
+  },
+  {
+   "id": "system_0156",
+   "offset": "0x0B32EC",
+   "ram": "0x800B26EC",
+   "length": 22,
+   "refs": [
+    "pair:0x008FBC"
+   ],
+   "jp": "お地蔵さまに<br>何をお供えしますか？",
+   "en": "What will you offer to Jizo?",
+   "notes": ""
+  },
+  {
+   "id": "system_0157",
+   "offset": "0x0B3304",
+   "ram": "0x800B2704",
+   "length": 14,
+   "refs": [
+    "pair:0x008F8C"
+   ],
+   "jp": "確かに記憶しました。",
+   "en": "Your progress has been recorded.",
+   "notes": ""
+  },
+  {
+   "id": "system_0158",
+   "offset": "0x0B3314",
+   "ram": "0x800B2714",
+   "length": 17,
+   "refs": [
+    "pair:0x021374"
+   ],
+   "jp": "コントローラパック魚水槽1",
+   "en": "Controller Pak Fish Tank 1",
+   "notes": ""
+  },
+  {
+   "id": "system_0159",
+   "offset": "0x0B3328",
+   "ram": "0x800B2728",
+   "length": 17,
+   "refs": [
+    "pair:0x0213B0"
+   ],
+   "jp": "コントローラパック魚水槽2",
+   "en": "Controller Pak Fish Tank 2",
+   "notes": ""
+  },
+  {
+   "id": "system_0160",
+   "offset": "0x0B333C",
+   "ram": "0x800B273C",
+   "length": 19,
+   "refs": [
+    "pair:0x0213EC"
+   ],
+   "jp": "コントローラパック昆虫水槽1",
+   "en": "Controller Pak Bug Tank 1",
+   "notes": ""
+  },
+  {
+   "id": "system_0161",
+   "offset": "0x0B3350",
+   "ram": "0x800B2750",
+   "length": 19,
+   "refs": [
+    "pair:0x021428"
+   ],
+   "jp": "コントローラパック昆虫水槽2",
+   "en": "Controller Pak Bug Tank 2",
+   "notes": ""
+  },
+  {
+   "id": "system_0162",
+   "offset": "0x0B3364",
+   "ram": "0x800B2764",
+   "length": 8,
+   "refs": [
+    "pair:0x034810"
+   ],
+   "jp": "：防波堤",
+   "en": ": Breakwater",
+   "notes": ""
+  },
+  {
+   "id": "system_0163",
+   "offset": "0x0B336C",
+   "ram": "0x800B276C",
+   "length": 8,
+   "refs": [
+    "pair:0x034844"
+   ],
+   "jp": "：山上湖",
+   "en": ": Alpine Lake",
+   "notes": ""
+  },
+  {
+   "id": "system_0164",
+   "offset": "0x0B3374",
+   "ram": "0x800B2774",
+   "length": 4,
+   "refs": [
+    "pair:0x034878"
+   ],
+   "jp": "：湖",
+   "en": ": Lake",
+   "notes": ""
+  },
+  {
+   "id": "system_0165",
+   "offset": "0x0B3378",
+   "ram": "0x800B2778",
+   "length": 6,
+   "refs": [
+    "pair:0x0348AC"
+   ],
+   "jp": "：中流",
+   "en": ": Midstream",
+   "notes": ""
+  },
+  {
+   "id": "system_0166",
+   "offset": "0x0B3380",
+   "ram": "0x800B2780",
+   "length": 4,
+   "refs": [
+    "pair:0x0348E0"
+   ],
+   "jp": "：池",
+   "en": ": Pond",
+   "notes": ""
+  },
+  {
+   "id": "system_0167",
+   "offset": "0x0B3384",
+   "ram": "0x800B2784",
+   "length": 6,
+   "refs": [
+    "pair:0x034914"
+   ],
+   "jp": "：清流",
+   "en": ": Creek",
+   "notes": ""
+  },
+  {
+   "id": "system_0168",
+   "offset": "0x0B338C",
+   "ram": "0x800B278C",
+   "length": 6,
+   "refs": [
+    "pair:0x034948"
+   ],
+   "jp": "：渓流",
+   "en": ": Stream",
+   "notes": ""
+  },
+  {
+   "id": "system_0169",
+   "offset": "0x0B3394",
+   "ram": "0x800B2794",
+   "length": 5,
+   "refs": [
+    "pair:0x00E138",
+    "pair:0x0364BC"
+   ],
+   "jp": "タラノメ",
+   "en": "Taranome",
+   "notes": ""
+  },
+  {
+   "id": "system_0170",
+   "offset": "0x0B339C",
+   "ram": "0x800B279C",
+   "length": 7,
+   "refs": [
+    "pair:0x03497C"
+   ],
+   "jp": "：渓流？",
+   "en": ": Stream?",
+   "notes": ""
+  },
+  {
+   "id": "system_0171",
+   "offset": "0x0B33B0",
+   "ram": "0x800B27B0",
+   "length": 13,
+   "refs": [
+    "pair:0x061B90"
+   ],
+   "jp": "ハリを選んで下さい。",
+   "en": "Choose a hook.",
+   "notes": ""
+  },
+  {
+   "id": "system_0172",
+   "offset": "0x0B33C0",
+   "ram": "0x800B27C0",
+   "length": 13,
+   "refs": [
+    "pair:0x061A68"
+   ],
+   "jp": "ウキを選んで下さい。",
+   "en": "Choose a float.",
+   "notes": ""
+  },
+  {
+   "id": "system_0173",
+   "offset": "0x0B33D0",
+   "ram": "0x800B27D0",
+   "length": 13,
+   "refs": [
+    "pair:0x0619A0"
+   ],
+   "jp": "サオを選んで下さい。",
+   "en": "Choose a rod.",
+   "notes": ""
+  },
+  {
+   "id": "system_0174",
+   "offset": "0x0B33E0",
+   "ram": "0x800B27E0",
+   "length": 14,
+   "refs": [
+    "pair:0x061AF4",
+    "pair:0x061B28"
+   ],
+   "jp": "オモリを選んで下さい。",
+   "en": "Choose a sinker.",
+   "notes": ""
+  },
+  {
+   "id": "system_0175",
+   "offset": "0x0B33F0",
+   "ram": "0x800B27F0",
+   "length": 18,
+   "refs": [
+    "pair:0x061B5C"
+   ],
+   "jp": "カゴ、テンビンを選んでください。",
+   "en": "Choose a basket or spreader.",
+   "notes": ""
+  },
+  {
+   "id": "system_0176",
+   "offset": "0x0B3404",
+   "ram": "0x800B2804",
+   "length": 14,
+   "refs": [
+    "pair:0x0619DC"
+   ],
+   "jp": "ルアーを選んで下さい。",
+   "en": "Choose a lure.",
+   "notes": ""
+  },
+  {
+   "id": "system_0177",
+   "offset": "0x0B3414",
+   "ram": "0x800B2814",
+   "length": 14,
+   "refs": [
+    "pair:0x061AC0"
+   ],
+   "jp": "フライを選んで下さい。",
+   "en": "Choose a fly.",
+   "notes": ""
+  },
+  {
+   "id": "system_0178",
+   "offset": "0x0B3424",
+   "ram": "0x800B2824",
+   "length": 13,
+   "refs": [],
+   "jp": "エサを選んで下さい。",
+   "en": "Choose your bait.",
+   "notes": ""
+  },
+  {
+   "id": "system_0179",
+   "offset": "0x0B3434",
+   "ram": "0x800B2834",
+   "length": 6,
+   "refs": [
+    "pair:0x059368",
+    "pair:0x0594D4",
+    "pair:0x0597B4",
+    "pair:0x05E3A4",
+    "pair:0x063CBC",
+    "pair:0x063CD0"
+   ],
+   "jp": "をつけた。",
+   "en": "{pre}Attached the {X}.",
+   "notes": ""
+  },
+  {
+   "id": "system_0180",
+   "offset": "0x0B3468",
+   "ram": "0x800B2868",
+   "length": 9,
+   "refs": [
+    "pair:0x058900"
+   ],
+   "jp": "に持ちかえた。",
+   "en": "{pre}Switched to the {X}.",
+   "notes": ""
+  },
+  {
+   "id": "system_0181",
+   "offset": "0x0B3474",
+   "ram": "0x800B2874",
+   "length": 12,
+   "refs": [
+    "pair:0x05C2CC",
+    "pair:0x05C2E0"
+   ],
+   "jp": "は、釣りを始めた。",
+   "en": " started fishing.",
+   "notes": ""
+  },
+  {
+   "id": "system_0182",
+   "offset": "0x0B3480",
+   "ram": "0x800B2880",
+   "length": 11,
+   "refs": [
+    "pair:0x05A618"
+   ],
+   "jp": "は、釣りをやめた。",
+   "en": " stopped fishing.",
+   "notes": ""
+  },
+  {
+   "id": "system_0183",
+   "offset": "0x0B348C",
+   "ram": "0x800B288C",
+   "length": 17,
+   "refs": [
+    "pair:0x05A324",
+    "pair:0x05A338"
+   ],
+   "jp": "は、昆虫採集を始めた。",
+   "en": " started catching bugs.",
+   "notes": ""
+  },
+  {
+   "id": "system_0184",
+   "offset": "0x0B34A0",
+   "ram": "0x800B28A0",
+   "length": 17,
+   "refs": [
+    "pair:0x05A504",
+    "pair:0x05A518"
+   ],
+   "jp": "は、植物採取を始めた。",
+   "en": " started picking plants.",
+   "notes": ""
+  },
+  {
+   "id": "system_0185",
+   "offset": "0x0B34B4",
+   "ram": "0x800B28B4",
+   "length": 7,
+   "refs": [
+    "pair:0x058FB4",
+    "pair:0x063C44",
+    "pair:0x063C58"
+   ],
+   "jp": "をはずした。",
+   "en": "{pre}Removed the {X}.",
+   "notes": ""
+  },
+  {
+   "id": "system_0186",
+   "offset": "0x0B34E8",
+   "ram": "0x800B28E8",
+   "length": 7,
+   "refs": [
+    "pair:0x063E34",
+    "pair:0x063E48",
+    "pair:0x064004",
+    "pair:0x064018",
+    "pair:0x06437C",
+    "pair:0x064390",
+    "pair:0x064BB8",
+    "pair:0x064BCC"
+   ],
+   "jp": "を使った。",
+   "en": "{pre}Used the {X}.",
+   "notes": ""
+  },
+  {
+   "id": "system_0187",
+   "offset": "0x0B34F0",
+   "ram": "0x800B28F0",
+   "length": 4,
+   "refs": [
+    "pair:0x064944",
+    "pair:0x064EA0",
+    "pair:0x064EB4"
+   ],
+   "jp": "です。",
+   "en": ".",
+   "notes": ""
+  },
+  {
+   "id": "system_0188",
+   "offset": "0x0B34F4",
+   "ram": "0x800B28F4",
+   "length": 27,
+   "refs": [
+    "pair:0x05C47C"
+   ],
+   "jp": "ハリが付いていないので、<br>エサを付けられません。",
+   "en": "You have no hook on, so you can't put bait on.",
+   "notes": ""
+  },
+  {
+   "id": "system_0189",
+   "offset": "0x0B3510",
+   "ram": "0x800B2910",
+   "length": 13,
+   "refs": [
+    "pair:0x05C4F4"
+   ],
+   "jp": "エサを持っていません。",
+   "en": "You don't have any bait.",
+   "notes": ""
+  },
+  {
+   "id": "system_0190",
+   "offset": "0x0B3520",
+   "ram": "0x800B2920",
+   "length": 14,
+   "refs": [
+    "pair:0x05B0AC",
+    "pair:0x05C6C4"
+   ],
+   "jp": "ルアーを持っていません。",
+   "en": "You don't have any lures.",
+   "notes": ""
+  },
+  {
+   "id": "system_0191",
+   "offset": "0x0B3530",
+   "ram": "0x800B2930",
+   "length": 14,
+   "refs": [
+    "pair:0x05B2AC",
+    "pair:0x05C864"
+   ],
+   "jp": "フライを持っていません。",
+   "en": "You don't have any flies.",
+   "notes": ""
+  },
+  {
+   "id": "system_0192",
+   "offset": "0x0B3540",
+   "ram": "0x800B2940",
+   "length": 13,
+   "refs": [
+    "pair:0x05B484"
+   ],
+   "jp": "ハリを持っていません。",
+   "en": "You don't have any hooks.",
+   "notes": ""
+  },
+  {
+   "id": "system_0193",
+   "offset": "0x0B3550",
+   "ram": "0x800B2950",
+   "length": 16,
+   "refs": [
+    "pair:0x0555E4",
+    "pair:0x055684",
+    "pair:0x0588A0",
+    "pair:0x05A874",
+    "pair:0x05A914",
+    "pair:0x05E220",
+    "pair:0x05E2C0"
+   ],
+   "jp": "食べ物を持っていません。",
+   "en": "You don't have any food.",
+   "notes": ""
+  },
+  {
+   "id": "system_0194",
+   "offset": "0x0B3560",
+   "ram": "0x800B2960",
+   "length": 15,
+   "refs": [
+    "pair:0x05805C",
+    "pair:0x05AABC"
+   ],
+   "jp": "道具を持っていません。",
+   "en": "You don't have any items.",
+   "notes": ""
+  },
+  {
+   "id": "system_0195",
+   "offset": "0x0B3570",
+   "ram": "0x800B2970",
+   "length": 13,
+   "refs": [
+    "pair:0x05AD9C",
+    "pair:0x05AEB4"
+   ],
+   "jp": "サオを持っていません。",
+   "en": "You don't have a rod.",
+   "notes": ""
+  },
+  {
+   "id": "system_u0B3580",
+   "offset": "0x0B3580",
+   "ram": "0x800B2980",
+   "length": 13,
+   "refs": [],
+   "jp": "ウキを持っていません。",
+   "en": "You don't have a float.",
+   "notes": "found by the whole-ROM scan (no direct reference)"
+  },
+  {
+   "id": "system_0196",
+   "offset": "0x0B3590",
+   "ram": "0x800B2990",
+   "length": 14,
+   "refs": [],
+   "jp": "オモリを持っていません。",
+   "en": "You don't have any sinkers.",
+   "notes": ""
+  },
+  {
+   "id": "system_0197",
+   "offset": "0x0B35A0",
+   "ram": "0x800B29A0",
+   "length": 18,
+   "refs": [],
+   "jp": "カゴ、テンビンを持っていません。",
+   "en": "You don't have a basket or spreader.",
+   "notes": ""
+  },
+  {
+   "id": "system_0198",
+   "offset": "0x0B35B4",
+   "ram": "0x800B29B4",
+   "length": 26,
+   "refs": [
+    "pair:0x05B7BC"
+   ],
+   "jp": "ウキ、オモリ、カゴ、テンビンを<br>持っていません。",
+   "en": "You don't have a float, sinker, basket, or spreader.",
+   "notes": ""
+  },
+  {
+   "id": "system_0199",
+   "offset": "0x0B35D0",
+   "ram": "0x800B29D0",
+   "length": 17,
+   "refs": [
+    "pair:0x059A40",
+    "pair:0x05BB98"
+   ],
+   "jp": "ビクには何も入っていません。",
+   "en": "There's nothing in your creel.",
+   "notes": ""
+  },
+  {
+   "id": "system_0200",
+   "offset": "0x0B35E4",
+   "ram": "0x800B29E4",
+   "length": 19,
+   "refs": [
+    "pair:0x05BDD8",
+    "pair:0x05BE78"
+   ],
+   "jp": "花カゴには何も入っていません。",
+   "en": "There's nothing in your Flower Basket.",
+   "notes": ""
+  },
+  {
+   "id": "system_0201",
+   "offset": "0x0B35F8",
+   "ram": "0x800B29F8",
+   "length": 19,
+   "refs": [
+    "pair:0x059B04",
+    "pair:0x05BC18"
+   ],
+   "jp": "虫カゴには何も入っていません。",
+   "en": "There's nothing in your Bug Cage.",
+   "notes": ""
+  },
+  {
+   "id": "system_0202",
+   "offset": "0x0B360C",
+   "ram": "0x800B2A0C",
+   "length": 16,
+   "refs": [
+    "pair:0x05BAF4"
+   ],
+   "jp": "入れ物を持っていません。",
+   "en": "You don't have a container.",
+   "notes": ""
+  },
+  {
+   "id": "system_0203",
+   "offset": "0x0B361C",
+   "ram": "0x800B2A1C",
+   "length": 16,
+   "refs": [
+    "pair:0x05A670"
+   ],
+   "jp": "は、昆虫採集をやめた。",
+   "en": " stopped catching bugs.",
+   "notes": ""
+  },
+  {
+   "id": "system_0204",
+   "offset": "0x0B362C",
+   "ram": "0x800B2A2C",
+   "length": 16,
+   "refs": [
+    "pair:0x05A644"
+   ],
+   "jp": "は、植物採取をやめた。",
+   "en": " stopped picking plants.",
+   "notes": ""
+  },
+  {
+   "id": "system_0205",
+   "offset": "0x0B363C",
+   "ram": "0x800B2A3C",
+   "length": 18,
+   "refs": [
+    "pair:0x05C064",
+    "pair:0x05C078"
+   ],
+   "jp": "は、マウンテンバイクを<br>降りた。",
+   "en": " got off the mountain bike.",
+   "notes": ""
+  },
+  {
+   "id": "system_0206",
+   "offset": "0x0B3650",
+   "ram": "0x800B2A50",
+   "length": 7,
+   "refs": [
+    "pair:0x058ED8",
+    "pair:0x0595B4"
+   ],
+   "jp": "[04]をつけた。",
+   "en": "{s4} attached.",
+   "notes": ""
+  },
+  {
+   "id": "system_0207",
+   "offset": "0x0B3658",
+   "ram": "0x800B2A58",
+   "length": 8,
+   "refs": [
+    "pair:0x058AB4",
+    "pair:0x059540"
+   ],
+   "jp": "[04]をはずした。",
+   "en": "{s4} removed.",
+   "notes": ""
+  },
+  {
+   "id": "system_0208",
+   "offset": "0x0B3660",
+   "ram": "0x800B2A60",
+   "length": 30,
+   "refs": [
+    "pair:0x05A1E4"
+   ],
+   "jp": "タライに乗っているので、<br>昆虫採集はできません。",
+   "en": "You're in a washtub, so you can't catch bugs.",
+   "notes": ""
+  },
+  {
+   "id": "system_0209",
+   "offset": "0x0B3680",
+   "ram": "0x800B2A80",
+   "length": 30,
+   "refs": [
+    "pair:0x05A3C4"
+   ],
+   "jp": "タライに乗っているので、<br>植物採取はできません。",
+   "en": "You're in a washtub, so you can't pick plants.",
+   "notes": ""
+  },
+  {
+   "id": "system_0210",
+   "offset": "0x0B36A0",
+   "ram": "0x800B2AA0",
+   "length": 30,
+   "refs": [
+    "pair:0x05A220"
+   ],
+   "jp": "カヌーに乗っているので、<br>昆虫採集はできません。",
+   "en": "You're in a canoe, so you can't catch bugs.",
+   "notes": ""
+  },
+  {
+   "id": "system_0211",
+   "offset": "0x0B36C0",
+   "ram": "0x800B2AC0",
+   "length": 30,
+   "refs": [
+    "pair:0x05A400"
+   ],
+   "jp": "カヌーに乗っているので、<br>植物採取はできません。",
+   "en": "You're in a canoe, so you can't pick plants.",
+   "notes": ""
+  },
+  {
+   "id": "system_0212",
+   "offset": "0x0B36E0",
+   "ram": "0x800B2AE0",
+   "length": 26,
+   "refs": [
+    "pair:0x05A2A0"
+   ],
+   "jp": "泳いでいるので、昆虫採集は<br>できません。",
+   "en": "You're swimming, so you can't catch bugs.",
+   "notes": ""
+  },
+  {
+   "id": "system_0213",
+   "offset": "0x0B36FC",
+   "ram": "0x800B2AFC",
+   "length": 26,
+   "refs": [
+    "pair:0x05A480"
+   ],
+   "jp": "泳いでいるので、植物採取は<br>できません。",
+   "en": "You're swimming, so you can't pick plants.",
+   "notes": ""
+  },
+  {
+   "id": "system_0214",
+   "offset": "0x0B3718",
+   "ram": "0x800B2B18",
+   "length": 21,
+   "refs": [
+    "pair:0x05C148"
+   ],
+   "jp": "泳いでいるので、釣りは<br>できません。",
+   "en": "You're swimming, so you can't fish.",
+   "notes": ""
+  },
+  {
+   "id": "system_0215",
+   "offset": "0x0B3730",
+   "ram": "0x800B2B30",
+   "length": 21,
+   "refs": [
+    "pair:0x05C1B4"
+   ],
+   "jp": "登っているので、釣りは<br>できません。",
+   "en": "You're climbing, so you can't fish.",
+   "notes": ""
+  },
+  {
+   "id": "system_0216",
+   "offset": "0x0B3748",
+   "ram": "0x800B2B48",
+   "length": 11,
+   "refs": [
+    "pair:0x0631AC",
+    "pair:0x0631C0",
+    "pair:0x063598",
+    "pair:0x0635AC"
+   ],
+   "jp": "を水に浮かべた。",
+   "en": "{pre}Set the {X} on the water.",
+   "notes": ""
+  },
+  {
+   "id": "system_0217",
+   "offset": "0x0B3754",
+   "ram": "0x800B2B54",
+   "length": 11,
+   "refs": [
+    "pair:0x063250",
+    "pair:0x063264",
+    "pair:0x06363C",
+    "pair:0x063650",
+    "pair:0x063A0C",
+    "pair:0x063A20",
+    "pair:0x063F20",
+    "pair:0x063F34",
+    "pair:0x064298",
+    "pair:0x0642AC"
+   ],
+   "jp": "は今使っている。",
+   "en": "{pre}The {X} is already in use.",
+   "notes": ""
+  },
+  {
+   "id": "system_0218",
+   "offset": "0x0B3760",
+   "ram": "0x800B2B60",
+   "length": 12,
+   "refs": [
+    "pair:0x063984",
+    "pair:0x063998"
+   ],
+   "jp": "を地面に置いた。",
+   "en": "{pre}Put the {X} on the ground.",
+   "notes": ""
+  },
+  {
+   "id": "system_0219",
+   "offset": "0x0B376C",
+   "ram": "0x800B2B6C",
+   "length": 10,
+   "refs": [
+    "pair:0x063E8C",
+    "pair:0x063EA0",
+    "pair:0x064DD0",
+    "pair:0x064DE4"
+   ],
+   "jp": "は今使えない。",
+   "en": "{pre}The {X} can't be used now.",
+   "notes": ""
+  },
+  {
+   "id": "system_0220",
+   "offset": "0x0B3778",
+   "ram": "0x800B2B78",
+   "length": 29,
+   "refs": [
+    "pair:0x057088",
+    "pair:0x057C28"
+   ],
+   "jp": "コントローラパック以外か、<br>パックがこわれています。",
+   "en": "This isn't a Controller Pak, or the Pak is damaged.",
+   "notes": ""
+  },
+  {
+   "id": "system_0221",
+   "offset": "0x0B3798",
+   "ram": "0x800B2B98",
+   "length": 22,
+   "refs": [
+    "pair:0x05822C",
+    "pair:0x0583D8",
+    "pair:0x0586DC"
+   ],
+   "jp": "お腹がいっぱいで、<br>もう食べられない。",
+   "en": "You're full. You can't eat any more.",
+   "notes": ""
+  },
+  {
+   "id": "system_0222",
+   "offset": "0x0B37B0",
+   "ram": "0x800B2BB0",
+   "length": 19,
+   "refs": [
+    "pair:0x0585BC"
+   ],
+   "jp": "お腹がいっぱいで、もう飲めない。",
+   "en": "You're full. You can't drink any more.",
+   "notes": ""
+  },
+  {
+   "id": "system_0223",
+   "offset": "0x0B37C4",
+   "ram": "0x800B2BC4",
+   "length": 16,
+   "refs": [
+    "pair:0x05C0C8"
+   ],
+   "jp": "ここでは、釣りはできません。",
+   "en": "You can't fish here.",
+   "notes": ""
+  },
+  {
+   "id": "system_0224",
+   "offset": "0x0B37D4",
+   "ram": "0x800B2BD4",
+   "length": 21,
+   "refs": [
+    "pair:0x05A1A8"
+   ],
+   "jp": "ここでは、昆虫採集はできません。",
+   "en": "You can't catch bugs here.",
+   "notes": ""
+  },
+  {
+   "id": "system_0225",
+   "offset": "0x0B37EC",
+   "ram": "0x800B2BEC",
+   "length": 21,
+   "refs": [
+    "pair:0x05A388"
+   ],
+   "jp": "ここでは、植物採取はできません。",
+   "en": "You can't pick plants here.",
+   "notes": ""
+  },
+  {
+   "id": "system_0226",
+   "offset": "0x0B3804",
+   "ram": "0x800B2C04",
+   "length": 14,
+   "refs": [
+    "pair:0x059954",
+    "pair:0x059E14"
+   ],
+   "jp": "水槽に魚がいません。",
+   "en": "There are no fish in the tank.",
+   "notes": ""
+  },
+  {
+   "id": "system_0227",
+   "offset": "0x0B3814",
+   "ram": "0x800B2C14",
+   "length": 41,
+   "refs": [
+    "pair:0x05595C"
+   ],
+   "jp": "40㎝以上の魚を出して下さい。<br>21インチの水槽には入りません。",
+   "en": "Take out the fish over 40 cm. They won't fit in a 21-inch tank.",
+   "notes": ""
+  },
+  {
+   "id": "system_0228",
+   "offset": "0x0B3840",
+   "ram": "0x800B2C40",
+   "length": 41,
+   "refs": [
+    "pair:0x0558F4",
+    "pair:0x0559C0"
+   ],
+   "jp": "30㎝以上の魚を出して下さい。<br>14インチの水槽には入りません。",
+   "en": "Take out the fish over 30 cm. They won't fit in a 14-inch tank.",
+   "notes": ""
+  },
+  {
+   "id": "system_0229",
+   "offset": "0x0B386C",
+   "ram": "0x800B2C6C",
+   "length": 32,
+   "refs": [
+    "pair:0x056240"
+   ],
+   "jp": "水槽に入れられる魚の種類は、<br>2種類までです。",
+   "en": "You can only put 2 species of fish in the tank.",
+   "notes": ""
+  },
+  {
+   "id": "system_0230",
+   "offset": "0x0B388C",
+   "ram": "0x800B2C8C",
+   "length": 28,
+   "refs": [
+    "pair:0x056084"
+   ],
+   "jp": "水槽に入れられる魚の数は、<br>8尾までです。",
+   "en": "You can only put 8 fish in the tank.",
+   "notes": ""
+  },
+  {
+   "id": "system_0231",
+   "offset": "0x0B38A8",
+   "ram": "0x800B2CA8",
+   "length": 35,
+   "refs": [
+    "pair:0x0561A8"
+   ],
+   "jp": "現在の水槽のサイズでは、<br>この大きさの魚は入りません。",
+   "en": "A fish this size won't fit in your current tank.",
+   "notes": ""
+  },
+  {
+   "id": "system_0232",
+   "offset": "0x0B38CC",
+   "ram": "0x800B2CCC",
+   "length": 32,
+   "refs": [
+    "pair:0x056664"
+   ],
+   "jp": "水槽に入れられる虫の種類は、<br>8種類までです。",
+   "en": "You can only put 8 species of bugs in the tank.",
+   "notes": ""
+  },
+  {
+   "id": "system_0233",
+   "offset": "0x0B38EC",
+   "ram": "0x800B2CEC",
+   "length": 29,
+   "refs": [
+    "pair:0x0564D4"
+   ],
+   "jp": "水槽に入れられる虫の数は、<br>16匹までです。",
+   "en": "You can only put 16 bugs in the tank.",
+   "notes": ""
+  },
+  {
+   "id": "system_0234",
+   "offset": "0x0B390C",
+   "ram": "0x800B2D0C",
+   "length": 14,
+   "refs": [
+    "pair:0x05691C"
+   ],
+   "jp": "ビクの中がいっぱいです。",
+   "en": "Your creel is full.",
+   "notes": ""
+  },
+  {
+   "id": "system_0235",
+   "offset": "0x0B391C",
+   "ram": "0x800B2D1C",
+   "length": 16,
+   "refs": [
+    "pair:0x056CDC"
+   ],
+   "jp": "虫カゴの中がいっぱいです。",
+   "en": "Your Bug Cage is full.",
+   "notes": ""
+  },
+  {
+   "id": "system_0236",
+   "offset": "0x0B392C",
+   "ram": "0x800B2D2C",
+   "length": 18,
+   "refs": [
+    "pair:0x059ED8"
+   ],
+   "jp": "水槽に虫が入っていません。",
+   "en": "There are no bugs in the tank.",
+   "notes": ""
+  },
+  {
+   "id": "system_0237",
+   "offset": "0x0B3940",
+   "ram": "0x800B2D40",
+   "length": 32,
+   "refs": [
+    "pair:0x056028"
+   ],
+   "jp": "水槽の水は海水です。<br>川の魚は入れられません。",
+   "en": "The tank holds seawater. You can't put river fish in it.",
+   "notes": ""
+  },
+  {
+   "id": "system_0238",
+   "offset": "0x0B3960",
+   "ram": "0x800B2D60",
+   "length": 32,
+   "refs": [
+    "pair:0x055FC8"
+   ],
+   "jp": "水槽の水は淡水です。<br>海の魚は入れられません。",
+   "en": "The tank holds fresh water. You can't put sea fish in it.",
+   "notes": ""
+  },
+  {
+   "id": "system_0239",
+   "offset": "0x0B3980",
+   "ram": "0x800B2D80",
+   "length": 15,
+   "refs": [
+    "pair:0x061A34"
+   ],
+   "jp": "目印を選んで下さい。",
+   "en": "Choose a marker.",
+   "notes": ""
+  },
+  {
+   "id": "system_0240",
+   "offset": "0x0B3990",
+   "ram": "0x800B2D90",
+   "length": 15,
+   "refs": [
+    "pair:0x05B644",
+    "pair:0x05B688"
+   ],
+   "jp": "目印を持っていません。",
+   "en": "You don't have a marker.",
+   "notes": ""
+  },
+  {
+   "id": "system_0241",
+   "offset": "0x0B39A0",
+   "ram": "0x800B2DA0",
+   "length": 38,
+   "refs": [
+    "pair:0x055094",
+    "pair:0x055CAC",
+    "pair:0x05DA2C"
+   ],
+   "jp": "川の魚を全部出して下さい。<br>海水だと生きていられません。",
+   "en": "Take out all the river fish. They can't live in seawater.",
+   "notes": ""
+  },
+  {
+   "id": "system_0242",
+   "offset": "0x0B39C8",
+   "ram": "0x800B2DC8",
+   "length": 38,
+   "refs": [
+    "pair:0x05507C",
+    "pair:0x055B50",
+    "pair:0x05DA14"
+   ],
+   "jp": "海の魚を全部出して下さい。<br>淡水だと生きていられません。",
+   "en": "Take out all the sea fish. They can't live in fresh water.",
+   "notes": ""
+  },
+  {
+   "id": "system_0243",
+   "offset": "0x0B39F0",
+   "ram": "0x800B2DF0",
+   "length": 21,
+   "refs": [
+    "pair:0x056C1C",
+    "pair:0x056F3C"
+   ],
+   "jp": "[05]は、<br>死んだのでお墓に埋めます。",
+   "en": "{s5} died, so it will be buried in the grave.",
+   "notes": ""
+  },
+  {
+   "id": "system_0244",
+   "offset": "0x0B3A08",
+   "ram": "0x800B2E08",
+   "length": 6,
+   "refs": [
+    "pair:0x05A7C8",
+    "pair:0x05AA70",
+    "pair:0x05AE74",
+    "pair:0x05B060",
+    "pair:0x05B260",
+    "pair:0x05B430",
+    "pair:0x05B768",
+    "pair:0x05C3BC"
+   ],
+   "jp": "[04]<br>[03]円",
+   "en": "{s4}\n{num} yen",
+   "notes": ""
+  },
+  {
+   "id": "system_0245",
+   "offset": "0x0B3A10",
+   "ram": "0x800B2E10",
+   "length": 12,
+   "refs": [],
+   "jp": "ほかにございませんか？",
+   "en": "Anything else?",
+   "notes": ""
+  },
+  {
+   "id": "system_0246",
+   "offset": "0x0B3A1C",
+   "ram": "0x800B2E1C",
+   "length": 17,
+   "refs": [
+    "pair:0x057434"
+   ],
+   "jp": "[04]は、<br>すでに持っていますよ。",
+   "en": "You already have {s4}.",
+   "notes": ""
+  },
+  {
+   "id": "system_0247",
+   "offset": "0x0B3A30",
+   "ram": "0x800B2E30",
+   "length": 20,
+   "refs": [
+    "pair:0x05484C"
+   ],
+   "jp": "[03]円いただきますが<br>よろしいですか？",
+   "en": "That'll be {num} yen. Is that all right?",
+   "notes": ""
+  },
+  {
+   "id": "system_0248",
+   "offset": "0x0B3A44",
+   "ram": "0x800B2E44",
+   "length": 13,
+   "refs": [
+    "pair:0x0573FC",
+    "pair:0x05CE80"
+   ],
+   "jp": "それは残念ですねぇ。",
+   "en": "Oh, that's a shame.",
+   "notes": ""
+  },
+  {
+   "id": "system_0249",
+   "offset": "0x0B3A54",
+   "ram": "0x800B2E54",
+   "length": 16,
+   "refs": [
+    "pair:0x057414"
+   ],
+   "jp": "お金が足りないようだけど。",
+   "en": "I'm afraid that's not enough money.",
+   "notes": ""
+  },
+  {
+   "id": "system_0250",
+   "offset": "0x0B3A64",
+   "ram": "0x800B2E64",
+   "length": 13,
+   "refs": [
+    "pair:0x057424"
+   ],
+   "jp": "ありがとうございました。",
+   "en": "Thank you very much.",
+   "notes": ""
+  },
+  {
+   "id": "system_0251",
+   "offset": "0x0B3A74",
+   "ram": "0x800B2E74",
+   "length": 15,
+   "refs": [
+    "pair:0x057444"
+   ],
+   "jp": "いっぱいで、持てませんよ。",
+   "en": "You can't carry any more.",
+   "notes": ""
+  },
+  {
+   "id": "system_0252",
+   "offset": "0x0B3A84",
+   "ram": "0x800B2E84",
+   "length": 6,
+   "refs": [
+    "pair:0x054F68",
+    "pair:0x05D0A0",
+    "pair:0x05D868",
+    "pair:0x05D900"
+   ],
+   "jp": "どうする？",
+   "en": "What will you do?",
+   "notes": ""
+  },
+  {
+   "id": "system_0253",
+   "offset": "0x0B3A8C",
+   "ram": "0x800B2E8C",
+   "length": 14,
+   "refs": [],
+   "jp": "笠は品切れ中です。",
+   "en": "Straw hats are sold out.",
+   "notes": ""
+  },
+  {
+   "id": "system_0254",
+   "offset": "0x0B3A9C",
+   "ram": "0x800B2E9C",
+   "length": 18,
+   "refs": [
+    "pair:0x064608"
+   ],
+   "jp": "[04]には、<br>何も入っていません。",
+   "en": "There's nothing in {s4}.",
+   "notes": ""
+  },
+  {
+   "id": "system_0255",
+   "offset": "0x0B3AB0",
+   "ram": "0x800B2EB0",
+   "length": 22,
+   "refs": [],
+   "jp": "お地蔵さまに<br>何をお供えしますか？",
+   "en": "What will you offer to Jizo?",
+   "notes": ""
+  },
+  {
+   "id": "system_0256",
+   "offset": "0x0B3AC8",
+   "ram": "0x800B2EC8",
+   "length": 14,
+   "refs": [
+    "pair:0x05D158"
+   ],
+   "jp": "確かに記憶しました。",
+   "en": "Your progress has been recorded.",
+   "notes": ""
+  },
+  {
+   "id": "system_0257",
+   "offset": "0x0B3AD8",
+   "ram": "0x800B2ED8",
+   "length": 23,
+   "refs": [
+    "pair:0x0580E8"
+   ],
+   "jp": "[04]をお供えして<br>確かに記憶しました。",
+   "en": "You offered {s4}, and your progress has been recorded.",
+   "notes": ""
+  },
+  {
+   "id": "system_0258",
+   "offset": "0x0B3AF0",
+   "ram": "0x800B2EF0",
+   "length": 17,
+   "refs": [
+    "pair:0x054BDC"
+   ],
+   "jp": "コントローラパック魚水槽1",
+   "en": "Controller Pak Fish Tank 1",
+   "notes": ""
+  },
+  {
+   "id": "system_0259",
+   "offset": "0x0B3B04",
+   "ram": "0x800B2F04",
+   "length": 17,
+   "refs": [
+    "pair:0x054C30"
+   ],
+   "jp": "コントローラパック魚水槽2",
+   "en": "Controller Pak Fish Tank 2",
+   "notes": ""
+  },
+  {
+   "id": "system_0260",
+   "offset": "0x0B3B18",
+   "ram": "0x800B2F18",
+   "length": 19,
+   "refs": [
+    "pair:0x054C84"
+   ],
+   "jp": "コントローラパック昆虫水槽1",
+   "en": "Controller Pak Bug Tank 1",
+   "notes": ""
+  },
+  {
+   "id": "system_0261",
+   "offset": "0x0B3B2C",
+   "ram": "0x800B2F2C",
+   "length": 19,
+   "refs": [
+    "pair:0x054CD8"
+   ],
+   "jp": "コントローラパック昆虫水槽2",
+   "en": "Controller Pak Bug Tank 2",
+   "notes": ""
+  },
+  {
+   "id": "system_0262",
+   "offset": "0x0B3B40",
+   "ram": "0x800B2F40",
+   "length": 26,
+   "refs": [
+    "pair:0x054BBC",
+    "pair:0x054C10"
+   ],
+   "jp": "[04]に、<br>魚水槽の状態を保存しますか？",
+   "en": "Save the fish tank to {s4}?",
+   "notes": ""
+  },
+  {
+   "id": "system_0263",
+   "offset": "0x0B3B5C",
+   "ram": "0x800B2F5C",
+   "length": 28,
+   "refs": [
+    "pair:0x054C64",
+    "pair:0x054CB8"
+   ],
+   "jp": "[04]に、<br>昆虫水槽の状態を保存しますか？",
+   "en": "Save the bug tank to {s4}?",
+   "notes": ""
+  },
+  {
+   "id": "system_0264",
+   "offset": "0x0B3B78",
+   "ram": "0x800B2F78",
+   "length": 23,
+   "refs": [
+    "pair:0x067AA8"
+   ],
+   "jp": "コントローラパックが<br>セットされていません。",
+   "en": "No Controller Pak is inserted.",
+   "notes": ""
+  },
+  {
+   "id": "system_0265",
+   "offset": "0x0B3B90",
+   "ram": "0x800B2F90",
+   "length": 22,
+   "refs": [
+    "pair:0x067B14"
+   ],
+   "jp": "コントローラパックに空きが<br>ありません。",
+   "en": "There's no free space on the Controller Pak.",
+   "notes": ""
+  },
+  {
+   "id": "system_0266",
+   "offset": "0x0B3BA8",
+   "ram": "0x800B2FA8",
+   "length": 25,
+   "refs": [
+    "pair:0x067AFC"
+   ],
+   "jp": "別のコントローラパックが<br>セットされています。",
+   "en": "A different Controller Pak is inserted.",
+   "notes": ""
+  },
+  {
+   "id": "system_0267",
+   "offset": "0x0B3BC4",
+   "ram": "0x800B2FC4",
+   "length": 27,
+   "refs": [
+    "pair:0x067B2C"
+   ],
+   "jp": "コントローラパックの内容が<br>読み込めません。",
+   "en": "The Controller Pak's contents can't be read.",
+   "notes": ""
+  },
+  {
+   "id": "system_0268",
+   "offset": "0x0B3BE0",
+   "ram": "0x800B2FE0",
+   "length": 23,
+   "refs": [
+    "pair:0x054B18"
+   ],
+   "jp": "本体の水槽に魚が入っていません。",
+   "en": "There are no fish in the main tank.",
+   "notes": ""
+  },
+  {
+   "id": "system_0269",
+   "offset": "0x0B3BF8",
+   "ram": "0x800B2FF8",
+   "length": 23,
+   "refs": [
+    "pair:0x054B74"
+   ],
+   "jp": "本体の水槽に虫が入っていません。",
+   "en": "There are no bugs in the main tank.",
+   "notes": ""
+  },
+  {
+   "id": "system_0270",
+   "offset": "0x0B3C10",
+   "ram": "0x800B3010",
+   "length": 34,
+   "refs": [
+    "pair:0x064650"
+   ],
+   "jp": "現在、ぬし[03]年[03]月[03]日<br>　　　[03]時[03]分[03]秒　です。",
+   "en": "The time is now Nushi Year {num}, Month {num}, Day {num}, {num}:{num}:{num}.",
+   "notes": ""
+  },
+  {
+   "id": "system_0271",
+   "offset": "0x0B3C34",
+   "ram": "0x800B3034",
+   "length": 46,
+   "refs": [
+    "pair:0x058308"
+   ],
+   "jp": "[04]を<br>焼いて食べた。<br>モグ　モグ　モグ・・・。<br>おいしー。<br>体力が[03]回復した。",
+   "en": "You grilled and ate {s4}. Munch, munch, munch... Delicious! Stamina restored by {num}.",
+   "notes": ""
+  },
+  {
+   "id": "system_0272",
+   "offset": "0x0B3C64",
+   "ram": "0x800B3064",
+   "length": 42,
+   "refs": [
+    "pair:0x0584BC"
+   ],
+   "jp": "[04]を<br>食べた。<br>モグ　モグ　モグ・・・。<br>おいしー。<br>体力が[03]回復した。",
+   "en": "You ate {s4}. Munch, munch, munch... Delicious! Stamina restored by {num}.",
+   "notes": ""
+  },
+  {
+   "id": "system_0273",
+   "offset": "0x0B3C90",
+   "ram": "0x800B3090",
+   "length": 46,
+   "refs": [
+    "pair:0x0582E8",
+    "pair:0x05849C"
+   ],
+   "jp": "[04]を<br>食べた。<br>モグ　モグ　モグ・・・。<br>おいし・・・い？<br><name>は、力尽きてしまった。",
+   "en": "You ate {s4}. Munch, munch, munch... Deli...cious? {name} collapsed from exhaustion.",
+   "notes": ""
+  },
+  {
+   "id": "system_u0B3CC0",
+   "offset": "0x0B3CC0",
+   "ram": "0x800B30C0",
+   "length": 8,
+   "refs": [],
+   "jp": "：防波堤",
+   "en": ": Breakwater",
+   "notes": "found by the whole-ROM scan (no direct reference)"
+  },
+  {
+   "id": "system_u0B3CC8",
+   "offset": "0x0B3CC8",
+   "ram": "0x800B30C8",
+   "length": 8,
+   "refs": [],
+   "jp": "：山上湖",
+   "en": ": Alpine Lake",
+   "notes": "found by the whole-ROM scan (no direct reference)"
+  },
+  {
+   "id": "system_u0B3CD0",
+   "offset": "0x0B3CD0",
+   "ram": "0x800B30D0",
+   "length": 4,
+   "refs": [],
+   "jp": "：湖",
+   "en": ": Lake",
+   "notes": "found by the whole-ROM scan (no direct reference)"
+  },
+  {
+   "id": "system_u0B3CD4",
+   "offset": "0x0B3CD4",
+   "ram": "0x800B30D4",
+   "length": 6,
+   "refs": [],
+   "jp": "：中流",
+   "en": ": Midstream",
+   "notes": "found by the whole-ROM scan (no direct reference)"
+  },
+  {
+   "id": "system_u0B3CDC",
+   "offset": "0x0B3CDC",
+   "ram": "0x800B30DC",
+   "length": 4,
+   "refs": [],
+   "jp": "：池",
+   "en": ": Pond",
+   "notes": "found by the whole-ROM scan (no direct reference)"
+  },
+  {
+   "id": "system_u0B3CE0",
+   "offset": "0x0B3CE0",
+   "ram": "0x800B30E0",
+   "length": 6,
+   "refs": [],
+   "jp": "：清流",
+   "en": ": Creek",
+   "notes": "found by the whole-ROM scan (no direct reference)"
+  },
+  {
+   "id": "system_u0B3CE8",
+   "offset": "0x0B3CE8",
+   "ram": "0x800B30E8",
+   "length": 6,
+   "refs": [],
+   "jp": "：渓流",
+   "en": ": Stream",
+   "notes": "found by the whole-ROM scan (no direct reference)"
+  },
+  {
+   "id": "system_0274",
+   "offset": "0x0B3CF0",
+   "ram": "0x800B30F0",
+   "length": 14,
+   "refs": [
+    "pair:0x063028"
+   ],
+   "jp": "季節を春にしました。",
+   "en": "The season is now spring.",
+   "notes": ""
+  },
+  {
+   "id": "system_0275",
+   "offset": "0x0B3D00",
+   "ram": "0x800B3100",
+   "length": 14,
+   "refs": [
+    "pair:0x062ED8",
+    "pair:0x062EF0",
+    "pair:0x062F2C",
+    "pair:0x062F80",
+    "pair:0x063010"
+   ],
+   "jp": "季節を夏にしました。",
+   "en": "The season is now summer.",
+   "notes": ""
+  },
+  {
+   "id": "system_0276",
+   "offset": "0x0B3D10",
+   "ram": "0x800B3110",
+   "length": 14,
+   "refs": [
+    "pair:0x062F44"
+   ],
+   "jp": "季節を秋にしました。",
+   "en": "The season is now autumn.",
+   "notes": ""
+  },
+  {
+   "id": "system_0277",
+   "offset": "0x0B3D20",
+   "ram": "0x800B3120",
+   "length": 14,
+   "refs": [
+    "pair:0x062F98"
+   ],
+   "jp": "季節を冬にしました。",
+   "en": "The season is now winter.",
+   "notes": ""
+  },
+  {
+   "id": "system_0278",
+   "offset": "0x0B3D30",
+   "ram": "0x800B3130",
+   "length": 5,
+   "refs": [],
+   "jp": "タラノメ",
+   "en": "Taranome",
+   "notes": ""
+  },
+  {
+   "id": "system_0279",
+   "offset": "0x0B3D38",
+   "ram": "0x800B3138",
+   "length": 12,
+   "refs": [
+    "pair:0x0630D0",
+    "pair:0x0630E8",
+    "pair:0x063434",
+    "pair:0x06344C",
+    "pair:0x0634BC",
+    "pair:0x0634D4",
+    "pair:0x063820",
+    "pair:0x063838",
+    "pair:0x0638A8",
+    "pair:0x0638C0",
+    "pair:0x063B98",
+    "pair:0x063BB0"
+   ],
+   "jp": "ここでは乗れません。",
+   "en": "You can't ride that here.",
+   "notes": ""
+  },
+  {
+   "id": "system_0280",
+   "offset": "0x0B3D44",
+   "ram": "0x800B3144",
+   "length": 12,
+   "refs": [
+    "pair:0x05A5AC",
+    "pair:0x062E64",
+    "pair:0x062E7C",
+    "pair:0x06422C",
+    "pair:0x0645D0",
+    "pair:0x064AC4",
+    "pair:0x064ADC",
+    "pair:0x064E28",
+    "pair:0x064E40"
+   ],
+   "jp": "ここでは使えません。",
+   "en": "You can't use that here.",
+   "notes": ""
+  },
+  {
+   "id": "system_0281",
+   "offset": "0x0B3D50",
+   "ram": "0x800B3150",
+   "length": 16,
+   "refs": [
+    "pair:0x0641E4",
+    "pair:0x064588",
+    "pair:0x064C3C",
+    "pair:0x064C54"
+   ],
+   "jp": "泳いでいるので使えません。",
+   "en": "You're swimming, so you can't use that.",
+   "notes": ""
+  },
+  {
+   "id": "system_0282",
+   "offset": "0x0B3D60",
+   "ram": "0x800B3160",
+   "length": 20,
+   "refs": [
+    "pair:0x0632DC",
+    "pair:0x0636C8"
+   ],
+   "jp": "泳いでいるので<br>[04]には乗れません。",
+   "en": "You're swimming, so you can't ride {s4}.",
+   "notes": ""
+  },
+  {
+   "id": "system_0283",
+   "offset": "0x0B3D74",
+   "ram": "0x800B3174",
+   "length": 36,
+   "refs": [
+    "pair:0x0575CC"
+   ],
+   "jp": "鼻カン（ハリ）を付けている時は、<br>友鮎しか付けられません。",
+   "en": "With a nose-ring hook on, you can only attach a decoy sweetfish.",
+   "notes": ""
+  },
+  {
+   "id": "system_0284",
+   "offset": "0x0B3D98",
+   "ram": "0x800B3198",
+   "length": 34,
+   "refs": [
+    "pair:0x057634"
+   ],
+   "jp": "鼻カン（ハリ）を付けていないと、<br>友鮎は付けられません。",
+   "en": "You need a nose-ring hook on to attach a decoy sweetfish.",
+   "notes": ""
+  },
+  {
+   "id": "system_u0B3DBC",
+   "offset": "0x0B3DBC",
+   "ram": "0x800B31BC",
+   "length": 7,
+   "refs": [],
+   "jp": "：渓流？",
+   "en": ": Stream?",
+   "notes": "found by the whole-ROM scan (no direct reference)"
+  },
+  {
+   "id": "system_0285",
+   "offset": "0x0B3DC4",
+   "ram": "0x800B31C4",
+   "length": 34,
+   "refs": [
+    "pair:0x0574FC"
+   ],
+   "jp": "タコ仕掛を付けている時は、<br>ラッキョしか付けられません。",
+   "en": "With an octopus rig on, you can only attach rakkyo shallots.",
+   "notes": ""
+  },
+  {
+   "id": "system_0286",
+   "offset": "0x0B3DE8",
+   "ram": "0x800B31E8",
+   "length": 32,
+   "refs": [
+    "pair:0x057564"
+   ],
+   "jp": "タコ仕掛を付けていないと、<br>ラッキョは付けられません。",
+   "en": "You need an octopus rig on to attach rakkyo shallots.",
+   "notes": ""
+  },
+  {
+   "id": "system_0287",
+   "offset": "0x0B3E08",
+   "ram": "0x800B3208",
+   "length": 27,
+   "refs": [
+    "pair:0x0633CC",
+    "pair:0x0637B8",
+    "pair:0x063B18"
+   ],
+   "jp": "昆虫採集をしているので<br>[04]には乗れません。",
+   "en": "You're catching bugs, so you can't ride {s4}.",
+   "notes": ""
+  },
+  {
+   "id": "system_0288",
+   "offset": "0x0B3E24",
+   "ram": "0x800B3224",
+   "length": 27,
+   "refs": [
+    "pair:0x06338C",
+    "pair:0x063778",
+    "pair:0x063AD8"
+   ],
+   "jp": "植物採取をしているので<br>[04]には乗れません。",
+   "en": "You're picking plants, so you can't ride {s4}.",
+   "notes": ""
+  },
+  {
+   "id": "system_0289",
+   "offset": "0x0B3E40",
+   "ram": "0x800B3240",
+   "length": 22,
+   "refs": [
+    "pair:0x06334C",
+    "pair:0x063738",
+    "pair:0x063A98"
+   ],
+   "jp": "釣りをしているので<br>[04]には乗れません。",
+   "en": "You're fishing, so you can't ride {s4}.",
+   "notes": ""
+  },
+  {
+   "id": "system_0290",
+   "offset": "0x0B3E58",
+   "ram": "0x800B3258",
+   "length": 19,
+   "refs": [
+    "pair:0x064214",
+    "pair:0x0645B8"
+   ],
+   "jp": "釣りをしていないので使えません。",
+   "en": "You're not fishing, so you can't use that.",
+   "notes": ""
+  },
+  {
+   "id": "system_0291",
+   "offset": "0x0B3E6C",
+   "ram": "0x800B326C",
+   "length": 30,
+   "refs": [
+    "pair:0x0633F8",
+    "pair:0x0637E4",
+    "pair:0x063B44"
+   ],
+   "jp": "他の乗り物で移動中なので<br>[04]には乗れません。",
+   "en": "You're riding something else, so you can't ride {s4}.",
+   "notes": ""
+  },
+  {
+   "id": "system_0292",
+   "offset": "0x0B3E8C",
+   "ram": "0x800B328C",
+   "length": 11,
+   "refs": [
+    "pair:0x063D64",
+    "pair:0x063D78"
+   ],
+   "jp": "を使うのをやめた。",
+   "en": "{pre}Put the {X} away.",
+   "notes": ""
+  },
+  {
+   "id": "system_0293",
+   "offset": "0x0B3E98",
+   "ram": "0x800B3298",
+   "length": 21,
+   "refs": [
+    "pair:0x064CFC"
+   ],
+   "jp": "釣りをしているので<br>[04]は使えません。",
+   "en": "You're fishing, so you can't use {s4}.",
+   "notes": ""
+  },
+  {
+   "id": "system_0294",
+   "offset": "0x0B3EB0",
+   "ram": "0x800B32B0",
+   "length": 26,
+   "refs": [
+    "pair:0x064D6C"
+   ],
+   "jp": "乗り物で移動中なので<br>[04]は使えません。",
+   "en": "You're riding something, so you can't use {s4}.",
+   "notes": ""
+  },
+  {
+   "id": "system_0295",
+   "offset": "0x0B3ECC",
+   "ram": "0x800B32CC",
+   "length": 8,
+   "refs": [
+    "pair:0x057994",
+    "pair:0x05D42C"
+   ],
+   "jp": "[04]が[03]とれた。",
+   "en": "{s4} x{num} obtained.",
+   "notes": ""
+  },
+  {
+   "id": "system_0296",
+   "offset": "0x0B3ED4",
+   "ram": "0x800B32D4",
+   "length": 11,
+   "refs": [
+    "pair:0x057940",
+    "pair:0x05D3D8"
+   ],
+   "jp": "何もとれなかった。",
+   "en": "You didn't get anything.",
+   "notes": ""
+  },
+  {
+   "id": "system_0297",
+   "offset": "0x0B3EE0",
+   "ram": "0x800B32E0",
+   "length": 4,
+   "refs": [
+    "pair:0x0684B4"
+   ],
+   "jp": "しとに",
+   "en": "Shitoni",
+   "notes": ""
+  },
+  {
+   "id": "system_0298",
+   "offset": "0x0B4230",
+   "ram": "0x800B3630",
+   "length": 5,
+   "refs": [
+    "word:0x0BD410"
+   ],
+   "jp": "へら太",
+   "en": "Herata",
+   "notes": ""
+  },
+  {
+   "id": "system_0299",
+   "offset": "0x0B4238",
+   "ram": "0x800B3638",
+   "length": 5,
+   "refs": [
+    "word:0x0BD408"
+   ],
+   "jp": "へら吉",
+   "en": "Herakichi",
+   "notes": ""
+  },
+  {
+   "id": "system_0300",
+   "offset": "0x0B4240",
+   "ram": "0x800B3640",
+   "length": 5,
+   "refs": [
+    "word:0x0BD400"
+   ],
+   "jp": "へら夫",
+   "en": "Herao",
+   "notes": ""
+  },
+  {
+   "id": "system_0301",
+   "offset": "0x0B4248",
+   "ram": "0x800B3648",
+   "length": 5,
+   "refs": [
+    "word:0x0BD4B8"
+   ],
+   "jp": "音吉",
+   "en": "Otokichi",
+   "notes": ""
+  },
+  {
+   "id": "system_0302",
+   "offset": "0x0B42C8",
+   "ram": "0x800B36C8",
+   "length": 14,
+   "refs": [],
+   "jp": "入船港　網市場",
+   "en": "Irifune Port Net Market",
+   "notes": ""
+  },
+  {
+   "id": "system_0303",
+   "offset": "0x0B42D8",
+   "ram": "0x800B36D8",
+   "length": 17,
+   "refs": [],
+   "jp": "誰が釣りに　出かけますか？",
+   "en": "{@0,5}Who's going {@6,4}fishing?   ",
+   "notes": ""
+  },
+  {
+   "id": "system_0304",
+   "offset": "0x0B42EC",
+   "ram": "0x800B36EC",
+   "length": 17,
+   "refs": [],
+   "jp": "誰の記録を　消しますか？",
+   "en": "{@0,4}Whose file{@6,4}to erase?",
+   "notes": ""
+  },
+  {
+   "id": "system_0304a",
+   "offset": "0x0B4300",
+   "ram": "",
+   "length": 16,
+   "refs": [],
+   "jp": "<name>の　記録を消しますか？",
+   "en": "Erase {name}'s file?",
+   "notes": ""
+  },
+  {
+   "id": "system_0305",
+   "offset": "0x0B4310",
+   "ram": "0x800B3710",
+   "length": 32,
+   "refs": [],
+   "jp": "父母兄弟姉妹年齢才体力お金経験値",
+   "en": "{@0,1}Dad{@1,1}Mom{@2,1}Bro{@3,1}Bro{@4,1}Sis{@5,1}Sis{@6,2}Age{@8,1}yrs{@9,2}HP{@11,2}Yen{@13,3}EXP{@16,2}Dad{@18,2}Mom{@20,2}Bro{@22,2}Lil Bro{@24,2}Sis{@26,2}Lil Sis",
+   "notes": "packed table (layout: {@cell,count} segments)"
+  },
+  {
+   "id": "system_0306",
+   "offset": "0x0B4330",
+   "ram": "0x800B3730",
+   "length": 12,
+   "refs": [],
+   "jp": "最初から始める。",
+   "en": "Start a new game.",
+   "notes": ""
+  },
+  {
+   "id": "system_0307",
+   "offset": "0x0B433C",
+   "ram": "0x800B373C",
+   "length": 5,
+   "refs": [],
+   "jp": "秀男",
+   "en": "Hideo",
+   "notes": ""
+  },
+  {
+   "id": "system_0308",
+   "offset": "0x0B4344",
+   "ram": "0x800B3744",
+   "length": 5,
+   "refs": [],
+   "jp": "敏子",
+   "en": "Toshiko",
+   "notes": ""
+  },
+  {
+   "id": "system_0309",
+   "offset": "0x0B434C",
+   "ram": "0x800B374C",
+   "length": 7,
+   "refs": [],
+   "jp": "真理子",
+   "en": "Mariko",
+   "notes": ""
+  },
+  {
+   "id": "system_0310",
+   "offset": "0x0B4354",
+   "ram": "0x800B3754",
+   "length": 5,
+   "refs": [],
+   "jp": "一郎",
+   "en": "Ichiro",
+   "notes": ""
+  },
+  {
+   "id": "system_0311",
+   "offset": "0x0B435C",
+   "ram": "0x800B375C",
+   "length": 5,
+   "refs": [],
+   "jp": "二郎",
+   "en": "Jiro",
+   "notes": ""
+  },
+  {
+   "id": "system_0312",
+   "offset": "0x0B4364",
+   "ram": "0x800B3764",
+   "length": 7,
+   "refs": [],
+   "jp": "今日子",
+   "en": "Kyoko",
+   "notes": ""
+  },
+  {
+   "id": "system_0313",
+   "offset": "0x0B436C",
+   "ram": "0x800B376C",
+   "length": 14,
+   "refs": [],
+   "jp": "はじめる<br>記録を消す",
+   "en": "{@0,4}Start{@5,5}Erase File",
+   "notes": "packed table (layout: {@cell,count} segments): the buttons draw cells 0-3 and 5-9 (cell 4 is the line break)"
+  },
+  {
+   "id": "system_0314",
+   "offset": "0x0B437C",
+   "ram": "0x800B377C",
+   "length": 105,
+   "refs": [],
+   "jp": "渓清上中下流山湖池沼<br>沢滝河口防波堤家川岸<br>釣竿針餌魚動物昆虫花<br>僕私友達日時勝負場所<br>尾振投大小行好嫌恋愛",
+   "en": "",
+   "notes": "SKIP: packed table (handled in build.py)"
+  },
+  {
+   "id": "system_0315a",
+   "offset": "0x0B43E8",
+   "ram": "",
+   "length": 55,
+   "refs": [],
+   "jp": "アカサタナハマヤラワ<br>イキシチニヒミャリヲ<br>ウクスツヌフムユルン<br>エケセテネヘメュレョ<br>オコソトノホモヨロッ",
+   "en": "{@0,1}a{@1,1}ka{@2,1}sa{@3,1}ta{@4,1}na{@5,1}ha{@6,1}ma{@7,1}ya{@8,1}ra{@9,1}wa{@11,1}i{@12,1}ki{@13,1}shi{@14,1}chi{@15,1}ni{@16,1}hi{@17,1}mi{@18,1}ya{@19,1}ri{@20,1}wo{@22,1}u{@23,1}ku{@24,1}su{@25,1}tsu{@26,1}nu{@27,1}fu{@28,1}mu{@29,1}yu{@30,1}ru{@31,1}n{@33,1}e{@34,1}ke{@35,1}se{@36,1}te{@37,1}ne{@38,1}he{@39,1}me{@40,1}yu{@41,1}re{@42,1}yo{@44,1}o{@45,1}ko{@46,1}so{@47,1}to{@48,1}no{@49,1}ho{@50,1}mo{@51,1}yo{@52,1}ro{@53,1}tsu",
+   "notes": "packed table (layout: {@cell,count} segments)"
+  },
+  {
+   "id": "system_0315b",
+   "offset": "0x0B4420",
+   "ram": "",
+   "length": 14,
+   "refs": [],
+   "jp": "0123456789＜改",
+   "en": "{@0,1}0{@1,1}1{@2,1}2{@3,1}3{@4,1}4{@5,1}5{@6,1}6{@7,1}7{@8,1}8{@9,1}9{@10,1}<{@11,1}CR",
+   "notes": "packed table (layout: {@cell,count} segments)"
+  },
+  {
+   "id": "system_0315c",
+   "offset": "0x0B4430",
+   "ram": "",
+   "length": 12,
+   "refs": [],
+   "jp": "　：；「」［］／ー（）",
+   "en": "{@0,1} {@1,1}:{@2,1};{@3,1}\"{@4,1}\"{@5,1}[{@6,1}]{@7,1}/{@8,1}-{@9,1}({@10,1})",
+   "notes": "packed table (layout: {@cell,count} segments)"
+  },
+  {
+   "id": "system_0315d",
+   "offset": "0x0B443C",
+   "ram": "",
+   "length": 7,
+   "refs": [],
+   "jp": "はい<br>いいえ",
+   "en": "{@0,2}Yes{@3,3}No",
+   "notes": "packed table (layout: {@cell,count} segments)"
+  },
+  {
+   "id": "system_0315",
+   "offset": "0x0B4444",
+   "ram": "0x800B3844",
+   "length": 14,
+   "refs": [],
+   "jp": "名前を入れて下さい",
+   "en": "Please enter a name.",
+   "notes": ""
+  },
+  {
+   "id": "system_0316",
+   "offset": "0x0B4454",
+   "ram": "0x800B3854",
+   "length": 5,
+   "refs": [],
+   "jp": "名前",
+   "en": "Name",
+   "notes": ""
+  },
+  {
+   "id": "system_0317",
+   "offset": "0x0B445C",
+   "ram": "0x800B385C",
+   "length": 203,
+   "refs": [],
+   "jp": "あかさたなはまやらわ一<br>いきしちにひみゃりを二<br>うくすつぬふむゆるん三<br>えけせてねへめゅれょ四<br>おこそとのほもよろっ十<br>英恵広作舟彰政荘知博裕<br>規敬康司重昌晴造哲八雄<br>義顕浩事俊丈正太徹繁利<br>久光行治淳真生泰典明隆<br>恭宏貢樹順仁精拓年也郎<br>圭幸克秀助成雪男之勇和",
+   "en": "",
+   "notes": "SKIP: packed table (handled in build.py)"
+  },
+  {
+   "id": "system_0318",
+   "offset": "0x0B45FC",
+   "ram": "0x800B39FC",
+   "length": 59,
+   "refs": [],
+   "jp": "記録していたゲームが<br>消えてしまいました。<br>ボタンを押して下さい。<br>ゲームを初期化して<br>はじめます。",
+   "en": "Your saved game has been erased. Please press a button. The game will be reset and start over.",
+   "notes": ""
+  },
+  {
+   "id": "system_0319",
+   "offset": "0x0B4638",
+   "ram": "0x800B3A38",
+   "length": 13,
+   "refs": [],
+   "jp": "順位名前記録",
+   "en": "{@0,2}Rank{@2,2}Name{@4,2}Record{@6,1}st{@7,1}nd{@8,1}rd{@9,1}th",
+   "notes": "packed table (layout: {@cell,count} segments); cells 6-9 are the rank suffixes drawn by board_patches() in build.py"
+  },
+  {
+   "id": "system_u0B4648",
+   "offset": "0x0B4648",
+   "ram": "0x800B3A48",
+   "length": 6,
+   "refs": [],
+   "jp": "[05]大会",
+   "en": "{s5} Tournament",
+   "notes": "found by the whole-ROM scan (no direct reference)"
+  },
+  {
+   "id": "system_u0B4650",
+   "offset": "0x0B4650",
+   "ram": "0x800B3A50",
+   "length": 7,
+   "refs": [],
+   "jp": "[05]の記録",
+   "en": "{s5} Record",
+   "notes": "found by the whole-ROM scan (no direct reference)"
+  },
+  {
+   "id": "system_kB4658",
+   "offset": "0x0B4658",
+   "ram": "0x800B3A58",
+   "length": 4,
+   "refs": [],
+   "jp": "旭",
+   "en": "Asahi",
+   "notes": "single-kanji string missed by the dump (found 2026-11-23)"
+  },
+  {
+   "id": "system_0320",
+   "offset": "0x0B465C",
+   "ram": "0x800B3A5C",
+   "length": 5,
+   "refs": [
+    "word:0x0BD3A8"
+   ],
+   "jp": "三平",
+   "en": "Sanpei",
+   "notes": ""
+  },
+  {
+   "id": "system_0321",
+   "offset": "0x0B4664",
+   "ram": "0x800B3A64",
+   "length": 5,
+   "refs": [
+    "word:0x0BD3B0"
+   ],
+   "jp": "重里",
+   "en": "Shigesato",
+   "notes": ""
+  },
+  {
+   "id": "system_0322",
+   "offset": "0x0B466C",
+   "ram": "0x800B3A6C",
+   "length": 5,
+   "refs": [
+    "word:0x0BD3B8"
+   ],
+   "jp": "富蔵",
+   "en": "Tomizo",
+   "notes": ""
+  },
+  {
+   "id": "system_0323",
+   "offset": "0x0B4674",
+   "ram": "0x800B3A74",
+   "length": 5,
+   "refs": [
+    "word:0x0BD3C0"
+   ],
+   "jp": "寿次",
+   "en": "Hisatsugu",
+   "notes": ""
+  },
+  {
+   "id": "system_0324",
+   "offset": "0x0B467C",
+   "ram": "0x800B3A7C",
+   "length": 5,
+   "refs": [
+    "word:0x0BD3C8"
+   ],
+   "jp": "七郎",
+   "en": "Shichiro",
+   "notes": ""
+  },
+  {
+   "id": "system_kB4684",
+   "offset": "0x0B4684",
+   "ram": "0x800B3A84",
+   "length": 4,
+   "refs": [],
+   "jp": "旭",
+   "en": "Akira",
+   "notes": "single-kanji string missed by the dump (found 2026-11-23)"
+  },
+  {
+   "id": "system_0325",
+   "offset": "0x0B4688",
+   "ram": "0x800B3A88",
+   "length": 5,
+   "refs": [
+    "word:0x0BD3D8"
+   ],
+   "jp": "忠吉",
+   "en": "Chukichi",
+   "notes": ""
+  },
+  {
+   "id": "system_0326",
+   "offset": "0x0B4690",
+   "ram": "0x800B3A90",
+   "length": 7,
+   "refs": [
+    "word:0x0BD3E0"
+   ],
+   "jp": "小次郎",
+   "en": "Kojiro",
+   "notes": ""
+  },
+  {
+   "id": "system_0327",
+   "offset": "0x0B4698",
+   "ram": "0x800B3A98",
+   "length": 7,
+   "refs": [
+    "word:0x0BD3E8"
+   ],
+   "jp": "大五郎",
+   "en": "Daigoro",
+   "notes": ""
+  },
+  {
+   "id": "system_0328",
+   "offset": "0x0B46A0",
+   "ram": "0x800B3AA0",
+   "length": 5,
+   "refs": [
+    "word:0x0BD3F0"
+   ],
+   "jp": "弥吉",
+   "en": "Yakichi",
+   "notes": ""
+  },
+  {
+   "id": "system_0329",
+   "offset": "0x0B46A8",
+   "ram": "0x800B3AA8",
+   "length": 5,
+   "refs": [
+    "word:0x0BD3F8"
+   ],
+   "jp": "東作",
+   "en": "Tosaku",
+   "notes": ""
+  },
+  {
+   "id": "system_0330",
+   "offset": "0x0B46B0",
+   "ram": "0x800B3AB0",
+   "length": 7,
+   "refs": [
+    "word:0x0BD418"
+   ],
+   "jp": "安太郎",
+   "en": "Yasutaro",
+   "notes": ""
+  },
+  {
+   "id": "system_0331",
+   "offset": "0x0B46B8",
+   "ram": "0x800B3AB8",
+   "length": 5,
+   "refs": [
+    "word:0x0BD420"
+   ],
+   "jp": "団次",
+   "en": "Danji",
+   "notes": ""
+  },
+  {
+   "id": "system_0332",
+   "offset": "0x0B46C0",
+   "ram": "0x800B3AC0",
+   "length": 5,
+   "refs": [
+    "word:0x0BD428"
+   ],
+   "jp": "拓助",
+   "en": "Takusuke",
+   "notes": ""
+  },
+  {
+   "id": "system_0333",
+   "offset": "0x0B46C8",
+   "ram": "0x800B3AC8",
+   "length": 7,
+   "refs": [
+    "word:0x0BD430"
+   ],
+   "jp": "銀之助",
+   "en": "Gin'nosuke",
+   "notes": ""
+  },
+  {
+   "id": "system_0334",
+   "offset": "0x0B46D0",
+   "ram": "0x800B3AD0",
+   "length": 7,
+   "refs": [
+    "word:0x0BD438"
+   ],
+   "jp": "民次郎",
+   "en": "Tamijiro",
+   "notes": ""
+  },
+  {
+   "id": "system_0335",
+   "offset": "0x0B46D8",
+   "ram": "0x800B3AD8",
+   "length": 7,
+   "refs": [
+    "word:0x0BD440"
+   ],
+   "jp": "聴次郎",
+   "en": "Chojiro",
+   "notes": ""
+  },
+  {
+   "id": "system_0336",
+   "offset": "0x0B46E0",
+   "ram": "0x800B3AE0",
+   "length": 7,
+   "refs": [
+    "word:0x0BD448"
+   ],
+   "jp": "信吉郎",
+   "en": "Shinkichiro",
+   "notes": ""
+  },
+  {
+   "id": "system_0337",
+   "offset": "0x0B46E8",
+   "ram": "0x800B3AE8",
+   "length": 5,
+   "refs": [
+    "word:0x0BD450"
+   ],
+   "jp": "波介",
+   "en": "Namisuke",
+   "notes": ""
+  },
+  {
+   "id": "system_0338",
+   "offset": "0x0B46F0",
+   "ram": "0x800B3AF0",
+   "length": 7,
+   "refs": [
+    "word:0x0BD458"
+   ],
+   "jp": "貞次郎",
+   "en": "Sadajiro",
+   "notes": ""
+  },
+  {
+   "id": "system_0339",
+   "offset": "0x0B46F8",
+   "ram": "0x800B3AF8",
+   "length": 5,
+   "refs": [
+    "word:0x0BD460"
+   ],
+   "jp": "春吉",
+   "en": "Harukichi",
+   "notes": ""
+  },
+  {
+   "id": "system_0340",
+   "offset": "0x0B4700",
+   "ram": "0x800B3B00",
+   "length": 5,
+   "refs": [
+    "word:0x0BD468"
+   ],
+   "jp": "小梅",
+   "en": "Koume",
+   "notes": ""
+  },
+  {
+   "id": "system_0341",
+   "offset": "0x0B4708",
+   "ram": "0x800B3B08",
+   "length": 9,
+   "refs": [
+    "word:0x0BD470"
+   ],
+   "jp": "富士太郎",
+   "en": "Fujitaro",
+   "notes": ""
+  },
+  {
+   "id": "system_0342",
+   "offset": "0x0B4714",
+   "ram": "0x800B3B14",
+   "length": 5,
+   "refs": [
+    "word:0x0BD478"
+   ],
+   "jp": "時貞",
+   "en": "Tokisada",
+   "notes": ""
+  },
+  {
+   "id": "system_0343",
+   "offset": "0x0B471C",
+   "ram": "0x800B3B1C",
+   "length": 7,
+   "refs": [
+    "word:0x0BD480"
+   ],
+   "jp": "喜太郎",
+   "en": "Kitaro",
+   "notes": ""
+  },
+  {
+   "id": "system_0344",
+   "offset": "0x0B4724",
+   "ram": "0x800B3B24",
+   "length": 5,
+   "refs": [
+    "word:0x0BD488"
+   ],
+   "jp": "忠治",
+   "en": "Chuji",
+   "notes": ""
+  },
+  {
+   "id": "system_0345",
+   "offset": "0x0B472C",
+   "ram": "0x800B3B2C",
+   "length": 7,
+   "refs": [
+    "word:0x0BD490"
+   ],
+   "jp": "金太郎",
+   "en": "Kintaro",
+   "notes": ""
+  },
+  {
+   "id": "system_0346",
+   "offset": "0x0B4734",
+   "ram": "0x800B3B34",
+   "length": 5,
+   "refs": [
+    "word:0x0BD498"
+   ],
+   "jp": "春雄",
+   "en": "Haruo",
+   "notes": ""
+  },
+  {
+   "id": "system_0347",
+   "offset": "0x0B473C",
+   "ram": "0x800B3B3C",
+   "length": 5,
+   "refs": [
+    "word:0x0BD4A0"
+   ],
+   "jp": "菊次",
+   "en": "Kikuji",
+   "notes": ""
+  },
+  {
+   "id": "system_0348",
+   "offset": "0x0B4744",
+   "ram": "0x800B3B44",
+   "length": 5,
+   "refs": [
+    "word:0x0BD4A8"
+   ],
+   "jp": "英樹",
+   "en": "Hideki",
+   "notes": ""
+  },
+  {
+   "id": "system_0349",
+   "offset": "0x0B474C",
+   "ram": "0x800B3B4C",
+   "length": 5,
+   "refs": [
+    "word:0x0BD4B0"
+   ],
+   "jp": "長生",
+   "en": "Nagao",
+   "notes": ""
+  },
+  {
+   "id": "system_0350",
+   "offset": "0x0B4754",
+   "ram": "0x800B3B54",
+   "length": 14,
+   "refs": [],
+   "jp": "大潮町　川下橋",
+   "en": "Kawashimo Bridge, Oshio Town",
+   "notes": ""
+  },
+  {
+   "id": "system_0351",
+   "offset": "0x0B4764",
+   "ram": "0x800B3B64",
+   "length": 14,
+   "refs": [],
+   "jp": "川岸町　花見川",
+   "en": "Hanami River, Kawagishi Town",
+   "notes": ""
+  },
+  {
+   "id": "system_0352",
+   "offset": "0x0B4774",
+   "ram": "0x800B3B74",
+   "length": 14,
+   "refs": [],
+   "jp": "千穂村　三緑沼",
+   "en": "Sanryoku Marsh, Chiho Village",
+   "notes": ""
+  },
+  {
+   "id": "system_0353",
+   "offset": "0x0B4784",
+   "ram": "0x800B3B84",
+   "length": 14,
+   "refs": [],
+   "jp": "稲田町　上新田",
+   "en": "Kamishinden, Inada Town",
+   "notes": ""
+  },
+  {
+   "id": "system_0354",
+   "offset": "0x0B4794",
+   "ram": "0x800B3B94",
+   "length": 13,
+   "refs": [],
+   "jp": "中沢町　一ノ瀬",
+   "en": "Ichinose, Nakazawa Town",
+   "notes": ""
+  },
+  {
+   "id": "system_0355",
+   "offset": "0x0B47A4",
+   "ram": "0x800B3BA4",
+   "length": 14,
+   "refs": [],
+   "jp": "菖蒲町　山中湖",
+   "en": "Yamanaka Lake, Shobu Town",
+   "notes": ""
+  },
+  {
+   "id": "system_u0B47B4",
+   "offset": "0x0B47B4",
+   "ram": "0x800B3BB4",
+   "length": 13,
+   "refs": [],
+   "jp": "川上村　水ノ沢",
+   "en": "Mizunosawa, Kawakami Village",
+   "notes": "found by the whole-ROM scan (no direct reference)"
+  },
+  {
+   "id": "system_0356",
+   "offset": "0x0B47C4",
+   "ram": "0x800B3BC4",
+   "length": 14,
+   "refs": [],
+   "jp": "山上湖　小泉ダム",
+   "en": "Koizumi Dam, Alpine Lake",
+   "notes": ""
+  },
+  {
+   "id": "system_0357",
+   "offset": "0x0B47D4",
+   "ram": "0x800B3BD4",
+   "length": 13,
+   "refs": [],
+   "jp": "魚止め村　大滝",
+   "en": "Great Falls, Uodome Village",
+   "notes": ""
+  },
+  {
+   "id": "system_0358",
+   "offset": "0x0B47E4",
+   "ram": "0x800B3BE4",
+   "length": 12,
+   "refs": [],
+   "jp": "渋谷区　渋谷",
+   "en": "Shibuya, Shibuya Ward",
+   "notes": ""
+  },
+  {
+   "id": "system_0359",
+   "offset": "0x0B47F0",
+   "ram": "0x800B3BF0",
+   "length": 14,
+   "refs": [],
+   "jp": "海深井　竜宮城",
+   "en": "Ryugu Palace, Umifukai",
+   "notes": ""
+  },
+  {
+   "id": "system_0360",
+   "offset": "0x0B4800",
+   "ram": "0x800B3C00",
+   "length": 7,
+   "refs": [],
+   "jp": "クマ五郎",
+   "en": "Kumagoro",
+   "notes": ""
+  },
+  {
+   "id": "system_0361",
+   "offset": "0x0B4808",
+   "ram": "0x800B3C08",
+   "length": 9,
+   "refs": [],
+   "jp": "小鳥一同",
+   "en": "All the Little Birds",
+   "notes": ""
+  },
+  {
+   "id": "system_0362",
+   "offset": "0x0B4814",
+   "ram": "0x800B3C14",
+   "length": 6,
+   "refs": [],
+   "jp": "都カッパ",
+   "en": "City Kappa",
+   "notes": ""
+  },
+  {
+   "id": "system_0363",
+   "offset": "0x0B481C",
+   "ram": "0x800B3C1C",
+   "length": 5,
+   "refs": [],
+   "jp": "乙姫",
+   "en": "Otohime",
+   "notes": ""
+  },
+  {
+   "id": "system_0364",
+   "offset": "0x0B4824",
+   "ram": "0x800B3C24",
+   "length": 62,
+   "refs": [],
+   "jp": "いつも僕や仲間にご飯を<br>くれてありがとう。僕たちは<br>あなたの事が大好きです。<br>これからも仲良くしてね。",
+   "en": "Thank you for always feeding me and my friends. We all love you. Let's stay friends!",
+   "notes": ""
+  },
+  {
+   "id": "system_0365",
+   "offset": "0x0B4864",
+   "ram": "0x800B3C64",
+   "length": 54,
+   "refs": [],
+   "jp": "あなたになげられたミカンは<br>あの後みんなで食べました。<br>でも物を投げつけるのは<br>やめてくださいね。",
+   "en": "We all ate the mandarin oranges you threw at us. But please stop throwing things at us, okay?",
+   "notes": ""
+  },
+  {
+   "id": "system_0366",
+   "offset": "0x0B489C",
+   "ram": "0x800B3C9C",
+   "length": 59,
+   "refs": [],
+   "jp": "ぬし釣りをここまで<br>やり込むなんて！<br>都会のカッパ一同あなたに感謝と<br>尊敬の念でいっぱいです。",
+   "en": "To have played River King this much! All of us city kappa are filled with gratitude and respect for you.",
+   "notes": ""
+  },
+  {
+   "id": "system_0367",
+   "offset": "0x0B48D8",
+   "ram": "0x800B3CD8",
+   "length": 83,
+   "refs": [],
+   "jp": "釣師としての　マナーを守り<br>我々を見事だまし釣り上げる<br>貴方の技術を評価し優良釣師<br>と認定します。竜宮城　乙姫より",
+   "en": "For keeping an angler's manners and skillfully outwitting and landing us, we hereby certify you as an Honor Angler. --Otohime, Ryugu Palace",
+   "notes": ""
+  },
+  {
+   "id": "system_0368",
+   "offset": "0x0B492C",
+   "ram": "0x800B3D2C",
+   "length": 10,
+   "refs": [],
+   "jp": "投函しますか？",
+   "en": "Mail it?",
+   "notes": ""
+  },
+  {
+   "id": "system_0369",
+   "offset": "0x0B4938",
+   "ram": "0x800B3D38",
+   "length": 15,
+   "refs": [],
+   "jp": "誰にハガキを出しますか？",
+   "en": "Who will you send a postcard to?",
+   "notes": ""
+  },
+  {
+   "id": "system_0370",
+   "offset": "0x0B4948",
+   "ram": "0x800B3D48",
+   "length": 11,
+   "refs": [],
+   "jp": "メジナ釣り大会",
+   "en": "Opaleye Tournament",
+   "notes": "",
+   "cells": 8
+  },
+  {
+   "id": "system_0371",
+   "offset": "0x0B4954",
+   "ram": "0x800B3D54",
+   "length": 12,
+   "refs": [],
+   "jp": "五目釣り大会",
+   "en": "Variety Tournament",
+   "notes": "",
+   "cells": 8
+  },
+  {
+   "id": "system_0372",
+   "offset": "0x0B4960",
+   "ram": "0x800B3D60",
+   "length": 12,
+   "refs": [],
+   "jp": "ヘラブナ釣り大会",
+   "en": "White Crucian Tournament",
+   "notes": "",
+   "cells": 10
+  },
+  {
+   "id": "system_0373",
+   "offset": "0x0B496C",
+   "ram": "0x800B3D6C",
+   "length": 14,
+   "refs": [],
+   "jp": "ブラックバス釣り大会",
+   "en": "Black Bass Tournament",
+   "notes": "",
+   "cells": 9
+  },
+  {
+   "id": "system_0374",
+   "offset": "0x0B497C",
+   "ram": "0x800B3D7C",
+   "length": 12,
+   "refs": [],
+   "jp": "ワカサギ釣り大会",
+   "en": "Pond Smelt Tournament",
+   "notes": "",
+   "cells": 9
+  },
+  {
+   "id": "system_0375",
+   "offset": "0x0B4988",
+   "ram": "0x800B3D88",
+   "length": 10,
+   "refs": [],
+   "jp": "アユ釣り大会",
+   "en": "Sweetfish Tournament",
+   "notes": "",
+   "cells": 9
+  },
+  {
+   "id": "system_0375a",
+   "offset": "0x0B4994",
+   "ram": "",
+   "length": 6,
+   "refs": [],
+   "jp": "ｇ㎝匹種",
+   "en": "{@0,2}g     {@2,2}cm   {@4,2}fish  {@6,2}kinds",
+   "notes": "packed table (layout: {@cell,count} segments); 2 cells a unit, see board_patches() in build.py"
+  },
+  {
+   "id": "system_0376",
+   "offset": "0x0B499C",
+   "ram": "0x800B3D9C",
+   "length": 72,
+   "refs": [],
+   "jp": "大変じゃ！河口で大きなアカメが<br>暴れてみんな困っておる。<br>あんたの腕を見込んで頼む。<br>どうかアカメを釣り上げてくれ！",
+   "en": "Trouble! A huge Japanese Lates is running wild at the Coast, and everyone's in a fix. I'm counting on your skills. Please catch it!",
+   "notes": ""
+  },
+  {
+   "id": "system_0377",
+   "offset": "0x0B49E4",
+   "ram": "0x800B3DE4",
+   "length": 5,
+   "refs": [],
+   "jp": "村長",
+   "en": "The Mayor",
+   "notes": ""
+  },
+  {
+   "id": "system_0378",
+   "offset": "0x0B49EC",
+   "ram": "0x800B3DEC",
+   "length": 14,
+   "refs": [],
+   "jp": "送る相手がいません。",
+   "en": "There's no one to send it to.",
+   "notes": ""
+  },
+  {
+   "id": "system_0379",
+   "offset": "0x0B49FC",
+   "ram": "0x800B3DFC",
+   "length": 16,
+   "refs": [],
+   "jp": "釣りをするには絶好です。",
+   "en": "Perfect for fishing.",
+   "notes": ""
+  },
+  {
+   "id": "system_0380",
+   "offset": "0x0B4A0C",
+   "ram": "0x800B3E0C",
+   "length": 19,
+   "refs": [],
+   "jp": "楽しく釣りができる状態です。",
+   "en": "Good for a fun day of fishing.",
+   "notes": ""
+  },
+  {
+   "id": "system_0381",
+   "offset": "0x0B4A20",
+   "ram": "0x800B3E20",
+   "length": 16,
+   "refs": [],
+   "jp": "お魚が少なくなっています。",
+   "en": "The fish are getting scarce.",
+   "notes": ""
+  },
+  {
+   "id": "system_0382",
+   "offset": "0x0B4A30",
+   "ram": "0x800B3E30",
+   "length": 16,
+   "refs": [],
+   "jp": "お魚が絶滅寸前です。",
+   "en": "The fish are nearly extinct.",
+   "notes": ""
+  },
+  {
+   "id": "system_0383",
+   "offset": "0x0B4A40",
+   "ram": "0x800B3E40",
+   "length": 23,
+   "refs": [],
+   "jp": "釣りをしないと冒険が始まら<br>ないよ。",
+   "en": "Your adventure won't begin\nuntil you go fishing.",
+   "notes": ""
+  },
+  {
+   "id": "system_0384",
+   "offset": "0x0B4A58",
+   "ram": "0x800B3E58",
+   "length": 37,
+   "refs": [],
+   "jp": "消極的にならずに、攻めの釣り<br>が必要だ。上達しないぞ。",
+   "en": "Don't hold back. Fish boldly,\nor you won't improve.",
+   "notes": ""
+  },
+  {
+   "id": "system_0385",
+   "offset": "0x0B4A80",
+   "ram": "0x800B3E80",
+   "length": 36,
+   "refs": [],
+   "jp": "釣り上げるだけが能じゃない。<br>成長ぶりを見てリリースもね。",
+   "en": "Catching isn't everything. Watch\nthem grow and release some too.",
+   "notes": ""
+  },
+  {
+   "id": "system_u0B4AA4",
+   "offset": "0x0B4AA4",
+   "ram": "0x800B3EA4",
+   "length": 35,
+   "refs": [],
+   "jp": "大物がウヨウヨいるはずだ。<br>この機会を見逃す手はない。",
+   "en": "The big ones must be swarming.\nDon't let this chance slip by.",
+   "notes": "found by the whole-ROM scan (no direct reference)"
+  },
+  {
+   "id": "system_0386",
+   "offset": "0x0B4AC8",
+   "ram": "0x800B3EC8",
+   "length": 35,
+   "refs": [],
+   "jp": "ある程度の技量がついたようだ。<br>さらなる経験を積もう。",
+   "en": "You've gained some skill.\nKeep building experience.",
+   "notes": ""
+  },
+  {
+   "id": "system_0387",
+   "offset": "0x0B4AEC",
+   "ram": "0x800B3EEC",
+   "length": 35,
+   "refs": [],
+   "jp": "無雑作に釣り上げるのは避け<br>よう。お魚がいなくなるよ！",
+   "en": "Don't catch fish carelessly,\nor there won't be any left!",
+   "notes": ""
+  },
+  {
+   "id": "system_0388",
+   "offset": "0x0B4B10",
+   "ram": "0x800B3F10",
+   "length": 38,
+   "refs": [],
+   "jp": "お魚に対する思いやり、釣りに<br>対する姿勢、好感がもてる。",
+   "en": "Your kindness to the fish and\nyour attitude are admirable.",
+   "notes": ""
+  },
+  {
+   "id": "system_0389",
+   "offset": "0x0B4B38",
+   "ram": "0x800B3F38",
+   "length": 39,
+   "refs": [],
+   "jp": "優れた釣りの腕前がついている。<br>お魚との駆け引きも見事だ。",
+   "en": "You have excellent skills and\noutwit the fish brilliantly.",
+   "notes": ""
+  },
+  {
+   "id": "system_0390",
+   "offset": "0x0B4B60",
+   "ram": "0x800B3F60",
+   "length": 41,
+   "refs": [],
+   "jp": "お魚の生態を理解し、他人から<br>尊敬される釣り方をしている。",
+   "en": "You understand fish, and your\nfishing earns others' respect.",
+   "notes": ""
+  },
+  {
+   "id": "system_0391",
+   "offset": "0x0B4B8C",
+   "ram": "0x800B3F8C",
+   "length": 13,
+   "refs": [],
+   "jp": "大発生しています。",
+   "en": "There's a population boom.",
+   "notes": ""
+  },
+  {
+   "id": "system_0392",
+   "offset": "0x0B4B9C",
+   "ram": "0x800B3F9C",
+   "length": 15,
+   "refs": [],
+   "jp": "ほどよく生息しています。",
+   "en": "They're doing just fine.",
+   "notes": ""
+  },
+  {
+   "id": "system_0393",
+   "offset": "0x0B4BAC",
+   "ram": "0x800B3FAC",
+   "length": 15,
+   "refs": [],
+   "jp": "減少傾向にあります。",
+   "en": "They're on the decline.",
+   "notes": ""
+  },
+  {
+   "id": "system_0394",
+   "offset": "0x0B4BBC",
+   "ram": "0x800B3FBC",
+   "length": 15,
+   "refs": [],
+   "jp": "絶滅寸前にあります。",
+   "en": "They're nearly extinct.",
+   "notes": ""
+  },
+  {
+   "id": "system_0395",
+   "offset": "0x0B4BCC",
+   "ram": "0x800B3FCC",
+   "length": 38,
+   "refs": [],
+   "jp": "昆虫採集は、反射神経と微妙な<br>タイミングが必要だ。",
+   "en": "Catching bugs takes reflexes\nand delicate timing.",
+   "notes": ""
+  },
+  {
+   "id": "system_0396",
+   "offset": "0x0B4BF4",
+   "ram": "0x800B3FF4",
+   "length": 35,
+   "refs": [],
+   "jp": "採集したら虫カゴの中で、いろ<br>いろ観察してみてもいいね。",
+   "en": "Once you catch some, observe\nthem in your Bug Cage.",
+   "notes": ""
+  },
+  {
+   "id": "system_0397",
+   "offset": "0x0B4C18",
+   "ram": "0x800B4018",
+   "length": 34,
+   "refs": [],
+   "jp": "気に入った昆虫だけとっといて<br>ほかのは逃がしてあげよう。",
+   "en": "Keep just the bugs you like\nand let the rest go.",
+   "notes": ""
+  },
+  {
+   "id": "system_0398",
+   "offset": "0x0B4C3C",
+   "ram": "0x800B403C",
+   "length": 35,
+   "refs": [],
+   "jp": "虫が増えすぎている。草花に悪<br>い影響をあたえかねない。",
+   "en": "Too many bugs. They could\nharm the flowers and plants.",
+   "notes": ""
+  },
+  {
+   "id": "system_0399",
+   "offset": "0x0B4C60",
+   "ram": "0x800B4060",
+   "length": 38,
+   "refs": [],
+   "jp": "体が大きいものや動きが鈍いも<br>のは比較的捕まえやすいんだ。",
+   "en": "Big or slow-moving bugs are\nfairly easy to catch.",
+   "notes": ""
+  },
+  {
+   "id": "system_0400",
+   "offset": "0x0B4C88",
+   "ram": "0x800B4088",
+   "length": 39,
+   "refs": [],
+   "jp": "欲張りすぎると、つぎに昆虫採<br>集する人に影響がでてくるよ。",
+   "en": "Get too greedy, and the next\nbug catcher will suffer.",
+   "notes": ""
+  },
+  {
+   "id": "system_0401",
+   "offset": "0x0B4CB0",
+   "ram": "0x800B40B0",
+   "length": 39,
+   "refs": [],
+   "jp": "昆虫が多く卵を産むのは、敵に<br>襲われても生き残るためです。",
+   "en": "Bugs lay many eggs so that\nsome survive their enemies.",
+   "notes": ""
+  },
+  {
+   "id": "system_0402",
+   "offset": "0x0B4CD8",
+   "ram": "0x800B40D8",
+   "length": 38,
+   "refs": [],
+   "jp": "新しく活動を始めるこんどの春<br>まで、虫獲りを待ってみよう。",
+   "en": "Wait until spring, when they\nbecome active, to catch bugs.",
+   "notes": ""
+  },
+  {
+   "id": "system_u0B4D00",
+   "offset": "0x0B4D00",
+   "ram": "0x800B4100",
+   "length": 38,
+   "refs": [],
+   "jp": "虫の特徴の見分けかた、取るタ<br>イミング、どれも一級品だ。",
+   "en": "Telling bugs apart, timing the\ncatch... all first-rate.",
+   "notes": "found by the whole-ROM scan (no direct reference)"
+  },
+  {
+   "id": "system_0403",
+   "offset": "0x0B4D28",
+   "ram": "0x800B4128",
+   "length": 14,
+   "refs": [],
+   "jp": "満開に咲いています。",
+   "en": "They're in full bloom.",
+   "notes": ""
+  },
+  {
+   "id": "system_0404",
+   "offset": "0x0B4D38",
+   "ram": "0x800B4138",
+   "length": 15,
+   "refs": [],
+   "jp": "ある程度咲いています。",
+   "en": "They're blooming fairly well.",
+   "notes": ""
+  },
+  {
+   "id": "system_0405",
+   "offset": "0x0B4D48",
+   "ram": "0x800B4148",
+   "length": 17,
+   "refs": [],
+   "jp": "見かける数が減っています。",
+   "en": "You're seeing fewer of them.",
+   "notes": ""
+  },
+  {
+   "id": "system_0406",
+   "offset": "0x0B4D5C",
+   "ram": "0x800B415C",
+   "length": 16,
+   "refs": [],
+   "jp": "命が尽きようとしています。",
+   "en": "Their lives are coming to an end.",
+   "notes": ""
+  },
+  {
+   "id": "system_0407",
+   "offset": "0x0B4D6C",
+   "ram": "0x800B416C",
+   "length": 35,
+   "refs": [],
+   "jp": "植物に関心をもってごらん。<br>いろんな種類の花があるよ。",
+   "en": "Take an interest in plants.\nThere are all kinds of flowers.",
+   "notes": ""
+  },
+  {
+   "id": "system_0408",
+   "offset": "0x0B4D90",
+   "ram": "0x800B4190",
+   "length": 39,
+   "refs": [],
+   "jp": "必要な花以外はなるべく摘まな<br>いで、自然を大切にしよう。",
+   "en": "Don't pick more flowers than\nyou need. Treasure nature.",
+   "notes": ""
+  },
+  {
+   "id": "system_0409",
+   "offset": "0x0B4DB8",
+   "ram": "0x800B41B8",
+   "length": 33,
+   "refs": [],
+   "jp": "花が、いきいきしている。愛情<br>がそそがれている証拠だ。",
+   "en": "The flowers are thriving.\nIt's proof of your love.",
+   "notes": ""
+  },
+  {
+   "id": "system_0410",
+   "offset": "0x0B4DDC",
+   "ram": "0x800B41DC",
+   "length": 36,
+   "refs": [],
+   "jp": "無雑作に花を摘むのはやめまし<br>よう。命に限りがあります。",
+   "en": "Stop picking flowers carelessly.\nTheir lives are limited.",
+   "notes": ""
+  },
+  {
+   "id": "system_0411",
+   "offset": "0x0B4E00",
+   "ram": "0x800B4200",
+   "length": 39,
+   "refs": [],
+   "jp": "一種類に一つ摘み取る程度にし<br>て、蓄のままのは避けよう。",
+   "en": "Pick only one of each kind,\nand leave the buds alone.",
+   "notes": ""
+  },
+  {
+   "id": "system_0412",
+   "offset": "0x0B4E28",
+   "ram": "0x800B4228",
+   "length": 29,
+   "refs": [],
+   "jp": "花が増えすぎて、足の踏み場に<br>こまっちゃうね。",
+   "en": "There are so many flowers,\nthere's nowhere to step!",
+   "notes": ""
+  },
+  {
+   "id": "system_0413",
+   "offset": "0x0B4E48",
+   "ram": "0x800B4248",
+   "length": 37,
+   "refs": [],
+   "jp": "摘んだ花を家に持ちかえって、<br>花瓶の中に飾ってもいいね。",
+   "en": "Take the flowers you pick home\nand display them in a vase.",
+   "notes": ""
+  },
+  {
+   "id": "system_0414",
+   "offset": "0x0B4E58",
+   "ram": "0x800B4258",
+   "length": 21,
+   "refs": [
+    "pair:0x06F414",
+    "pair:0x06F464",
+    "pair:0x06F4B4",
+    "pair:0x070600",
+    "pair:0x070650",
+    "pair:0x0706A0",
+    "pair:0x071750",
+    "pair:0x0717A0",
+    "pair:0x0717F0"
+   ],
+   "jp": "て、<br>花瓶の中に飾ってもいいね。",
+   "en": "",
+   "notes": "SKIP: not text (pointer into the middle of system_0413; the code refs are a 64-byte grid base, not a string)"
+  },
+  {
+   "id": "system_0415",
+   "offset": "0x0B4E70",
+   "ram": "0x800B4270",
+   "length": 37,
+   "refs": [],
+   "jp": "愛情を囁いて水をあげると、非<br>常に大きくなったりするんだ。",
+   "en": "Whisper loving words as you\nwater them, and they grow huge.",
+   "notes": ""
+  },
+  {
+   "id": "system_0416",
+   "offset": "0x0B4E98",
+   "ram": "0x800B4298",
+   "length": 38,
+   "refs": [],
+   "jp": "彼らぞれぞれに美しい花を咲か<br>せ、精一杯生きてくれている。",
+   "en": "Each of them blooms beautifully,\nliving life to the fullest.",
+   "notes": ""
+  },
+  {
+   "id": "system_0417",
+   "offset": "0x0B4EC0",
+   "ram": "0x800B42C0",
+   "length": 14,
+   "refs": [],
+   "jp": "至る所で見かけます。",
+   "en": "You see them everywhere.",
+   "notes": ""
+  },
+  {
+   "id": "system_0418",
+   "offset": "0x0B4ED0",
+   "ram": "0x800B42D0",
+   "length": 17,
+   "refs": [],
+   "jp": "まんべんなく生息しています。",
+   "en": "They live all over.",
+   "notes": ""
+  },
+  {
+   "id": "system_0419",
+   "offset": "0x0B4EE4",
+   "ram": "0x800B42E4",
+   "length": 16,
+   "refs": [],
+   "jp": "生活しにくくなっています。",
+   "en": "They're finding it harder to live.",
+   "notes": ""
+  },
+  {
+   "id": "system_0420",
+   "offset": "0x0B4EF4",
+   "ram": "0x800B42F4",
+   "length": 20,
+   "refs": [],
+   "jp": "居心地の悪さに避けています。",
+   "en": "They're keeping their distance.",
+   "notes": ""
+  },
+  {
+   "id": "system_0421",
+   "offset": "0x0B4F08",
+   "ram": "0x800B4308",
+   "length": 35,
+   "refs": [],
+   "jp": "アメとムチの気持ちを持って<br>動物と仲良くやっていこう。",
+   "en": "Use both carrot and stick to\nget along with animals.",
+   "notes": ""
+  },
+  {
+   "id": "system_0422",
+   "offset": "0x0B4F2C",
+   "ram": "0x800B432C",
+   "length": 37,
+   "refs": [],
+   "jp": "自分本意で接しないで、彼らの<br>気持ちにもなってあげよう。",
+   "en": "Don't be selfish.\nTry to see things their way.",
+   "notes": ""
+  },
+  {
+   "id": "system_0423",
+   "offset": "0x0B4F54",
+   "ram": "0x800B4354",
+   "length": 33,
+   "refs": [],
+   "jp": "動物と仲良くするほど、すぐよ<br>って来てなついてくるよ。",
+   "en": "The friendlier you are,\nthe faster they come to you.",
+   "notes": ""
+  },
+  {
+   "id": "system_0424",
+   "offset": "0x0B4F78",
+   "ram": "0x800B4378",
+   "length": 33,
+   "refs": [],
+   "jp": "動物をあまりいじめると、この<br>村からいなくなってしまうよ。",
+   "en": "Bully the animals too much,\nand they'll leave the village.",
+   "notes": ""
+  },
+  {
+   "id": "system_0425",
+   "offset": "0x0B4F9C",
+   "ram": "0x800B439C",
+   "length": 32,
+   "refs": [],
+   "jp": "攻撃するものとしないものがい<br>るから、よく見きわめよう。",
+   "en": "Some animals attack and some\ndon't, so watch closely.",
+   "notes": ""
+  },
+  {
+   "id": "system_0426",
+   "offset": "0x0B4FBC",
+   "ram": "0x800B43BC",
+   "length": 36,
+   "refs": [],
+   "jp": "ほんとに動物と仲良しだね。<br>彼らと一緒に暮らすのかな？",
+   "en": "You're really friends with the\nanimals. Living with them?",
+   "notes": ""
+  },
+  {
+   "id": "system_0427",
+   "offset": "0x0B4FE0",
+   "ram": "0x800B43E0",
+   "length": 32,
+   "refs": [],
+   "jp": "今の君だったら、動物もむやみ<br>によって来ないだろう。",
+   "en": "The way you are now, animals\nwon't come near you lightly.",
+   "notes": ""
+  },
+  {
+   "id": "system_0428",
+   "offset": "0x0B5000",
+   "ram": "0x800B4400",
+   "length": 38,
+   "refs": [],
+   "jp": "できるだけ動物をいたわろうと<br>する愛護精神に感激している。",
+   "en": "Your caring spirit toward\nanimals is truly moving.",
+   "notes": ""
+  },
+  {
+   "id": "system_0429",
+   "offset": "0x0B5028",
+   "ram": "0x800B4428",
+   "length": 29,
+   "refs": [],
+   "jp": "動物たちはようやく君の存在を<br>認めたようだ。",
+   "en": "The animals finally seem\nto accept you.",
+   "notes": ""
+  },
+  {
+   "id": "system_0430",
+   "offset": "0x0B5060",
+   "ram": "0x800B4460",
+   "length": 10,
+   "refs": [],
+   "jp": "様ちゃんくんさん",
+   "en": "{@0,1} {@1,3}-chan{@4,2}-kun{@6,2}-san",
+   "notes": "packed table (layout: {@cell,count} segments)"
+  },
+  {
+   "id": "system_0430a",
+   "offset": "0x0B506C",
+   "ram": "",
+   "length": 16,
+   "refs": [],
+   "jp": "漢宇、。ー朝昼夕夜",
+   "en": "{@0,2}Kanji{@2,1},{@3,1}.{@4,1}-{@5,1}Mrn{@6,1}Day{@7,1}Eve{@8,1}Ngt",
+   "notes": "packed table (layout: {@cell,count} segments)"
+  },
+  {
+   "id": "system_0431",
+   "offset": "0x0B507C",
+   "ram": "0x800B447C",
+   "length": 18,
+   "refs": [],
+   "jp": "新しい絵ハガキが届きました。",
+   "en": "A new postcard has arrived.",
+   "notes": ""
+  },
+  {
+   "id": "system_0432",
+   "offset": "0x0B5090",
+   "ram": "0x800B4490",
+   "length": 10,
+   "refs": [],
+   "jp": "届いた絵ハガキ",
+   "en": "Received Postcards",
+   "notes": ""
+  },
+  {
+   "id": "system_0433",
+   "offset": "0x0B509C",
+   "ram": "0x800B449C",
+   "length": 5,
+   "refs": [],
+   "jp": "中止",
+   "en": "Cancel",
+   "notes": ""
+  },
+  {
+   "id": "system_0434",
+   "offset": "0x0B50A4",
+   "ram": "0x800B44A4",
+   "length": 6,
+   "refs": [],
+   "jp": "送らない",
+   "en": "Don't Send",
+   "notes": ""
+  },
+  {
+   "id": "system_0435",
+   "offset": "0x0B7134",
+   "ram": "0x800B6534",
+   "length": 33,
+   "refs": [
+    "pair:0x089EA8",
+    "pair:0x089F38",
+    "pair:0x089FCC"
+   ],
+   "jp": "ああああああああああああああああああああああああああああああああ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0436",
+   "offset": "0x0B7180",
+   "ram": "0x800B6580",
+   "length": 17,
+   "refs": [
+    "pair:0x08C8B4"
+   ],
+   "jp": "あいうえおかがきぎくぷへべぺほぼ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0437",
+   "offset": "0x0B7194",
+   "ram": "0x800B6594",
+   "length": 17,
+   "refs": [
+    "pair:0x08C8E0"
+   ],
+   "jp": "あいうえおかがきぎくしじすずせぜ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0438",
+   "offset": "0x0BBD60",
+   "ram": "0x800BB160",
+   "length": 16,
+   "refs": [
+    "word:0x09F510"
+   ],
+   "jp": "つにどぞたばにとたがお。ぬうあ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0439",
+   "offset": "0x0BBD70",
+   "ram": "0x800BB170",
+   "length": 16,
+   "refs": [
+    "word:0x09F514"
+   ],
+   "jp": "てしすち。たつ。どづぜな000",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0440",
+   "offset": "0x0BC210",
+   "ram": "0x800BB610",
+   "length": 28,
+   "refs": [
+    "pair:0x036C60"
+   ],
+   "jp": "エ[03]ぶＴエ[03]へＴエ[03]ぺ8エ[03]ぺずエ[03]ぺぶエ[03]アサエ[03]ゃ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0441",
+   "offset": "0x0BC320",
+   "ram": "0x800BB720",
+   "length": 156,
+   "refs": [
+    "pair:0x043130"
+   ],
+   "jp": "エ[04]5ずエ[04]5ぢエ[04]5ぢエ[04]5ぢエ[04]5ぢエ[04]5ぢエ[04]5ぢエ[04]5ぢエ[04]5ぢエ[04]5ぢエ[04]5ぢエ[04]5ぢエ[04]5ぢエ[04]5ぢエ[04]5ぢエ[04]5ぢエ[04]5ぢエ[04]5ぢエ[04]5ぢエ[04]5ぢエ[04]5ぢエ[04]5ぢエ[04]5ぢエ[04]5ずエ[04]5ずエ[04]5ぢエ[04]5ぢエ[04]5ぢエ[04]5ずエ[04]5ずエ[04]5ぢエ[04]5ぢエ[04]5ずエ[04]5ずエ[04]5ぢエ[04]5ぢエ[04]5ずエ[04]5ずエ[04]ぇ",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "system_0442",
+   "offset": "0x0BC3B8",
+   "ram": "0x800BB7B8",
+   "length": 4,
+   "refs": [
+    "pair:0x043678"
+   ],
+   "jp": "エ[04]ぇ",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "system_0443",
+   "offset": "0x0BC490",
+   "ram": "0x800BB890",
+   "length": 22,
+   "refs": [
+    "pair:0x044DB0"
+   ],
+   "jp": "エ[04]しロエ[04]し「エ[04]じ4エ[04]じベエ[04]じ題",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0444",
+   "offset": "0x0BC668",
+   "ram": "0x800BBA68",
+   "length": 373,
+   "refs": [
+    "pair:0x04CA0C"
+   ],
+   "jp": "エ[04]ョ0エ[04]ョキエ[04]ョキエ[04]ョキエ[04]ョキエ[04]ョキエ[04]ョキエ[04]ョてエ[04]ョキエ[04]ョキエ[04]ョキエ[04]ョキエ[04]ョ0エ[04]ョキエ[04]ョキエ[04]ョキエ[04]ョキエ[04]ョキエ[04]ョキエ[04]ョキエ[04]ョてエ[04]ョキエ[04]ョ0エ[04]ョキエ[04]ョてエ[04]ョキエ[04]ョキエ[04]ョキエ[04]ョキエ[04]ョキエ[04]ョキエ[04]ョキエ[04]ョキエ[04]ョてエ[04]ョ0エ[04]ョキエ[04]ョキエ[04]ョキエ[04]ョ0エ[04]ョキエ[04]ョキエ[04]ョキエ[04]ョキエ[04]ョキエ[04]ョキエ[04]ョてエ[04]ョキエ[04]ョキエ[04]ョ0エ[04]ョキエ[04]ョキエ[04]ョキエ[04]ョてエ[04]ョキエ[04]ョキエ[04]ョキエ[04]ョ0エ[04]ョキエ[04]ョキエ[04]ョキエ[04]ョキエ[04]ョてエ[04]ョキエ[04]ョキエ[04]ョキエ[04]ョキエ[04]ョキエ[04]ョキエ[04]ョキエ[04]ョキエ[04]ョてエ[04]ョキエ[04]ョ0エ[04]ョキエ[04]ョキエ[04]ョ0エ[04]ョてエ[04]ョキエ[04]ョキエ[04]ョキエ[04]ョキエ[04]ョ0エ[04]ョキエ[04]ョキエ[04]ョキエ[04]ョキエ[04]ョキエ[04]ョキエ[04]ョてエ[04]ョキエ[04]ョキエ[04]ョキエ[04]ョ0",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "system_0445",
+   "offset": "0x0BCDB8",
+   "ram": "0x800BC1B8",
+   "length": 45,
+   "refs": [
+    "pair:0x057360"
+   ],
+   "jp": "エ[05]ぽりエ[05]ぽりエ[05]ぽキエ[05]ぽソエ[05]ぽネエ[05]ぽポエ[05]ぽロエ[05]ぽ＋エ[05]ぽりエ[05]ぽりエ[05]ぽり",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0446",
+   "offset": "0x0BCE60",
+   "ram": "0x800BC260",
+   "length": 20,
+   "refs": [
+    "pair:0x05C9EC"
+   ],
+   "jp": "エ[05]㎝あエ[05]㎝あエ[05]㎝あエ[05]㎝あエ[05]㎏",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "system_0447",
+   "offset": "0x0BCF70",
+   "ram": "0x800BC370",
+   "length": 28,
+   "refs": [
+    "pair:0x05CD9C"
+   ],
+   "jp": "エ[05]リベエ[05]リベエ[05]リラエ[05]リ㎝エ[05]リゥエ[05]リ育[05]ル",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0448",
+   "offset": "0x0BD180",
+   "ram": "0x800BC580",
+   "length": 12,
+   "refs": [
+    "pair:0x062CAC"
+   ],
+   "jp": "エ<name>0ラエ<name>0ゥエ<name>1",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "system_0449",
+   "offset": "0x0BD4C8",
+   "ram": "0x800BC8C8",
+   "length": 9,
+   "refs": [
+    "word:0x0B5850"
+   ],
+   "jp": "らだスろ<br>らょわ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0450",
+   "offset": "0x0BD4D4",
+   "ram": "0x800BC8D4",
+   "length": 9,
+   "refs": [
+    "word:0x0B584C"
+   ],
+   "jp": "ゃづべとほ<br>のひ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0451",
+   "offset": "0x0BD4E0",
+   "ram": "0x800BC8E0",
+   "length": 7,
+   "refs": [
+    "word:0x0B5848"
+   ],
+   "jp": "け<br>のぱやひ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0452",
+   "offset": "0x0BD4E8",
+   "ram": "0x800BC8E8",
+   "length": 4,
+   "refs": [
+    "pair:0x072E58"
+   ],
+   "jp": "なィわ",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "system_0453",
+   "offset": "0x0BD4FC",
+   "ram": "0x800BC8FC",
+   "length": 14,
+   "refs": [
+    "pair:0x073158"
+   ],
+   "jp": "えジふづごばぱぺなぱへゅわ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0454",
+   "offset": "0x0BD50C",
+   "ram": "0x800BC90C",
+   "length": 15,
+   "refs": [
+    "pair:0x073184"
+   ],
+   "jp": "5く　ジふづごぱぢとめねひわ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0455",
+   "offset": "0x0BD51C",
+   "ram": "0x800BC91C",
+   "length": 15,
+   "refs": [
+    "pair:0x073430",
+    "pair:0x073458",
+    "pair:0x073480",
+    "pair:0x0734A8",
+    "pair:0x0734D0",
+    "pair:0x0734F8",
+    "pair:0x073520",
+    "pair:0x073548",
+    "pair:0x073570"
+   ],
+   "jp": "はづべんけれスだね<br>ょほぢけ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0456",
+   "offset": "0x0BD54C",
+   "ram": "0x800BC94C",
+   "length": 5,
+   "refs": [
+    "pair:0x07362C"
+   ],
+   "jp": "まはろさ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0457",
+   "offset": "0x0BD554",
+   "ram": "0x800BC954",
+   "length": 9,
+   "refs": [
+    "pair:0x0736C4"
+   ],
+   "jp": "のびやびづゲぱふ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0458",
+   "offset": "0x0BD750",
+   "ram": "0x800BCB50",
+   "length": 3,
+   "refs": [
+    "pair:0x07AFC8"
+   ],
+   "jp": "せの",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "system_0459",
+   "offset": "0x0BD754",
+   "ram": "0x800BCB54",
+   "length": 14,
+   "refs": [
+    "pair:0x07AFD0"
+   ],
+   "jp": "らをやりまほらみんほよぁべ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0460",
+   "offset": "0x0BD770",
+   "ram": "0x800BCB70",
+   "length": 3,
+   "refs": [
+    "pair:0x07D86C"
+   ],
+   "jp": "せの",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "system_0461",
+   "offset": "0x0BD774",
+   "ram": "0x800BCB74",
+   "length": 9,
+   "refs": [
+    "pair:0x07D874"
+   ],
+   "jp": "らゆよみりほぁべ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0462",
+   "offset": "0x0BD780",
+   "ram": "0x800BCB80",
+   "length": 3,
+   "refs": [
+    "pair:0x07E674",
+    "pair:0x07E784",
+    "pair:0x07E7B0",
+    "pair:0x07E8C0",
+    "pair:0x07E970",
+    "pair:0x07EA1C",
+    "pair:0x07EAA4",
+    "pair:0x07EAEC"
+   ],
+   "jp": "せの",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "system_0463",
+   "offset": "0x0BD784",
+   "ram": "0x800BCB84",
+   "length": 8,
+   "refs": [
+    "pair:0x07E67C",
+    "pair:0x07E78C",
+    "pair:0x07E7B8",
+    "pair:0x07E8C8",
+    "pair:0x07E978",
+    "pair:0x07EA24",
+    "pair:0x07EAAC",
+    "pair:0x07EAF4"
+   ],
+   "jp": "らべまほぺぁべ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0464",
+   "offset": "0x0BD820",
+   "ram": "0x800BCC20",
+   "length": 3,
+   "refs": [
+    "pair:0x084DFC"
+   ],
+   "jp": "せの",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "system_0465",
+   "offset": "0x0BD824",
+   "ram": "0x800BCC24",
+   "length": 9,
+   "refs": [
+    "pair:0x084E04"
+   ],
+   "jp": "らゆよみりほぁべ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0466",
+   "offset": "0x0BD960",
+   "ram": "0x800BCD60",
+   "length": 3,
+   "refs": [
+    "pair:0x086B78",
+    "pair:0x086B9C",
+    "pair:0x087174"
+   ],
+   "jp": "せの",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "system_0467",
+   "offset": "0x0BD964",
+   "ram": "0x800BCD64",
+   "length": 6,
+   "refs": [
+    "pair:0x086B80",
+    "pair:0x086BA4",
+    "pair:0x08717C"
+   ],
+   "jp": "ほやれぁべ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0468",
+   "offset": "0x0BDA90",
+   "ram": "0x800BCE90",
+   "length": 3,
+   "refs": [
+    "pair:0x087CB0"
+   ],
+   "jp": "せの",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "system_0469",
+   "offset": "0x0BDA94",
+   "ram": "0x800BCE94",
+   "length": 9,
+   "refs": [
+    "pair:0x087CB8"
+   ],
+   "jp": "よほれほよへぁべ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0470",
+   "offset": "0x0BDAF0",
+   "ram": "0x800BCEF0",
+   "length": 3,
+   "refs": [
+    "pair:0x088880"
+   ],
+   "jp": "せの",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "system_0471",
+   "offset": "0x0BDAF4",
+   "ram": "0x800BCEF4",
+   "length": 7,
+   "refs": [
+    "pair:0x088888"
+   ],
+   "jp": "らぷれほぁべ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0472",
+   "offset": "0x0BDAFC",
+   "ram": "0x800BCEFC",
+   "length": 3,
+   "refs": [
+    "pair:0x088EE4",
+    "pair:0x088F04"
+   ],
+   "jp": "せの",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "system_0473",
+   "offset": "0x0BDB00",
+   "ram": "0x800BCF00",
+   "length": 12,
+   "refs": [
+    "pair:0x088EEC",
+    "pair:0x088F0C"
+   ],
+   "jp": "らみよぷろよほぷぺぁべ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0474",
+   "offset": "0x0BDB0C",
+   "ram": "0x800BCF0C",
+   "length": 3,
+   "refs": [
+    "pair:0x088F74"
+   ],
+   "jp": "せの",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "system_0475",
+   "offset": "0x0BDB10",
+   "ram": "0x800BCF10",
+   "length": 13,
+   "refs": [
+    "pair:0x088F7C"
+   ],
+   "jp": "らみよぷろろよみりほぁべ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0476",
+   "offset": "0x0BDB20",
+   "ram": "0x800BCF20",
+   "length": 3,
+   "refs": [
+    "pair:0x0890D0"
+   ],
+   "jp": "せの",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "system_0477",
+   "offset": "0x0BDB24",
+   "ram": "0x800BCF24",
+   "length": 12,
+   "refs": [
+    "pair:0x0890D8"
+   ],
+   "jp": "ゆみよぷろよほぷぺぁべ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0478",
+   "offset": "0x0BDB50",
+   "ram": "0x800BCF50",
+   "length": 6,
+   "refs": [
+    "pair:0x089B40"
+   ],
+   "jp": "0　。3あ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0479",
+   "offset": "0x0BDB70",
+   "ram": "0x800BCF70",
+   "length": 4,
+   "refs": [
+    "pair:0x089D50"
+   ],
+   "jp": "まもぢ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0480",
+   "offset": "0x0BDCC8",
+   "ram": "0x800BD0C8",
+   "length": 3,
+   "refs": [
+    "pair:0x08B708"
+   ],
+   "jp": "せの",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "system_0481",
+   "offset": "0x0BDCCC",
+   "ram": "0x800BD0CC",
+   "length": 13,
+   "refs": [
+    "pair:0x08B710"
+   ],
+   "jp": "ほゆみよぷろよほぷぺぁべ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0482",
+   "offset": "0x0BDCDC",
+   "ram": "0x800BD0DC",
+   "length": 3,
+   "refs": [
+    "pair:0x08C4D4",
+    "pair:0x08C4F8",
+    "pair:0x08C51C"
+   ],
+   "jp": "せの",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "system_0483",
+   "offset": "0x0BDCE0",
+   "ram": "0x800BD0E0",
+   "length": 11,
+   "refs": [
+    "pair:0x08C4DC",
+    "pair:0x08C500",
+    "pair:0x08C524"
+   ],
+   "jp": "らゆよぷろぺゃぷぁべ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0484",
+   "offset": "0x0BDCF0",
+   "ram": "0x800BD0F0",
+   "length": 3,
+   "refs": [
+    "pair:0x08CC50",
+    "pair:0x08CCA0"
+   ],
+   "jp": "ざ4",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "system_0485",
+   "offset": "0x0BDD38",
+   "ram": "0x800BD138",
+   "length": 4,
+   "refs": [
+    "pair:0x08CB9C"
+   ],
+   "jp": "つぷつ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0486",
+   "offset": "0x0BDD3C",
+   "ram": "0x800BD13C",
+   "length": 4,
+   "refs": [
+    "pair:0x08CB88"
+   ],
+   "jp": "たやぼ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0487",
+   "offset": "0x0BDF10",
+   "ram": "0x800BD310",
+   "length": 4,
+   "refs": [
+    "pair:0x001A58",
+    "pair:0x001A78",
+    "word:0x0C15B0"
+   ],
+   "jp": "アカメ",
+   "en": "Japanese Lates",
+   "notes": ""
+  },
+  {
+   "id": "system_0488",
+   "offset": "0x0C0270",
+   "ram": "0x800BF670",
+   "length": 35,
+   "refs": [
+    "pair:0x00199C"
+   ],
+   "jp": "よい斜面に生息する。小魚を好んで食べる肉食性。",
+   "en": "",
+   "notes": "SKIP: not text (pointer into the middle of another string)"
+  },
+  {
+   "id": "system_0489",
+   "offset": "0x0C0C01",
+   "ram": "0x800C0001",
+   "length": 45,
+   "refs": [
+    "pair:0x0042D8"
+   ],
+   "jp": "ゲがあり、有毒で刺されると危険。肉食性でゴカイ類、エビカニを食べる。",
+   "en": "",
+   "notes": "SKIP: not text (pointer into the middle of another string)"
+  },
+  {
+   "id": "system_0490",
+   "offset": "0x0C0C06",
+   "ram": "0x800C0006",
+   "length": 40,
+   "refs": [
+    "pair:0x08CCD4"
+   ],
+   "jp": "有毒で刺されると危険。肉食性でゴカイ類、エビカニを食べる。",
+   "en": "",
+   "notes": "SKIP: not text (pointer into the middle of another string)"
+  },
+  {
+   "id": "system_0491",
+   "offset": "0x0C0C08",
+   "ram": "0x800C0008",
+   "length": 38,
+   "refs": [
+    "pair:0x08CC6C",
+    "pair:0x08CCBC"
+   ],
+   "jp": "毒で刺されると危険。肉食性でゴカイ類、エビカニを食べる。",
+   "en": "",
+   "notes": "SKIP: not text (pointer into the middle of another string)"
+  },
+  {
+   "id": "system_0492",
+   "offset": "0x0C0C0A",
+   "ram": "0x800C000A",
+   "length": 36,
+   "refs": [
+    "pair:0x08CCDC"
+   ],
+   "jp": "で刺されると危険。肉食性でゴカイ類、エビカニを食べる。",
+   "en": "",
+   "notes": "SKIP: not text (pointer into the middle of another string)"
+  },
+  {
+   "id": "system_0493",
+   "offset": "0x0C0C10",
+   "ram": "0x800C0010",
+   "length": 30,
+   "refs": [
+    "pair:0x0875CC"
+   ],
+   "jp": "と危険。肉食性でゴカイ類、エビカニを食べる。",
+   "en": "",
+   "notes": "SKIP: not text (pointer into the middle of another string)"
+  },
+  {
+   "id": "system_0494",
+   "offset": "0x0C0C40",
+   "ram": "0x800C0040",
+   "length": 4,
+   "refs": [
+    "pair:0x0875A8"
+   ],
+   "jp": "カジキ",
+   "en": "Marlin",
+   "notes": ""
+  },
+  {
+   "id": "system_0495",
+   "offset": "0x0C0CD2",
+   "ram": "0x800C00D2",
+   "length": 26,
+   "refs": [
+    "word:0x097104",
+    "word:0x0975D0"
+   ],
+   "jp": "産卵。寿命が短く1年で死んでしまう。",
+   "en": "",
+   "notes": "SKIP: not text (pointer into the middle of another string)"
+  },
+  {
+   "id": "system_0496",
+   "offset": "0x0C0D08",
+   "ram": "0x800C0108",
+   "length": 57,
+   "refs": [
+    "word:0x0F60A0"
+   ],
+   "jp": "通は食べない。体を強い長いトゲでおおわれ、水を飲み込み体を球形にふくらませることができる。",
+   "en": "",
+   "notes": "SKIP: not text (pointer into the middle of another string)"
+  },
+  {
+   "id": "system_0497",
+   "offset": "0x0C14CC",
+   "ram": "0x800C08CC",
+   "length": 7,
+   "refs": [],
+   "jp": "観賞魚",
+   "en": "Aquarium Fish",
+   "notes": ""
+  },
+  {
+   "id": "system_0498a",
+   "offset": "0x0C14D4",
+   "ram": "0x80380774",
+   "length": 40,
+   "refs": [
+    "code:0x1BD01C"
+   ],
+   "jp": "0123456789釣果最長釣率尾㎝生活利用％　平均",
+   "en": "{@0,1}0{@1,1}1{@2,1}2{@3,1}3{@4,1}4{@5,1}5{@6,1}6{@7,1}7{@8,1}8{@9,1}9{@10,2}Caught{@12,2}Max{@14,2}Rate{@16,1} {@17,1}cm{@18,2}Habitat{@20,2}Use{@22,1}%{@23,1} {@24,2}Avg",
+   "notes": "packed table (layout: {@cell,count} segments)"
+  },
+  {
+   "id": "system_0498",
+   "offset": "0x0C14FC",
+   "ram": "0x800C08FC",
+   "length": 55,
+   "refs": [],
+   "jp": "河口下流沼防波堤池中流湖清流渓流山上湖釣りノート海の魚／合計",
+   "en": "{@0,2}Coast{@2,2}Plains{@4,1}Marsh{@5,3}Breakwater{@8,1}Pond{@9,2}Midstream{@11,1}Lake{@12,2}Creek{@14,2}Stream{@16,3}Alpine Lake{@19,5}Fishing Note{@24,3}Sea Fish{@27,1}/{@28,2}Total",
+   "notes": "packed table (layout: {@cell,count} segments)"
+  },
+  {
+   "id": "system_0499",
+   "offset": "0x0CE700",
+   "ram": "0x800CDB00",
+   "length": 5,
+   "refs": [],
+   "jp": "さぼぼぼ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0500",
+   "offset": "0x0CF348",
+   "ram": "0x800CE748",
+   "length": 5,
+   "refs": [],
+   "jp": "さぼぼぼ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0501",
+   "offset": "0x0D1C69",
+   "ram": "0x800D1069",
+   "length": 6,
+   "refs": [],
+   "jp": "勧種て",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0502",
+   "offset": "0x0DD8D0",
+   "ram": "0x800DCCD0",
+   "length": 6,
+   "refs": [
+    "word:0x09CDD0"
+   ],
+   "jp": "れつ[03]ぽだ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0503",
+   "offset": "0x0DDD0C",
+   "ram": "0x800DD10C",
+   "length": 5,
+   "refs": [],
+   "jp": "射ぬま",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0504",
+   "offset": "0x0DE341",
+   "ram": "0x800DD741",
+   "length": 5,
+   "refs": [],
+   "jp": "かにわみ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "system_0505",
+   "offset": "0x0F9990",
+   "ram": "0x800F8D90",
+   "length": 10,
+   "refs": [
+    "pair:0x0190C0",
+    "pair:0x0191C4",
+    "pair:0x01A18C",
+    "pair:0x01A7DC",
+    "pair:0x01A8C0",
+    "pair:0x01B558",
+    "pair:0x026B60",
+    "pair:0x026C3C",
+    "pair:0x027678",
+    "pair:0x027C9C",
+    "pair:0x027D48",
+    "pair:0x0284C0",
+    "pair:0x028B3C",
+    "pair:0x028C40",
+    "pair:0x029B08",
+    "pair:0x02A154",
+    "pair:0x02A22C",
+    "pair:0x02AE9C",
+    "pair:0x02B51C",
+    "pair:0x02B5C0",
+    "pair:0x02C118"
+   ],
+   "jp": "カイなど食べる。",
+   "en": "",
+   "notes": "SKIP: not text (pointer into the middle of another string)"
+  },
+  {
+   "id": "system_0506",
+   "offset": "0x0F9E0F",
+   "ram": "0x800F920F",
+   "length": 22,
+   "refs": [
+    "word:0x0F3524",
+    "word:0x0F4A10"
+   ],
+   "jp": "尿病などに効果があると言われる。",
+   "en": "",
+   "notes": "SKIP: not text (pointer into the middle of another string)"
+  }
+ ]
+}

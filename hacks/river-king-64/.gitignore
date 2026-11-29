@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+src/rom/*
+!src/rom/.keep
+src/build/
+src/work/
+src/engine/engine.*
+src/engine/*.o
+*.z64
+*.n64
+*.v64
+*.zip

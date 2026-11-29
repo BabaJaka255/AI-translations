@@ -1,0 +1,300 @@
+@story_0683
+Aren't you done yet? I can't wait around forever, you know.
+
+@story_0684
+Huh? Did you catch these yourself? The old guy at the Stream gave them to you? But if you don't know where they were caught, what's the point? Nope! You've gotta catch them yourself.
+
+@story_0685
+All right!! My homework's done. See ya, bye-byeee!
+
+@story_0686
+Fine, fine. I'll redo my homework. And I thought I'd get off easy...
+
+@story_0687
+Huh? You want to go inside? If you do my homework for me, maybe I'll think about it!
+
+@story_0688
+Now you can finally go to the Marsh. Try talking to the gatekeeper at Midstream.
+
+@story_0689
+You really are a soft touch.
+
+@story_0694
+You can't carry any more items.
+
+@story_0695
+They used to say catfish was even tastier than eel when you grilled it kabayaki-style!
+
+@story_0696
+Catfish are nocturnal, so they bite better at night!!
+
+@story_0697
+Catfish sense moving things with the pairs of whiskers on their upper and lower jaws!!
+
+@story_0698
+In America, they call namazu "catfish." Kind of a funny name, huh?
+
+@story_0699
+One can only catch catfish from early summer through autumn, darling. Such a pity, darling.
+
+@story_0700
+Catfish eat ever so much this time of year, so they'll even go for little fish and frogs, darling!!
+
+@story_0701
+Catfish are simply starving this time of year, so they might eat YOU, darling!! ...Hmph. I'm only fibbing, darling.
+
+@story_0702
+Catfish are ever so sluggish this time of year, darling. So they won't take bait either, darling.
+
+@story_0709
+Hic. No, it's best to eat every last bit of the fish you catch. That way the fish can rest in peace.
+
+@story_0710
+Hic. No-no-no! Letting go a fish you caught in a fair fight is an insult to the fish!!!
+
+@story_0711
+Hic. No-no-no, absolutely not! It's only when you clean a fish with your own hands that you truly understand the value of life.
+
+@story_0712
+Hic. Hmm, somehow I'm not so sure anymore.
+
+@story_0713
+Eating the fish you catch? Poor fish.
+
+@story_0714
+But if you keep catching fish, there won't be any left.
+
+@story_0715
+Hmm... But I'm not sure about killing fish so casually.
+
+@story_0716
+Then maybe it's better not to do catch-and-release?
+
+@story_0725
+Ahhh, what a lovely bath.
+
+@story_0726
+Ahhh, what a lovely bath. Hm? Is someone there?
+
+@story_0727
+Hey, is someone there? This is kind of scary.
+
+@story_0733
+If you see a mamushi viper, best leave it alone. Try to kill it and it gets even more dangerous. Hee hee hee.
+
+@story_0734
+If a mamushi bites you, you'll feel a searing pain and swell right up. Watch yourself. Hee hee hee.
+
+@story_0735
+A mamushi bite almost never kills you, but if you get bitten, better see a doctor. Hee hee hee.
+
+@story_0736
+Mamushi hardly ever come out this time of year, so you're safe. But snowy paths are slippery, so watch your step. Hee hee hee.
+
+@story_0737
+When spring comes, the bugs wake up too.
+
+@story_0738
+The butterfly dragonfly has such beautiful deep indigo wings.
+
+@story_0739
+Bell crickets sound so nice. I hear they chirp to mark their territory or call to the females.
+
+@story_0740
+I hear there used to be a lot more crested ibis. They say the reason they nearly vanished is environmental destruction.
+
+@story_0741
+I'm going out now. Move, move!!
+
+@story_0742
+I've got a date with my boyfriend now. You're in the way, move!!
+
+@story_0743
+I broke up with my boyfriend yesterday! Just leave me alone...
+
+@story_0744
+Isn't there a nice guy around somewhere?
+
+@story_0745
+I hear catfish are active at night. But when the water's murky it's dark underwater too, so you can catch them in the daytime.
+
+@story_0746
+Catfish live on the bottom of slow-moving rivers.
+
+@story_0747
+Catfish are usually 30 to 40 cm, but I hear there are ones over 100 cm. Why not try lure fishing for them sometime?
+
+@story_0748
+I hear catfish hardly bite except in spring and summer. Kind of sad, huh.
+
+@story_0749
+I did bad on my test. I'm scared to see Mom today.
+
+@story_0750
+I'm playing hide-and-seek. Don't talk to me!!
+
+@story_0751
+I hear sparkly lures work well for catfish.
+
+@story_0752
+Kappa, kappa, kappa!! I wanna see the kappa that shows up at the Stream too!
+
+@story_0753
+On sunny days I get kind of restless.
+
+@story_0754
+On sunny days I get kind of cheerful.
+
+@story_0755
+On sunny days I get kind of excited.
+
+@story_0756
+Even when it's sunny, winter's cold, so I hate it!!
+
+@story_0757
+I wonder how my kid did on today's test.
+
+@story_0758
+Did you know catfish can be really tasty, depending on how you cook it?
+
+@story_0760
+My kid's been going on and on about kappa lately. Maybe I should take him to the doctor.
+
+@story_0761
+Hello. You look like you've done a whole lot of fishing.
+
+@story_0762
+The other day I saw a pretty, rare butterfly at the Marsh.
+
+@story_0763
+The other day I heard someone saw a kappa at the Stream.
+
+@story_0764
+They say the Catfish Master lives at the Stream.
+
+@story_0765
+Lovely weather, eh?
+
+@story_0766
+So calm and peaceful, eh?
+
+@story_0767
+Ah, to be young again.
+
+@story_0769
+Dear! It's always fishing, fishing with you. Think about the children's future a little, would you?
+
+@story_0770
+Dear! It's always fishing, fishing with you. Think about me a little, would you! What am I to you?
+
+@story_0771
+We've been married ten years, and I still love you!
+
+@story_0772
+Dear! What's that lipstick on your neck? Don't tell me...
+
+@story_0773
+Children have to decide their own future! Parents shouldn't meddle!
+
+@story_0774
+......I'm sorry, Setsuko. I love you!
+
+@story_0775
+I really love you too! Ahh, Setsuko, Setsuko!
+
+@story_0776
+I'm sorry, Kyoko. It was just a moment of weakness. Please, forgive me!
+
+@story_0777
+I know all about catfish? That's all a lie. For that kind of thing, ask the Catfish Master at the Stream.
+
+@story_0779
+I collect pretty coral. If you give me some coral, I'll let you stay here for free. Normally a night's stay is {num} yen, though.
+
+@story_0780
+Please make yourself at home.
+
+@story_0783
+No money, huh! Well, can't be helped!
+
+@story_0785
+Oh! You've got something in your Flower Basket.
+
+@story_0787
+By the way, I collect pretty coral. If you give me some coral, I'll let you stay here for free. Normally a night's stay is {num} yen, though.
+
+@story_0788
+So, will you be staying the night? No charge!
+
+@story_0789
+Oh, what pretty coral!! I'll be keeping this. In exchange... ...you can stay here free, forever!
+
+@story_0790
+Staying the night? No charge at all!
+
+@story_0795
+Yesterday I met an old lady who knows all about sticklebacks. She's so full of energy.
+
+@story_0796
+The other day I studied cooking at the cooking class at the Coast. What should I make for dinner today, I wonder?
+
+@story_0797
+I studied cooking at the cooking class at the Coast. What should I make for dinner today, I wonder?
+
+@story_0798
+My husband's always out fishing. I wish he'd think about me once in a while.
+
+@story_0799
+Woof, woof!
+
+@story_0800
+White crucian swim at different depths from day to day, so the most important thing is to find out the depth first.
+
+@story_0801
+White crucian fishing is the king of fishing.
+
+@story_0802
+What should I go fishing for today?
+
+@story_0803
+It's cold today, but maybe I'll go sea fishing.
+
+@story_0804
+Hm? No, this is exercise for my health.
+
+@story_0805
+Hm? I told you, it's exercise for my health!
+
+@story_0806
+Hm? How many times do I have to tell you it's exercise for my health?!!
+
+@story_0807
+Hm? How many times do I have to tell you it's exercise for my health?! You little brat!!
+
+@story_0808
+White crucian don't swallow the bait, so it's hard to catch the bite.
+
+@story_0809
+White crucian bite well where the water flows well and around obstacles.
+
+@story_0810
+White crucian look so cool with their silvery-white bodies.
+
+@story_0811
+White crucian don't have much appetite in winter, so use a soft dough bait.
+
+@story_0812
+The other day my friend caught a huge white crucian where the stream meets the Pond. I'm so jealous.
+
+@story_0813
+I-I caught a big white crucian the other day too. I was so excited!!
+
+@story_0814
+Maybe I'll enter the tournament next time.
+
+@story_0815
+When the snow piles up, I wanna build a snow hut.
+
+@story_0818
+With lure fishing, the key is matching the depth where the fish are.
+

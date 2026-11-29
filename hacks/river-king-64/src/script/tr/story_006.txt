@@ -1,0 +1,300 @@
+@story_0341
+If you don't release now and then, the fish will keep getting fewer. But if you do release them, they'll grow, and you'll start catching big ones.
+
+@story_0422
+Hic. No-no-no, absolutely not! Fishing is NOT about the gear!! Even with a rod that snaps when you hook one, a real angler still catches fish!
+
+@story_0423
+Hic. Yes, that's right. Fishing isn't about the gear, I tell you.
+
+@story_0424
+Fishing really starts with the gear, right? With good gear, anyone can catch fish. Hic, anyone at all...
+
+@story_0425
+Still, they say that Japanese Lates is pretty vicious.
+
+@story_0426
+But maybe fishing isn't about the gear. Even with good gear, someone who can't outwit the fish won't catch a thing. Hic, won't catch...
+
+@story_0427
+Hmm... hic. If your rod snaps when you hook one, you're not fishing at all, huh. So fishing does start with good gear.
+
+@story_0428
+Hmm... hic. Even with a rod that snaps when you hook one, a real angler still catches fish... Then maybe fishing isn't about the gear.
+
+@story_0431
+Hm, could I take a look in your Bug Cage?
+
+@story_0432
+I'll buy every bug in your cage for {num} yen. Will you let me have them?
+
+@story_0433
+By the way, what are you looking for?
+
+@story_0435
+Thank you very much.
+
+@story_0437
+Now, now, what does it matter who catches it! If you bring home the Redspot Salmon you catch, I'll cook you something delicious!
+
+@story_0438
+Come visit again, dear.
+
+@story_0439
+I told Shigesato too, {name}-kun. Don't you go thinking about catching the Japanese Lates. I'm worried, you know.
+
+@story_0440
+When someone eats my cooking that happily, it makes it all worthwhile.
+
+@story_0441
+Your whole family loves fishing, don't they?
+
+@story_0442
+What? You're going to catch the Japanese Lates? Don't, you'll get hurt!
+
+@story_0443
+I'm the one who's gonna catch the Redspot Salmon!! No way I'm losing!
+
+@story_0444
+Let's go fishing again sometime.
+
+@story_0445
+The Japanese Lates, huh. That's probably a little too much for me to handle.
+
+@story_0446
+My mom's cooking's pretty great too, right?
+
+@story_0447
+If you want to make friends with the Japanese wolf, bring it some jerky and it'll be happy!! I hear it's his favorite!
+
+@story_0449
+The master of this place is so kind. Just the other day he gave me some silver vine.
+
+@story_0450
+Meow.
+
+@story_0451
+Welcome! This is what our shop pays for fish. Go catch us some good ones!
+
+@story_0453
+Looks like there aren't any fish in your creel!!
+
+@story_0454
+All the fish in your creel come to {num} yen. Will you sell?
+
+@story_0455
+Thank you very much!
+
+@story_0456
+Aw, that's too bad.
+
+@story_0457
+What should I make for dinner tonight, I wonder...
+
+@story_0458
+Wow, so much fresh fish!!
+
+@story_0459
+Hm? Just because you came to cooking class doesn't mean you get to eat anything.
+
+@story_0460
+I'd love to learn how to cook too.
+
+@story_0461
+For the cooking contest, you have to bring your own ingredients.
+
+@story_0462
+Have you come up with an idea for your dish?
+
+@story_0463
+Cooking is love!!! Keep on making delicious food.
+
+@story_0464
+What kind of dish will you make? I can't wait!
+
+@story_0465
+Maybe I'll enter the next contest too.
+
+@story_0466
+My dad's been so lazy lately, I hate it. He says he's got a plan, but can he really win the fishing tournament?
+
+@story_0467
+Dad's been a lot more humble lately.
+
+@story_0468
+Even if there are lots of them, if you catch too many bugs, their numbers will drop.
+
+@story_0469
+My dad's hair has been getting thin lately.
+
+@story_0470
+Dad's been down ever since the fishing tournament ended.
+
+@story_0471
+They say there are people in this world who can talk to cats. Rumor has it someone was talking to one at the inn at the Creek! I'm so jealous!
+
+@story_0472
+I hear you're entering the Mayor's Fishing Tournament? Please, please win it. I want to straighten out my husband's twisted attitude!
+
+@story_0473
+Thank you so much!! My husband's turned into a much nicer man!
+
+@story_0474
+The old stickleback lady at the Pond is my mother. Maybe I should go visit her once in a while!
+
+@story_0475
+Oh! If it isn't {name}. The fishing tournament's already started? I know that without you telling me. What's more, I already know the name of that fish. Black-- Whoa, careful, careful.
+
+@story_0476
+I lost fair and square last time! I'll admit it!!
+
+@story_0477
+I hear a Japanese Lates is tearing up the Coast. You might just be able to catch it.
+
+@story_0478
+I'm bored. Maybe I'll enter the fishing tournament or something.
+
+@story_0479
+I hear a Japanese Lates is running wild at the Coast.
+
+@story_0480
+Mom? Hey, could you bring me a new bar of soap?
+
+@story_0481
+Hand over the soap?
+
+@story_0482
+Eek, you creep!!
+
+@story_0483
+Ahh, I'm starting to feel dizzy from the heat.
+
+@story_0484
+Mom? Could you bring me a new bar of soap?
+
+@story_0486
+Whew, dieting sure isn't easy.
+
+@story_0489
+Whew, I guess I'll get out soon.
+
+@story_0497
+When you fish for filefish, they steal your bait like crazy, so it takes really fine technique.
+
+@story_0498
+Filefish are small, but they pull really hard. It's the best!
+
+@story_0499
+Filefish taste great. The liver's a real delicacy.
+
+@story_0500
+This is the season for filefish. Someday you'll understand how fun this kind of fishing is too.
+
+@story_0501
+You can catch surfperch along coasts where the waves are fairly calm!
+
+@story_0502
+For surfperch, use bait like lugworms or krill.
+
+@story_0503
+In Japanese, surfperch are called "sea tanago" to tell them apart from the river tanago, the bitterling.
+
+@story_0504
+This is the best season for catching surfperch.
+
+@story_0505
+I may not look it, but I've caught a River King before. Impressive, right?
+
+@story_0506
+I hear a Japanese Lates is running wild at the Coast. My whole family loves fishing, so they're all itching to go, but I'm stopping them because I don't want anyone getting hurt.
+
+@story_0507
+I may not look it, but I'm not just good at fishing. I'm good at cooking too.
+
+@story_0509
+I hear the theme for this cooking class contest is "festive."
+
+@story_0511
+Once I get better at cooking, I want to enter the cooking contest too.
+
+@story_0513
+I'd love to take on that huge River King one more time.
+
+@story_0514
+I hear a Japanese Lates is running wild at the Coast. If Mom said it was okay, I'd go reel it in right now.
+
+@story_0515
+When I won the tournament and they ran my picture in the Fishing News, I was so moved.
+
+@story_0517
+I'm going to start fishing again too. Let me know if you hear anything.
+
+@story_0519
+While I was busy collecting fishing gear, winter came around.
+
+@story_0521
+Hi there. I'm Fune Tarou. Here, have this pretty red stone I found on a southern island.
+
+@story_0522
+Got the Red Stone.
+
+@story_0523
+When your Bug Cage is full, the tackle shop will buy the bugs. They need them to tie flies.
+
+@story_0524
+Are you sure?
+
+@story_0525
+You can't carry any more items.
+
+@story_0526
+If I were bigger, I'd teach that Japanese Lates a lesson.
+
+@story_0527
+Maybe I'll go out after a River King again myself.
+
+@story_0528
+The Japanese Lates is tougher than you think, I'm sure of it.
+
+@story_0529
+Somebody who collects stones came by the house the other day. What do they do with them, I wonder?
+
+@story_0533
+If you release the fish you catch, the fish numbers that dropped will go back up.
+
+@story_0537
+You can't carry any more items.
+
+@story_0538
+The Mayor's Fishing Tournament is already under way!! Oh, busy, busy!
+
+@story_0539
+The red-eyed fish running wild at the Coast right now is called a Japanese Lates. Good luck catching it!
+
+@story_0540
+I'm so glad you won the fishing tournament. My husband was praising you too, {name}-san. Said you're really something.
+
+@story_0541
+Fnyaaa.
+
+@story_0542
+They say the girl at the inn in the Plains can use a little bit of magic.
+
+@story_0544
+I'm the Mayor of this village. The folks here love fishing. My job is making this a village where everyone can enjoy fishing.
+
+@story_0545
+Over at the Coast, a Japanese Lates is running wild and everyone's in trouble. What do you say? I'm asking because I believe in your skills. Could you catch that Japanese Lates for us?
+
+@story_0546
+You will?!!! You'll take it on! Then I'll give you a super-rare item handed down in this village for generations: the Gaff!!!!
+
+@story_0547
+I see... Even for a master angler like you, that's too heavy a burden...
+
+@story_0548
+Got the Gaff.
+
+@story_0549
+You can't carry any more items!!!
+

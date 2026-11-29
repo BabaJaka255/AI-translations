@@ -1,0 +1,805 @@
+@system_0154
+What will you do?
+
+@system_0155
+Straw hats are sold out.
+
+@system_0156
+What will you offer to Jizo?
+
+@system_0157
+Your progress has been recorded.
+
+@system_0158
+Controller Pak Fish Tank 1
+
+@system_0159
+Controller Pak Fish Tank 2
+
+@system_0160
+Controller Pak Bug Tank 1
+
+@system_0161
+Controller Pak Bug Tank 2
+
+@system_0162
+: Breakwater
+
+@system_0163
+: Alpine Lake
+
+@system_0164
+: Lake
+
+@system_0165
+: Midstream
+
+@system_0166
+: Pond
+
+@system_0167
+: Creek
+
+@system_0168
+: Stream
+
+@system_0169
+Taranome
+
+@system_0170
+: Stream?
+
+@system_0171
+Choose a hook.
+
+@system_0172
+Choose a float.
+
+@system_0173
+Choose a rod.
+
+@system_0174
+Choose a sinker.
+
+@system_0175
+Choose a basket or spreader.
+
+@system_0176
+Choose a lure.
+
+@system_0177
+Choose a fly.
+
+@system_0178
+Choose your bait.
+
+@system_0179
+ attached.
+
+@system_0180
+ now in hand.
+
+@system_0181
+ started fishing.
+
+@system_0182
+ stopped fishing.
+
+@system_0183
+ started catching bugs.
+
+@system_0184
+ started picking plants.
+
+@system_0185
+ removed.
+
+@system_0186
+ used.
+
+@system_0187
+.
+
+@system_0188
+You have no hook on, so you can't put bait on.
+
+@system_0189
+You don't have any bait.
+
+@system_0190
+You don't have any lures.
+
+@system_0191
+You don't have any flies.
+
+@system_0192
+You don't have any hooks.
+
+@system_0193
+You don't have any food.
+
+@system_0194
+You don't have any items.
+
+@system_0195
+You don't have a rod.
+
+@system_0196
+You don't have any sinkers.
+
+@system_0197
+You don't have a basket or spreader.
+
+@system_0198
+You don't have a float, sinker, basket, or spreader.
+
+@system_0199
+There's nothing in your creel.
+
+@system_0200
+There's nothing in your Flower Basket.
+
+@system_0201
+There's nothing in your Bug Cage.
+
+@system_0202
+You don't have a container.
+
+@system_0203
+ stopped catching bugs.
+
+@system_0204
+ stopped picking plants.
+
+@system_0205
+ got off the mountain bike.
+
+@system_0206
+{s4} attached.
+
+@system_0207
+{s4} removed.
+
+@system_0208
+You're in a washtub, so you can't catch bugs.
+
+@system_0209
+You're in a washtub, so you can't pick plants.
+
+@system_0210
+You're in a canoe, so you can't catch bugs.
+
+@system_0211
+You're in a canoe, so you can't pick plants.
+
+@system_0212
+You're swimming, so you can't catch bugs.
+
+@system_0213
+You're swimming, so you can't pick plants.
+
+@system_0214
+You're swimming, so you can't fish.
+
+@system_0215
+You're climbing, so you can't fish.
+
+@system_0216
+ set on the water.
+
+@system_0217
+ is already in use.
+
+@system_0218
+ put on the ground.
+
+@system_0219
+ can't be used now.
+
+@system_0220
+This isn't a Controller Pak, or the Pak is damaged.
+
+@system_0221
+You're full. You can't eat any more.
+
+@system_0222
+You're full. You can't drink any more.
+
+@system_0223
+You can't fish here.
+
+@system_0224
+You can't catch bugs here.
+
+@system_0225
+You can't pick plants here.
+
+@system_0226
+There are no fish in the tank.
+
+@system_0227
+Take out the fish over 40 cm. They won't fit in a 21-inch tank.
+
+@system_0228
+Take out the fish over 30 cm. They won't fit in a 14-inch tank.
+
+@system_0229
+You can only put 2 species of fish in the tank.
+
+@system_0230
+You can only put 8 fish in the tank.
+
+@system_0231
+A fish this size won't fit in your current tank.
+
+@system_0232
+You can only put 8 species of bugs in the tank.
+
+@system_0233
+You can only put 16 bugs in the tank.
+
+@system_0234
+Your creel is full.
+
+@system_0235
+Your Bug Cage is full.
+
+@system_0236
+There are no bugs in the tank.
+
+@system_0237
+The tank holds seawater. You can't put river fish in it.
+
+@system_0238
+The tank holds fresh water. You can't put sea fish in it.
+
+@system_0239
+Choose a marker.
+
+@system_0240
+You don't have a marker.
+
+@system_0241
+Take out all the river fish. They can't live in seawater.
+
+@system_0242
+Take out all the sea fish. They can't live in fresh water.
+
+@system_0243
+{s5} died, so it will be buried in the grave.
+
+@system_0245
+Anything else?
+
+@system_0246
+You already have {s4}.
+
+@system_0247
+That'll be {num} yen. Is that all right?
+
+@system_0248
+Oh, that's a shame.
+
+@system_0249
+I'm afraid that's not enough money.
+
+@system_0250
+Thank you very much.
+
+@system_0251
+You can't carry any more.
+
+@system_0254
+There's nothing in {s4}.
+
+@system_0257
+You offered {s4}, and your progress has been recorded.
+
+@system_0262
+Save the fish tank to {s4}?
+
+@system_0263
+Save the bug tank to {s4}?
+
+@system_0264
+No Controller Pak is inserted.
+
+@system_0265
+There's no free space on the Controller Pak.
+
+@system_0266
+A different Controller Pak is inserted.
+
+@system_0267
+The Controller Pak's contents can't be read.
+
+@system_0268
+There are no fish in the main tank.
+
+@system_0269
+There are no bugs in the main tank.
+
+@system_0270
+The time is now Nushi Year {num}, Month {num}, Day {num}, {num}:{num}:{num}.
+
+@system_0271
+You grilled and ate {s4}. Munch, munch, munch... Delicious! Stamina restored by {num}.
+
+@system_0272
+You ate {s4}. Munch, munch, munch... Delicious! Stamina restored by {num}.
+
+@system_0273
+You ate {s4}. Munch, munch, munch... Deli...cious? {name} collapsed from exhaustion.
+
+@system_0274
+The season is now spring.
+
+@system_0275
+The season is now summer.
+
+@system_0276
+The season is now autumn.
+
+@system_0277
+The season is now winter.
+
+@system_0279
+You can't ride that here.
+
+@system_0280
+You can't use that here.
+
+@system_0281
+You're swimming, so you can't use that.
+
+@system_0282
+You're swimming, so you can't ride {s4}.
+
+@system_0283
+With a nose-ring hook on, you can only attach a decoy sweetfish.
+
+@system_0284
+You need a nose-ring hook on to attach a decoy sweetfish.
+
+@system_0285
+With an octopus rig on, you can only attach rakkyo shallots.
+
+@system_0286
+You need an octopus rig on to attach rakkyo shallots.
+
+@system_0287
+You're catching bugs, so you can't ride {s4}.
+
+@system_0288
+You're picking plants, so you can't ride {s4}.
+
+@system_0289
+You're fishing, so you can't ride {s4}.
+
+@system_0290
+You're not fishing, so you can't use that.
+
+@system_0291
+You're riding something else, so you can't ride {s4}.
+
+@system_0292
+ put away.
+
+@system_0293
+You're fishing, so you can't use {s4}.
+
+@system_0294
+You're riding something, so you can't use {s4}.
+
+@system_0295
+{s4} x{num} obtained.
+
+@system_0296
+You didn't get anything.
+
+@system_0297
+Shitoni
+
+@system_0298
+Herata
+
+@system_0299
+Herakichi
+
+@system_0300
+Herao
+
+@system_0301
+Otokichi
+
+@system_0302
+Irifune Port Net Market
+
+@system_0303
+Who's going fishing?
+
+@system_0304
+Whose record will you erase?
+
+@system_0306
+Start from the beginning.
+
+@system_0307
+Hideo
+
+@system_0308
+Toshiko
+
+@system_0309
+Mariko
+
+@system_0310
+Ichiro
+
+@system_0311
+Jiro
+
+@system_0312
+Kyoko
+
+@system_0313
+Start
+Erase Record
+
+@system_0315
+Please enter a name.
+
+@system_0316
+Name
+
+@system_0318
+Your saved game has been erased. Please press a button. The game will be reset and start over.
+
+@system_0320
+Sanpei
+
+@system_0321
+Shigesato
+
+@system_0322
+Tomizo
+
+@system_0323
+Hisatsugu
+
+@system_0324
+Shichiro
+
+@system_0325
+Chukichi
+
+@system_0326
+Kojiro
+
+@system_0327
+Daigoro
+
+@system_0328
+Yakichi
+
+@system_0329
+Tosaku
+
+@system_0330
+Yasutaro
+
+@system_0331
+Danji
+
+@system_0332
+Takusuke
+
+@system_0333
+Gin'nosuke
+
+@system_0334
+Tamijiro
+
+@system_0335
+Chojiro
+
+@system_0336
+Shinkichiro
+
+@system_0337
+Namisuke
+
+@system_0338
+Sadajiro
+
+@system_0339
+Harukichi
+
+@system_0340
+Koume
+
+@system_0341
+Fujitaro
+
+@system_0342
+Tokisada
+
+@system_0343
+Kitaro
+
+@system_0344
+Chuji
+
+@system_0345
+Kintaro
+
+@system_0346
+Haruo
+
+@system_0347
+Kikuji
+
+@system_0348
+Hideki
+
+@system_0349
+Nagao
+
+@system_0350
+Kawashimo Bridge, Oshio Town
+
+@system_0351
+Hanami River, Kawagishi Town
+
+@system_0352
+Sanryoku Marsh, Chiho Village
+
+@system_0353
+Kamishinden, Inada Town
+
+@system_0354
+Ichinose, Nakazawa Town
+
+@system_0355
+Yamanaka Lake, Shobu Town
+
+@system_0356
+Koizumi Dam, Alpine Lake
+
+@system_0357
+Great Falls, Uodome Village
+
+@system_0358
+Shibuya, Shibuya Ward
+
+@system_0359
+Ryugu Palace, Umifukai
+
+@system_0360
+Kumagoro
+
+@system_0361
+All the Little Birds
+
+@system_0362
+City Kappa
+
+@system_0363
+Otohime
+
+@system_0364
+Thank you for always feeding me and my friends. We all love you. Let's stay friends!
+
+@system_0365
+We all ate the mandarin oranges you threw at us. But please stop throwing things at us, okay?
+
+@system_0366
+To have played River King this much! All of us city kappa are filled with gratitude and respect for you.
+
+@system_0367
+For keeping an angler's manners and skillfully outwitting and landing us, we hereby certify you as an Honor Angler. --Otohime, Ryugu Palace
+
+@system_0368
+Mail it?
+
+@system_0369
+Who will you send a postcard to?
+
+@system_0370
+Opaleye Tournament
+
+@system_0371
+Variety Tournament
+
+@system_0372
+White Crucian Tournament
+
+@system_0373
+Black Bass Tournament
+
+@system_0374
+Pond Smelt Tournament
+
+@system_0375
+Sweetfish Tournament
+
+@system_0376
+Trouble! A huge Japanese Lates is running wild at the Coast, and everyone's in a fix. I'm counting on your skills. Please catch it!
+
+@system_0377
+The Mayor
+
+@system_0378
+There's no one to send it to.
+
+@system_0379
+Perfect for fishing.
+
+@system_0380
+Good for a fun day of fishing.
+
+@system_0381
+The fish are getting scarce.
+
+@system_0382
+The fish are nearly extinct.
+
+@system_0383
+Your adventure won't begin until you go fishing.
+
+@system_0384
+Don't hold back. Fish aggressively, or you won't improve.
+
+@system_0385
+Catching isn't everything. Watch them grow and release some too.
+
+@system_0386
+You've gained some skill. Keep building experience.
+
+@system_0387
+Don't catch fish carelessly, or there won't be any left!
+
+@system_0388
+Your kindness to the fish and your attitude are admirable.
+
+@system_0389
+You have excellent fishing skills and outwit fish brilliantly.
+
+@system_0390
+You understand fish, and your fishing earns others' respect.
+
+@system_0391
+There's a population boom.
+
+@system_0392
+They're doing just fine.
+
+@system_0393
+They're on the decline.
+
+@system_0394
+They're nearly extinct.
+
+@system_0395
+Catching bugs takes reflexes and delicate timing.
+
+@system_0396
+Once you catch some, observe them in your Bug Cage.
+
+@system_0397
+Keep just the bugs you like and let the rest go.
+
+@system_0398
+Too many bugs. They could harm the flowers and plants.
+
+@system_0399
+Big or slow-moving bugs are fairly easy to catch.
+
+@system_0400
+Get too greedy, and the next bug catcher will suffer.
+
+@system_0401
+Bugs lay many eggs so some survive their enemies.
+
+@system_0402
+Wait until spring, when they become active, to catch bugs.
+
+@system_0403
+They're in full bloom.
+
+@system_0404
+They're blooming fairly well.
+
+@system_0405
+You're seeing fewer of them.
+
+@system_0406
+Their lives are coming to an end.
+
+@system_0407
+Take an interest in plants. There are all kinds of flowers.
+
+@system_0408
+Don't pick more flowers than you need. Treasure nature.
+
+@system_0409
+The flowers are thriving. It's proof of your love.
+
+@system_0410
+Stop picking flowers carelessly. Their lives are limited.
+
+@system_0411
+Pick only one of each kind, and leave the buds alone.
+
+@system_0412
+There are so many flowers, there's nowhere to step!
+
+@system_0414
+Take the flowers home and display them in a vase.
+
+@system_0415
+Whisper loving words as you water them, and they may grow huge.
+
+@system_0416
+Each of them blooms beautifully, living life to the fullest.
+
+@system_0417
+You see them everywhere.
+
+@system_0418
+They live all over.
+
+@system_0419
+They're finding it harder to live.
+
+@system_0420
+They're staying away, feeling unwelcome.
+
+@system_0421
+Use both carrot and stick to get along with animals.
+
+@system_0422
+Don't be selfish. Try to see things their way.
+
+@system_0423
+The friendlier you are, the faster they come to you.
+
+@system_0424
+Bully the animals too much, and they'll leave the village.
+
+@system_0425
+Some animals attack and some don't, so watch closely.
+
+@system_0426
+You're really friends with the animals. Living with them?
+
+@system_0427
+The way you are now, animals won't come near you lightly.
+
+@system_0428
+Your caring spirit toward animals is truly moving.
+
+@system_0429
+The animals finally seem to accept you.
+
+@system_0431
+A new postcard has arrived.
+
+@system_0432
+Received Postcards
+
+@system_0433
+Cancel
+
+@system_0434
+Don't Send
+
+@system_0487
+Japanese Lates
+
+@system_0494
+Marlin
+
+@system_0497
+Aquarium Fish
+

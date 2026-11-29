@@ -1,0 +1,513 @@
+{
+ "block": "ov580640",
+ "segment": "ov580640",
+ "entries": [
+  {
+   "id": "ov580640_0000",
+   "offset": "0x59DD66",
+   "ram": "0x801FF516",
+   "length": 5,
+   "refs": [],
+   "jp": "種種",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "ov580640_0001",
+   "offset": "0x59DD76",
+   "ram": "0x801FF526",
+   "length": 5,
+   "refs": [],
+   "jp": "種賞",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "ov580640_0002",
+   "offset": "0x59DD86",
+   "ram": "0x801FF536",
+   "length": 5,
+   "refs": [],
+   "jp": "種賞",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "ov580640_0003",
+   "offset": "0x59DDE8",
+   "ram": "0x801FF598",
+   "length": 7,
+   "refs": [],
+   "jp": "種種種",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "ov580640_0004",
+   "offset": "0x59DDF8",
+   "ram": "0x801FF5A8",
+   "length": 7,
+   "refs": [],
+   "jp": "種種種",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "ov580640_0005",
+   "offset": "0x59DE08",
+   "ram": "0x801FF5B8",
+   "length": 7,
+   "refs": [],
+   "jp": "種種種",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "ov580640_0006",
+   "offset": "0x59DE18",
+   "ram": "0x801FF5C8",
+   "length": 7,
+   "refs": [],
+   "jp": "種賞種",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "ov580640_0007",
+   "offset": "0x59EDBC",
+   "ram": "0x8020056C",
+   "length": 28,
+   "refs": [
+    "pair:0x58CE7C"
+   ],
+   "jp": "[04]にいれた。<br>あと[03]種類で、七草がそろいます。",
+   "en": "Put it in the {s4}. {num} more to complete the seven flowers.",
+   "notes": ""
+  },
+  {
+   "id": "ov580640_0008",
+   "offset": "0x59EDD8",
+   "ram": "0x80200588",
+   "length": 24,
+   "refs": [
+    "pair:0x58CDDC"
+   ],
+   "jp": "[04]にいれた。<br>ついに、七草を集めました。",
+   "en": "Put it in the {s4}. You've gathered all seven flowers!",
+   "notes": ""
+  },
+  {
+   "id": "ov580640_0009",
+   "offset": "0x59EDF0",
+   "ram": "0x802005A0",
+   "length": 20,
+   "refs": [
+    "pair:0x58CAC4"
+   ],
+   "jp": "花カゴがいっぱいに<br>なってしまった。",
+   "en": "The flower basket is full.",
+   "notes": ""
+  },
+  {
+   "id": "ov580640_0010",
+   "offset": "0x59EE04",
+   "ram": "0x802005B4",
+   "length": 10,
+   "refs": [
+    "pair:0x580F8C"
+   ],
+   "jp": "[07]が<br>現われた！",
+   "en": "A {s7} appeared!",
+   "notes": ""
+  },
+  {
+   "id": "ov580640_0011",
+   "offset": "0x59EE10",
+   "ram": "0x802005C0",
+   "length": 8,
+   "refs": [
+    "pair:0x58717C",
+    "pair:0x5871E4"
+   ],
+   "jp": "を<br>投げた！",
+   "en": "{pre}Threw the {X}!",
+   "notes": ""
+  },
+  {
+   "id": "ov580640_0012",
+   "offset": "0x59EE18",
+   "ram": "0x802005C8",
+   "length": 7,
+   "refs": [
+    "pair:0x5876AC",
+    "pair:0x587714"
+   ],
+   "jp": "を<br>あげた。",
+   "en": "{pre}Gave the {X}.",
+   "notes": ""
+  },
+  {
+   "id": "ov580640_0013",
+   "offset": "0x59EE20",
+   "ram": "0x802005D0",
+   "length": 11,
+   "refs": [
+    "pair:0x587264",
+    "pair:0x5872CC",
+    "pair:0x587794",
+    "pair:0x5877FC"
+   ],
+   "jp": "が<br>とどかなかった。",
+   "en": "{pre}The {X} fell short.",
+   "notes": ""
+  },
+  {
+   "id": "ov580640_0014",
+   "offset": "0x59EE2C",
+   "ram": "0x802005DC",
+   "length": 8,
+   "refs": [
+    "pair:0x58734C",
+    "pair:0x5873B4"
+   ],
+   "jp": "が<br>はずれた。",
+   "en": "{pre}The {X} missed.",
+   "notes": ""
+  },
+  {
+   "id": "ov580640_0015",
+   "offset": "0x59EE34",
+   "ram": "0x802005E4",
+   "length": 11,
+   "refs": [
+    "pair:0x58787C",
+    "pair:0x5878E4"
+   ],
+   "jp": "を<br>食べなかった。",
+   "en": "{pre}It didn't eat the {X}.",
+   "notes": ""
+  },
+  {
+   "id": "ov580640_0016",
+   "offset": "0x59EE40",
+   "ram": "0x802005F0",
+   "length": 11,
+   "refs": [
+    "pair:0x5944C8"
+   ],
+   "jp": "[07]は<br>怒っている。",
+   "en": "The {s7} is angry.",
+   "notes": ""
+  },
+  {
+   "id": "ov580640_0017",
+   "offset": "0x59EE4C",
+   "ram": "0x802005FC",
+   "length": 11,
+   "refs": [
+    "pair:0x5854F0"
+   ],
+   "jp": "<name>は<br>逃げだした。",
+   "en": "{name} ran away.",
+   "notes": ""
+  },
+  {
+   "id": "ov580640_0018",
+   "offset": "0x59EE58",
+   "ram": "0x80200608",
+   "length": 8,
+   "refs": [
+    "pair:0x594500"
+   ],
+   "jp": "[07]の反撃！",
+   "en": "The {s7} fights back!",
+   "notes": ""
+  },
+  {
+   "id": "ov580640_0019",
+   "offset": "0x59EE60",
+   "ram": "0x80200610",
+   "length": 8,
+   "refs": [
+    "pair:0x594520"
+   ],
+   "jp": "[07]の攻撃！",
+   "en": "The {s7} attacks!",
+   "notes": ""
+  },
+  {
+   "id": "ov580640_0020",
+   "offset": "0x59EE68",
+   "ram": "0x80200618",
+   "length": 12,
+   "refs": [
+    "pair:0x5932BC"
+   ],
+   "jp": "[07]は<br>逃げていった。",
+   "en": "The {s7} ran away.",
+   "notes": ""
+  },
+  {
+   "id": "ov580640_0021",
+   "offset": "0x59EE74",
+   "ram": "0x80200624",
+   "length": 19,
+   "refs": [
+    "pair:0x5932A4"
+   ],
+   "jp": "[07]は<br>一目散に逃げていった。",
+   "en": "The {s7} ran off as fast as it could.",
+   "notes": ""
+  },
+  {
+   "id": "ov580640_0022",
+   "offset": "0x59EE88",
+   "ram": "0x80200638",
+   "length": 11,
+   "refs": [
+    "pair:0x5944B0"
+   ],
+   "jp": "[07]は<br>おびえている。",
+   "en": "The {s7} is scared.",
+   "notes": ""
+  },
+  {
+   "id": "ov580640_0023",
+   "offset": "0x59EE94",
+   "ram": "0x80200644",
+   "length": 12,
+   "refs": [
+    "pair:0x585508",
+    "pair:0x585580"
+   ],
+   "jp": "<name>は<br>立ち去った。",
+   "en": "{name} walked away.",
+   "notes": ""
+  },
+  {
+   "id": "ov580640_0024",
+   "offset": "0x59EEA0",
+   "ram": "0x80200650",
+   "length": 18,
+   "refs": [
+    "pair:0x595118"
+   ],
+   "jp": "[03]ポイントの<br>ダメージを受けた。",
+   "en": "You took {num} points of damage.",
+   "notes": ""
+  },
+  {
+   "id": "ov580640_0025",
+   "offset": "0x59EEB4",
+   "ram": "0x80200664",
+   "length": 18,
+   "refs": [
+    "pair:0x594DA4"
+   ],
+   "jp": "[03]ポイントの<br>ダメージを与えた。",
+   "en": "You dealt {num} points of damage.",
+   "notes": ""
+  },
+  {
+   "id": "ov580640_0026",
+   "offset": "0x59EEC8",
+   "ram": "0x80200678",
+   "length": 12,
+   "refs": [
+    "pair:0x5933F4"
+   ],
+   "jp": "[07]は<br>立ち去った。",
+   "en": "The {s7} walked away.",
+   "notes": ""
+  },
+  {
+   "id": "ov580640_0027",
+   "offset": "0x59EED4",
+   "ram": "0x80200684",
+   "length": 18,
+   "refs": [
+    "pair:0x59340C"
+   ],
+   "jp": "[07]は<br>うれしそうに立ち去った。",
+   "en": "The {s7} walked away happily.",
+   "notes": ""
+  },
+  {
+   "id": "ov580640_u59EEE8",
+   "offset": "0x59EEE8",
+   "ram": "0x80200698",
+   "length": 14,
+   "refs": [],
+   "jp": "[07]は<br>[04]を、持っていた。",
+   "en": "The {s7} was carrying {s4}.",
+   "notes": "found by the whole-ROM scan (no direct reference)"
+  },
+  {
+   "id": "ov580640_u59EEF8",
+   "offset": "0x59EEF8",
+   "ram": "0x802006A8",
+   "length": 17,
+   "refs": [],
+   "jp": "[07]は<br>[04]を1本、持っていた。",
+   "en": "The {s7} was carrying one {s4}.",
+   "notes": "found by the whole-ROM scan (no direct reference)"
+  },
+  {
+   "id": "ov580640_u59EF0C",
+   "offset": "0x59EF0C",
+   "ram": "0x802006BC",
+   "length": 14,
+   "refs": [],
+   "jp": "[05]を<br>1匹、盗まれた。",
+   "en": "One {s5} was stolen!",
+   "notes": "found by the whole-ROM scan (no direct reference)"
+  },
+  {
+   "id": "ov580640_0028",
+   "offset": "0x59EF1C",
+   "ram": "0x802006CC",
+   "length": 16,
+   "refs": [
+    "pair:0x58105C"
+   ],
+   "jp": "<name>は<br>力を使い果たした。",
+   "en": "{name} is completely worn out.",
+   "notes": ""
+  },
+  {
+   "id": "ov580640_0029",
+   "offset": "0x59EF2C",
+   "ram": "0x802006DC",
+   "length": 13,
+   "refs": [
+    "pair:0x594550"
+   ],
+   "jp": "[07]は<br>のんびりしている。",
+   "en": "The {s7} is relaxing.",
+   "notes": ""
+  },
+  {
+   "id": "ov580640_0030",
+   "offset": "0x59EF3C",
+   "ram": "0x802006EC",
+   "length": 11,
+   "refs": [
+    "pair:0x59468C"
+   ],
+   "jp": "[07]は<br>喜んでいる。",
+   "en": "The {s7} is happy.",
+   "notes": ""
+  },
+  {
+   "id": "ov580640_0031",
+   "offset": "0x59EF48",
+   "ram": "0x802006F8",
+   "length": 25,
+   "refs": [
+    "pair:0x59534C"
+   ],
+   "jp": "[07]はよろこんだ。<br>[03]ポイント仲良しになった。",
+   "en": "The {s7} is pleased. Friendship up {num} points.",
+   "notes": ""
+  },
+  {
+   "id": "ov580640_0032",
+   "offset": "0x59EF64",
+   "ram": "0x80200714",
+   "length": 27,
+   "refs": [
+    "pair:0x5946B0"
+   ],
+   "jp": "[07]はよろこんでいる。<br>[03]ポイント体力があがった。",
+   "en": "The {s7} is pleased. Stamina up {num} points.",
+   "notes": ""
+  },
+  {
+   "id": "ov580640_0033",
+   "offset": "0x59EF80",
+   "ram": "0x80200730",
+   "length": 23,
+   "refs": [
+    "pair:0x59536C"
+   ],
+   "jp": "[07]はよろこんだ。<br>大の仲良しになった。",
+   "en": "The {s7} is delighted. You're best friends now.",
+   "notes": ""
+  },
+  {
+   "id": "ov580640_0034",
+   "offset": "0x59EF98",
+   "ram": "0x80200748",
+   "length": 17,
+   "refs": [
+    "pair:0x594538"
+   ],
+   "jp": "[07]は<br>かわいい目で見ていた。",
+   "en": "The {s7} looked at you with cute eyes.",
+   "notes": ""
+  },
+  {
+   "id": "ov580640_0035",
+   "offset": "0x59EFAC",
+   "ram": "0x8020075C",
+   "length": 11,
+   "refs": [
+    "pair:0x580FB4"
+   ],
+   "jp": "[08]が<br>咲いている。",
+   "en": "A {s8} is blooming.",
+   "notes": ""
+  },
+  {
+   "id": "ov580640_0036",
+   "offset": "0x59EFB8",
+   "ram": "0x80200768",
+   "length": 27,
+   "refs": [
+    "pair:0x58CED4"
+   ],
+   "jp": "摘んだので、[08]が<br>[03]ポイント元気がなくなった。",
+   "en": "You picked it, so the {s8} lost {num} points of vigor.",
+   "notes": ""
+  },
+  {
+   "id": "ov580640_0037",
+   "offset": "0x59EFD4",
+   "ram": "0x80200784",
+   "length": 13,
+   "refs": [
+    "pair:0x58D7D4"
+   ],
+   "jp": "[08]に<br>手がとどかない。",
+   "en": "You can't reach the {s8}.",
+   "notes": ""
+  },
+  {
+   "id": "ov580640_0038",
+   "offset": "0x59EFE4",
+   "ram": "0x80200794",
+   "length": 25,
+   "refs": [
+    "pair:0x58D4E8"
+   ],
+   "jp": "水をあげて、[08]が<br>[03]ポイント元気になった。",
+   "en": "You watered the {s8}. It gained {num} points of vigor.",
+   "notes": ""
+  },
+  {
+   "id": "ov580640_0039",
+   "offset": "0x59F000",
+   "ram": "0x802007B0",
+   "length": 13,
+   "refs": [
+    "pair:0x587434",
+    "pair:0x58749C",
+    "pair:0x587964",
+    "pair:0x5879CC"
+   ],
+   "jp": "が<br>なくなってしまった。",
+   "en": "{pre}You're out of {X}.",
+   "notes": ""
+  }
+ ]
+}

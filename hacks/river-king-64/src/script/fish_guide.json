@@ -1,0 +1,5166 @@
+{
+ "block": "fish_guide",
+ "segment": "ov0BDD60",
+ "entries": [
+  {
+   "id": "fish_guide_0000",
+   "offset": "0x0BDDF0",
+   "ram": "0x8037D090",
+   "length": 5,
+   "refs": [
+    "word:0x0C1538"
+   ],
+   "jp": "ニジマス",
+   "en": "Rainbow Trout",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0001",
+   "offset": "0x0BDDF8",
+   "ram": "0x8037D098",
+   "length": 71,
+   "refs": [
+    "word:0x0C153C"
+   ],
+   "jp": "まれにアルビノ種が見られる。白じゃなくてなぜか黄色で体色が美しい。先天的にメラニン色素が欠如している固体。",
+   "en": "Albinos turn up now and then, a lovely yellow rather than white. They're born without melanin.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0002",
+   "offset": "0x0BDE40",
+   "ram": "0x8037D0E0",
+   "length": 7,
+   "refs": [
+    "word:0x0C1540"
+   ],
+   "jp": "観賞用",
+   "en": "Aquarium fish",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0003",
+   "offset": "0x0BDE48",
+   "ram": "0x8037D0E8",
+   "length": 5,
+   "refs": [
+    "word:0x0C1560"
+   ],
+   "jp": "アオウオ",
+   "en": "Black Carp",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0004",
+   "offset": "0x0BDE50",
+   "ram": "0x8037D0F0",
+   "length": 77,
+   "refs": [
+    "word:0x0C1564"
+   ],
+   "jp": "もともと中国産でソウギョと同様成長の早い魚。下流域の緩流部に生息する。雑食性で特に貝類を好んで捕食。",
+   "en": "Originally from China, it grows fast like the grass carp. Lives in slow water on the Plains. Omnivore; loves shellfish.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0005",
+   "offset": "0x0BDEA0",
+   "ram": "0x8037D140",
+   "length": 11,
+   "refs": [
+    "word:0x0C1568"
+   ],
+   "jp": "清燕・塩焼き",
+   "en": "Steamed, grilled",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0006",
+   "offset": "0x0BDEAC",
+   "ram": "0x8037D14C",
+   "length": 5,
+   "refs": [
+    "word:0x0C1588"
+   ],
+   "jp": "アカザ　",
+   "en": "Torrent Catfish",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0007",
+   "offset": "0x0BDEB4",
+   "ram": "0x8037D154",
+   "length": 77,
+   "refs": [
+    "word:0x0C158C"
+   ],
+   "jp": "夜行性で河川の上流部に生息する。背ビレと胸ビレに毒を持ち刺されると痛いので、注意を要する。体色は赤褐色。",
+   "en": "Nocturnal; lives in upper rivers. Venomous dorsal and pectoral spines sting, so be careful. Reddish brown.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0008",
+   "offset": "0x0BDF04",
+   "ram": "0x8037D1A4",
+   "length": 10,
+   "refs": [
+    "word:0x0C1590"
+   ],
+   "jp": "普通食べない",
+   "en": "Not usually eaten",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0009",
+   "offset": "0x0BDF14",
+   "ram": "0x8037D1B4",
+   "length": 78,
+   "refs": [
+    "word:0x0C15B4"
+   ],
+   "jp": "限られた地域で生息が確認されている希少魚。赤い眼が和名の由来とされている。夜行性で成魚はかなりの大きさになる。",
+   "en": "A rare fish found only in a few places. Named for its red eyes. Nocturnal; adults grow quite large.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0010",
+   "offset": "0x0BDF64",
+   "ram": "0x8037D204",
+   "length": 18,
+   "refs": [
+    "word:0x0C15B8"
+   ],
+   "jp": "焼き魚・煮付け・揚げ物",
+   "en": "Grilled, stewed, fried",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0011",
+   "offset": "0x0BDF78",
+   "ram": "0x8037D218",
+   "length": 6,
+   "refs": [
+    "word:0x0C15D8"
+   ],
+   "jp": "大アカメ",
+   "en": "Big Japanese Lates",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0012",
+   "offset": "0x0BDF80",
+   "ram": "0x8037D220",
+   "length": 73,
+   "refs": [
+    "word:0x0C15DC"
+   ],
+   "jp": "赤い眼が和名の由来とされている。日本固有種で希少魚である。夜行性で成魚は最大30㎏、150㎝にもなる。",
+   "en": "Named for its red eyes. A rare fish found only in Japan. Nocturnal; adults reach 30 kg and 150 cm.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0013",
+   "offset": "0x0BDFCC",
+   "ram": "0x8037D26C",
+   "length": 18,
+   "refs": [
+    "word:0x0C15E0"
+   ],
+   "jp": "焼き魚・煮付け・揚げ物",
+   "en": "Grilled, stewed, fried",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0014",
+   "offset": "0x0BDFE0",
+   "ram": "0x8037D280",
+   "length": 6,
+   "refs": [
+    "word:0x0C1600"
+   ],
+   "jp": "アブラハヤ",
+   "en": "Minnow",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0015",
+   "offset": "0x0BDFE8",
+   "ram": "0x8037D288",
+   "length": 76,
+   "refs": [
+    "word:0x0C1604"
+   ],
+   "jp": "河川の上流域から中流域に生息する。容易に釣れ外道として釣り人に嫌われる。食用魚だがあまり美味しくはない。",
+   "en": "Lives in upper and middle rivers. Easy to catch, so anglers find it a pest. Edible, but not very tasty.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0016",
+   "offset": "0x0BE034",
+   "ram": "0x8037D2D4",
+   "length": 11,
+   "refs": [
+    "word:0x0C1608"
+   ],
+   "jp": "から揚げ・天ぷら",
+   "en": "Fried, tempura",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0017",
+   "offset": "0x0BE040",
+   "ram": "0x8037D2E0",
+   "length": 4,
+   "refs": [
+    "word:0x0C1628"
+   ],
+   "jp": "アマゴ",
+   "en": "Redspot Trout",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0018",
+   "offset": "0x0BE044",
+   "ram": "0x8037D2E4",
+   "length": 72,
+   "refs": [
+    "word:0x0C162C"
+   ],
+   "jp": "ルアーやフライ釣りの対象魚で人気が高く、イワナより下流にすむことが多い。イワナに比べて比較的速い流れを好む。",
+   "en": "A favorite with lure and fly anglers. Usually lives below the char and likes faster water than they do.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0019",
+   "offset": "0x0BE08C",
+   "ram": "0x8037D32C",
+   "length": 11,
+   "refs": [
+    "word:0x0C1630"
+   ],
+   "jp": "塩焼き・ムニエル",
+   "en": "Grilled, meuniere",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0020",
+   "offset": "0x0BE098",
+   "ram": "0x8037D338",
+   "length": 5,
+   "refs": [
+    "word:0x0C1650"
+   ],
+   "jp": "アメマス",
+   "en": "Sea-run Char",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0021",
+   "offset": "0x0BE0A0",
+   "ram": "0x8037D340",
+   "length": 77,
+   "refs": [
+    "word:0x0C1654"
+   ],
+   "jp": "冷水域に生息し、降海型をアメマス、陸封型をエゾイワナと呼ばれている。ルアー釣りの対象魚で人気も高い。肉食魚。",
+   "en": "Lives in cold water. The sea-run form is called amemasu, the landlocked one Ezo char. A popular lure fish. Predator.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0022",
+   "offset": "0x0BE0F0",
+   "ram": "0x8037D390",
+   "length": 12,
+   "refs": [
+    "word:0x0C1658"
+   ],
+   "jp": "から揚げ・塩焼き",
+   "en": "Fried, grilled",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0023",
+   "offset": "0x0BE0FC",
+   "ram": "0x8037D39C",
+   "length": 7,
+   "refs": [
+    "word:0x0C1678"
+   ],
+   "jp": "大アメマス",
+   "en": "Big Sea-run Char",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0024",
+   "offset": "0x0BE104",
+   "ram": "0x8037D3A4",
+   "length": 87,
+   "refs": [
+    "word:0x0C167C"
+   ],
+   "jp": "河川の冷水域に生息し、水生昆虫や陸生昆虫を食べる。本州中部以北に分布している。ルアー釣りの対象魚で人気も高い。",
+   "en": "Lives in cold rivers and eats water and land insects. Found from central Honshu north. A popular lure fish.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0025",
+   "offset": "0x0BE15C",
+   "ram": "0x8037D3FC",
+   "length": 12,
+   "refs": [
+    "word:0x0C1680"
+   ],
+   "jp": "から揚げ・塩焼き",
+   "en": "Fried, grilled",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0026",
+   "offset": "0x0BE168",
+   "ram": "0x8037D408",
+   "length": 3,
+   "refs": [
+    "word:0x0C16A0"
+   ],
+   "jp": "アユ",
+   "en": "Sweetfish",
+   "notes": "real text (was false junk SKIP)"
+  },
+  {
+   "id": "fish_guide_0027",
+   "offset": "0x0BE16C",
+   "ram": "0x8037D40C",
+   "length": 82,
+   "refs": [
+    "word:0x0C16A4"
+   ],
+   "jp": "岩盤や砂礫底の瀬に、多く生息する。習性や食性は独特で、岩の表面の付着藻類を食う。若魚のみ昆虫を食べ育つ。",
+   "en": "Common in riffles over bedrock and gravel. Unusually, it grazes algae off rocks. Only the young eat insects.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0028",
+   "offset": "0x0BE1C0",
+   "ram": "0x8037D460",
+   "length": 17,
+   "refs": [
+    "word:0x0C16A8"
+   ],
+   "jp": "塩焼き・素焼きにタデ酢",
+   "en": "Grilled w/ smartweed vinegar",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0029",
+   "offset": "0x0BE1D4",
+   "ram": "0x8037D474",
+   "length": 6,
+   "refs": [
+    "word:0x0C16C8"
+   ],
+   "jp": "イトモロコ",
+   "en": "Itomoroko",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0030",
+   "offset": "0x0BE1DC",
+   "ram": "0x8037D47C",
+   "length": 86,
+   "refs": [
+    "word:0x0C16CC"
+   ],
+   "jp": "河川の中流、下流域の砂礫底の緩流域に生息する。産卵期は5ー6月で単独行動する雑食性。本州中部に多くみられる。",
+   "en": "Lives in slow gravelly water in middle and lower rivers. Spawns in May-June. A loner and omnivore.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0031",
+   "offset": "0x0BE234",
+   "ram": "0x8037D4D4",
+   "length": 13,
+   "refs": [
+    "word:0x0C16D0"
+   ],
+   "jp": "塩焼き・あまから煮",
+   "en": "Grilled, sweet-simmered",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0032",
+   "offset": "0x0BE244",
+   "ram": "0x8037D4E4",
+   "length": 4,
+   "refs": [
+    "word:0x0C16F0"
+   ],
+   "jp": "イワナ",
+   "en": "Char",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0033",
+   "offset": "0x0BE248",
+   "ram": "0x8037D4E8",
+   "length": 79,
+   "refs": [
+    "word:0x0C16F4"
+   ],
+   "jp": "毛バリ釣りの対象魚として人気が高い。近年、野生イワナが激減しているので若魚はリリースが望まれる。塩焼きは美味しい。",
+   "en": "A favorite of fly anglers. Wild char are fast declining, so please release the young. Great salt-grilled.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0034",
+   "offset": "0x0BE298",
+   "ram": "0x8037D538",
+   "length": 12,
+   "refs": [
+    "word:0x0C16F8"
+   ],
+   "jp": "から揚げ・塩焼き",
+   "en": "Fried, grilled",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0035",
+   "offset": "0x0BE2A4",
+   "ram": "0x8037D544",
+   "length": 6,
+   "refs": [
+    "word:0x0C1718"
+   ],
+   "jp": "大イワナ",
+   "en": "Big Char",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0036",
+   "offset": "0x0BE2AC",
+   "ram": "0x8037D54C",
+   "length": 71,
+   "refs": [
+    "word:0x0C171C"
+   ],
+   "jp": "イトウと同じく環境の悪化により60㎝以上の大物が見られなくなった。イワナはアメマスが氷河期に陸封化したもの。",
+   "en": "Like the taimen, it no longer reaches 60 cm as habitats decline. Char are sea-run char landlocked in the Ice Age.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0037",
+   "offset": "0x0BE2F4",
+   "ram": "0x8037D594",
+   "length": 12,
+   "refs": [
+    "word:0x0C1720"
+   ],
+   "jp": "から揚げ・塩焼き",
+   "en": "Fried, grilled",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0038",
+   "offset": "0x0BE300",
+   "ram": "0x8037D5A0",
+   "length": 4,
+   "refs": [
+    "word:0x0C1740"
+   ],
+   "jp": "ウグイ",
+   "en": "Dace",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0039",
+   "offset": "0x0BE304",
+   "ram": "0x8037D5A4",
+   "length": 76,
+   "refs": [
+    "word:0x0C1744"
+   ],
+   "jp": "雑食性で幅広い食性を持つ。釣りも容易で引きが強く人気が高い。ルアーや毛バリ釣りも楽しめ、食味も美味しい。",
+   "en": "Omnivore with a broad diet. Easy to catch and a strong puller, so it's popular. Fun on lures and flies; tasty too.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0040",
+   "offset": "0x0BE350",
+   "ram": "0x8037D5F0",
+   "length": 13,
+   "refs": [
+    "word:0x0C1748"
+   ],
+   "jp": "塩焼き・甘露煮",
+   "en": "Grilled, candied",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0041",
+   "offset": "0x0BE360",
+   "ram": "0x8037D600",
+   "length": 4,
+   "refs": [
+    "word:0x0C1768"
+   ],
+   "jp": "ウナギ",
+   "en": "Eel",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0042",
+   "offset": "0x0BE364",
+   "ram": "0x8037D604",
+   "length": 84,
+   "refs": [
+    "word:0x0C176C"
+   ],
+   "jp": "夜行性の肉食魚で上流から河口域と幅広い範囲に生息。日本各地に分布しているが北日本には少ない。食味は美味。",
+   "en": "Nocturnal predator found from upper rivers to river mouths. Found all over Japan, but rare in the north. Tasty.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0043",
+   "offset": "0x0BE3B8",
+   "ram": "0x8037D658",
+   "length": 12,
+   "refs": [
+    "word:0x0C1770"
+   ],
+   "jp": "蒲焼き・白焼き",
+   "en": "Kabayaki, plain-grilled",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0044",
+   "offset": "0x0BE3C4",
+   "ram": "0x8037D664",
+   "length": 5,
+   "refs": [
+    "word:0x0C1790"
+   ],
+   "jp": "オイカワ",
+   "en": "Pale Chub",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0045",
+   "offset": "0x0BE3CC",
+   "ram": "0x8037D66C",
+   "length": 82,
+   "refs": [
+    "word:0x0C1794"
+   ],
+   "jp": "緩流域の砂礫底を好む。食性も生息環境に応じて幅広い雑食性で何でも食べる。雄と雌の体色が異なり美しいのは雄。",
+   "en": "Likes slow gravelly water. Eats almost anything its habitat offers. The sexes differ in color; males are prettier.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0046",
+   "offset": "0x0BE420",
+   "ram": "0x8037D6C0",
+   "length": 16,
+   "refs": [
+    "word:0x0C1798"
+   ],
+   "jp": "白焼き・産卵期まずい",
+   "en": "Grilled; poor when spawning",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0047",
+   "offset": "0x0BE430",
+   "ram": "0x8037D6D0",
+   "length": 6,
+   "refs": [
+    "word:0x0C17B8"
+   ],
+   "jp": "オオウナギ",
+   "en": "Giant Eel",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0048",
+   "offset": "0x0BE438",
+   "ram": "0x8037D6D8",
+   "length": 84,
+   "refs": [
+    "word:0x0C17BC"
+   ],
+   "jp": "環境汚染の為激減し、天然記念物として保護されている。食用魚だがウナギほど美味しくない。大型化したウナギとは違う種類。",
+   "en": "Pollution made it rare; it is now a protected species. Edible but not as tasty as eel. A different species from eel.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0049",
+   "offset": "0x0BE48C",
+   "ram": "0x8037D72C",
+   "length": 7,
+   "refs": [
+    "word:0x0C17C0"
+   ],
+   "jp": "強壮剤",
+   "en": "A tonic",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0050",
+   "offset": "0x0BE494",
+   "ram": "0x8037D734",
+   "length": 7,
+   "refs": [
+    "word:0x0C17E0"
+   ],
+   "jp": "オショロコマ",
+   "en": "Dolly Varden",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0051",
+   "offset": "0x0BE49C",
+   "ram": "0x8037D73C",
+   "length": 72,
+   "refs": [
+    "word:0x0C17E4"
+   ],
+   "jp": "サケ科イワナ属で日本では北海道のみ生息する魚。食性や習性はほぼイワナと同様である。ルアー釣りが一般的。",
+   "en": "A char found in Japan only in Hokkaido. Its diet and habits are much like the char's. Usually fished with lures.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0052",
+   "offset": "0x0BE4E4",
+   "ram": "0x8037D784",
+   "length": 12,
+   "refs": [
+    "word:0x0C17E8"
+   ],
+   "jp": "焼き魚・揚げ物",
+   "en": "Grilled, fried",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0053",
+   "offset": "0x0BE4F0",
+   "ram": "0x8037D790",
+   "length": 9,
+   "refs": [
+    "word:0x0C1808"
+   ],
+   "jp": "大オショロコマ",
+   "en": "Big Dolly Varden",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0054",
+   "offset": "0x0BE4FC",
+   "ram": "0x8037D79C",
+   "length": 83,
+   "refs": [
+    "word:0x0C180C"
+   ],
+   "jp": "食性はイワナと同様で底生動物を主食する。希少種の一種で若魚はリリースが望まれる。冷水域に見られ北海道のみ生息。",
+   "en": "Eats bottom critters like the char. A rare species, so please release the young. Lives in cold Hokkaido water.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0055",
+   "offset": "0x0BE550",
+   "ram": "0x8037D7F0",
+   "length": 12,
+   "refs": [
+    "word:0x0C1810"
+   ],
+   "jp": "焼き魚・揚げ物",
+   "en": "Grilled, fried",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0056",
+   "offset": "0x0BE55C",
+   "ram": "0x8037D7FC",
+   "length": 6,
+   "refs": [
+    "word:0x0C1830"
+   ],
+   "jp": "オヤニラミ",
+   "en": "Aucha Perch",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0057",
+   "offset": "0x0BE564",
+   "ram": "0x8037D804",
+   "length": 74,
+   "refs": [
+    "word:0x0C1834"
+   ],
+   "jp": "大河川中流、きれいな水の暖流域に生息している。胸ビレの近くに目のような模様が有り、大きな魚の顔に見える。",
+   "en": "Lives in clean, warm stretches of big rivers' middle reaches. An eyespot by the gill looks like a big fish's face.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0058",
+   "offset": "0x0BE5B0",
+   "ram": "0x8037D850",
+   "length": 10,
+   "refs": [
+    "word:0x0C1838"
+   ],
+   "jp": "普通食べない",
+   "en": "Not usually eaten",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0059",
+   "offset": "0x0BE5BC",
+   "ram": "0x8037D85C",
+   "length": 4,
+   "refs": [
+    "word:0x0C1858"
+   ],
+   "jp": "カジカ",
+   "en": "Sculpin",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0060",
+   "offset": "0x0BE5C0",
+   "ram": "0x8037D860",
+   "length": 74,
+   "refs": [
+    "word:0x0C185C"
+   ],
+   "jp": "肉食性で水生昆虫を主食している。生息域も幅広く、上流、中流、下流でよく見られる。食味も美味しい。",
+   "en": "Predator that mostly eats water insects. Found in upper, middle and lower rivers alike. Tasty too.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0061",
+   "offset": "0x0BE60C",
+   "ram": "0x8037D8AC",
+   "length": 16,
+   "refs": [
+    "word:0x0C1860"
+   ],
+   "jp": "佃煮・味噌汁絶品",
+   "en": "Tsukudani; superb in miso soup",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0062",
+   "offset": "0x0BE61C",
+   "ram": "0x8037D8BC",
+   "length": 5,
+   "refs": [
+    "word:0x0C1880"
+   ],
+   "jp": "カマツカ",
+   "en": "Pike Gudgeon",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0063",
+   "offset": "0x0BE624",
+   "ram": "0x8037D8C4",
+   "length": 78,
+   "refs": [
+    "word:0x0C1884"
+   ],
+   "jp": "水質汚染の影響を受けやすく、水のきれいな所に多い。ウグイやオイカワなどの外道でよく釣れる。肉食性で吸い込んで食べる。",
+   "en": "Sensitive to pollution, so it's common in clean water. Often caught as bycatch by dace or chub anglers.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0064",
+   "offset": "0x0BE674",
+   "ram": "0x8037D914",
+   "length": 15,
+   "refs": [
+    "word:0x0C1888"
+   ],
+   "jp": "素焼きにして酢醤油",
+   "en": "Grilled w/ soy vinegar",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0065",
+   "offset": "0x0BE684",
+   "ram": "0x8037D924",
+   "length": 5,
+   "refs": [
+    "word:0x0C18A8"
+   ],
+   "jp": "カワマス",
+   "en": "Brook Trout",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0066",
+   "offset": "0x0BE68C",
+   "ram": "0x8037D92C",
+   "length": 72,
+   "refs": [
+    "word:0x0C18AC"
+   ],
+   "jp": "もともとは米産で1902年に移入された。イワナより暖流域を好む魚である。フライ釣りの対象魚として人気が高い。",
+   "en": "Brought over from America in 1902. It likes warmer water than char. A favorite target of fly anglers.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0067",
+   "offset": "0x0BE6D4",
+   "ram": "0x8037D974",
+   "length": 10,
+   "refs": [
+    "word:0x0C18B0"
+   ],
+   "jp": "塩焼き・フライ",
+   "en": "Grilled, fried",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0068",
+   "offset": "0x0BE6E0",
+   "ram": "0x8037D980",
+   "length": 5,
+   "refs": [
+    "word:0x0C18D0"
+   ],
+   "jp": "カワムツ",
+   "en": "Dark Chub",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0069",
+   "offset": "0x0BE6E8",
+   "ram": "0x8037D988",
+   "length": 74,
+   "refs": [
+    "word:0x0C18D4"
+   ],
+   "jp": "河川の暖流域に生息する。体色もやや派手でオイカワとよく間違えられる。小型のルアーにも食らいつく。食味はまずい。",
+   "en": "Lives in warm stretches of rivers. Fairly colorful and often mistaken for the pale chub. Bites small lures. Tastes bad.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0070",
+   "offset": "0x0BE734",
+   "ram": "0x8037D9D4",
+   "length": 12,
+   "refs": [
+    "word:0x0C18D8"
+   ],
+   "jp": "から揚げ・白焼き",
+   "en": "Fried, plain-grilled",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0071",
+   "offset": "0x0BE740",
+   "ram": "0x8037D9E0",
+   "length": 7,
+   "refs": [
+    "word:0x0C18F8"
+   ],
+   "jp": "ハリセンボン",
+   "en": "Porcupinefish",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0072",
+   "offset": "0x0BE748",
+   "ram": "0x8037D9E8",
+   "length": 69,
+   "refs": [
+    "word:0x0C18FC"
+   ],
+   "jp": "肉に毒はないが、普通は食べない。体を強い長いトゲでおおわれ、水を飲み込み体を球形にふくらませることができる。",
+   "en": "Its flesh isn't poisonous, but it's not usually eaten. Covered in long spines, it swallows water to puff into a ball.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0073",
+   "offset": "0x0BE790",
+   "ram": "0x8037DA30",
+   "length": 10,
+   "refs": [
+    "word:0x0C1900"
+   ],
+   "jp": "普通食べない",
+   "en": "Not usually eaten",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0074",
+   "offset": "0x0BE79C",
+   "ram": "0x8037DA3C",
+   "length": 3,
+   "refs": [
+    "word:0x0C1920"
+   ],
+   "jp": "ギギ",
+   "en": "Bagrid Catfish",
+   "notes": "real text (was false junk SKIP)"
+  },
+  {
+   "id": "fish_guide_0075",
+   "offset": "0x0BE7A0",
+   "ram": "0x8037DA40",
+   "length": 83,
+   "refs": [
+    "word:0x0C1924"
+   ],
+   "jp": "夜行性の強い魚。日の当たらない砂泥底に生息している。背ビレと胸ビレのトゲは有毒で釣り上げた時注意を要する。希少種。",
+   "en": "Strongly nocturnal; lives on shady sand and mud. Venomous fin spines, so take care when landing it. A rare species.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0076",
+   "offset": "0x0BE7F4",
+   "ram": "0x8037DA94",
+   "length": 11,
+   "refs": [
+    "word:0x0C1928"
+   ],
+   "jp": "煮付け・天ぷら",
+   "en": "Stewed, tempura",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0077",
+   "offset": "0x0BE800",
+   "ram": "0x8037DAA0",
+   "length": 5,
+   "refs": [
+    "word:0x0C1948"
+   ],
+   "jp": "キンブナ",
+   "en": "Gold Crucian",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0078",
+   "offset": "0x0BE808",
+   "ram": "0x8037DAA8",
+   "length": 82,
+   "refs": [
+    "word:0x0C194C"
+   ],
+   "jp": "日本固有種で最も小型のフナである。底層を単独で遊泳。雑食性で池、沼、河川の中下流に生息。食味はやや臭い。",
+   "en": "Japan's smallest crucian, found only here. Swims alone near the bottom of ponds, marshes and rivers. Tastes a bit off.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0079",
+   "offset": "0x0BE85C",
+   "ram": "0x8037DAFC",
+   "length": 13,
+   "refs": [
+    "word:0x0C1950"
+   ],
+   "jp": "煮びたし・甘露煮",
+   "en": "Braised, candied",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0080",
+   "offset": "0x0BE86C",
+   "ram": "0x8037DB0C",
+   "length": 3,
+   "refs": [
+    "word:0x0C1970"
+   ],
+   "jp": "コイ",
+   "en": "Carp",
+   "notes": "real text (was false junk SKIP)"
+  },
+  {
+   "id": "fish_guide_0081",
+   "offset": "0x0BE870",
+   "ram": "0x8037DB10",
+   "length": 80,
+   "refs": [
+    "word:0x0C1974"
+   ],
+   "jp": "水草底を群泳する雑食性。やや濁水を好む。野生のコイは黄色みを帯び、大物で1ｍ以上にもなる。食用魚だがやや臭い。",
+   "en": "Schools over weedy bottoms; likes cloudy water. Wild carp are yellowish and can top 1 m. Edible, but a bit muddy.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0082",
+   "offset": "0x0BE8C0",
+   "ram": "0x8037DB60",
+   "length": 9,
+   "refs": [
+    "word:0x0C1978"
+   ],
+   "jp": "コイこく・あらい",
+   "en": "Carp miso soup, arai",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0083",
+   "offset": "0x0BE8CC",
+   "ram": "0x8037DB6C",
+   "length": 5,
+   "refs": [
+    "word:0x0C1998"
+   ],
+   "jp": "大コイ",
+   "en": "Big Carp",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0084",
+   "offset": "0x0BE8D4",
+   "ram": "0x8037DB74",
+   "length": 70,
+   "refs": [
+    "word:0x0C199C"
+   ],
+   "jp": "野ゴイと呼ばれているものの中にも養殖種との交雑魚が多い。コイとフナとの雑種も存在し、コイフナと呼ばれている。",
+   "en": "Many so-called wild carp are crossed with farmed ones. There are even carp-crucian hybrids, called koibuna.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0085",
+   "offset": "0x0BE91C",
+   "ram": "0x8037DBBC",
+   "length": 9,
+   "refs": [
+    "word:0x0C19A0"
+   ],
+   "jp": "コイこく・あらい",
+   "en": "Carp miso soup, arai",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0086",
+   "offset": "0x0BE928",
+   "ram": "0x8037DBC8",
+   "length": 5,
+   "refs": [
+    "word:0x0C19C0"
+   ],
+   "jp": "コクレン",
+   "en": "Bighead Carp",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0087",
+   "offset": "0x0BE930",
+   "ram": "0x8037DBD0",
+   "length": 85,
+   "refs": [
+    "word:0x0C19C4"
+   ],
+   "jp": "もともと中国産で大物釣りの対象魚として人気が高い。上層部の浮遊物を主食し群泳する。食性はヘラブナと同じ。食用魚。",
+   "en": "From China; a popular big-game target. Schools near the surface eating drifting food, like the herabuna. Edible.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0088",
+   "offset": "0x0BE988",
+   "ram": "0x8037DC28",
+   "length": 12,
+   "refs": [
+    "word:0x0C19C8"
+   ],
+   "jp": "ハクレンよりも美味",
+   "en": "Tastier than silver carp",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0089",
+   "offset": "0x0BE994",
+   "ram": "0x8037DC34",
+   "length": 7,
+   "refs": [
+    "word:0x0C19E8"
+   ],
+   "jp": "大コクレン",
+   "en": "Big Bighead Carp",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0090",
+   "offset": "0x0BE99C",
+   "ram": "0x8037DC3C",
+   "length": 80,
+   "refs": [
+    "word:0x0C19EC"
+   ],
+   "jp": "眼が顔の中央下部にあり大きいのが特徴。大物になると、1ｍを超す。食用魚として中国から移入されたがあまり美味しくない。",
+   "en": "Its big eyes sit low on its face. Big ones top 1 m. Brought from China as food, but it isn't very tasty.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0091",
+   "offset": "0x0BE9EC",
+   "ram": "0x8037DC8C",
+   "length": 8,
+   "refs": [
+    "word:0x0C19F0"
+   ],
+   "jp": "煮付けなど",
+   "en": "Stewed and so on",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0092",
+   "offset": "0x0BE9F4",
+   "ram": "0x8037DC94",
+   "length": 6,
+   "refs": [
+    "word:0x0C1A10"
+   ],
+   "jp": "サクラマス",
+   "en": "Masu Salmon",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0093",
+   "offset": "0x0BE9FC",
+   "ram": "0x8037DC9C",
+   "length": 75,
+   "refs": [
+    "word:0x0C1A14"
+   ],
+   "jp": "雌のヤマメはほとんどが降海して大型のサクラマスになる。ヤマメのパーマークが消えて、銀白色で、背中に小黒点が散在する。",
+   "en": "Most female masu trout go to sea and grow into masu salmon. The parr marks fade to silver with small black spots.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0094",
+   "offset": "0x0BEA48",
+   "ram": "0x8037DCE8",
+   "length": 12,
+   "refs": [
+    "word:0x0C1A18"
+   ],
+   "jp": "マス寿司・ムニエル",
+   "en": "Trout sushi, meuniere",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0095",
+   "offset": "0x0BEA54",
+   "ram": "0x8037DCF4",
+   "length": 8,
+   "refs": [
+    "word:0x0C1A38"
+   ],
+   "jp": "大サクラマス",
+   "en": "Big Masu Salmon",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0096",
+   "offset": "0x0BEA5C",
+   "ram": "0x8037DCFC",
+   "length": 81,
+   "refs": [
+    "word:0x0C1A3C"
+   ],
+   "jp": "ヤマメが降海して大型のサクラマスになる。産卵期には体色が黒ずみ、桜色の模様が浮き出る。イワナなどと異なり産卵すると死ぬ。",
+   "en": "Masu trout that go to sea grow into masu salmon. Spawners darken with cherry-pink marks and, unlike char, die after.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0097",
+   "offset": "0x0BEAB0",
+   "ram": "0x8037DD50",
+   "length": 10,
+   "refs": [
+    "word:0x0C1A40"
+   ],
+   "jp": "産卵期まずい",
+   "en": "Poor when spawning",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0098",
+   "offset": "0x0BEABC",
+   "ram": "0x8037DD5C",
+   "length": 6,
+   "refs": [
+    "word:0x0C1A60"
+   ],
+   "jp": "サツキマス",
+   "en": "Redspot Salmon",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0099",
+   "offset": "0x0BEAC4",
+   "ram": "0x8037DD64",
+   "length": 73,
+   "refs": [
+    "word:0x0C1A64"
+   ],
+   "jp": "アマゴが秋に降海し内湾や汽水域ですごし、サツキマスになる。春サツキの花が咲くころになって遡上し10月に産卵する。",
+   "en": "Redspot trout go to sea in fall, winter in bays and brackish water, run upriver when azaleas bloom and spawn in October.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0100",
+   "offset": "0x0BEB10",
+   "ram": "0x8037DDB0",
+   "length": 15,
+   "refs": [
+    "word:0x0C1A68"
+   ],
+   "jp": "刺し身・天ぷら美味",
+   "en": "Sashimi; tasty tempura",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0101",
+   "offset": "0x0BEB20",
+   "ram": "0x8037DDC0",
+   "length": 5,
+   "refs": [
+    "word:0x0C1A88"
+   ],
+   "jp": "ザリガニ",
+   "en": "Crayfish",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0102",
+   "offset": "0x0BEB28",
+   "ram": "0x8037DDC8",
+   "length": 79,
+   "refs": [
+    "word:0x0C1A8C"
+   ],
+   "jp": "近年はアメリカザリガニが9割がた占めている。日本固有種は激減しつつあり、秋田県などでは天然記念物に指定されている。",
+   "en": "Today 90% are American crayfish. The native kind is fast declining and protected in places like Akita.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0103",
+   "offset": "0x0BEB78",
+   "ram": "0x8037DE18",
+   "length": 15,
+   "refs": [
+    "word:0x0C1A90"
+   ],
+   "jp": "アイナメ、イシモチなどのエサ",
+   "en": "Bait for greenling, croaker",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0104",
+   "offset": "0x0BEB88",
+   "ram": "0x8037DE28",
+   "length": 7,
+   "refs": [
+    "word:0x0C1AB0"
+   ],
+   "jp": "シマドジョウ",
+   "en": "Spined Loach",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0105",
+   "offset": "0x0BEB90",
+   "ram": "0x8037DE30",
+   "length": 79,
+   "refs": [
+    "word:0x0C1AB4"
+   ],
+   "jp": "体色は地域によって変異する。観賞魚としても利用される。中下流の砂底や砂礫底域に生息し、砂中のエサを主食。",
+   "en": "Its color varies by region; it's also kept as a pet. Lives on sand and gravel in lower rivers, eating food in the sand.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0106",
+   "offset": "0x0BEBE0",
+   "ram": "0x8037DE80",
+   "length": 11,
+   "refs": [
+    "word:0x0C1AB8"
+   ],
+   "jp": "観賞用・まずい",
+   "en": "For aquariums; poor eating",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0107",
+   "offset": "0x0BEBEC",
+   "ram": "0x8037DE8C",
+   "length": 5,
+   "refs": [
+    "word:0x0C1AD8"
+   ],
+   "jp": "ソウギョ",
+   "en": "Grass Carp",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0108",
+   "offset": "0x0BEBF4",
+   "ram": "0x8037DE94",
+   "length": 78,
+   "refs": [
+    "word:0x0C1ADC"
+   ],
+   "jp": "元々中国産で、食用魚として大量に移入された。草食性だが大型で2ｍを超すものもいる。コイ科で食用にも利用される。",
+   "en": "From China, brought in large numbers as food. A plant eater, but huge; some top 2 m. A carp, and eaten too.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0109",
+   "offset": "0x0BEC44",
+   "ram": "0x8037DEE4",
+   "length": 17,
+   "refs": [
+    "word:0x0C1AE0"
+   ],
+   "jp": "胸ビレのつけねの肉が美味",
+   "en": "Meat by the fins is tasty",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0110",
+   "offset": "0x0BEC58",
+   "ram": "0x8037DEF8",
+   "length": 7,
+   "refs": [
+    "word:0x0C1B00"
+   ],
+   "jp": "大ソウギョ",
+   "en": "Big Grass Carp",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0111",
+   "offset": "0x0BEC60",
+   "ram": "0x8037DF00",
+   "length": 74,
+   "refs": [
+    "word:0x0C1B04"
+   ],
+   "jp": "食味はハクレンよりも美味しいと言われている。草食性でクローバーやスギナも捕食する。河川の下流域や湖沼に生息。",
+   "en": "Said to taste better than silver carp. A plant eater that even eats clover and horsetail. Lives in lower rivers and lakes.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0112",
+   "offset": "0x0BECAC",
+   "ram": "0x8037DF4C",
+   "length": 17,
+   "refs": [
+    "word:0x0C1B08"
+   ],
+   "jp": "胸ビレのつけねの肉が美味",
+   "en": "Meat by the fins is tasty",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0113",
+   "offset": "0x0BECC0",
+   "ram": "0x8037DF60",
+   "length": 4,
+   "refs": [
+    "word:0x0C1B28"
+   ],
+   "jp": "タナゴ",
+   "en": "Bitterling",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0114",
+   "offset": "0x0BECC4",
+   "ram": "0x8037DF64",
+   "length": 86,
+   "refs": [
+    "word:0x0C1B2C"
+   ],
+   "jp": "日本固有種で緩流浅部の水草の多い場所に生息している。雑食性で小動物や藻類などを主食。釣り魚として人気が高い。",
+   "en": "Found only in Japan, in weedy shallows of slow water. Omnivore that eats small critters and algae. A popular catch.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0115",
+   "offset": "0x0BED1C",
+   "ram": "0x8037DFBC",
+   "length": 12,
+   "refs": [
+    "word:0x0C1B30"
+   ],
+   "jp": "すずめ焼きの代用",
+   "en": "Stands in for suzume-yaki",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0116",
+   "offset": "0x0BED28",
+   "ram": "0x8037DFC8",
+   "length": 5,
+   "refs": [
+    "word:0x0C1B50"
+   ],
+   "jp": "タモロコ",
+   "en": "Tamoroko",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0117",
+   "offset": "0x0BED30",
+   "ram": "0x8037DFD0",
+   "length": 79,
+   "refs": [
+    "word:0x0C1B54"
+   ],
+   "jp": "口ひげが長いのが特徴。河川の中、下流域や池の岸近くの中層底層に生息。食用魚だが、ホンモロコより美味しくない。",
+   "en": "Has long barbels. Lives in middle and lower rivers and near pond shores. Edible, but not as tasty as Biwa gudgeon.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0118",
+   "offset": "0x0BED80",
+   "ram": "0x8037E020",
+   "length": 13,
+   "refs": [
+    "word:0x0C1B58"
+   ],
+   "jp": "ホンモロコの代用魚",
+   "en": "Stands in for Biwa gudgeon",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0119",
+   "offset": "0x0BED90",
+   "ram": "0x8037E030",
+   "length": 5,
+   "refs": [
+    "word:0x0C1B78"
+   ],
+   "jp": "ツチフキ",
+   "en": "False Gudgeon",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0120",
+   "offset": "0x0BED98",
+   "ram": "0x8037E038",
+   "length": 79,
+   "refs": [
+    "word:0x0C1B7C"
+   ],
+   "jp": "下流域の砂泥底に生息している雑食性魚。カマツカと混同されがちだが、より泥の多い底質を好む。食味は美味しくない。",
+   "en": "Omnivore of sandy-mud bottoms on the Plains. Often confused with the pike gudgeon, but it likes muddier bottoms.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0121",
+   "offset": "0x0BEDE8",
+   "ram": "0x8037E088",
+   "length": 6,
+   "refs": [
+    "word:0x0C1B80"
+   ],
+   "jp": "食べない",
+   "en": "Not eaten",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0122",
+   "offset": "0x0BEDF0",
+   "ram": "0x8037E090",
+   "length": 6,
+   "refs": [
+    "word:0x0C1BA0"
+   ],
+   "jp": "テナガエビ",
+   "en": "River Prawn",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0123",
+   "offset": "0x0BEDF8",
+   "ram": "0x8037E098",
+   "length": 84,
+   "refs": [
+    "word:0x0C1BA4"
+   ],
+   "jp": "緩流部の砂泥底に生息。夜行性で日没後、小動物などを捕食する雑食性。食用になり美味しい。エサとしても利用される。",
+   "en": "Lives on sandy mud in slow water. A nocturnal omnivore that hunts small critters after dark. Tasty; also used as bait.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0124",
+   "offset": "0x0BEE4C",
+   "ram": "0x8037E0EC",
+   "length": 14,
+   "refs": [
+    "word:0x0C1BA8"
+   ],
+   "jp": "鬼ガラ焼き・から揚げ",
+   "en": "Shell-grilled, fried",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0125",
+   "offset": "0x0BEE5C",
+   "ram": "0x8037E0FC",
+   "length": 5,
+   "refs": [
+    "word:0x0C1BC8"
+   ],
+   "jp": "ドジョウ",
+   "en": "Loach",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0126",
+   "offset": "0x0BEE64",
+   "ram": "0x8037E104",
+   "length": 78,
+   "refs": [
+    "word:0x0C1BCC"
+   ],
+   "jp": "煮物にしてよく食べる食用魚。食味は癖がありやや臭い。体表が粘液でおおわれてヌルヌルしており、口ひげが特徴。雑食性。",
+   "en": "Often stewed. Has a strong, slightly muddy taste. Its body is slimy with mucus, and it has barbels. Omnivore.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0127",
+   "offset": "0x0BEEB4",
+   "ram": "0x8037E154",
+   "length": 16,
+   "refs": [
+    "word:0x0C1BD0"
+   ],
+   "jp": "味噌汁・柳川美味",
+   "en": "Miso soup; tasty Yanagawa",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0128",
+   "offset": "0x0BEEC4",
+   "ram": "0x8037E164",
+   "length": 4,
+   "refs": [
+    "word:0x0C1BF0"
+   ],
+   "jp": "トミヨ",
+   "en": "Ninespine",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0129",
+   "offset": "0x0BEEC8",
+   "ram": "0x8037E168",
+   "length": 80,
+   "refs": [
+    "word:0x0C1BF4"
+   ],
+   "jp": "湧き水や小川に多く冷水性の魚である。環境汚染で近年、生息場所が減少し、数も激減している。絶滅の説もある。",
+   "en": "A cold-water fish of springs and brooks. Pollution has cut its habitat and numbers; some say it may die out.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0130",
+   "offset": "0x0BEF18",
+   "ram": "0x8037E1B8",
+   "length": 7,
+   "refs": [
+    "word:0x0C1BF8"
+   ],
+   "jp": "観賞用",
+   "en": "Aquarium fish",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0131",
+   "offset": "0x0BEF20",
+   "ram": "0x8037E1C0",
+   "length": 4,
+   "refs": [
+    "word:0x0C1C18"
+   ],
+   "jp": "ドンコ",
+   "en": "Dark Sleeper",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0132",
+   "offset": "0x0BEF24",
+   "ram": "0x8037E1C4",
+   "length": 79,
+   "refs": [
+    "word:0x0C1C1C"
+   ],
+   "jp": "夜行性で昼間は岩陰などに潜んでいる。食用魚で煮付けなどかなり美味しい魚である。動物食性で生きたものを捕食する。",
+   "en": "Nocturnal; hides under rocks by day. Quite tasty stewed. A predator that only eats live prey.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0133",
+   "offset": "0x0BEF74",
+   "ram": "0x8037E214",
+   "length": 18,
+   "refs": [
+    "word:0x0C1C20"
+   ],
+   "jp": "から揚げ・甘煮付け美味",
+   "en": "Fried; tasty sweet-stewed",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0134",
+   "offset": "0x0BEF88",
+   "ram": "0x8037E228",
+   "length": 4,
+   "refs": [
+    "word:0x0C1C40"
+   ],
+   "jp": "ナマズ",
+   "en": "Catfish",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0135",
+   "offset": "0x0BEF8C",
+   "ram": "0x8037E22C",
+   "length": 83,
+   "refs": [
+    "word:0x0C1C44"
+   ],
+   "jp": "夜行性の強い魚で、日没後、活動する。敏捷性のある肉食魚。あまり専門には狙わないが、容易に釣れる。引きが強く楽しい。",
+   "en": "Strongly nocturnal; active after sunset. A quick predator. Rarely targeted, but easy to catch and a fun puller.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0136",
+   "offset": "0x0BEFE0",
+   "ram": "0x8037E280",
+   "length": 13,
+   "refs": [
+    "word:0x0C1C48"
+   ],
+   "jp": "味噌煮・蒲焼き",
+   "en": "Miso-stewed, kabayaki",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0137",
+   "offset": "0x0BEFF0",
+   "ram": "0x8037E290",
+   "length": 6,
+   "refs": [
+    "word:0x0C1C68"
+   ],
+   "jp": "大ナマズ",
+   "en": "Big Catfish",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0138",
+   "offset": "0x0BEFF8",
+   "ram": "0x8037E298",
+   "length": 81,
+   "refs": [
+    "word:0x0C1C6C"
+   ],
+   "jp": "砂泥底に単独で生息。夜行性が強く、肉食性でカエル、小魚を主食する。蒲焼きにするとウナギよりも美味と言う人もいる。",
+   "en": "Lives alone on sandy mud. Strongly nocturnal; eats frogs and small fish. Some say it's tastier than eel as kabayaki.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0139",
+   "offset": "0x0BF04C",
+   "ram": "0x8037E2EC",
+   "length": 13,
+   "refs": [
+    "word:0x0C1C70"
+   ],
+   "jp": "味噌煮・蒲焼き",
+   "en": "Miso-stewed, kabayaki",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0140",
+   "offset": "0x0BF05C",
+   "ram": "0x8037E2FC",
+   "length": 4,
+   "refs": [
+    "word:0x0C1C90"
+   ],
+   "jp": "ニゴイ",
+   "en": "Barbel Steed",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0141",
+   "offset": "0x0BF060",
+   "ram": "0x8037E300",
+   "length": 83,
+   "refs": [
+    "word:0x0C1C94"
+   ],
+   "jp": "日本固有魚で濁水の砂礫底に生息している。肉食性でゴカイなども捕食する。投げ込み釣りが主流で食用魚。顔が特徴。",
+   "en": "Found only in Japan, on gravel in murky water. Predator that eats worms too. Usually caught by casting. Odd face.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0142",
+   "offset": "0x0BF0B4",
+   "ram": "0x8037E354",
+   "length": 9,
+   "refs": [
+    "word:0x0C1C98"
+   ],
+   "jp": "あらい・天ぷら",
+   "en": "Arai, tempura",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0143",
+   "offset": "0x0BF0C0",
+   "ram": "0x8037E360",
+   "length": 5,
+   "refs": [
+    "word:0x0C1CB8"
+   ],
+   "jp": "ニジマス",
+   "en": "Rainbow Trout",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0144",
+   "offset": "0x0BF0C8",
+   "ram": "0x8037E368",
+   "length": 79,
+   "refs": [
+    "word:0x0C1CBC"
+   ],
+   "jp": "幼魚はパーマークが有りヤマメによく似ている。冷水域を好み、降湖するものもある。肉食性で釣りの対象魚として人気が高い。",
+   "en": "The young have parr marks like masu trout. Likes cold water; some go down to lakes. A popular game fish. Predator.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0145",
+   "offset": "0x0BF118",
+   "ram": "0x8037E3B8",
+   "length": 11,
+   "refs": [
+    "word:0x0C1CC0"
+   ],
+   "jp": "塩焼き・ムニエル",
+   "en": "Grilled, meuniere",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0146",
+   "offset": "0x0BF124",
+   "ram": "0x8037E3C4",
+   "length": 7,
+   "refs": [
+    "word:0x0C1CE0"
+   ],
+   "jp": "大ニジマス",
+   "en": "Big Rainbow Trout",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0147",
+   "offset": "0x0BF12C",
+   "ram": "0x8037E3CC",
+   "length": 79,
+   "refs": [
+    "word:0x0C1CE4"
+   ],
+   "jp": "釣りの対象魚として人気が高く大型になると80㎝以上にもなる。成長も早く、養殖もかなり盛んにおこなわれている。食用魚。",
+   "en": "A popular game fish; big ones top 80 cm. Grows fast and is widely farmed. Eaten too.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0148",
+   "offset": "0x0BF17C",
+   "ram": "0x8037E41C",
+   "length": 11,
+   "refs": [
+    "word:0x0C1CE8"
+   ],
+   "jp": "塩焼き・ムニエル",
+   "en": "Grilled, meuniere",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0149",
+   "offset": "0x0BF188",
+   "ram": "0x8037E428",
+   "length": 5,
+   "refs": [
+    "word:0x0C1D08"
+   ],
+   "jp": "ハクレン",
+   "en": "Silver Carp",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0150",
+   "offset": "0x0BF190",
+   "ram": "0x8037E430",
+   "length": 76,
+   "refs": [
+    "word:0x0C1D0C"
+   ],
+   "jp": "中国産で食用魚として移入された魚。コクレンとよく混同されやすい。群れで上層部を遊泳している。あまり美味しくない。",
+   "en": "From China, brought in as food. Often confused with the bighead carp. Schools near the surface. Not very tasty.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0151",
+   "offset": "0x0BF1DC",
+   "ram": "0x8037E47C",
+   "length": 11,
+   "refs": [
+    "word:0x0C1D10"
+   ],
+   "jp": "清燕・塩焼き",
+   "en": "Steamed, grilled",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0152",
+   "offset": "0x0BF1E8",
+   "ram": "0x8037E488",
+   "length": 7,
+   "refs": [
+    "word:0x0C1D30"
+   ],
+   "jp": "大ハクレン",
+   "en": "Big Silver Carp",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0153",
+   "offset": "0x0BF1F0",
+   "ram": "0x8037E490",
+   "length": 76,
+   "refs": [
+    "word:0x0C1D34"
+   ],
+   "jp": "群れで上層部を遊泳している。中国産で食用魚として移入された魚だが、あまり美味しくない。食性はヘラブナと同じ。　",
+   "en": "Schools near the surface. Brought from China as food, but not very tasty. Eats like the herabuna.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0154",
+   "offset": "0x0BF23C",
+   "ram": "0x8037E4DC",
+   "length": 15,
+   "refs": [
+    "word:0x0C1D38"
+   ],
+   "jp": "清燕・塩焼き美味",
+   "en": "Steamed; tasty grilled",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0155",
+   "offset": "0x0BF24C",
+   "ram": "0x8037E4EC",
+   "length": 3,
+   "refs": [
+    "word:0x0C1D58"
+   ],
+   "jp": "ハス",
+   "en": "Three-lips",
+   "notes": "real text (was false junk SKIP)"
+  },
+  {
+   "id": "fish_guide_0156",
+   "offset": "0x0BF250",
+   "ram": "0x8037E4F0",
+   "length": 73,
+   "refs": [
+    "word:0x0C1D5C"
+   ],
+   "jp": "コイ科の仲間でよくオイカワと混同されやすい。ルアーやフライ釣りも楽しめる。北海道を除く日本各地に分布している。",
+   "en": "A carp often confused with the pale chub. Fun on lures and flies. Found all over Japan except Hokkaido.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0157",
+   "offset": "0x0BF29C",
+   "ram": "0x8037E53C",
+   "length": 13,
+   "refs": [
+    "word:0x0C1D60"
+   ],
+   "jp": "塩焼き・なれ寿司",
+   "en": "Grilled, narezushi",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0158",
+   "offset": "0x0BF2AC",
+   "ram": "0x8037E54C",
+   "length": 4,
+   "refs": [
+    "word:0x0C1D80"
+   ],
+   "jp": "ハリヨ",
+   "en": "Stickleback",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0159",
+   "offset": "0x0BF2B0",
+   "ram": "0x8037E550",
+   "length": 86,
+   "refs": [
+    "word:0x0C1D84"
+   ],
+   "jp": "近年、環境汚染が原因で激減している魚。水草やコケ類の破片で巣を作って産卵する。産卵期の婚姻色は美しい。トゲウオ科。",
+   "en": "Its numbers have crashed due to pollution. Builds a nest of weed and moss bits to spawn. Lovely breeding colors.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0160",
+   "offset": "0x0BF308",
+   "ram": "0x8037E5A8",
+   "length": 7,
+   "refs": [
+    "word:0x0C1D88"
+   ],
+   "jp": "観賞用",
+   "en": "Aquarium fish",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0161",
+   "offset": "0x0BF310",
+   "ram": "0x8037E5B0",
+   "length": 4,
+   "refs": [
+    "word:0x0C1DA8"
+   ],
+   "jp": "ヒガイ",
+   "en": "Higai",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0162",
+   "offset": "0x0BF314",
+   "ram": "0x8037E5B4",
+   "length": 86,
+   "refs": [
+    "word:0x0C1DAC"
+   ],
+   "jp": "水質汚染に弱く、神経質な魚。ウグイやオイカワ釣りの外道としてよく釣れる。砂底や砂礫底を好み汽水域にも生息する肉食性。",
+   "en": "A nervous fish that can't stand pollution. Common bycatch for dace and chub. Likes sand and gravel; enters brackish water.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0163",
+   "offset": "0x0BF36C",
+   "ram": "0x8037E60C",
+   "length": 10,
+   "refs": [
+    "word:0x0C1DB0"
+   ],
+   "jp": "白焼き美味",
+   "en": "Tasty plain-grilled",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0164",
+   "offset": "0x0BF378",
+   "ram": "0x8037E618",
+   "length": 5,
+   "refs": [
+    "word:0x0C1DD0"
+   ],
+   "jp": "ヒメマス",
+   "en": "Kokanee",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0165",
+   "offset": "0x0BF380",
+   "ram": "0x8037E620",
+   "length": 73,
+   "refs": [
+    "word:0x0C1DD4"
+   ],
+   "jp": "水温10度前後の冷たい水域を好むので、透明度の高い山上湖などに生息する。サケ類の中ではもっとも美味。",
+   "en": "Likes cold water around 10 C, so it lives in clear lakes like Alpine Lake. The tastiest of the salmon family.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0166",
+   "offset": "0x0BF3CC",
+   "ram": "0x8037E66C",
+   "length": 16,
+   "refs": [
+    "word:0x0C1DD8"
+   ],
+   "jp": "刺し身・塩焼き・フライ",
+   "en": "Sashimi, grilled, fried",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0167",
+   "offset": "0x0BF3DC",
+   "ram": "0x8037E67C",
+   "length": 7,
+   "refs": [
+    "word:0x0C1DF8"
+   ],
+   "jp": "大ヒメマス",
+   "en": "Big Kokanee",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0168",
+   "offset": "0x0BF3E4",
+   "ram": "0x8037E684",
+   "length": 79,
+   "refs": [
+    "word:0x0C1DFC"
+   ],
+   "jp": "9月産卵の為に、湖から流入河川を遡上する。婚姻色で黒ずみ、まだらの赤色が現れる。ヒメマスの降海型はベニザケになる。",
+   "en": "Swims up inflowing rivers to spawn in September, turning dark with red mottling. Sea-run kokanee are sockeye salmon.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0169",
+   "offset": "0x0BF434",
+   "ram": "0x8037E6D4",
+   "length": 16,
+   "refs": [
+    "word:0x0C1E00"
+   ],
+   "jp": "刺し身・塩焼き・フライ",
+   "en": "Sashimi, grilled, fried",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0170",
+   "offset": "0x0BF444",
+   "ram": "0x8037E6E4",
+   "length": 9,
+   "refs": [
+    "word:0x0C1E20"
+   ],
+   "jp": "ブラウントラウト",
+   "en": "Brown Trout",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0171",
+   "offset": "0x0BF450",
+   "ram": "0x8037E6F0",
+   "length": 71,
+   "refs": [
+    "word:0x0C1E24"
+   ],
+   "jp": "昭和の初期にアメリカから移入されたと言われている。近年では各地で養殖されている。サケ科で食味も美味しい。",
+   "en": "Said to have come from America in the early Showa era. Now farmed in many places. A tasty member of the salmon family.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0172",
+   "offset": "0x0BF498",
+   "ram": "0x8037E738",
+   "length": 15,
+   "refs": [
+    "word:0x0C1E28"
+   ],
+   "jp": "バター焼き・ブドウ酒煮",
+   "en": "Butter-fried, wine-stewed",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0173",
+   "offset": "0x0BF4A8",
+   "ram": "0x8037E748",
+   "length": 11,
+   "refs": [
+    "word:0x0C1E48"
+   ],
+   "jp": "大ブラウントラウト",
+   "en": "Big Brown Trout",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0174",
+   "offset": "0x0BF4B4",
+   "ram": "0x8037E754",
+   "length": 85,
+   "refs": [
+    "word:0x0C1E4C"
+   ],
+   "jp": "肉食性で大型になると1ｍ以上にもなる。緩流域を好んで生息している。大型で食用魚の為か、釣りの対象魚として人気が高い。",
+   "en": "Predator that can top 1 m. Prefers slow water. Big and good to eat, so it's a popular game fish.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0175",
+   "offset": "0x0BF50C",
+   "ram": "0x8037E7AC",
+   "length": 15,
+   "refs": [
+    "word:0x0C1E50"
+   ],
+   "jp": "バター焼き・ブドウ酒煮",
+   "en": "Butter-fried, wine-stewed",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0176",
+   "offset": "0x0BF51C",
+   "ram": "0x8037E7BC",
+   "length": 7,
+   "refs": [
+    "word:0x0C1E70"
+   ],
+   "jp": "ブラックバス",
+   "en": "Black Bass",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0177",
+   "offset": "0x0BF524",
+   "ram": "0x8037E7C4",
+   "length": 80,
+   "refs": [
+    "word:0x0C1E74"
+   ],
+   "jp": "正式和名はオオクチバス。肉食性の魚で、好奇心・攻撃性が高い。近年、ルアーの対象魚として人気急上昇中である。",
+   "en": "Its proper Japanese name is oguchibasu. A curious, aggressive predator, and fast becoming a top lure fish.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0178",
+   "offset": "0x0BF574",
+   "ram": "0x8037E814",
+   "length": 14,
+   "refs": [
+    "word:0x0C1E78"
+   ],
+   "jp": "スポーツ用・食用魚",
+   "en": "Sport and food fish",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0179",
+   "offset": "0x0BF584",
+   "ram": "0x8037E824",
+   "length": 9,
+   "refs": [
+    "word:0x0C1E98"
+   ],
+   "jp": "大ブラックバス",
+   "en": "Big Black Bass",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0180",
+   "offset": "0x0BF590",
+   "ram": "0x8037E830",
+   "length": 82,
+   "refs": [
+    "word:0x0C1E9C"
+   ],
+   "jp": "1925年に移入されて以来、全国に繁殖。肉食性が高く、在来魚が激減しつつある。日本サイズだと60㎝でかなりの大物魚。",
+   "en": "Introduced in 1925, it has spread nationwide. A fierce predator; native fish are declining. 60 cm is huge in Japan.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0181",
+   "offset": "0x0BF5E4",
+   "ram": "0x8037E884",
+   "length": 14,
+   "refs": [
+    "word:0x0C1EA0"
+   ],
+   "jp": "スポーツ用・食用魚",
+   "en": "Sport and food fish",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0182",
+   "offset": "0x0BF5F4",
+   "ram": "0x8037E894",
+   "length": 6,
+   "refs": [
+    "word:0x0C1EC0"
+   ],
+   "jp": "ブルーギル",
+   "en": "Bluegill",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0183",
+   "offset": "0x0BF5FC",
+   "ram": "0x8037E89C",
+   "length": 77,
+   "refs": [
+    "word:0x0C1EC4"
+   ],
+   "jp": "容易に釣れて食用にもなる魚。食味は淡泊で美味とされる。河川の流れのゆるやかな水草帯に生息している。肉食性。",
+   "en": "Easy to catch and good to eat, with mild, tasty meat. Lives in weedy, slow parts of rivers. Predator.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0184",
+   "offset": "0x0BF64C",
+   "ram": "0x8037E8EC",
+   "length": 12,
+   "refs": [
+    "word:0x0C1EC8"
+   ],
+   "jp": "スポーツ用・ムニエル",
+   "en": "Sport fish, meuniere",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0185",
+   "offset": "0x0BF658",
+   "ram": "0x8037E8F8",
+   "length": 5,
+   "refs": [
+    "word:0x0C1EE8"
+   ],
+   "jp": "ヘラブナ",
+   "en": "White Crucian",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0186",
+   "offset": "0x0BF660",
+   "ram": "0x8037E900",
+   "length": 78,
+   "refs": [
+    "word:0x0C1EEC"
+   ],
+   "jp": "ゲンゴロウブナを改良したものを、ヘラブナと呼ぶ。頭が小さく、体高が高いのが特徴。近年では釣りの為に移植放流されている。",
+   "en": "Herabuna is a bred form of the Gengoro crucian. Small head, tall body. Now stocked just for fishing.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0187",
+   "offset": "0x0BF6B0",
+   "ram": "0x8037E950",
+   "length": 12,
+   "refs": [
+    "word:0x0C1EF0"
+   ],
+   "jp": "釣り堀・刺し身",
+   "en": "Pay ponds; sashimi",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0188",
+   "offset": "0x0BF6BC",
+   "ram": "0x8037E95C",
+   "length": 7,
+   "refs": [
+    "word:0x0C1F10"
+   ],
+   "jp": "大ヘラブナ",
+   "en": "Big White Crucian",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0189",
+   "offset": "0x0BF6C4",
+   "ram": "0x8037E964",
+   "length": 83,
+   "refs": [
+    "word:0x0C1F14"
+   ],
+   "jp": "成長が早く釣り人に人気がある魚。大型のものでは50㎝以上にもなる。見た目、体格に特徴があり他種との区別も容易である。",
+   "en": "Grows fast and is popular with anglers. Big ones top 50 cm. Its build makes it easy to tell from others.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0190",
+   "offset": "0x0BF718",
+   "ram": "0x8037E9B8",
+   "length": 12,
+   "refs": [
+    "word:0x0C1F18"
+   ],
+   "jp": "釣り堀・刺し身",
+   "en": "Pay ponds; sashimi",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0191",
+   "offset": "0x0BF724",
+   "ram": "0x8037E9C4",
+   "length": 6,
+   "refs": [
+    "word:0x0C1F38"
+   ],
+   "jp": "ホンモロコ",
+   "en": "Biwa Gudgeon",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0192",
+   "offset": "0x0BF72C",
+   "ram": "0x8037E9CC",
+   "length": 80,
+   "refs": [
+    "word:0x0C1F3C"
+   ],
+   "jp": "コイ科の魚類中もっとも美味とされている。動物プランクトンなどを主食する肉食性。砂泥底の中層から底層を群泳している。",
+   "en": "Said to be the tastiest of all the carp family. Eats zooplankton. Schools mid-water to bottom over sandy mud.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0193",
+   "offset": "0x0BF77C",
+   "ram": "0x8037EA1C",
+   "length": 13,
+   "refs": [
+    "word:0x0C1F40"
+   ],
+   "jp": "塩焼き・甘露煮",
+   "en": "Grilled, candied",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0194",
+   "offset": "0x0BF78C",
+   "ram": "0x8037EA2C",
+   "length": 4,
+   "refs": [
+    "word:0x0C1F60"
+   ],
+   "jp": "マブナ",
+   "en": "Crucian Carp",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0195",
+   "offset": "0x0BF790",
+   "ram": "0x8037EA30",
+   "length": 71,
+   "refs": [
+    "word:0x0C1F64"
+   ],
+   "jp": "正式和名はギンブナと呼ぶ。キンブナと混同されやすいが、銀白色の体色でやや体高の高いのが、マブナ。雑食性。",
+   "en": "Its proper name is ginbuna. Often mixed up with the gold crucian, but it's silvery with a taller body. Omnivore.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0196",
+   "offset": "0x0BF7D8",
+   "ram": "0x8037EA78",
+   "length": 13,
+   "refs": [
+    "word:0x0C1F68"
+   ],
+   "jp": "煮びたし・甘露煮",
+   "en": "Braised, candied",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0197",
+   "offset": "0x0BF7E8",
+   "ram": "0x8037EA88",
+   "length": 5,
+   "refs": [
+    "word:0x0C1F88"
+   ],
+   "jp": "ムギツク",
+   "en": "Mugitsuku",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0198",
+   "offset": "0x0BF7F0",
+   "ram": "0x8037EA90",
+   "length": 68,
+   "refs": [
+    "word:0x0C1F8C"
+   ],
+   "jp": "オイカワやカワムツ釣りの外道としてよく釣れる。神経質な魚で臆病な性格。煮付けなどで食べる。食用魚。",
+   "en": "Common bycatch for pale chub and dark chub anglers. A nervous, timid fish. Eaten stewed and so on.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0199",
+   "offset": "0x0BF834",
+   "ram": "0x8037EAD4",
+   "length": 16,
+   "refs": [
+    "word:0x0C1F90"
+   ],
+   "jp": "つけ焼・淡白・煮付け",
+   "en": "Glazed, stewed; mild",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0200",
+   "offset": "0x0BF844",
+   "ram": "0x8037EAE4",
+   "length": 4,
+   "refs": [
+    "word:0x0C1FB0"
+   ],
+   "jp": "メダカ",
+   "en": "Ricefish",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0201",
+   "offset": "0x0BF848",
+   "ram": "0x8037EAE8",
+   "length": 87,
+   "refs": [
+    "word:0x0C1FB4"
+   ],
+   "jp": "環境汚染の為、近年は激減している。北海道を除く日本各地に生息する。これを改良した魚がヒメダカで観賞魚として利用される。",
+   "en": "Pollution has made it rare. Found all over Japan except Hokkaido. A bred form, the himedaka, is kept as a pet.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0202",
+   "offset": "0x0BF8A0",
+   "ram": "0x8037EB40",
+   "length": 20,
+   "refs": [
+    "word:0x0C1FB8"
+   ],
+   "jp": "理科の実験材料（ヒメダカ）",
+   "en": "Science class (Himedaka)",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0203",
+   "offset": "0x0BF8B4",
+   "ram": "0x8037EB54",
+   "length": 4,
+   "refs": [
+    "word:0x0C1FD8"
+   ],
+   "jp": "モツゴ",
+   "en": "Stone Moroko",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0204",
+   "offset": "0x0BF8B8",
+   "ram": "0x8037EB58",
+   "length": 70,
+   "refs": [
+    "word:0x0C1FDC"
+   ],
+   "jp": "外道としてよく釣れ、釣り人には嫌われている。まれに体色が変化したアルビノも見られ、観賞魚として利用される。",
+   "en": "Common bycatch, so anglers dislike it. Rare albinos with odd colors turn up and are kept in aquariums.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0205",
+   "offset": "0x0BF900",
+   "ram": "0x8037EBA0",
+   "length": 11,
+   "refs": [
+    "word:0x0C1FE0"
+   ],
+   "jp": "トリのエサ・佃煮",
+   "en": "Bird feed, tsukudani",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0206",
+   "offset": "0x0BF90C",
+   "ram": "0x8037EBAC",
+   "length": 6,
+   "refs": [
+    "word:0x0C2000"
+   ],
+   "jp": "ヤマノカミ",
+   "en": "Rough Sculpin",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0207",
+   "offset": "0x0BF914",
+   "ram": "0x8037EBB4",
+   "length": 83,
+   "refs": [
+    "word:0x0C2004"
+   ],
+   "jp": "中国では食用魚として珍重されるが、日本では利用価値は低い。冬に降海する為、春からが釣り期。甲殻類などを捕食する。",
+   "en": "Prized as food in China, but little used in Japan. Goes to sea in winter, so fish for it from spring. Eats crustaceans.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0208",
+   "offset": "0x0BF968",
+   "ram": "0x8037EC08",
+   "length": 8,
+   "refs": [
+    "word:0x0C2008"
+   ],
+   "jp": "美味らしい",
+   "en": "Said to be tasty",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0209",
+   "offset": "0x0BF970",
+   "ram": "0x8037EC10",
+   "length": 4,
+   "refs": [
+    "word:0x0C2028"
+   ],
+   "jp": "ヤマメ",
+   "en": "Masu Trout",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0210",
+   "offset": "0x0BF974",
+   "ram": "0x8037EC14",
+   "length": 67,
+   "refs": [
+    "word:0x0C202C"
+   ],
+   "jp": "エサがとりやすい落ち込みに、流れに沿って大きく強い順に1列に並ぶ。なわばりを守るために、激しい攻撃をする。",
+   "en": "At drop-offs where food is easy, they line up with the current, biggest first. They fiercely defend their turf.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0211",
+   "offset": "0x0BF9B8",
+   "ram": "0x8037EC58",
+   "length": 12,
+   "refs": [
+    "word:0x0C2030"
+   ],
+   "jp": "バター焼き・田楽",
+   "en": "Butter-fried, dengaku",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0212",
+   "offset": "0x0BF9C4",
+   "ram": "0x8037EC64",
+   "length": 5,
+   "refs": [
+    "word:0x0C2050"
+   ],
+   "jp": "ライギョ",
+   "en": "Snakehead",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0213",
+   "offset": "0x0BF9CC",
+   "ram": "0x8037EC6C",
+   "length": 75,
+   "refs": [
+    "word:0x0C2054"
+   ],
+   "jp": "釣り人は区別せずライギョと呼んでいるが、本来は2種存在している。カムルチーとタイワンドジョウの事を言う。食用だがまずい。",
+   "en": "Anglers call both snakeheads raigyo, but there are really two species: the blotched and the small snakehead.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0214",
+   "offset": "0x0BFA18",
+   "ram": "0x8037ECB8",
+   "length": 4,
+   "refs": [
+    "word:0x0C2058"
+   ],
+   "jp": "あらい",
+   "en": "Arai",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0215",
+   "offset": "0x0BFA1C",
+   "ram": "0x8037ECBC",
+   "length": 7,
+   "refs": [
+    "word:0x0C2078"
+   ],
+   "jp": "大ライギョ",
+   "en": "Big Snakehead",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0216",
+   "offset": "0x0BFA24",
+   "ram": "0x8037ECC4",
+   "length": 75,
+   "refs": [
+    "word:0x0C207C"
+   ],
+   "jp": "獰猛で肉食性。ルアー釣りの対象魚で人気も高い。寄生虫がいるので生で食べない方がよい。空気呼吸をする魚。",
+   "en": "Fierce predator and a popular lure target. Has parasites, so don't eat it raw. It breathes air.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0217",
+   "offset": "0x0BFA70",
+   "ram": "0x8037ED10",
+   "length": 10,
+   "refs": [
+    "word:0x0C2080"
+   ],
+   "jp": "あらい・揚げ物",
+   "en": "Arai, fried",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0218",
+   "offset": "0x0BFA7C",
+   "ram": "0x8037ED1C",
+   "length": 5,
+   "refs": [
+    "word:0x0C20A0"
+   ],
+   "jp": "ワカサギ",
+   "en": "Pond Smelt",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0219",
+   "offset": "0x0BFA84",
+   "ram": "0x8037ED24",
+   "length": 77,
+   "refs": [
+    "word:0x0C20A4"
+   ],
+   "jp": "氷上からの穴釣りで人気が高い魚。釣れたワカサギにブラックバスがまれに食らいつく。食味も美味しい。大型は美味しくない。",
+   "en": "A favorite of ice-hole anglers. Black bass sometimes grab a hooked one. Tasty, though big ones aren't.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0220",
+   "offset": "0x0BFAD4",
+   "ram": "0x8037ED74",
+   "length": 13,
+   "refs": [
+    "word:0x0C20A8"
+   ],
+   "jp": "フライ・天ぷら美味",
+   "en": "Fried; tasty tempura",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0221",
+   "offset": "0x0BFAE4",
+   "ram": "0x8037ED84",
+   "length": 4,
+   "refs": [
+    "word:0x0C20C8"
+   ],
+   "jp": "ワタカ",
+   "en": "Wataka",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0222",
+   "offset": "0x0BFAE8",
+   "ram": "0x8037ED88",
+   "length": 78,
+   "refs": [
+    "word:0x0C20CC"
+   ],
+   "jp": "成魚は水草が主食で水生昆虫なども捕食する。食用魚として利用されるが美味しい魚ではない。水草地帯に群泳。",
+   "en": "Adults eat mostly water weeds and some water insects. Eaten, but not tasty. Schools in weedy areas.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0223",
+   "offset": "0x0BFB38",
+   "ram": "0x8037EDD8",
+   "length": 7,
+   "refs": [
+    "word:0x0C20D0"
+   ],
+   "jp": "なれ寿司",
+   "en": "Narezushi",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0224",
+   "offset": "0x0BFB40",
+   "ram": "0x8037EDE0",
+   "length": 5,
+   "refs": [
+    "word:0x0C20F0"
+   ],
+   "jp": "アイナメ",
+   "en": "Greenling",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0225",
+   "offset": "0x0BFB48",
+   "ram": "0x8037EDE8",
+   "length": 76,
+   "refs": [
+    "word:0x0C20F4"
+   ],
+   "jp": "肉食性の為、ルアー釣りでも楽しめるが、高度な技術を要する。環境の変化によって体色を変異させる魚。食用魚。",
+   "en": "Predator, so it can be fished with lures, but it takes skill. It changes color to match its surroundings. Edible.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0226",
+   "offset": "0x0BFB94",
+   "ram": "0x8037EE34",
+   "length": 12,
+   "refs": [
+    "word:0x0C20F8"
+   ],
+   "jp": "釣りたてを刺し身",
+   "en": "Sashimi fresh off the hook",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0227",
+   "offset": "0x0BFBA0",
+   "ram": "0x8037EE40",
+   "length": 3,
+   "refs": [
+    "word:0x0C2118"
+   ],
+   "jp": "アジ",
+   "en": "Jack Mackerel",
+   "notes": "real text (was false junk SKIP)"
+  },
+  {
+   "id": "fish_guide_0228",
+   "offset": "0x0BFBA4",
+   "ram": "0x8037EE44",
+   "length": 74,
+   "refs": [
+    "word:0x0C211C"
+   ],
+   "jp": "日本全土の沿岸域の中底層域を群れをなして回遊する魚。ゼンゴというトゲのある鱗が側線に並んでいる。夏が旬。",
+   "en": "Schools along the coasts of all Japan, mid-water to bottom. Spiny scutes line its sides. Best in summer.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0229",
+   "offset": "0x0BFBF0",
+   "ram": "0x8037EE90",
+   "length": 10,
+   "refs": [
+    "word:0x0C2120"
+   ],
+   "jp": "タタキ・刺し身",
+   "en": "Tataki, sashimi",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0230",
+   "offset": "0x0BFBFC",
+   "ram": "0x8037EE9C",
+   "length": 4,
+   "refs": [
+    "word:0x0C2140"
+   ],
+   "jp": "アナゴ",
+   "en": "Conger Eel",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0231",
+   "offset": "0x0BFC00",
+   "ram": "0x8037EEA0",
+   "length": 73,
+   "refs": [
+    "word:0x0C2144"
+   ],
+   "jp": "ウナギと同様に卵からレプトケファルス幼生が育つ。鱗が無くヌルヌルしている。日中は砂の中から頭を出し、夜エサをとる。",
+   "en": "Like eels, it grows from a leptocephalus larva. Scaleless and slimy. By day it pokes its head from sand; feeds at night.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0232",
+   "offset": "0x0BFC4C",
+   "ram": "0x8037EEEC",
+   "length": 12,
+   "refs": [
+    "word:0x0C2148"
+   ],
+   "jp": "天ぷら・寿司ネタ",
+   "en": "Tempura, sushi",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0233",
+   "offset": "0x0BFC58",
+   "ram": "0x8037EEF8",
+   "length": 5,
+   "refs": [
+    "word:0x0C2168"
+   ],
+   "jp": "アナハゼ",
+   "en": "Sea Sculpin",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0234",
+   "offset": "0x0BFC60",
+   "ram": "0x8037EF00",
+   "length": 79,
+   "refs": [
+    "word:0x0C216C"
+   ],
+   "jp": "海草の多い磯や岸寄りの浅い岩礁域に生息する。カサゴやメバル釣りの外道として釣れる。体色の色彩異変が著しい魚。",
+   "en": "Lives on weedy rocky shores and shallow reefs. Bycatch when fishing for scorpionfish or rockfish. Colors vary wildly.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0235",
+   "offset": "0x0BFCB0",
+   "ram": "0x8037EF50",
+   "length": 6,
+   "refs": [
+    "word:0x0C2170"
+   ],
+   "jp": "塩焼き",
+   "en": "Salt-grilled",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0236",
+   "offset": "0x0BFCB8",
+   "ram": "0x8037EF58",
+   "length": 5,
+   "refs": [
+    "word:0x0C2190"
+   ],
+   "jp": "イイダコ",
+   "en": "Rice Octopus",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0237",
+   "offset": "0x0BFCC0",
+   "ram": "0x8037EF60",
+   "length": 75,
+   "refs": [
+    "word:0x0C2194"
+   ],
+   "jp": "ゆでると雌の体の中の卵が米粒に似ているので飯（イイ）ダコの名がある。おもに内湾の浅い砂地で貝殻などの巣穴にすむ。",
+   "en": "Boiled, the female's eggs look like grains of rice, hence \"rice octopus.\" Lives in shells on shallow sandy bay floors.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0238",
+   "offset": "0x0BFD0C",
+   "ram": "0x8037EFAC",
+   "length": 6,
+   "refs": [
+    "word:0x0C2198"
+   ],
+   "jp": "おでんダネ",
+   "en": "In oden",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0239",
+   "offset": "0x0BFD14",
+   "ram": "0x8037EFB4",
+   "length": 4,
+   "refs": [
+    "word:0x0C21B8"
+   ],
+   "jp": "イサキ",
+   "en": "Grunt",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0240",
+   "offset": "0x0BFD18",
+   "ram": "0x8037EFB8",
+   "length": 74,
+   "refs": [
+    "word:0x0C21BC"
+   ],
+   "jp": "幼魚は3本の褐色の縦縞があるのでウリンボウ瓜坊と呼ばれる。昼間は海底近くに群れ、夜海面近くに浮上する。",
+   "en": "The young have 3 brown stripes like a baby boar, so they're called uribo. Schools near the bottom by day, rises at night.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0241",
+   "offset": "0x0BFD64",
+   "ram": "0x8037F004",
+   "length": 12,
+   "refs": [
+    "word:0x0C21C0"
+   ],
+   "jp": "塩焼き・から揚げ",
+   "en": "Grilled, fried",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0242",
+   "offset": "0x0BFD70",
+   "ram": "0x8037F010",
+   "length": 7,
+   "refs": [
+    "word:0x0C21E0"
+   ],
+   "jp": "イシガキダイ",
+   "en": "Spot Beakfish",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0243",
+   "offset": "0x0BFD78",
+   "ram": "0x8037F018",
+   "length": 71,
+   "refs": [
+    "word:0x0C21E4"
+   ],
+   "jp": "沿岸の岩礁にすみ、くちばし状の口で、サザエ、フジツボ、ウニ、カニなどを、殻ごと噛みくだいて食べる。食味は美味しい。",
+   "en": "Lives on coastal reefs. Its beak crunches turban shells, barnacles, urchins and crabs, shells and all. Tasty.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0244",
+   "offset": "0x0BFDC0",
+   "ram": "0x8037F060",
+   "length": 12,
+   "refs": [
+    "word:0x0C21E8"
+   ],
+   "jp": "刺し身・塩焼き",
+   "en": "Sashimi, grilled",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0245",
+   "offset": "0x0BFDCC",
+   "ram": "0x8037F06C",
+   "length": 6,
+   "refs": [
+    "word:0x0C2208"
+   ],
+   "jp": "イシガレイ",
+   "en": "Stone Flounder",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0246",
+   "offset": "0x0BFDD4",
+   "ram": "0x8037F074",
+   "length": 73,
+   "refs": [
+    "word:0x0C220C"
+   ],
+   "jp": "泥よりも砂底を好む。石のような骨盤が並び、表面はツルツル。雄は小さい。旬は夏、ややにおいがあるので嫌う人もいる。",
+   "en": "Prefers sand to mud. Has stony plates and smooth skin. Males are small. Best in summer; some dislike its smell.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0247",
+   "offset": "0x0BFE20",
+   "ram": "0x8037F0C0",
+   "length": 12,
+   "refs": [
+    "word:0x0C2210"
+   ],
+   "jp": "刺し身・煮付け",
+   "en": "Sashimi, stewed",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0248",
+   "offset": "0x0BFE2C",
+   "ram": "0x8037F0CC",
+   "length": 5,
+   "refs": [
+    "word:0x0C2230"
+   ],
+   "jp": "イシダイ",
+   "en": "Beakfish",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0249",
+   "offset": "0x0BFE34",
+   "ram": "0x8037F0D4",
+   "length": 79,
+   "refs": [
+    "word:0x0C2234"
+   ],
+   "jp": "肉食性でクチバシ状の強固な歯で、ウニや貝類などを噛み砕いて食べる。潮のぶつかる潮表、岩礁帯の底近くがポイントになる。",
+   "en": "Predator whose strong beak-like teeth crush urchins and shellfish. Fish near the bottom of reefs where currents hit.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0250",
+   "offset": "0x0BFE84",
+   "ram": "0x8037F124",
+   "length": 10,
+   "refs": [
+    "word:0x0C2238"
+   ],
+   "jp": "あらい・刺し身",
+   "en": "Arai, sashimi",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0251",
+   "offset": "0x0BFE90",
+   "ram": "0x8037F130",
+   "length": 5,
+   "refs": [
+    "word:0x0C2258"
+   ],
+   "jp": "イスズミ",
+   "en": "Brassy Chub",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0252",
+   "offset": "0x0BFE98",
+   "ram": "0x8037F138",
+   "length": 74,
+   "refs": [
+    "word:0x0C225C"
+   ],
+   "jp": "沿岸に面した荒磯や、離島などに群れている、冬の磯釣りの人気の魚。エビ、カニ、ハバノリ、海藻を食べる雑食性。",
+   "en": "Schools on rough shores and outer islands; a winter shore-fishing favorite. Omnivore eating shrimp, crabs and seaweed.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0253",
+   "offset": "0x0BFEE4",
+   "ram": "0x8037F184",
+   "length": 13,
+   "refs": [
+    "word:0x0C2260"
+   ],
+   "jp": "塩焼き・味噌漬",
+   "en": "Grilled, miso-cured",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0254",
+   "offset": "0x0BFEF4",
+   "ram": "0x8037F194",
+   "length": 6,
+   "refs": [
+    "word:0x0C2280"
+   ],
+   "jp": "イソマグロ",
+   "en": "Dogtooth Tuna",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0255",
+   "offset": "0x0BFEFC",
+   "ram": "0x8037F19C",
+   "length": 72,
+   "refs": [
+    "word:0x0C2284"
+   ],
+   "jp": "沿岸の表層を小さな群れを作って回遊する。イワシ、サバ、イカ、トビウオなどを食べる。食用魚だがあまり美味しくない。",
+   "en": "Roams near the surface in small schools, eating sardines, mackerel, squid and flying fish. Edible, but not very tasty.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0256",
+   "offset": "0x0BFF44",
+   "ram": "0x8037F1E4",
+   "length": 7,
+   "refs": [
+    "word:0x0C2288"
+   ],
+   "jp": "照り焼き",
+   "en": "Teriyaki",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0257",
+   "offset": "0x0BFF4C",
+   "ram": "0x8037F1EC",
+   "length": 4,
+   "refs": [
+    "word:0x0C22A8"
+   ],
+   "jp": "イナダ",
+   "en": "Jr. Yellowtail",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0258",
+   "offset": "0x0BFF50",
+   "ram": "0x8037F1F0",
+   "length": 63,
+   "refs": [
+    "word:0x0C22AC"
+   ],
+   "jp": "ワカシ・イナダ・ワラサ・ブリと名前が変わる出世魚。イナダ級で40㎝。タナは20ー50ｍの中層から底層。",
+   "en": "It changes names as it grows: wakashi, inada, warasa, buri. Inada are 40 cm. Swims 20-50 m deep, mid-water to bottom.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0259",
+   "offset": "0x0BFF90",
+   "ram": "0x8037F230",
+   "length": 13,
+   "refs": [
+    "word:0x0C22B0"
+   ],
+   "jp": "刺し身・照り焼き",
+   "en": "Sashimi, teriyaki",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0260",
+   "offset": "0x0BFFA0",
+   "ram": "0x8037F240",
+   "length": 4,
+   "refs": [
+    "word:0x0C22D0"
+   ],
+   "jp": "イワシ",
+   "en": "Sardine",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0261",
+   "offset": "0x0BFFA4",
+   "ram": "0x8037F244",
+   "length": 76,
+   "refs": [
+    "word:0x0C22D4"
+   ],
+   "jp": "沿岸の表層を回遊している。漁獲高が日本の漁業で最大であったこともある。潮通しがよい防波堤の先端がポイント。",
+   "en": "Roams near the surface along the coast. Was once Japan's biggest catch. Fish off breakwater tips with good current.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0262",
+   "offset": "0x0BFFF0",
+   "ram": "0x8037F290",
+   "length": 10,
+   "refs": [
+    "word:0x0C22D8"
+   ],
+   "jp": "塩焼き・つみれ",
+   "en": "Grilled, fishballs",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0263",
+   "offset": "0x0BFFFC",
+   "ram": "0x8037F29C",
+   "length": 4,
+   "refs": [
+    "word:0x0C22F8"
+   ],
+   "jp": "ウツボ",
+   "en": "Moray Eel",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0264",
+   "offset": "0x0C0000",
+   "ram": "0x8037F2A0",
+   "length": 77,
+   "refs": [
+    "word:0x0C22FC"
+   ],
+   "jp": "気が荒く歯が鋭いので、かまれると非常に痛いので注意。胸ビレ腹ビレが無い。夜行性で昼間は岩の穴や裂け目にひそむ。",
+   "en": "Bad-tempered with sharp teeth; its bite really hurts. No pectoral or pelvic fins. Hides in rock holes by day.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0265",
+   "offset": "0x0C0050",
+   "ram": "0x8037F2F0",
+   "length": 11,
+   "refs": [
+    "word:0x0C2300"
+   ],
+   "jp": "蒲焼き・天ぷら",
+   "en": "Kabayaki, tempura",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0266",
+   "offset": "0x0C005C",
+   "ram": "0x8037F2FC",
+   "length": 6,
+   "refs": [
+    "word:0x0C2320"
+   ],
+   "jp": "ウミタナゴ",
+   "en": "Surfperch",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0267",
+   "offset": "0x0C0064",
+   "ram": "0x8037F304",
+   "length": 71,
+   "refs": [
+    "word:0x0C2324"
+   ],
+   "jp": "胎生なので、卵では産まず、秋ごろ交尾して翌春に仔魚を産む。海底が岩礁で海藻が生えている所がポイント。",
+   "en": "Gives birth to live young: it mates in fall and has its babies in spring. Fish over weedy rocky bottoms.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0268",
+   "offset": "0x0C00AC",
+   "ram": "0x8037F34C",
+   "length": 12,
+   "refs": [
+    "word:0x0C2328"
+   ],
+   "jp": "煮付け・塩焼き",
+   "en": "Stewed, grilled",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0269",
+   "offset": "0x0C00B8",
+   "ram": "0x8037F358",
+   "length": 5,
+   "refs": [
+    "word:0x0C2348"
+   ],
+   "jp": "オキエソ",
+   "en": "Lizardfish",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0270",
+   "offset": "0x0C00C0",
+   "ram": "0x8037F360",
+   "length": 70,
+   "refs": [
+    "word:0x0C234C"
+   ],
+   "jp": "浅海の砂底に潜り、小魚や甲殻類を捕食する。シロギス釣り・マゴチ釣りの外道としてよく釣れる。夜行性。",
+   "en": "Hides in shallow sand, eating small fish and crustaceans. Common bycatch for whiting or flathead. Nocturnal.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0271",
+   "offset": "0x0C0108",
+   "ram": "0x8037F3A8",
+   "length": 9,
+   "refs": [
+    "word:0x0C2350"
+   ],
+   "jp": "カマボコ材料",
+   "en": "For fish cakes",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0272",
+   "offset": "0x0C0114",
+   "ram": "0x8037F3B4",
+   "length": 5,
+   "refs": [
+    "word:0x0C2370"
+   ],
+   "jp": "カイワリ",
+   "en": "Trevally",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0273",
+   "offset": "0x0C011C",
+   "ram": "0x8037F3BC",
+   "length": 82,
+   "refs": [
+    "word:0x0C2374"
+   ],
+   "jp": "背ビレと尻ビレに黒い縦帯がある。砂泥底のゴカイ類やエビ貝類を掘り出して主食。沿岸の浅場からやや深い砂泥底に生息。",
+   "en": "Has black bands on its back and anal fins. Digs up worms, shrimp and shellfish on sandy mud from shallow to deep.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0274",
+   "offset": "0x0C0170",
+   "ram": "0x8037F410",
+   "length": 10,
+   "refs": [
+    "word:0x0C2378"
+   ],
+   "jp": "造り・塩焼き",
+   "en": "Sashimi, grilled",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0275",
+   "offset": "0x0C017C",
+   "ram": "0x8037F41C",
+   "length": 4,
+   "refs": [
+    "word:0x0C2398"
+   ],
+   "jp": "カサゴ",
+   "en": "Scorpionfish",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0276",
+   "offset": "0x0C0180",
+   "ram": "0x8037F420",
+   "length": 73,
+   "refs": [
+    "word:0x0C239C"
+   ],
+   "jp": "目の前にエサがあると見境なしに飛びつく。鋭い背ビレに注意。冬から早春にかけて交尾をして仔魚を産む卵胎生。",
+   "en": "Pounces on any food in front of it. Beware its sharp dorsal fin. Mates in winter and bears live young.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0277",
+   "offset": "0x0C01CC",
+   "ram": "0x8037F46C",
+   "length": 12,
+   "refs": [
+    "word:0x0C23A0"
+   ],
+   "jp": "煮付け・塩焼き",
+   "en": "Stewed, grilled",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0278",
+   "offset": "0x0C01D8",
+   "ram": "0x8037F478",
+   "length": 4,
+   "refs": [
+    "word:0x0C23C0"
+   ],
+   "jp": "カツオ",
+   "en": "Bonito",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0279",
+   "offset": "0x0C01DC",
+   "ram": "0x8037F47C",
+   "length": 86,
+   "refs": [
+    "word:0x0C23C4"
+   ],
+   "jp": "大群で沿岸から外洋の表層を時速40キロ以上で泳ぐ。春夏に北上し、秋冬に南下して適水温を回遊する。イワシ類を食べる。",
+   "en": "Huge schools race over 40 km/h near the surface. Moves north in spring-summer, south in fall-winter. Eats sardines.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0280",
+   "offset": "0x0C0234",
+   "ram": "0x8037F4D4",
+   "length": 10,
+   "refs": [
+    "word:0x0C23C8"
+   ],
+   "jp": "タタキ・カツオ節",
+   "en": "Tataki, katsuobushi",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0281",
+   "offset": "0x0C0240",
+   "ram": "0x8037F4E0",
+   "length": 5,
+   "refs": [
+    "word:0x0C23E8"
+   ],
+   "jp": "カッポレ",
+   "en": "Black Trevally",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0282",
+   "offset": "0x0C0248",
+   "ram": "0x8037F4E8",
+   "length": 75,
+   "refs": [
+    "word:0x0C23EC"
+   ],
+   "jp": "側線の尾ビレ近くに黒色のゼンゴがある。磯やサンゴ礁の潮通しのよい斜面に生息する。小魚を好んで食べる肉食性。",
+   "en": "Has black scutes on its side by the tail. Lives on current-swept slopes of rocky shores and coral reefs. Eats small fish.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0283",
+   "offset": "0x0C0294",
+   "ram": "0x8037F534",
+   "length": 12,
+   "refs": [
+    "word:0x0C23F0"
+   ],
+   "jp": "刺し身・塩焼き",
+   "en": "Sashimi, grilled",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0284",
+   "offset": "0x0C02A0",
+   "ram": "0x8037F540",
+   "length": 5,
+   "refs": [
+    "word:0x0C2410"
+   ],
+   "jp": "カワハギ",
+   "en": "Filefish",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0285",
+   "offset": "0x0C02A8",
+   "ram": "0x8037F548",
+   "length": 75,
+   "refs": [
+    "word:0x0C2414"
+   ],
+   "jp": "ザラザラしてヤスリのような固い皮におおわれている。エサ取りの名手。雑食性で、小魚、甲殻類、貝類海藻なども食べる。",
+   "en": "Covered in rough skin like sandpaper. A master bait thief. Omnivore eating small fish, crustaceans, shellfish, seaweed.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0286",
+   "offset": "0x0C02F4",
+   "ram": "0x8037F594",
+   "length": 8,
+   "refs": [
+    "word:0x0C2418"
+   ],
+   "jp": "肝が美味",
+   "en": "Tasty liver",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0287",
+   "offset": "0x0C02FC",
+   "ram": "0x8037F59C",
+   "length": 6,
+   "refs": [
+    "word:0x0C2438"
+   ],
+   "jp": "ガンギエイ",
+   "en": "Skate",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0288",
+   "offset": "0x0C0304",
+   "ram": "0x8037F5A4",
+   "length": 79,
+   "refs": [
+    "word:0x0C243C"
+   ],
+   "jp": "浅場からやや深い海底に生息する。尾部に雄は1列、雌は3列のトゲが並ぶ。底引網で漁獲され、練製品の原料となる。",
+   "en": "Lives on the bottom from shallow to fairly deep. Males have 1 row of tail spines, females 3. Trawled for fish cakes.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0289",
+   "offset": "0x0C0354",
+   "ram": "0x8037F5F4",
+   "length": 5,
+   "refs": [
+    "word:0x0C2440"
+   ],
+   "jp": "カマボコ",
+   "en": "Fish cakes",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0290",
+   "offset": "0x0C035C",
+   "ram": "0x8037F5FC",
+   "length": 5,
+   "refs": [
+    "word:0x0C2460"
+   ],
+   "jp": "カンパチ",
+   "en": "Amberjack",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0291",
+   "offset": "0x0C0364",
+   "ram": "0x8037F604",
+   "length": 70,
+   "refs": [
+    "word:0x0C2464"
+   ],
+   "jp": "目に黒褐色の斜走帯があり、背から見ると「八」の宇に見えるのでカンパチの名がついた。大きいものは味がよくない。",
+   "en": "A dark band through its eye looks like the character for eight from above, hence kanpachi. Big ones aren't tasty.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0292",
+   "offset": "0x0C03AC",
+   "ram": "0x8037F64C",
+   "length": 13,
+   "refs": [
+    "word:0x0C2468"
+   ],
+   "jp": "高級魚・刺し身",
+   "en": "Prized; sashimi",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0293",
+   "offset": "0x0C03BC",
+   "ram": "0x8037F65C",
+   "length": 7,
+   "refs": [
+    "word:0x0C2488"
+   ],
+   "jp": "キワダマグロ",
+   "en": "Yellowfin Tuna",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0294",
+   "offset": "0x0C03C4",
+   "ram": "0x8037F664",
+   "length": 65,
+   "refs": [
+    "word:0x0C248C"
+   ],
+   "jp": "第2背ビレと尻ビレは黄色で高く鎌状にのびている。薄いピンク色の身は、脂肪が少なくよく締まっている。",
+   "en": "Its second dorsal and anal fins are tall, yellow and sickle-shaped. Its pale pink meat is lean and firm.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0295",
+   "offset": "0x0C0408",
+   "ram": "0x8037F6A8",
+   "length": 11,
+   "refs": [
+    "word:0x0C2490"
+   ],
+   "jp": "刺し身・寿司",
+   "en": "Sashimi, sushi",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0296",
+   "offset": "0x0C0414",
+   "ram": "0x8037F6B4",
+   "length": 6,
+   "refs": [
+    "word:0x0C24B0"
+   ],
+   "jp": "キンメダイ",
+   "en": "Alfonsino",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0297",
+   "offset": "0x0C041C",
+   "ram": "0x8037F6BC",
+   "length": 73,
+   "refs": [
+    "word:0x0C24B4"
+   ],
+   "jp": "体は紅色で目は大きく黄金色。昼間は深海にすむが、夜になると表層に浮いてくる。小魚、イカ、エビなどを食べる。",
+   "en": "Red body with big golden eyes. Lives in the deep by day and rises to the surface at night. Eats fish, squid and shrimp.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0298",
+   "offset": "0x0C0468",
+   "ram": "0x8037F708",
+   "length": 12,
+   "refs": [
+    "word:0x0C24B8"
+   ],
+   "jp": "刺し身・煮付け",
+   "en": "Sashimi, stewed",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0299",
+   "offset": "0x0C0474",
+   "ram": "0x8037F714",
+   "length": 5,
+   "refs": [
+    "word:0x0C24D8"
+   ],
+   "jp": "クサフグ",
+   "en": "Grass Puffer",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0300",
+   "offset": "0x0C047C",
+   "ram": "0x8037F71C",
+   "length": 73,
+   "refs": [
+    "word:0x0C24DC"
+   ],
+   "jp": "汽水域を含む沿岸から内湾の浅いところ、岩礁、藻場に生息している。猛毒の為、フグ料理にも使われない魚。",
+   "en": "Lives in shallow coastal water, bays, reefs and seaweed beds, even brackish water. So poisonous it isn't eaten.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0301",
+   "offset": "0x0C04C8",
+   "ram": "0x8037F768",
+   "length": 10,
+   "refs": [
+    "word:0x0C24E0"
+   ],
+   "jp": "普通食べない",
+   "en": "Not usually eaten",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0302",
+   "offset": "0x0C04D4",
+   "ram": "0x8037F774",
+   "length": 5,
+   "refs": [
+    "word:0x0C2500"
+   ],
+   "jp": "クチグロ",
+   "en": "Blackmouth",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0303",
+   "offset": "0x0C04DC",
+   "ram": "0x8037F77C",
+   "length": 66,
+   "refs": [
+    "word:0x0C2504"
+   ],
+   "jp": "引きが強く、磯の王者。イシダイの老成魚で縞模様が消え、口のあたりが黒くなるので、クチグロと呼ばれる。",
+   "en": "A hard puller, king of the rocky shore. An old beakfish whose stripes have faded and whose mouth has turned black.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0304",
+   "offset": "0x0C0520",
+   "ram": "0x8037F7C0",
+   "length": 12,
+   "refs": [
+    "word:0x0C2508"
+   ],
+   "jp": "刺し身・塩焼き",
+   "en": "Sashimi, grilled",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0305",
+   "offset": "0x0C052C",
+   "ram": "0x8037F7CC",
+   "length": 5,
+   "refs": [
+    "word:0x0C2528"
+   ],
+   "jp": "クチジロ",
+   "en": "Whitemouth",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0306",
+   "offset": "0x0C0534",
+   "ram": "0x8037F7D4",
+   "length": 68,
+   "refs": [
+    "word:0x0C252C"
+   ],
+   "jp": "イシガキダイの老成魚で石垣模様が消え、口のあたりが白くなるので、クチジロと呼ばれる。イシダイより引きが強い。",
+   "en": "An old spot beakfish whose spots have faded and whose mouth has turned white. Pulls even harder than a beakfish.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0307",
+   "offset": "0x0C0578",
+   "ram": "0x8037F818",
+   "length": 12,
+   "refs": [
+    "word:0x0C2530"
+   ],
+   "jp": "刺し身・塩焼き",
+   "en": "Sashimi, grilled",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0308",
+   "offset": "0x0C0584",
+   "ram": "0x8037F824",
+   "length": 6,
+   "refs": [
+    "word:0x0C2550"
+   ],
+   "jp": "クロカジキ",
+   "en": "Blue Marlin",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0309",
+   "offset": "0x0C058C",
+   "ram": "0x8037F82C",
+   "length": 66,
+   "refs": [
+    "word:0x0C2554"
+   ],
+   "jp": "生きているときにコバルト色が見られるのでブルーマーリンと呼ばれる。針に掛かってからのファイトが最高。マカジキ科。",
+   "en": "Shows a cobalt blue in life, hence \"blue marlin.\" Puts up a tremendous fight once hooked. A billfish.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0310",
+   "offset": "0x0C05D0",
+   "ram": "0x8037F870",
+   "length": 14,
+   "refs": [
+    "word:0x0C2558"
+   ],
+   "jp": "刺し身・味噌漬け",
+   "en": "Sashimi, miso-cured",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0311",
+   "offset": "0x0C05E0",
+   "ram": "0x8037F880",
+   "length": 5,
+   "refs": [
+    "word:0x0C2578"
+   ],
+   "jp": "クロダイ",
+   "en": "Black Porgy",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0312",
+   "offset": "0x0C05E8",
+   "ram": "0x8037F888",
+   "length": 67,
+   "refs": [
+    "word:0x0C257C"
+   ],
+   "jp": "幼魚は釣り上げたとたん糞をするのでババタレと呼んだりする。雄から雌へ性転換をする。悪食でなんでも食べる。",
+   "en": "The young poop the moment they're landed, earning a rude nickname. Changes from male to female. Eats anything.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0313",
+   "offset": "0x0C062C",
+   "ram": "0x8037F8CC",
+   "length": 10,
+   "refs": [
+    "word:0x0C2580"
+   ],
+   "jp": "造り・塩焼き",
+   "en": "Sashimi, grilled",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0314",
+   "offset": "0x0C0638",
+   "ram": "0x8037F8D8",
+   "length": 6,
+   "refs": [
+    "word:0x0C25A0"
+   ],
+   "jp": "クロマグロ",
+   "en": "Bluefin Tuna",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0315",
+   "offset": "0x0C0640",
+   "ram": "0x8037F8E0",
+   "length": 78,
+   "refs": [
+    "word:0x0C25A4"
+   ],
+   "jp": "一般にマグロといえば、クロマグロ。日本からアメリカ西海岸まで回遊して帰ってくる。成魚は、時速150キロで泳ぐ。食用魚。",
+   "en": "When people say tuna, they mean bluefin. Swims from Japan to the US west coast and back. Adults hit 150 km/h. Edible.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0316",
+   "offset": "0x0C0690",
+   "ram": "0x8037F930",
+   "length": 11,
+   "refs": [
+    "word:0x0C25A8"
+   ],
+   "jp": "刺し身・寿司",
+   "en": "Sashimi, sushi",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0317",
+   "offset": "0x0C069C",
+   "ram": "0x8037F93C",
+   "length": 5,
+   "refs": [
+    "word:0x0C25C8"
+   ],
+   "jp": "コウイカ",
+   "en": "Cuttlefish",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0318",
+   "offset": "0x0C06A4",
+   "ram": "0x8037F944",
+   "length": 79,
+   "refs": [
+    "word:0x0C25CC"
+   ],
+   "jp": "腹に楕円形の貝殻（イカの甲）が入っているのでコウイカと呼ぶ。取り込むとき、強烈なスミを出すので注意。砂泥底に生息。",
+   "en": "Has an oval shell inside its body, hence its name. Squirts a lot of ink when landed, so be careful. Lives on sandy mud.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0319",
+   "offset": "0x0C06F4",
+   "ram": "0x8037F994",
+   "length": 16,
+   "refs": [
+    "word:0x0C25D0"
+   ],
+   "jp": "刺し身・スルメ・姿焼き",
+   "en": "Sashimi, dried, grilled whole",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0320",
+   "offset": "0x0C0704",
+   "ram": "0x8037F9A4",
+   "length": 3,
+   "refs": [
+    "word:0x0C25F0"
+   ],
+   "jp": "コチ",
+   "en": "Flathead",
+   "notes": "real text (was false junk SKIP)"
+  },
+  {
+   "id": "fish_guide_0321",
+   "offset": "0x0C0708",
+   "ram": "0x8037F9A8",
+   "length": 71,
+   "refs": [
+    "word:0x0C25F4"
+   ],
+   "jp": "ヒメジ・ハゼなどの小魚や切り身を捕食する。早アワセは禁物である。夏が旬で肉量が多くやわらかくクセのない白身。",
+   "en": "Eats small fish like goatfish and gobies, or cut bait. Don't strike too early. Best in summer: soft, mild white meat.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0322",
+   "offset": "0x0C0750",
+   "ram": "0x8037F9F0",
+   "length": 17,
+   "refs": [
+    "word:0x0C25F8"
+   ],
+   "jp": "味噌汁美味・煮付け",
+   "en": "Tasty miso soup, stewed",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0323",
+   "offset": "0x0C0764",
+   "ram": "0x8037FA04",
+   "length": 5,
+   "refs": [
+    "word:0x0C2618"
+   ],
+   "jp": "コノシロ",
+   "en": "Gizzard Shad",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0324",
+   "offset": "0x0C076C",
+   "ram": "0x8037FA0C",
+   "length": 79,
+   "refs": [
+    "word:0x0C261C"
+   ],
+   "jp": "若魚はコハダという。肩部に黒い斑があり、夏は沿岸域に多く、冬には内湾にいて、小型のプランクトンや小動物などを食べる。",
+   "en": "The young are called kohada. Has a black spot behind the head. Near shore in summer, in bays in winter. Eats plankton.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0325",
+   "offset": "0x0C07BC",
+   "ram": "0x8037FA5C",
+   "length": 18,
+   "refs": [
+    "word:0x0C2620"
+   ],
+   "jp": "塩焼き・あわ漬・寿司ネタ",
+   "en": "Grilled, pickled, sushi",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0326",
+   "offset": "0x0C07D0",
+   "ram": "0x8037FA70",
+   "length": 4,
+   "refs": [
+    "word:0x0C2640"
+   ],
+   "jp": "サッパ",
+   "en": "Sardinella",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0327",
+   "offset": "0x0C07D4",
+   "ram": "0x8037FA74",
+   "length": 81,
+   "refs": [
+    "word:0x0C2644"
+   ],
+   "jp": "内湾や、河口汽水域の砂泥底域に多い。瀬戸内ではママカリ（あまり美味しいので飯を借りにいく）と呼ばれ酢漬けが名産。",
+   "en": "Common on sandy mud in bays and river mouths. In the Seto Inland Sea it's mamakari, so tasty you borrow rice. Pickled.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0328",
+   "offset": "0x0C0828",
+   "ram": "0x8037FAC8",
+   "length": 6,
+   "refs": [
+    "word:0x0C2648"
+   ],
+   "jp": "酢漬け",
+   "en": "Pickled in vinegar",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0329",
+   "offset": "0x0C0830",
+   "ram": "0x8037FAD0",
+   "length": 3,
+   "refs": [
+    "word:0x0C2668"
+   ],
+   "jp": "サバ",
+   "en": "Mackerel",
+   "notes": "real text (was false junk SKIP)"
+  },
+  {
+   "id": "fish_guide_0330",
+   "offset": "0x0C0834",
+   "ram": "0x8037FAD4",
+   "length": 72,
+   "refs": [
+    "word:0x0C266C"
+   ],
+   "jp": "「サバの生き腐れ」といわれ、鮮度が落ちやすい。沿岸を大群で回遊する。主として小魚、大形プランクトンを食べる。",
+   "en": "Mackerel spoils fast, as the saying goes. Huge schools roam the coast, eating mainly small fish and big plankton.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0331",
+   "offset": "0x0C087C",
+   "ram": "0x8037FB1C",
+   "length": 11,
+   "refs": [
+    "word:0x0C2670"
+   ],
+   "jp": "締めサバ・カン詰",
+   "en": "Vinegar-cured, canned",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0332",
+   "offset": "0x0C0888",
+   "ram": "0x8037FB28",
+   "length": 4,
+   "refs": [
+    "word:0x0C2690"
+   ],
+   "jp": "サヨリ",
+   "en": "Halfbeak",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0333",
+   "offset": "0x0C088C",
+   "ram": "0x8037FB2C",
+   "length": 79,
+   "refs": [
+    "word:0x0C2694"
+   ],
+   "jp": "沿岸の表層を小さな群れで泳いでいる。下アゴの先端が赤い口紅のように見える。動物性プランクトンやエビ類をすくって食べる。",
+   "en": "Swims in small schools near the surface. Its lower jaw tip looks like red lipstick. Scoops up plankton and shrimp.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0334",
+   "offset": "0x0C08DC",
+   "ram": "0x8037FB7C",
+   "length": 11,
+   "refs": [
+    "word:0x0C2698"
+   ],
+   "jp": "糸造り・干物",
+   "en": "Thin sashimi, dried",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0335",
+   "offset": "0x0C08E8",
+   "ram": "0x8037FB88",
+   "length": 4,
+   "refs": [
+    "word:0x0C26B8"
+   ],
+   "jp": "サワラ",
+   "en": "Seerfish",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0336",
+   "offset": "0x0C08EC",
+   "ram": "0x8037FB8C",
+   "length": 69,
+   "refs": [
+    "word:0x0C26BC"
+   ],
+   "jp": "サゴシ・ナギ・サワラと名前を変える出世魚。沿岸の表層を泳ぐ回遊魚。冬は沖合深いところに移動する。",
+   "en": "It changes names as it grows: sagoshi, nagi, sawara. Roams near the surface on the coast; moves offshore in winter.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0337",
+   "offset": "0x0C0934",
+   "ram": "0x8037FBD4",
+   "length": 13,
+   "refs": [
+    "word:0x0C26C0"
+   ],
+   "jp": "刺し身・照り焼き",
+   "en": "Sashimi, teriyaki",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0338",
+   "offset": "0x0C0944",
+   "ram": "0x8037FBE4",
+   "length": 4,
+   "refs": [
+    "word:0x0C26E0"
+   ],
+   "jp": "シイラ",
+   "en": "Mahi-mahi",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0339",
+   "offset": "0x0C0948",
+   "ram": "0x8037FBE8",
+   "length": 72,
+   "refs": [
+    "word:0x0C26E4"
+   ],
+   "jp": "黒潮流域の外洋の表層近くを群泳して、おもに魚を食べる。流木などの海上の浮遊物に集まる性質がある。",
+   "en": "Schools near the surface of the open sea in the Kuroshio, eating fish. Gathers under driftwood and flotsam.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0340",
+   "offset": "0x0C0990",
+   "ram": "0x8037FC30",
+   "length": 13,
+   "refs": [
+    "word:0x0C26E8"
+   ],
+   "jp": "刺し身・照り焼き",
+   "en": "Sashimi, teriyaki",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0341",
+   "offset": "0x0C09A0",
+   "ram": "0x8037FC40",
+   "length": 4,
+   "refs": [
+    "word:0x0C2708"
+   ],
+   "jp": "シャコ",
+   "en": "Mantis Shrimp",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0342",
+   "offset": "0x0C09A4",
+   "ram": "0x8037FC44",
+   "length": 82,
+   "refs": [
+    "word:0x0C270C"
+   ],
+   "jp": "内湾の砂泥底にすむ。夜間に穴から出て鎌状の脚で小甲殻類や小魚をとらえて食べる。雌は卵を口もとにかかえて孵化させる。",
+   "en": "Lives on sandy mud in bays. At night it leaves its hole to catch crustaceans and fish with sickle legs. Mothers hold eggs.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0343",
+   "offset": "0x0C09F8",
+   "ram": "0x8037FC98",
+   "length": 13,
+   "refs": [
+    "word:0x0C2710"
+   ],
+   "jp": "酢の物・寿司ネタ",
+   "en": "Vinegared, sushi",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0344",
+   "offset": "0x0C0A08",
+   "ram": "0x8037FCA8",
+   "length": 7,
+   "refs": [
+    "word:0x0C2730"
+   ],
+   "jp": "シロアマダイ",
+   "en": "White Tilefish",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0345",
+   "offset": "0x0C0A10",
+   "ram": "0x8037FCB0",
+   "length": 66,
+   "refs": [
+    "word:0x0C2734"
+   ],
+   "jp": "浅いところにいるのがシロアマダイ、次いでアカアマダイ、キアマダイと深くなる。アマダイの中で最も大きくなり美味しい。",
+   "en": "White tilefish live shallowest, then the red and yellow tilefish deeper down. The biggest and tastiest tilefish.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0346",
+   "offset": "0x0C0A54",
+   "ram": "0x8037FCF4",
+   "length": 13,
+   "refs": [
+    "word:0x0C2738"
+   ],
+   "jp": "味噌漬・粕漬け",
+   "en": "Miso- or lees-cured",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0347",
+   "offset": "0x0C0A64",
+   "ram": "0x8037FD04",
+   "length": 5,
+   "refs": [
+    "word:0x0C2758"
+   ],
+   "jp": "シロギス",
+   "en": "Whiting",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0348",
+   "offset": "0x0C0A6C",
+   "ram": "0x8037FD0C",
+   "length": 83,
+   "refs": [
+    "word:0x0C275C"
+   ],
+   "jp": "警戒心が強く、驚くと砂中に潜りこむ習性がある。沿岸の砂底や岩礁の様な変化に富んだ場所がポイント。食味は美味しい。",
+   "en": "Very wary; dives into the sand when startled. Fish varied spots with sand and rocks near shore. Tasty.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0349",
+   "offset": "0x0C0AC0",
+   "ram": "0x8037FD60",
+   "length": 11,
+   "refs": [
+    "word:0x0C2760"
+   ],
+   "jp": "天ぷら・焼き魚",
+   "en": "Tempura, grilled",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0350",
+   "offset": "0x0C0ACC",
+   "ram": "0x8037FD6C",
+   "length": 7,
+   "refs": [
+    "word:0x0C2780"
+   ],
+   "jp": "スケトウダラ",
+   "en": "Pollock",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0351",
+   "offset": "0x0C0AD4",
+   "ram": "0x8037FD74",
+   "length": 72,
+   "refs": [
+    "word:0x0C2784"
+   ],
+   "jp": "冷たい北の海の大陸棚の深場の釣り。中層に大きな群れをつくり回遊する。卵巣を塩漬けにしたのがタラコである。",
+   "en": "Fished deep on the continental shelf of cold northern seas. Roams mid-water in big schools. Its salted roe is tarako.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0352",
+   "offset": "0x0C0B1C",
+   "ram": "0x8037FDBC",
+   "length": 9,
+   "refs": [
+    "word:0x0C2788"
+   ],
+   "jp": "カマボコ・たらこ",
+   "en": "Fish cakes, cod roe",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0353",
+   "offset": "0x0C0B28",
+   "ram": "0x8037FDC8",
+   "length": 4,
+   "refs": [
+    "word:0x0C27A8"
+   ],
+   "jp": "スズキ",
+   "en": "Sea Bass",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0354",
+   "offset": "0x0C0B2C",
+   "ram": "0x8037FDCC",
+   "length": 71,
+   "refs": [
+    "word:0x0C27AC"
+   ],
+   "jp": "幼魚をセイゴ、やや大きいものをフッコ、成魚をスズキと呼ぶ出世魚。海のルアー釣りで人気が高い。夜間が活発。",
+   "en": "It changes names as it grows: seigo, fukko, suzuki. A favorite sea lure fish. Most active at night.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0355",
+   "offset": "0x0C0B74",
+   "ram": "0x8037FE14",
+   "length": 10,
+   "refs": [
+    "word:0x0C27B0"
+   ],
+   "jp": "あらい・刺し身",
+   "en": "Arai, sashimi",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0356",
+   "offset": "0x0C0B80",
+   "ram": "0x8037FE20",
+   "length": 4,
+   "refs": [
+    "word:0x0C27D0"
+   ],
+   "jp": "テンス",
+   "en": "Razorfish",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0357",
+   "offset": "0x0C0B84",
+   "ram": "0x8037FE24",
+   "length": 78,
+   "refs": [
+    "word:0x0C27D4"
+   ],
+   "jp": "岩礁や砂礫周りの砂泥底に生息する。沖の船釣りなどで外道としてまれに釣れる。肉食性で単独で行動する。ベラ科。",
+   "en": "Lives on sandy mud around reefs and gravel. Rare bycatch on offshore boats. A lone predator. A wrasse.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0358",
+   "offset": "0x0C0BD4",
+   "ram": "0x8037FE74",
+   "length": 12,
+   "refs": [
+    "word:0x0C27D8"
+   ],
+   "jp": "焼き魚・煮付け",
+   "en": "Grilled, stewed",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0359",
+   "offset": "0x0C0BE0",
+   "ram": "0x8037FE80",
+   "length": 5,
+   "refs": [
+    "word:0x0C27F8"
+   ],
+   "jp": "ネコザメ",
+   "en": "Bullhead Shark",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0360",
+   "offset": "0x0C0BE8",
+   "ram": "0x8037FE88",
+   "length": 70,
+   "refs": [
+    "word:0x0C27FC"
+   ],
+   "jp": "お腹のまわりが赤い。尾に数本の大きいトゲがあり、有毒で刺されると危険。肉食性でゴカイ類、エビカニを食べる。",
+   "en": "Red around the belly. Has several big venomous spines; a sting is dangerous. Predator that eats worms, shrimp, crabs.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0361",
+   "offset": "0x0C0C30",
+   "ram": "0x8037FED0",
+   "length": 10,
+   "refs": [
+    "word:0x0C2800"
+   ],
+   "jp": "カマボコ・煮物",
+   "en": "Fish cakes, stewed",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0362",
+   "offset": "0x0C0C3C",
+   "ram": "0x8037FEDC",
+   "length": 8,
+   "refs": [
+    "word:0x0C2820"
+   ],
+   "jp": "バショウカジキ",
+   "en": "Sailfish",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0363",
+   "offset": "0x0C0C44",
+   "ram": "0x8037FEE4",
+   "length": 71,
+   "refs": [
+    "word:0x0C2824"
+   ],
+   "jp": "背ビレが芭蕉の葉に似ているのでこの名がついた。ヨットのセイルのように大きく広がるので、セイルフィッシュともいう。旬は夏。",
+   "en": "Its dorsal fin looks like a banana leaf and spreads like a yacht's sail, hence \"sailfish.\" Best in summer.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0364",
+   "offset": "0x0C0C8C",
+   "ram": "0x8037FF2C",
+   "length": 13,
+   "refs": [
+    "word:0x0C2828"
+   ],
+   "jp": "塩焼き・照り焼き",
+   "en": "Grilled, teriyaki",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0365",
+   "offset": "0x0C0C9C",
+   "ram": "0x8037FF3C",
+   "length": 3,
+   "refs": [
+    "word:0x0C2848"
+   ],
+   "jp": "ハゼ",
+   "en": "Goby",
+   "notes": "real text (was false junk SKIP)"
+  },
+  {
+   "id": "fish_guide_0366",
+   "offset": "0x0C0CA0",
+   "ram": "0x8037FF40",
+   "length": 76,
+   "refs": [
+    "word:0x0C284C"
+   ],
+   "jp": "ゴカイ類や藻類を食べる。産卵期は冬で、泥底に出口が数個ある穴を掘って産卵。寿命が短く1年で死んでしまう。",
+   "en": "Eats worms and algae. Spawns in winter in a mud burrow with several exits. Lives only about one year.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0367",
+   "offset": "0x0C0CEC",
+   "ram": "0x8037FF8C",
+   "length": 5,
+   "refs": [
+    "word:0x0C2850"
+   ],
+   "jp": "天ぷら",
+   "en": "Tempura",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0368",
+   "offset": "0x0C0CF4",
+   "ram": "0x8037FF94",
+   "length": 7,
+   "refs": [
+    "word:0x0C2870"
+   ],
+   "jp": "ハリセンボン",
+   "en": "Porcupinefish",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0369",
+   "offset": "0x0C0CFC",
+   "ram": "0x8037FF9C",
+   "length": 69,
+   "refs": [
+    "word:0x0C2874"
+   ],
+   "jp": "肉に毒はないが、普通は食べない。体を強い長いトゲでおおわれ、水を飲み込み体を球形にふくらませることができる。",
+   "en": "Its flesh isn't poisonous, but it's not usually eaten. Covered in long spines, it swallows water to puff into a ball.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0370",
+   "offset": "0x0C0D44",
+   "ram": "0x8037FFE4",
+   "length": 10,
+   "refs": [
+    "word:0x0C2878"
+   ],
+   "jp": "普通食べない",
+   "en": "Not usually eaten",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0371",
+   "offset": "0x0C0D50",
+   "ram": "0x8037FFF0",
+   "length": 5,
+   "refs": [
+    "word:0x0C2898"
+   ],
+   "jp": "ヒイラギ",
+   "en": "Ponyfish",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0372",
+   "offset": "0x0C0D58",
+   "ram": "0x8037FFF8",
+   "length": 79,
+   "refs": [
+    "word:0x0C289C"
+   ],
+   "jp": "シロギス釣りの外道としてまれに釣れるが肉質や味はよく美味しい魚。小動物を捕食し、たまに河口域に小群れで生息する。",
+   "en": "Rare bycatch when fishing for whiting, but its meat is very tasty. Eats small critters; small schools enter river mouths.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0373",
+   "offset": "0x0C0DA8",
+   "ram": "0x80380048",
+   "length": 12,
+   "refs": [
+    "word:0x0C28A0"
+   ],
+   "jp": "焼き魚・煮付け",
+   "en": "Grilled, stewed",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0374",
+   "offset": "0x0C0DB4",
+   "ram": "0x80380054",
+   "length": 5,
+   "refs": [
+    "word:0x0C28C0"
+   ],
+   "jp": "ヒラマサ",
+   "en": "Kingfish",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0375",
+   "offset": "0x0C0DBC",
+   "ram": "0x8038005C",
+   "length": 69,
+   "refs": [
+    "word:0x0C28C4"
+   ],
+   "jp": "スピード、パワーとも最高のファイター。夏から秋にかけて回遊してくる。肉食性で小魚やイカなどを好んで捕食する。",
+   "en": "The ultimate fighter in speed and power. Arrives from summer to fall. Predator that loves small fish and squid.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0376",
+   "offset": "0x0C0E04",
+   "ram": "0x803800A4",
+   "length": 10,
+   "refs": [
+    "word:0x0C28C8"
+   ],
+   "jp": "刺し身美味",
+   "en": "Tasty sashimi",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0377",
+   "offset": "0x0C0E10",
+   "ram": "0x803800B0",
+   "length": 4,
+   "refs": [
+    "word:0x0C28E8"
+   ],
+   "jp": "ヒラメ",
+   "en": "Flounder",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0378",
+   "offset": "0x0C0E14",
+   "ram": "0x803800B4",
+   "length": 82,
+   "refs": [
+    "word:0x0C28EC"
+   ],
+   "jp": "イワシ・アジ・シロギス・カレイなどの小魚などを捕食する夜行性の魚。「左ヒラメの右カレイ」と言われる様に眼は左側。縁側は珍味。",
+   "en": "A nocturnal hunter of sardines, jack mackerel, whiting and flatfish. Its eyes are on the left. Its fin meat is a delicacy.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0379",
+   "offset": "0x0C0E68",
+   "ram": "0x80380108",
+   "length": 12,
+   "refs": [
+    "word:0x0C28F0"
+   ],
+   "jp": "旬は冬・刺し身",
+   "en": "Best in winter; sashimi",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0380",
+   "offset": "0x0C0E74",
+   "ram": "0x80380114",
+   "length": 4,
+   "refs": [
+    "word:0x0C2910"
+   ],
+   "jp": "ブダイ",
+   "en": "Parrotfish",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0381",
+   "offset": "0x0C0E78",
+   "ram": "0x80380118",
+   "length": 76,
+   "refs": [
+    "word:0x0C2914"
+   ],
+   "jp": "甲殻類や貝類などの底生小動物を捕食する。雄は青みが強く、雌は赤みが強い。熱帯魚のようだが北の方までいる。",
+   "en": "Eats crustaceans, shellfish and other bottom critters. Males are bluish, females reddish. Looks tropical but lives up north.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0382",
+   "offset": "0x0C0EC4",
+   "ram": "0x80380164",
+   "length": 12,
+   "refs": [
+    "word:0x0C2918"
+   ],
+   "jp": "冬が旬・刺し身",
+   "en": "Best in winter; sashimi",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0383",
+   "offset": "0x0C0ED0",
+   "ram": "0x80380170",
+   "length": 3,
+   "refs": [
+    "word:0x0C2938"
+   ],
+   "jp": "ブリ",
+   "en": "Yellowtail",
+   "notes": "real text (was false junk SKIP)"
+  },
+  {
+   "id": "fish_guide_0384",
+   "offset": "0x0C0ED4",
+   "ram": "0x80380174",
+   "length": 75,
+   "refs": [
+    "word:0x0C293C"
+   ],
+   "jp": "出世魚で名前が変わる。10㎏以上をブリと呼ぶ。トローリングやルアーでも狙える。寒ブリが脂ものって美味しい。肉食性。",
+   "en": "It changes names as it grows; over 10 kg it's buri. Take it trolling or on lures. Fatty winter yellowtail is delicious.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0385",
+   "offset": "0x0C0F20",
+   "ram": "0x803801C0",
+   "length": 19,
+   "refs": [
+    "word:0x0C2940"
+   ],
+   "jp": "照り焼き・塩焼き・刺し身",
+   "en": "Teriyaki, grilled, sashimi",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0386",
+   "offset": "0x0C0F34",
+   "ram": "0x803801D4",
+   "length": 3,
+   "refs": [
+    "word:0x0C2960"
+   ],
+   "jp": "ベラ",
+   "en": "Wrasse",
+   "notes": "real text (was false junk SKIP)"
+  },
+  {
+   "id": "fish_guide_0387",
+   "offset": "0x0C0F38",
+   "ram": "0x803801D8",
+   "length": 80,
+   "refs": [
+    "word:0x0C2964"
+   ],
+   "jp": "岩礁がある砂地を好む雑食性。夜間は砂に潜り睡眠をとる。正式和名はキュウセンで関西料理には欠かせない高級魚。",
+   "en": "An omnivore of sand near reefs that sleeps buried at night. Properly called kyusen, a prized fish in Kansai cooking.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0388",
+   "offset": "0x0C0F88",
+   "ram": "0x80380228",
+   "length": 14,
+   "refs": [
+    "word:0x0C2968"
+   ],
+   "jp": "煮付け・南蛮漬け",
+   "en": "Stewed, nanban-pickled",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0389",
+   "offset": "0x0C0F98",
+   "ram": "0x80380238",
+   "length": 3,
+   "refs": [
+    "word:0x0C2988"
+   ],
+   "jp": "ボラ",
+   "en": "Mullet",
+   "notes": "real text (was false junk SKIP)"
+  },
+  {
+   "id": "fish_guide_0390",
+   "offset": "0x0C0F9C",
+   "ram": "0x8038023C",
+   "length": 67,
+   "refs": [
+    "word:0x0C298C"
+   ],
+   "jp": "ボラが成長につれて名前が変わり、最後にトドになることから、結局のところと言う意味で「とどのつまり」と言う。",
+   "en": "Mullet change names as they grow, ending as todo, so \"todo no tsumari\" (in the end) comes from this fish.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0391",
+   "offset": "0x0C0FE0",
+   "ram": "0x80380280",
+   "length": 10,
+   "refs": [
+    "word:0x0C2990"
+   ],
+   "jp": "カラスミ・鍋物",
+   "en": "Karasumi, hot pot",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0392",
+   "offset": "0x0C0FEC",
+   "ram": "0x8038028C",
+   "length": 3,
+   "refs": [
+    "word:0x0C29B0"
+   ],
+   "jp": "イナ",
+   "en": "Young Mullet",
+   "notes": "real text (was false junk SKIP)"
+  },
+  {
+   "id": "fish_guide_0393",
+   "offset": "0x0C0FF0",
+   "ram": "0x80380290",
+   "length": 83,
+   "refs": [
+    "word:0x0C29B4"
+   ],
+   "jp": "イナ、ボラ、トドと成長につれて名前が変わる。塩分濃度の適応範囲が広い。海で産まれ、川に入って成長し、冬は内湾に移る。",
+   "en": "It changes names as it grows: ina, bora, todo. Handles a wide range of saltiness. Born at sea, grows up in rivers, winters in bays.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0394",
+   "offset": "0x0C1044",
+   "ram": "0x803802E4",
+   "length": 19,
+   "refs": [
+    "word:0x0C29B8"
+   ],
+   "jp": "卵巣を加工してカラスミにする",
+   "en": "Roe is cured into karasumi",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0395",
+   "offset": "0x0C1058",
+   "ram": "0x803802F8",
+   "length": 4,
+   "refs": [
+    "word:0x0C29D8"
+   ],
+   "jp": "マダイ",
+   "en": "Red Sea Bream",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0396",
+   "offset": "0x0C105C",
+   "ram": "0x803802FC",
+   "length": 83,
+   "refs": [
+    "word:0x0C29DC"
+   ],
+   "jp": "貝類・甲殻類を丈夫な歯で噛み砕いて食べる。釣り方は船釣りが主流。姿が美しく美味なので、日本料理にはかかせない魚。",
+   "en": "Crushes shellfish and crustaceans with strong teeth. Usually fished from boats. Beautiful and tasty, a must in Japanese cuisine.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0397",
+   "offset": "0x0C10B0",
+   "ram": "0x80380350",
+   "length": 13,
+   "refs": [
+    "word:0x0C29E0"
+   ],
+   "jp": "刺し身・かぶと焼き",
+   "en": "Sashimi, grilled head",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0398",
+   "offset": "0x0C10C0",
+   "ram": "0x80380360",
+   "length": 4,
+   "refs": [
+    "word:0x0C2A00"
+   ],
+   "jp": "マダコ",
+   "en": "Octopus",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0399",
+   "offset": "0x0C10C4",
+   "ram": "0x80380364",
+   "length": 80,
+   "refs": [
+    "word:0x0C2A04"
+   ],
+   "jp": "日中はじっとしていて夜間、エビ、カニ、貝類、ウニ類などを食べる。沿岸の岩礁帯の岩穴やくぼみにすむ。ブタの脂身も捕食する。",
+   "en": "Stays still by day; at night eats shrimp, crabs, shellfish and urchins. Lives in holes in coastal reefs. Even eats pork fat.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0400",
+   "offset": "0x0C1114",
+   "ram": "0x803803B4",
+   "length": 11,
+   "refs": [
+    "word:0x0C2A08"
+   ],
+   "jp": "刺し身・酢だこ",
+   "en": "Sashimi, vinegared",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0401",
+   "offset": "0x0C1120",
+   "ram": "0x803803C0",
+   "length": 6,
+   "refs": [
+    "word:0x0C2A28"
+   ],
+   "jp": "ミノカサゴ",
+   "en": "Lionfish",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0402",
+   "offset": "0x0C1128",
+   "ram": "0x803803C8",
+   "length": 71,
+   "refs": [
+    "word:0x0C2A2C"
+   ],
+   "jp": "沿岸の岩礁底近くにすむ。毒腺のある背ビレにうっかり刺されると激しい痛みに襲われる。翼のような胸ビレが優雅。",
+   "en": "Lives near reef bottoms along the coast. A sting from its venomous dorsal fin is very painful. Its winglike fins are elegant.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0403",
+   "offset": "0x0C1170",
+   "ram": "0x80380410",
+   "length": 10,
+   "refs": [
+    "word:0x0C2A30"
+   ],
+   "jp": "普通食べない",
+   "en": "Not usually eaten",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0404",
+   "offset": "0x0C117C",
+   "ram": "0x8038041C",
+   "length": 6,
+   "refs": [
+    "word:0x0C2A50"
+   ],
+   "jp": "メイチダイ",
+   "en": "Bigeye Bream",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0405",
+   "offset": "0x0C1184",
+   "ram": "0x80380424",
+   "length": 85,
+   "refs": [
+    "word:0x0C2A54"
+   ],
+   "jp": "眼を通る1本の暗色の横帯が名前の由来。沖合のやや深い岩礁帯にすみ、甲殻類、底生の小動物を食べる。食味は美味。",
+   "en": "Named for the dark band through its eye. Lives on fairly deep offshore reefs, eating crustaceans and bottom critters. Tasty.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0406",
+   "offset": "0x0C11DC",
+   "ram": "0x8038047C",
+   "length": 12,
+   "refs": [
+    "word:0x0C2A58"
+   ],
+   "jp": "刺し身・塩焼き",
+   "en": "Sashimi, grilled",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0407",
+   "offset": "0x0C11E8",
+   "ram": "0x80380488",
+   "length": 4,
+   "refs": [
+    "word:0x0C2A78"
+   ],
+   "jp": "メゴチ",
+   "en": "Dragonet",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0408",
+   "offset": "0x0C11EC",
+   "ram": "0x8038048C",
+   "length": 69,
+   "refs": [
+    "word:0x0C2A7C"
+   ],
+   "jp": "東京と新潟以南の浅場から水深100ｍまでの砂泥底に生息する。ヌルヌルしていて嫌われるが、味は美味。",
+   "en": "Lives on sandy mud down to 100 m, south of Tokyo and Niigata. Disliked for its slime, but it tastes great.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0409",
+   "offset": "0x0C1234",
+   "ram": "0x803804D4",
+   "length": 15,
+   "refs": [
+    "word:0x0C2A80"
+   ],
+   "jp": "天ぷら美味・煮付け",
+   "en": "Tasty tempura, stewed",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0410",
+   "offset": "0x0C1244",
+   "ram": "0x803804E4",
+   "length": 4,
+   "refs": [
+    "word:0x0C2AA0"
+   ],
+   "jp": "メジナ",
+   "en": "Opaleye",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0411",
+   "offset": "0x0C1248",
+   "ram": "0x803804E8",
+   "length": 80,
+   "refs": [
+    "word:0x0C2AA4"
+   ],
+   "jp": "やや磯臭いが食用魚。沿岸の岩礁帯にすむ魚で、海藻や小動物を食べる。本来は、根につく魚だが、コマセで浮かせて釣る。",
+   "en": "Smells a bit of the shore, but edible. Lives on coastal reefs eating seaweed and small critters. Raise it with komase chum.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0412",
+   "offset": "0x0C1298",
+   "ram": "0x80380538",
+   "length": 18,
+   "refs": [
+    "word:0x0C2AA8"
+   ],
+   "jp": "焼き魚・刺し身・煮付け",
+   "en": "Grilled, sashimi, stewed",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0413",
+   "offset": "0x0C12AC",
+   "ram": "0x8038054C",
+   "length": 4,
+   "refs": [
+    "word:0x0C2AC8"
+   ],
+   "jp": "メバル",
+   "en": "Rockfish",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0414",
+   "offset": "0x0C12B0",
+   "ram": "0x80380550",
+   "length": 72,
+   "refs": [
+    "word:0x0C2ACC"
+   ],
+   "jp": "「目張」目の大きな魚。卵胎生で2月ごろ仔魚が産まれる。海が荒れていると岩陰でおとなしくしている。食用魚。",
+   "en": "Named for its big eyes. Bears live young around February. When the sea is rough, it lies quietly behind rocks. Edible.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0415",
+   "offset": "0x0C12F8",
+   "ram": "0x80380598",
+   "length": 9,
+   "refs": [
+    "word:0x0C2AD0"
+   ],
+   "jp": "甘酢あんかけ",
+   "en": "Sweet-and-sour sauce",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0416",
+   "offset": "0x0C1304",
+   "ram": "0x803805A4",
+   "length": 4,
+   "refs": [
+    "word:0x0C2AF0"
+   ],
+   "jp": "モロコ",
+   "en": "Kelp Grouper",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0417",
+   "offset": "0x0C1308",
+   "ram": "0x803805A8",
+   "length": 76,
+   "refs": [
+    "word:0x0C2AF4"
+   ],
+   "jp": "磯で釣れる大型魚。水深50ｍまでの岩礁帯にすみ、夜になると泳ぎ回りエサをとる。肉食性で小魚イカ類などを食べる。",
+   "en": "A big fish of rocky shores. Lives on reefs down to 50 m and roams for food at night. Predator of small fish and squid.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0418",
+   "offset": "0x0C1354",
+   "ram": "0x803805F4",
+   "length": 11,
+   "refs": [
+    "word:0x0C2AF8"
+   ],
+   "jp": "刺し身・ちり鍋",
+   "en": "Sashimi, hot pot",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0419",
+   "offset": "0x0C1360",
+   "ram": "0x80380600",
+   "length": 4,
+   "refs": [
+    "word:0x0C2B18"
+   ],
+   "jp": "ワカシ",
+   "en": "Yellowtail Fry",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0420",
+   "offset": "0x0C1364",
+   "ram": "0x80380604",
+   "length": 69,
+   "refs": [
+    "word:0x0C2B1C"
+   ],
+   "jp": "ワカシ・イナダ・ワラサ・ブリと名前が変わる出世魚。ワカシ級で30㎝以上。幼魚はモジャコと呼ばれる。食用魚。",
+   "en": "It changes names as it grows: wakashi, inada, warasa, buri. Wakashi are 30 cm and up; the fry are mojako. Edible.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0421",
+   "offset": "0x0C13AC",
+   "ram": "0x8038064C",
+   "length": 13,
+   "refs": [
+    "word:0x0C2B20"
+   ],
+   "jp": "刺し身・照り焼き",
+   "en": "Sashimi, teriyaki",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0422",
+   "offset": "0x0C13BC",
+   "ram": "0x8038065C",
+   "length": 4,
+   "refs": [
+    "word:0x0C2B40"
+   ],
+   "jp": "ワラサ",
+   "en": "Big Yellowtail",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0423",
+   "offset": "0x0C13C0",
+   "ram": "0x80380660",
+   "length": 68,
+   "refs": [
+    "word:0x0C2B44"
+   ],
+   "jp": "ワカシ・イナダ・ワラサ・ブリと名前が変わる出世魚。ワラサ級で70㎝。秋になると沿岸の岩礁周りを回遊する。",
+   "en": "It changes names as it grows: wakashi, inada, warasa, buri. Warasa are 70 cm. In fall it roams coastal reefs.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0424",
+   "offset": "0x0C1404",
+   "ram": "0x803806A4",
+   "length": 13,
+   "refs": [
+    "word:0x0C2B48"
+   ],
+   "jp": "刺し身・照り焼き",
+   "en": "Sashimi, teriyaki",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0425",
+   "offset": "0x0C1414",
+   "ram": "0x803806B4",
+   "length": 4,
+   "refs": [
+    "word:0x0C2B68"
+   ],
+   "jp": "カレイ",
+   "en": "Flatfish",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0426",
+   "offset": "0x0C1418",
+   "ram": "0x803806B8",
+   "length": 81,
+   "refs": [
+    "word:0x0C2B6C"
+   ],
+   "jp": "泥砂底を好み、眼は体の右側にあり、背中には斑点がある。口は小さく、海底のゴカイ・イワイソメなどの小動物を捕食している。",
+   "en": "Likes muddy sand. Its eyes are on the right, with spots on its back. Its small mouth picks worms off the seafloor.",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0427",
+   "offset": "0x0C146C",
+   "ram": "0x8038070C",
+   "length": 12,
+   "refs": [
+    "word:0x0C2B70"
+   ],
+   "jp": "煮付け・から揚げ",
+   "en": "Stewed, fried",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0428",
+   "offset": "0x0C1478",
+   "ram": "0x80380718",
+   "length": 7,
+   "refs": [
+    "word:0x0C2B90"
+   ],
+   "jp": "ニシキテグリ",
+   "en": "Mandarinfish",
+   "notes": ""
+  },
+  {
+   "id": "fish_guide_0429",
+   "offset": "0x0C1480",
+   "ram": "0x80380720",
+   "length": 76,
+   "refs": [
+    "word:0x0C2B94"
+   ],
+   "jp": "体色が美しくアクアリストに人気が高い魚。珊瑚礁域に生息している観賞魚。神経質な魚で単独で行動している。",
+   "en": "A beautiful fish loved by aquarists. Lives on coral reefs. A nervous loner.",
+   "notes": ""
+  }
+ ]
+}

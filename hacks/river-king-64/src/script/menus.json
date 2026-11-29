@@ -1,0 +1,2818 @@
+{
+ "block": "menus",
+ "segment": "ov0DEAC0",
+ "entries": [
+  {
+   "id": "menus_0000",
+   "offset": "0x0DEBB0",
+   "ram": "0x8037D0F0",
+   "length": 5,
+   "refs": [
+    "word:0x0DF948"
+   ],
+   "jp": "ステレオ",
+   "en": "Stereo",
+   "notes": ""
+  },
+  {
+   "id": "menus_0001",
+   "offset": "0x0DEBB8",
+   "ram": "0x8037D0F8",
+   "length": 15,
+   "refs": [
+    "word:0x0DF94C"
+   ],
+   "jp": "音声をステレオにします。",
+   "en": "Set sound output to stereo.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0002",
+   "offset": "0x0DEBC8",
+   "ram": "0x8037D108",
+   "length": 5,
+   "refs": [
+    "word:0x0DF954"
+   ],
+   "jp": "モノラル",
+   "en": "Mono",
+   "notes": ""
+  },
+  {
+   "id": "menus_0003",
+   "offset": "0x0DEBD0",
+   "ram": "0x8037D110",
+   "length": 15,
+   "refs": [
+    "word:0x0DF958"
+   ],
+   "jp": "音声をモノラルにします。",
+   "en": "Set sound output to mono.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0004",
+   "offset": "0x0DEBE0",
+   "ram": "0x8037D120",
+   "length": 7,
+   "refs": [
+    "word:0x0DF960"
+   ],
+   "jp": "釣りノート",
+   "en": "Fishing Note",
+   "notes": ""
+  },
+  {
+   "id": "menus_0005",
+   "offset": "0x0DEBE8",
+   "ram": "0x8037D128",
+   "length": 19,
+   "refs": [
+    "word:0x0DF964"
+   ],
+   "jp": "魚に関する記録が見れます。",
+   "en": "View your records about fish.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0006",
+   "offset": "0x0DEBFC",
+   "ram": "0x8037D13C",
+   "length": 8,
+   "refs": [
+    "word:0x0DF96C"
+   ],
+   "jp": "昆虫ノート",
+   "en": "Bug Note",
+   "notes": ""
+  },
+  {
+   "id": "menus_0007",
+   "offset": "0x0DEC04",
+   "ram": "0x8037D144",
+   "length": 21,
+   "refs": [
+    "word:0x0DF970"
+   ],
+   "jp": "昆虫に関する記録が見れます。",
+   "en": "View your records about bugs.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0008",
+   "offset": "0x0DEC1C",
+   "ram": "0x8037D15C",
+   "length": 8,
+   "refs": [
+    "word:0x0DF978"
+   ],
+   "jp": "植物ノート",
+   "en": "Plant Note",
+   "notes": ""
+  },
+  {
+   "id": "menus_0009",
+   "offset": "0x0DEC24",
+   "ram": "0x8037D164",
+   "length": 21,
+   "refs": [
+    "word:0x0DF97C"
+   ],
+   "jp": "植物に関する記録が見れます。",
+   "en": "View your records about plants.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0010",
+   "offset": "0x0DEC3C",
+   "ram": "0x8037D17C",
+   "length": 8,
+   "refs": [
+    "word:0x0DF984"
+   ],
+   "jp": "動物ノート",
+   "en": "Animal Note",
+   "notes": ""
+  },
+  {
+   "id": "menus_0011",
+   "offset": "0x0DEC44",
+   "ram": "0x8037D184",
+   "length": 21,
+   "refs": [
+    "word:0x0DF988"
+   ],
+   "jp": "動物に関する記録が見れます。",
+   "en": "View your records about animals.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0012",
+   "offset": "0x0DEC5C",
+   "ram": "0x8037D19C",
+   "length": 4,
+   "refs": [
+    "word:0x0DF990"
+   ],
+   "jp": "タライ",
+   "en": "Washtub",
+   "notes": ""
+  },
+  {
+   "id": "menus_0013",
+   "offset": "0x0DEC60",
+   "ram": "0x8037D1A0",
+   "length": 22,
+   "refs": [
+    "word:0x0DF994"
+   ],
+   "jp": "泳ぐより体力低下が少ないです。",
+   "en": "Uses less stamina than swimming.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0014",
+   "offset": "0x0DEC78",
+   "ram": "0x8037D1B8",
+   "length": 4,
+   "refs": [
+    "word:0x0DF99C"
+   ],
+   "jp": "カヌー",
+   "en": "Canoe",
+   "notes": ""
+  },
+  {
+   "id": "menus_0015",
+   "offset": "0x0DEC7C",
+   "ram": "0x8037D1BC",
+   "length": 24,
+   "refs": [
+    "word:0x0DF9A0"
+   ],
+   "jp": "高低差のある水面を移動できます。",
+   "en": "Lets you cross water at different levels.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0016",
+   "offset": "0x0DEC94",
+   "ram": "0x8037D1D4",
+   "length": 9,
+   "refs": [
+    "word:0x0DF9A8"
+   ],
+   "jp": "マウンテンバイク",
+   "en": "Mountain Bike",
+   "notes": ""
+  },
+  {
+   "id": "menus_0017",
+   "offset": "0x0DECA0",
+   "ram": "0x8037D1E0",
+   "length": 18,
+   "refs": [
+    "word:0x0DF9AC"
+   ],
+   "jp": "歩くより早く移動できます。",
+   "en": "Get around faster than walking.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0018",
+   "offset": "0x0DECB4",
+   "ram": "0x8037D1F4",
+   "length": 5,
+   "refs": [
+    "word:0x0DF9B4"
+   ],
+   "jp": "アンカー",
+   "en": "Anchor",
+   "notes": ""
+  },
+  {
+   "id": "menus_0019",
+   "offset": "0x0DECBC",
+   "ram": "0x8037D1FC",
+   "length": 16,
+   "refs": [
+    "word:0x0DF9B8"
+   ],
+   "jp": "水に流されにくくなります。",
+   "en": "Keeps you from drifting with the current.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0020",
+   "offset": "0x0DECCC",
+   "ram": "0x8037D20C",
+   "length": 5,
+   "refs": [
+    "word:0x0DF9C0"
+   ],
+   "jp": "モーター",
+   "en": "Motor",
+   "notes": ""
+  },
+  {
+   "id": "menus_0021",
+   "offset": "0x0DECD4",
+   "ram": "0x8037D214",
+   "length": 36,
+   "refs": [
+    "word:0x0DF9C4"
+   ],
+   "jp": "乗り物補助　カヌーの推進装置。<br>燃料制限あり。",
+   "en": "Vehicle aid: propels your canoe.\nLimited fuel.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0022",
+   "offset": "0x0DECF8",
+   "ram": "0x8037D238",
+   "length": 9,
+   "refs": [
+    "word:0x0DF9CC"
+   ],
+   "jp": "方位磁石",
+   "en": "Compass",
+   "notes": ""
+  },
+  {
+   "id": "menus_0023",
+   "offset": "0x0DED04",
+   "ram": "0x8037D244",
+   "length": 18,
+   "refs": [
+    "word:0x0DF9D0"
+   ],
+   "jp": "特別ポイントを教えてくれる。",
+   "en": "Points you to special spots.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0024",
+   "offset": "0x0DED18",
+   "ram": "0x8037D258",
+   "length": 5,
+   "refs": [
+    "word:0x0DF9D8"
+   ],
+   "jp": "時計",
+   "en": "Clock",
+   "notes": ""
+  },
+  {
+   "id": "menus_0025",
+   "offset": "0x0DED20",
+   "ram": "0x8037D260",
+   "length": 18,
+   "refs": [
+    "word:0x0DF9DC"
+   ],
+   "jp": "季節を変えることができます。",
+   "en": "Lets you change the season.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0026",
+   "offset": "0x0DED34",
+   "ram": "0x8037D274",
+   "length": 6,
+   "refs": [
+    "word:0x0DF9E4"
+   ],
+   "jp": "絵ハガキ",
+   "en": "Postcard",
+   "notes": ""
+  },
+  {
+   "id": "menus_0027",
+   "offset": "0x0DED3C",
+   "ram": "0x8037D27C",
+   "length": 17,
+   "refs": [
+    "word:0x0DF9E8"
+   ],
+   "jp": "家族に手紙を出せます。",
+   "en": "Send a letter to your family.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0028",
+   "offset": "0x0DED50",
+   "ram": "0x8037D290",
+   "length": 10,
+   "refs": [
+    "word:0x0DF9F0"
+   ],
+   "jp": "届いた絵ハガキ",
+   "en": "Received Postcards",
+   "notes": ""
+  },
+  {
+   "id": "menus_0029",
+   "offset": "0x0DED5C",
+   "ram": "0x8037D29C",
+   "length": 22,
+   "refs": [
+    "word:0x0DF9F4"
+   ],
+   "jp": "家族から届いた手紙が見れます。",
+   "en": "Read letters from your family.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0030",
+   "offset": "0x0DED74",
+   "ram": "0x8037D2B4",
+   "length": 5,
+   "refs": [
+    "word:0x0DF9FC"
+   ],
+   "jp": "新聞",
+   "en": "Newspaper",
+   "notes": ""
+  },
+  {
+   "id": "menus_0031",
+   "offset": "0x0DED7C",
+   "ram": "0x8037D2BC",
+   "length": 15,
+   "refs": [
+    "word:0x0DFA00"
+   ],
+   "jp": "釣り情報が見れます。",
+   "en": "Read the fishing news.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0032",
+   "offset": "0x0DED8C",
+   "ram": "0x8037D2CC",
+   "length": 5,
+   "refs": [
+    "word:0x0DFA08"
+   ],
+   "jp": "水筒",
+   "en": "Canteen",
+   "notes": ""
+  },
+  {
+   "id": "menus_0033",
+   "offset": "0x0DED94",
+   "ram": "0x8037D2D4",
+   "length": 20,
+   "refs": [
+    "word:0x0DFA0C"
+   ],
+   "jp": "食品、飲み物を携帯できる。",
+   "en": "Carry food and drinks.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0034",
+   "offset": "0x0DEDA8",
+   "ram": "0x8037D2E8",
+   "length": 5,
+   "refs": [
+    "word:0x0DFA14"
+   ],
+   "jp": "金アミ",
+   "en": "Gold Net",
+   "notes": ""
+  },
+  {
+   "id": "menus_0035",
+   "offset": "0x0DEDB0",
+   "ram": "0x8037D2F0",
+   "length": 18,
+   "refs": [
+    "word:0x0DFA18"
+   ],
+   "jp": "水生昆虫などが獲れます。",
+   "en": "Catch water bugs and the like.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0036",
+   "offset": "0x0DEDC4",
+   "ram": "0x8037D304",
+   "length": 3,
+   "refs": [
+    "word:0x0DFA20"
+   ],
+   "jp": "タモ",
+   "en": "Landing Net",
+   "notes": "real text (was false junk SKIP)"
+  },
+  {
+   "id": "menus_0037",
+   "offset": "0x0DEDC8",
+   "ram": "0x8037D308",
+   "length": 39,
+   "refs": [
+    "word:0x0DFA24"
+   ],
+   "jp": "釣り補助具。格闘短縮。<br>取り込み時の怪我防止。",
+   "en": "Fishing aid. Shortens fights.\nPrevents injury when landing.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0038",
+   "offset": "0x0DEDF0",
+   "ram": "0x8037D330",
+   "length": 4,
+   "refs": [
+    "word:0x0DFA2C"
+   ],
+   "jp": "ギャフ",
+   "en": "Gaff",
+   "notes": ""
+  },
+  {
+   "id": "menus_0039",
+   "offset": "0x0DEDF4",
+   "ram": "0x8037D334",
+   "length": 22,
+   "refs": [
+    "word:0x0DFA30"
+   ],
+   "jp": "大魚を引上げるのに使用します。",
+   "en": "Used to haul in big fish.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0040",
+   "offset": "0x0DEE0C",
+   "ram": "0x8037D34C",
+   "length": 7,
+   "refs": [
+    "word:0x0DFA38"
+   ],
+   "jp": "竿先鈴",
+   "en": "Rod Bell",
+   "notes": ""
+  },
+  {
+   "id": "menus_0041",
+   "offset": "0x0DEE14",
+   "ram": "0x8037D354",
+   "length": 20,
+   "refs": [
+    "word:0x0DFA3C"
+   ],
+   "jp": "アタリを伝える鈴。なぜか希少。",
+   "en": "Rings when you get a bite. Oddly rare.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0042",
+   "offset": "0x0DEE28",
+   "ram": "0x8037D368",
+   "length": 10,
+   "refs": [
+    "word:0x0DFA44"
+   ],
+   "jp": "ビク　容量10",
+   "en": "Creel (10)",
+   "notes": ""
+  },
+  {
+   "id": "menus_0043",
+   "offset": "0x0DEE34",
+   "ram": "0x8037D374",
+   "length": 21,
+   "refs": [
+    "word:0x0DFA48"
+   ],
+   "jp": "釣った魚を10匹携帯できます。",
+   "en": "Carry 10 fish you've caught.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0044",
+   "offset": "0x0DEE4C",
+   "ram": "0x8037D38C",
+   "length": 10,
+   "refs": [
+    "word:0x0DFA50"
+   ],
+   "jp": "ビク　容量20",
+   "en": "Creel (20)",
+   "notes": ""
+  },
+  {
+   "id": "menus_0045",
+   "offset": "0x0DEE58",
+   "ram": "0x8037D398",
+   "length": 21,
+   "refs": [
+    "word:0x0DFA54"
+   ],
+   "jp": "釣った魚を20匹携帯できます。",
+   "en": "Carry 20 fish you've caught.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0046",
+   "offset": "0x0DEE70",
+   "ram": "0x8037D3B0",
+   "length": 10,
+   "refs": [
+    "word:0x0DFA5C"
+   ],
+   "jp": "ビク　容量30",
+   "en": "Creel (30)",
+   "notes": ""
+  },
+  {
+   "id": "menus_0047",
+   "offset": "0x0DEE7C",
+   "ram": "0x8037D3BC",
+   "length": 21,
+   "refs": [
+    "word:0x0DFA60"
+   ],
+   "jp": "釣った魚を30匹携帯できます。",
+   "en": "Carry 30 fish you've caught.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0048",
+   "offset": "0x0DEE94",
+   "ram": "0x8037D3D4",
+   "length": 12,
+   "refs": [
+    "word:0x0DFA68"
+   ],
+   "jp": "クーラー　容量20",
+   "en": "Cooler (20)",
+   "notes": ""
+  },
+  {
+   "id": "menus_0049",
+   "offset": "0x0DEEA0",
+   "ram": "0x8037D3E0",
+   "length": 33,
+   "refs": [
+    "word:0x0DFA6C"
+   ],
+   "jp": "収穫魚を20匹携帯できる。<br>ビクより日持ちする。",
+   "en": "Carry 20 fish.\nKeeps them fresher than a creel.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0050",
+   "offset": "0x0DEEC4",
+   "ram": "0x8037D404",
+   "length": 12,
+   "refs": [
+    "word:0x0DFA74"
+   ],
+   "jp": "クーラー　容量30",
+   "en": "Cooler (30)",
+   "notes": ""
+  },
+  {
+   "id": "menus_0051",
+   "offset": "0x0DEED0",
+   "ram": "0x8037D410",
+   "length": 33,
+   "refs": [
+    "word:0x0DFA78"
+   ],
+   "jp": "収穫魚を30匹携帯できる。<br>ビクより日持ちする。",
+   "en": "Carry 30 fish.\nKeeps them fresher than a creel.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0052",
+   "offset": "0x0DEEF4",
+   "ram": "0x8037D434",
+   "length": 8,
+   "refs": [
+    "word:0x0DFA80"
+   ],
+   "jp": "キープボックス",
+   "en": "Keep Box",
+   "notes": ""
+  },
+  {
+   "id": "menus_0053",
+   "offset": "0x0DEEFC",
+   "ram": "0x8037D43C",
+   "length": 22,
+   "refs": [
+    "word:0x0DFA84"
+   ],
+   "jp": "収穫魚を一匹だけ保育できる。",
+   "en": "Keeps a single fish alive.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0054",
+   "offset": "0x0DEF14",
+   "ram": "0x8037D454",
+   "length": 7,
+   "refs": [
+    "word:0x0DFA8C"
+   ],
+   "jp": "魚水槽",
+   "en": "Fish Tank",
+   "notes": ""
+  },
+  {
+   "id": "menus_0055",
+   "offset": "0x0DEF1C",
+   "ram": "0x8037D45C",
+   "length": 22,
+   "refs": [
+    "word:0x0DFA90"
+   ],
+   "jp": "釣った魚を育成・鑑賞できます。",
+   "en": "Raise and watch the fish you catch.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0056",
+   "offset": "0x0DEF34",
+   "ram": "0x8037D474",
+   "length": 7,
+   "refs": [
+    "word:0x0DFA98"
+   ],
+   "jp": "集魚灯",
+   "en": "Fish Lamp",
+   "notes": ""
+  },
+  {
+   "id": "menus_0057",
+   "offset": "0x0DEF3C",
+   "ram": "0x8037D47C",
+   "length": 32,
+   "refs": [
+    "word:0x0DFA9C"
+   ],
+   "jp": "船で夜釣りの時に集魚・夜化の役目を担う。",
+   "en": "Draws fish when night fishing from a boat.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0058",
+   "offset": "0x0DEF5C",
+   "ram": "0x8037D49C",
+   "length": 6,
+   "refs": [
+    "word:0x0DFAA4"
+   ],
+   "jp": "寄せエサ",
+   "en": "Chum",
+   "notes": ""
+  },
+  {
+   "id": "menus_0059",
+   "offset": "0x0DEF64",
+   "ram": "0x8037D4A4",
+   "length": 22,
+   "refs": [
+    "word:0x0DFAA8"
+   ],
+   "jp": "まくと魚が寄ってきます。川魚用。",
+   "en": "Scatter it to draw fish. For river fish.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0060",
+   "offset": "0x0DEF7C",
+   "ram": "0x8037D4BC",
+   "length": 6,
+   "refs": [
+    "word:0x0DFAB0"
+   ],
+   "jp": "寄せエサ",
+   "en": "Chum",
+   "notes": ""
+  },
+  {
+   "id": "menus_0061",
+   "offset": "0x0DEF84",
+   "ram": "0x8037D4C4",
+   "length": 22,
+   "refs": [
+    "word:0x0DFAB4"
+   ],
+   "jp": "まくと魚が寄ってきます。川魚用。",
+   "en": "Scatter it to draw fish. For river fish.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0062",
+   "offset": "0x0DEF9C",
+   "ram": "0x8037D4DC",
+   "length": 6,
+   "refs": [
+    "word:0x0DFABC"
+   ],
+   "jp": "寄せエサ",
+   "en": "Chum",
+   "notes": ""
+  },
+  {
+   "id": "menus_0063",
+   "offset": "0x0DEFA4",
+   "ram": "0x8037D4E4",
+   "length": 22,
+   "refs": [
+    "word:0x0DFAC0"
+   ],
+   "jp": "まくと魚が寄ってきます。川魚用。",
+   "en": "Scatter it to draw fish. For river fish.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0064",
+   "offset": "0x0DEFBC",
+   "ram": "0x8037D4FC",
+   "length": 6,
+   "refs": [
+    "word:0x0DFAC8"
+   ],
+   "jp": "寄せエサ",
+   "en": "Chum",
+   "notes": ""
+  },
+  {
+   "id": "menus_0065",
+   "offset": "0x0DEFC4",
+   "ram": "0x8037D504",
+   "length": 22,
+   "refs": [
+    "word:0x0DFACC"
+   ],
+   "jp": "まくと魚が寄ってきます。川魚用。",
+   "en": "Scatter it to draw fish. For river fish.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0066",
+   "offset": "0x0DEFDC",
+   "ram": "0x8037D51C",
+   "length": 4,
+   "refs": [
+    "word:0x0DFAD4"
+   ],
+   "jp": "コマセ",
+   "en": "Komase Chum",
+   "notes": ""
+  },
+  {
+   "id": "menus_0067",
+   "offset": "0x0DEFE0",
+   "ram": "0x8037D520",
+   "length": 22,
+   "refs": [
+    "word:0x0DFAD8"
+   ],
+   "jp": "まくと魚が寄ってきます。海魚用。",
+   "en": "Scatter it to draw fish. For sea fish.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0068",
+   "offset": "0x0DEFF8",
+   "ram": "0x8037D538",
+   "length": 4,
+   "refs": [
+    "word:0x0DFAE0"
+   ],
+   "jp": "コマセ",
+   "en": "Komase Chum",
+   "notes": ""
+  },
+  {
+   "id": "menus_0069",
+   "offset": "0x0DEFFC",
+   "ram": "0x8037D53C",
+   "length": 22,
+   "refs": [
+    "word:0x0DFAE4"
+   ],
+   "jp": "まくと魚が寄ってきます。海魚用。",
+   "en": "Scatter it to draw fish. For sea fish.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0070",
+   "offset": "0x0DF014",
+   "ram": "0x8037D554",
+   "length": 4,
+   "refs": [
+    "word:0x0DFAEC"
+   ],
+   "jp": "コマセ",
+   "en": "Komase Chum",
+   "notes": ""
+  },
+  {
+   "id": "menus_0071",
+   "offset": "0x0DF018",
+   "ram": "0x8037D558",
+   "length": 22,
+   "refs": [
+    "word:0x0DFAF0"
+   ],
+   "jp": "まくと魚が寄ってきます。海魚用。",
+   "en": "Scatter it to draw fish. For sea fish.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0072",
+   "offset": "0x0DF030",
+   "ram": "0x8037D570",
+   "length": 4,
+   "refs": [
+    "word:0x0DFAF8"
+   ],
+   "jp": "コマセ",
+   "en": "Komase Chum",
+   "notes": ""
+  },
+  {
+   "id": "menus_0073",
+   "offset": "0x0DF034",
+   "ram": "0x8037D574",
+   "length": 22,
+   "refs": [
+    "word:0x0DFAFC"
+   ],
+   "jp": "まくと魚が寄ってきます。海魚用。",
+   "en": "Scatter it to draw fish. For sea fish.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0074",
+   "offset": "0x0DF04C",
+   "ram": "0x8037D58C",
+   "length": 11,
+   "refs": [
+    "word:0x0DFB04"
+   ],
+   "jp": "ダイビングライセンス",
+   "en": "Diving License",
+   "notes": ""
+  },
+  {
+   "id": "menus_0075",
+   "offset": "0x0DF058",
+   "ram": "0x8037D598",
+   "length": 20,
+   "refs": [
+    "word:0x0DFB08"
+   ],
+   "jp": "ダイビングを開始するのに必要。",
+   "en": "Required to go diving.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0076",
+   "offset": "0x0DF06C",
+   "ram": "0x8037D5AC",
+   "length": 11,
+   "refs": [
+    "word:0x0DFB10"
+   ],
+   "jp": "虫カゴ　容量5",
+   "en": "Bug Cage (5)",
+   "notes": ""
+  },
+  {
+   "id": "menus_0077",
+   "offset": "0x0DF078",
+   "ram": "0x8037D5B8",
+   "length": 22,
+   "refs": [
+    "word:0x0DFB14"
+   ],
+   "jp": "採集昆虫を5匹携帯できます。",
+   "en": "Carry 5 bugs you've caught.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0078",
+   "offset": "0x0DF090",
+   "ram": "0x8037D5D0",
+   "length": 12,
+   "refs": [
+    "word:0x0DFB1C"
+   ],
+   "jp": "虫カゴ　容量10",
+   "en": "Bug Cage (10)",
+   "notes": ""
+  },
+  {
+   "id": "menus_0079",
+   "offset": "0x0DF09C",
+   "ram": "0x8037D5DC",
+   "length": 23,
+   "refs": [
+    "word:0x0DFB20"
+   ],
+   "jp": "採集昆虫を10匹携帯できます。",
+   "en": "Carry 10 bugs you've caught.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0080",
+   "offset": "0x0DF0B4",
+   "ram": "0x8037D5F4",
+   "length": 11,
+   "refs": [
+    "word:0x0DFB28"
+   ],
+   "jp": "花カゴ　容量5",
+   "en": "Flower Basket (5)",
+   "notes": ""
+  },
+  {
+   "id": "menus_0081",
+   "offset": "0x0DF0C0",
+   "ram": "0x8037D600",
+   "length": 22,
+   "refs": [
+    "word:0x0DFB2C"
+   ],
+   "jp": "採集植物を5本携帯できます。",
+   "en": "Carry 5 plants you've picked.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0082",
+   "offset": "0x0DF0D8",
+   "ram": "0x8037D618",
+   "length": 12,
+   "refs": [
+    "word:0x0DFB34"
+   ],
+   "jp": "花カゴ　容量10",
+   "en": "Flower Basket (10)",
+   "notes": ""
+  },
+  {
+   "id": "menus_0083",
+   "offset": "0x0DF0E4",
+   "ram": "0x8037D624",
+   "length": 23,
+   "refs": [
+    "word:0x0DFB38"
+   ],
+   "jp": "採集植物を10本携帯できます。",
+   "en": "Carry 10 plants you've picked.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0084",
+   "offset": "0x0DF0FC",
+   "ram": "0x8037D63C",
+   "length": 12,
+   "refs": [
+    "word:0x0DFB40"
+   ],
+   "jp": "古い懐中時計",
+   "en": "Old Pocket Watch",
+   "notes": ""
+  },
+  {
+   "id": "menus_0085",
+   "offset": "0x0DF108",
+   "ram": "0x8037D648",
+   "length": 27,
+   "refs": [
+    "word:0x0DFB44"
+   ],
+   "jp": "現在の年月日時分秒を表示します。",
+   "en": "Shows the current date and time.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0086",
+   "offset": "0x0DF124",
+   "ram": "0x8037D664",
+   "length": 9,
+   "refs": [
+    "word:0x0DFB4C"
+   ],
+   "jp": "偏光眼鏡",
+   "en": "Polarized Glasses",
+   "notes": ""
+  },
+  {
+   "id": "menus_0087",
+   "offset": "0x0DF130",
+   "ram": "0x8037D670",
+   "length": 23,
+   "refs": [
+    "word:0x0DFB50"
+   ],
+   "jp": "装備後、魚影が見やすくなります。",
+   "en": "Wear them to see fish shadows easily.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0088",
+   "offset": "0x0DF148",
+   "ram": "0x8037D688",
+   "length": 9,
+   "refs": [
+    "word:0x0DFB58"
+   ],
+   "jp": "救命胴衣",
+   "en": "Life Jacket",
+   "notes": ""
+  },
+  {
+   "id": "menus_0089",
+   "offset": "0x0DF154",
+   "ram": "0x8037D694",
+   "length": 12,
+   "refs": [
+    "word:0x0DFB5C"
+   ],
+   "jp": "乗船時に必須",
+   "en": "Required on boats.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0090",
+   "offset": "0x0DF160",
+   "ram": "0x8037D6A0",
+   "length": 7,
+   "refs": [
+    "word:0x0DFB64"
+   ],
+   "jp": "革手袋",
+   "en": "Leather Gloves",
+   "notes": ""
+  },
+  {
+   "id": "menus_0091",
+   "offset": "0x0DF168",
+   "ram": "0x8037D6A8",
+   "length": 19,
+   "refs": [
+    "word:0x0DFB68"
+   ],
+   "jp": "狂暴な魚から手を守ります。",
+   "en": "Protect your hands from fierce fish.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0092",
+   "offset": "0x0DF17C",
+   "ram": "0x8037D6BC",
+   "length": 7,
+   "refs": [
+    "word:0x0DFB70"
+   ],
+   "jp": "磯足袋",
+   "en": "Rock Tabi",
+   "notes": ""
+  },
+  {
+   "id": "menus_0093",
+   "offset": "0x0DF184",
+   "ram": "0x8037D6C4",
+   "length": 21,
+   "refs": [
+    "word:0x0DFB74"
+   ],
+   "jp": "装備後、足場が安定します。",
+   "en": "Wear them for steadier footing.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0094",
+   "offset": "0x0DF19C",
+   "ram": "0x8037D6DC",
+   "length": 7,
+   "refs": [
+    "word:0x0DFB7C"
+   ],
+   "jp": "登山靴",
+   "en": "Hiking Boots",
+   "notes": ""
+  },
+  {
+   "id": "menus_0095",
+   "offset": "0x0DF1A4",
+   "ram": "0x8037D6E4",
+   "length": 18,
+   "refs": [
+    "word:0x0DFB80"
+   ],
+   "jp": "急勾配の移動が可能に",
+   "en": "Lets you climb steep slopes.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0096",
+   "offset": "0x0DF1B8",
+   "ram": "0x8037D6F8",
+   "length": 6,
+   "refs": [
+    "word:0x0DFB88"
+   ],
+   "jp": "ウエーダー",
+   "en": "Waders",
+   "notes": ""
+  },
+  {
+   "id": "menus_0097",
+   "offset": "0x0DF1C0",
+   "ram": "0x8037D700",
+   "length": 17,
+   "refs": [
+    "word:0x0DFB8C"
+   ],
+   "jp": "体感温度　寒さ緩和",
+   "en": "Feels warmer. Eases the cold.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0098",
+   "offset": "0x0DF1D4",
+   "ram": "0x8037D714",
+   "length": 4,
+   "refs": [
+    "word:0x0DFB94"
+   ],
+   "jp": "フィン",
+   "en": "Fins",
+   "notes": ""
+  },
+  {
+   "id": "menus_0099",
+   "offset": "0x0DF1D8",
+   "ram": "0x8037D718",
+   "length": 24,
+   "refs": [
+    "word:0x0DFB98"
+   ],
+   "jp": "泳ぎ時の負担緩和　泳ぎ達者に",
+   "en": "Makes swimming easier. Swim like a pro.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0100",
+   "offset": "0x0DF1F0",
+   "ram": "0x8037D730",
+   "length": 9,
+   "refs": [
+    "word:0x0DFBA0"
+   ],
+   "jp": "麦藁帽子",
+   "en": "Straw Hat",
+   "notes": ""
+  },
+  {
+   "id": "menus_0101",
+   "offset": "0x0DF1FC",
+   "ram": "0x8037D73C",
+   "length": 17,
+   "refs": [
+    "word:0x0DFBA4"
+   ],
+   "jp": "体感温度　暑さ緩和",
+   "en": "Feels cooler. Eases the heat.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0102",
+   "offset": "0x0DF210",
+   "ram": "0x8037D750",
+   "length": 5,
+   "refs": [
+    "word:0x0DFBAC"
+   ],
+   "jp": "ナデシコ",
+   "en": "Fringed Pink",
+   "notes": ""
+  },
+  {
+   "id": "menus_0103",
+   "offset": "0x0DF218",
+   "ram": "0x8037D758",
+   "length": 8,
+   "refs": [
+    "word:0x0DFBB0"
+   ],
+   "jp": "秋の七草",
+   "en": "One of the seven autumn flowers.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0104",
+   "offset": "0x0DF220",
+   "ram": "0x8037D760",
+   "length": 3,
+   "refs": [
+    "word:0x0DFBB8"
+   ],
+   "jp": "クズ",
+   "en": "Kudzu",
+   "notes": "real text (was false junk SKIP)"
+  },
+  {
+   "id": "menus_0105",
+   "offset": "0x0DF224",
+   "ram": "0x8037D764",
+   "length": 8,
+   "refs": [
+    "word:0x0DFBBC"
+   ],
+   "jp": "秋の七草",
+   "en": "One of the seven autumn flowers.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0106",
+   "offset": "0x0DF22C",
+   "ram": "0x8037D76C",
+   "length": 5,
+   "refs": [
+    "word:0x0DFBC4"
+   ],
+   "jp": "キキョウ",
+   "en": "Balloon Flower",
+   "notes": ""
+  },
+  {
+   "id": "menus_0107",
+   "offset": "0x0DF234",
+   "ram": "0x8037D774",
+   "length": 8,
+   "refs": [
+    "word:0x0DFBC8"
+   ],
+   "jp": "秋の七草",
+   "en": "One of the seven autumn flowers.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0108",
+   "offset": "0x0DF23C",
+   "ram": "0x8037D77C",
+   "length": 3,
+   "refs": [
+    "word:0x0DFBD0"
+   ],
+   "jp": "ハギ",
+   "en": "Bush Clover",
+   "notes": "real text (was false junk SKIP)"
+  },
+  {
+   "id": "menus_0109",
+   "offset": "0x0DF240",
+   "ram": "0x8037D780",
+   "length": 8,
+   "refs": [
+    "word:0x0DFBD4"
+   ],
+   "jp": "秋の七草",
+   "en": "One of the seven autumn flowers.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0110",
+   "offset": "0x0DF248",
+   "ram": "0x8037D788",
+   "length": 4,
+   "refs": [
+    "word:0x0DFBDC"
+   ],
+   "jp": "オバナ",
+   "en": "Pampas Grass",
+   "notes": ""
+  },
+  {
+   "id": "menus_0111",
+   "offset": "0x0DF24C",
+   "ram": "0x8037D78C",
+   "length": 8,
+   "refs": [
+    "word:0x0DFBE0"
+   ],
+   "jp": "秋の七草",
+   "en": "One of the seven autumn flowers.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0112",
+   "offset": "0x0DF254",
+   "ram": "0x8037D794",
+   "length": 6,
+   "refs": [
+    "word:0x0DFBE8"
+   ],
+   "jp": "オミナエシ",
+   "en": "Golden Lace",
+   "notes": ""
+  },
+  {
+   "id": "menus_0113",
+   "offset": "0x0DF25C",
+   "ram": "0x8037D79C",
+   "length": 8,
+   "refs": [
+    "word:0x0DFBEC"
+   ],
+   "jp": "秋の七草",
+   "en": "One of the seven autumn flowers.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0114",
+   "offset": "0x0DF264",
+   "ram": "0x8037D7A4",
+   "length": 6,
+   "refs": [
+    "word:0x0DFBF4"
+   ],
+   "jp": "フジバカマ",
+   "en": "Thoroughwort",
+   "notes": ""
+  },
+  {
+   "id": "menus_0115",
+   "offset": "0x0DF26C",
+   "ram": "0x8037D7AC",
+   "length": 8,
+   "refs": [
+    "word:0x0DFBF8"
+   ],
+   "jp": "秋の七草",
+   "en": "One of the seven autumn flowers.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0116",
+   "offset": "0x0DF274",
+   "ram": "0x8037D7B4",
+   "length": 9,
+   "refs": [
+    "word:0x0DFC00"
+   ],
+   "jp": "クマ除けの鐘",
+   "en": "Bear Bell",
+   "notes": ""
+  },
+  {
+   "id": "menus_0117",
+   "offset": "0x0DF280",
+   "ram": "0x8037D7C0",
+   "length": 22,
+   "refs": [
+    "word:0x0DFC04"
+   ],
+   "jp": "クマに出会う確率が低くなります。",
+   "en": "Makes meeting bears less likely.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0118",
+   "offset": "0x0DF298",
+   "ram": "0x8037D7D8",
+   "length": 9,
+   "refs": [
+    "word:0x0DFC0C"
+   ],
+   "jp": "ヘビ除けのヤニ",
+   "en": "Snake Repellent",
+   "notes": ""
+  },
+  {
+   "id": "menus_0119",
+   "offset": "0x0DF2A4",
+   "ram": "0x8037D7E4",
+   "length": 22,
+   "refs": [
+    "word:0x0DFC10"
+   ],
+   "jp": "ヘビに出会う確率が低くなります。",
+   "en": "Makes meeting snakes less likely.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0120",
+   "offset": "0x0DF2BC",
+   "ram": "0x8037D7FC",
+   "length": 10,
+   "refs": [
+    "word:0x0DFC18"
+   ],
+   "jp": "虫除けスプレー",
+   "en": "Bug Spray",
+   "notes": ""
+  },
+  {
+   "id": "menus_0121",
+   "offset": "0x0DF2C8",
+   "ram": "0x8037D808",
+   "length": 23,
+   "refs": [
+    "word:0x0DFC1C"
+   ],
+   "jp": "虫が寄ってこない。時間制限あり。",
+   "en": "Keeps bugs away. Time limit.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0122",
+   "offset": "0x0DF2E0",
+   "ram": "0x8037D820",
+   "length": 10,
+   "refs": [
+    "word:0x0DFC24"
+   ],
+   "jp": "蚊取り線香",
+   "en": "Mosquito Coil",
+   "notes": ""
+  },
+  {
+   "id": "menus_0123",
+   "offset": "0x0DF2EC",
+   "ram": "0x8037D82C",
+   "length": 31,
+   "refs": [
+    "word:0x0DFC28"
+   ],
+   "jp": "虫が寄ってこない。時間制限あり。半日持つ。",
+   "en": "Keeps bugs away. Lasts half a day.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0124",
+   "offset": "0x0DF30C",
+   "ram": "0x8037D84C",
+   "length": 13,
+   "refs": [
+    "word:0x0DFC30"
+   ],
+   "jp": "サメ除けの赤フンドシ",
+   "en": "Red Shark Loincloth",
+   "notes": ""
+  },
+  {
+   "id": "menus_0125",
+   "offset": "0x0DF31C",
+   "ram": "0x8037D85C",
+   "length": 19,
+   "refs": [
+    "word:0x0DFC34"
+   ],
+   "jp": "遊泳時にサメが寄ってこない。",
+   "en": "Keeps sharks away while swimming.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0126",
+   "offset": "0x0DF330",
+   "ram": "0x8037D870",
+   "length": 7,
+   "refs": [
+    "word:0x0DFC3C"
+   ],
+   "jp": "落とし物",
+   "en": "Lost Item",
+   "notes": ""
+  },
+  {
+   "id": "menus_0127",
+   "offset": "0x0DF338",
+   "ram": "0x8037D878",
+   "length": 36,
+   "refs": [
+    "word:0x0DFC40"
+   ],
+   "jp": "清流の最下部で落とされた物。<br>中流の最上部に。",
+   "en": "Dropped at the bottom of the Creek.\nTo the top of Midstream.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0128",
+   "offset": "0x0DF35C",
+   "ram": "0x8037D89C",
+   "length": 11,
+   "refs": [
+    "word:0x0DFC48"
+   ],
+   "jp": "お婆さんの日記",
+   "en": "Granny's Diary",
+   "notes": ""
+  },
+  {
+   "id": "menus_0129",
+   "offset": "0x0DF368",
+   "ram": "0x8037D8A8",
+   "length": 28,
+   "refs": [
+    "word:0x0DFC4C"
+   ],
+   "jp": "中流の村長と池の村長の誤解を解く。",
+   "en": "Clears up the Midstream and Pond mayors' misunderstanding.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0130",
+   "offset": "0x0DF384",
+   "ram": "0x8037D8C4",
+   "length": 5,
+   "refs": [
+    "word:0x0DFC54"
+   ],
+   "jp": "薬草",
+   "en": "Medicinal Herb",
+   "notes": ""
+  },
+  {
+   "id": "menus_0131",
+   "offset": "0x0DF38C",
+   "ram": "0x8037D8CC",
+   "length": 18,
+   "refs": [
+    "word:0x0DFC58"
+   ],
+   "jp": "蜂の巣イベントの解決物1",
+   "en": "Solves beehive event 1.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0132",
+   "offset": "0x0DF3A0",
+   "ram": "0x8037D8E0",
+   "length": 5,
+   "refs": [
+    "word:0x0DFC60"
+   ],
+   "jp": "種火",
+   "en": "Ember",
+   "notes": ""
+  },
+  {
+   "id": "menus_0133",
+   "offset": "0x0DF3A8",
+   "ram": "0x8037D8E8",
+   "length": 18,
+   "refs": [
+    "word:0x0DFC64"
+   ],
+   "jp": "蜂の巣イベントの解決物2",
+   "en": "Solves beehive event 2.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0134",
+   "offset": "0x0DF3BC",
+   "ram": "0x8037D8FC",
+   "length": 6,
+   "refs": [
+    "word:0x0DFC6C"
+   ],
+   "jp": "金メダル",
+   "en": "Gold Medal",
+   "notes": ""
+  },
+  {
+   "id": "menus_0135",
+   "offset": "0x0DF3C4",
+   "ram": "0x8037D904",
+   "length": 24,
+   "refs": [
+    "word:0x0DFC70"
+   ],
+   "jp": "湖のトライアスロンで優勝すると貰える。",
+   "en": "Given for winning the Lake triathlon.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0136",
+   "offset": "0x0DF3DC",
+   "ram": "0x8037D91C",
+   "length": 7,
+   "refs": [
+    "word:0x0DFC78"
+   ],
+   "jp": "シュノーケル",
+   "en": "Snorkel",
+   "notes": ""
+  },
+  {
+   "id": "menus_0137",
+   "offset": "0x0DF3E4",
+   "ram": "0x8037D924",
+   "length": 9,
+   "refs": [
+    "word:0x0DFC7C"
+   ],
+   "jp": "スキューバグッツ",
+   "en": "Scuba Gear",
+   "notes": ""
+  },
+  {
+   "id": "menus_0138",
+   "offset": "0x0DF3F0",
+   "ram": "0x8037D930",
+   "length": 7,
+   "refs": [
+    "word:0x0DFC84"
+   ],
+   "jp": "アクアラング",
+   "en": "Aqualung",
+   "notes": ""
+  },
+  {
+   "id": "menus_0139",
+   "offset": "0x0DF3F8",
+   "ram": "0x8037D938",
+   "length": 9,
+   "refs": [
+    "word:0x0DFC88"
+   ],
+   "jp": "スキューバグッツ",
+   "en": "Scuba Gear",
+   "notes": ""
+  },
+  {
+   "id": "menus_0140",
+   "offset": "0x0DF404",
+   "ram": "0x8037D944",
+   "length": 8,
+   "refs": [
+    "word:0x0DFC90"
+   ],
+   "jp": "ウエットスーツ",
+   "en": "Wetsuit",
+   "notes": ""
+  },
+  {
+   "id": "menus_0141",
+   "offset": "0x0DF40C",
+   "ram": "0x8037D94C",
+   "length": 9,
+   "refs": [
+    "word:0x0DFC94"
+   ],
+   "jp": "スキューバグッツ",
+   "en": "Scuba Gear",
+   "notes": ""
+  },
+  {
+   "id": "menus_0142",
+   "offset": "0x0DF418",
+   "ram": "0x8037D958",
+   "length": 5,
+   "refs": [
+    "word:0x0DFC9C"
+   ],
+   "jp": "オーバー",
+   "en": "Overcoat",
+   "notes": ""
+  },
+  {
+   "id": "menus_0143",
+   "offset": "0x0DF420",
+   "ram": "0x8037D960",
+   "length": 17,
+   "refs": [
+    "word:0x0DFCA0"
+   ],
+   "jp": "体感温度　寒さ緩和",
+   "en": "Feels warmer. Eases the cold.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0144",
+   "offset": "0x0DF434",
+   "ram": "0x8037D974",
+   "length": 5,
+   "refs": [
+    "word:0x0DFCA8"
+   ],
+   "jp": "小石",
+   "en": "Pebble",
+   "notes": ""
+  },
+  {
+   "id": "menus_0145",
+   "offset": "0x0DF43C",
+   "ram": "0x8037D97C",
+   "length": 18,
+   "refs": [
+    "word:0x0DFCAC"
+   ],
+   "jp": "動物への攻撃時に使用",
+   "en": "Used to attack animals.",
+   "notes": ""
+  },
+  {
+   "id": "menus_kDF450",
+   "offset": "0x0DF450",
+   "ram": "0x8037D990",
+   "length": 4,
+   "refs": [],
+   "jp": "棒",
+   "en": "Stick",
+   "notes": "single-kanji string missed by the dump (found 2026-11-23)"
+  },
+  {
+   "id": "menus_0146",
+   "offset": "0x0DF454",
+   "ram": "0x8037D994",
+   "length": 18,
+   "refs": [
+    "word:0x0DFCB8"
+   ],
+   "jp": "動物への攻撃時に使用",
+   "en": "Used to attack animals.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0147",
+   "offset": "0x0DF468",
+   "ram": "0x8037D9A8",
+   "length": 5,
+   "refs": [
+    "word:0x0DFCC0"
+   ],
+   "jp": "雪玉",
+   "en": "Snowball",
+   "notes": ""
+  },
+  {
+   "id": "menus_0148",
+   "offset": "0x0DF470",
+   "ram": "0x8037D9B0",
+   "length": 28,
+   "refs": [
+    "word:0x0DFCC4"
+   ],
+   "jp": "動物への攻撃時に使用　その場で集める",
+   "en": "Used to attack animals. Gather on the spot.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0149",
+   "offset": "0x0DF48C",
+   "ram": "0x8037D9CC",
+   "length": 3,
+   "refs": [
+    "word:0x0DFCCC"
+   ],
+   "jp": "ホネ",
+   "en": "Bone",
+   "notes": "real text (was false junk SKIP)"
+  },
+  {
+   "id": "menus_0150",
+   "offset": "0x0DF490",
+   "ram": "0x8037D9D0",
+   "length": 18,
+   "refs": [
+    "word:0x0DFCD0"
+   ],
+   "jp": "動物への攻撃時に使用",
+   "en": "Used to attack animals.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0151",
+   "offset": "0x0DF4A4",
+   "ram": "0x8037D9E4",
+   "length": 6,
+   "refs": [
+    "word:0x0DFCD8"
+   ],
+   "jp": "菜っ葉",
+   "en": "Greens",
+   "notes": ""
+  },
+  {
+   "id": "menus_0152",
+   "offset": "0x0DF4AC",
+   "ram": "0x8037D9EC",
+   "length": 23,
+   "refs": [
+    "word:0x0DFCDC"
+   ],
+   "jp": "動物への餌　プレイヤーは食べられない",
+   "en": "Food for animals. You can't eat it.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0153",
+   "offset": "0x0DF4C4",
+   "ram": "0x8037DA04",
+   "length": 4,
+   "refs": [
+    "word:0x0DFCE4"
+   ],
+   "jp": "カエル",
+   "en": "Frog",
+   "notes": ""
+  },
+  {
+   "id": "menus_0154",
+   "offset": "0x0DF4C8",
+   "ram": "0x8037DA08",
+   "length": 23,
+   "refs": [
+    "word:0x0DFCE8"
+   ],
+   "jp": "動物への餌　プレイヤーは食べられない",
+   "en": "Food for animals. You can't eat it.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0155",
+   "offset": "0x0DF4E0",
+   "ram": "0x8037DA20",
+   "length": 4,
+   "refs": [
+    "word:0x0DFCF0"
+   ],
+   "jp": "バッタ",
+   "en": "Grasshopper",
+   "notes": ""
+  },
+  {
+   "id": "menus_0156",
+   "offset": "0x0DF4E4",
+   "ram": "0x8037DA24",
+   "length": 23,
+   "refs": [
+    "word:0x0DFCF4"
+   ],
+   "jp": "動物への餌　プレイヤーは食べられない",
+   "en": "Food for animals. You can't eat it.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0157",
+   "offset": "0x0DF4FC",
+   "ram": "0x8037DA3C",
+   "length": 4,
+   "refs": [
+    "word:0x0DFCFC"
+   ],
+   "jp": "ミミズ",
+   "en": "Earthworm",
+   "notes": ""
+  },
+  {
+   "id": "menus_0158",
+   "offset": "0x0DF500",
+   "ram": "0x8037DA40",
+   "length": 23,
+   "refs": [
+    "word:0x0DFD00"
+   ],
+   "jp": "動物への餌　プレイヤーは食べられない",
+   "en": "Food for animals. You can't eat it.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0159",
+   "offset": "0x0DF518",
+   "ram": "0x8037DA58",
+   "length": 4,
+   "refs": [
+    "word:0x0DFD08"
+   ],
+   "jp": "チョウ",
+   "en": "Butterfly",
+   "notes": ""
+  },
+  {
+   "id": "menus_0160",
+   "offset": "0x0DF51C",
+   "ram": "0x8037DA5C",
+   "length": 23,
+   "refs": [
+    "word:0x0DFD0C"
+   ],
+   "jp": "動物への餌　プレイヤーは食べられない",
+   "en": "Food for animals. You can't eat it.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0161",
+   "offset": "0x0DF534",
+   "ram": "0x8037DA74",
+   "length": 6,
+   "refs": [
+    "word:0x0DFD14"
+   ],
+   "jp": "鳥の餌",
+   "en": "Bird Feed",
+   "notes": ""
+  },
+  {
+   "id": "menus_0162",
+   "offset": "0x0DF53C",
+   "ram": "0x8037DA7C",
+   "length": 23,
+   "refs": [
+    "word:0x0DFD18"
+   ],
+   "jp": "動物への餌　プレイヤーは食べられない",
+   "en": "Food for animals. You can't eat it.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0163",
+   "offset": "0x0DF554",
+   "ram": "0x8037DA94",
+   "length": 5,
+   "refs": [
+    "word:0x0DFD20"
+   ],
+   "jp": "パン屑",
+   "en": "Bread Crumbs",
+   "notes": ""
+  },
+  {
+   "id": "menus_0164",
+   "offset": "0x0DF55C",
+   "ram": "0x8037DA9C",
+   "length": 23,
+   "refs": [
+    "word:0x0DFD24"
+   ],
+   "jp": "動物への餌　プレイヤーは食べられない",
+   "en": "Food for animals. You can't eat it.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0165",
+   "offset": "0x0DF574",
+   "ram": "0x8037DAB4",
+   "length": 6,
+   "refs": [
+    "word:0x0DFD2C"
+   ],
+   "jp": "虫取り",
+   "en": "Bug Catching",
+   "notes": ""
+  },
+  {
+   "id": "menus_0166",
+   "offset": "0x0DF57C",
+   "ram": "0x8037DABC",
+   "length": 19,
+   "refs": [
+    "word:0x0DFD30"
+   ],
+   "jp": "メニューの絵　虫取りモード用",
+   "en": "Menu icon for bug catching mode.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0167",
+   "offset": "0x0DF590",
+   "ram": "0x8037DAD0",
+   "length": 5,
+   "refs": [
+    "word:0x0DFD38"
+   ],
+   "jp": "花つみ",
+   "en": "Flower Picking",
+   "notes": ""
+  },
+  {
+   "id": "menus_0168",
+   "offset": "0x0DF598",
+   "ram": "0x8037DAD8",
+   "length": 18,
+   "refs": [
+    "word:0x0DFD3C"
+   ],
+   "jp": "メニューの絵　花つみモード用",
+   "en": "Menu icon for flower picking mode.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0169",
+   "offset": "0x0DF5AC",
+   "ram": "0x8037DAEC",
+   "length": 5,
+   "refs": [
+    "word:0x0DFD44"
+   ],
+   "jp": "移動",
+   "en": "Travel",
+   "notes": ""
+  },
+  {
+   "id": "menus_0170",
+   "offset": "0x0DF5B4",
+   "ram": "0x8037DAF4",
+   "length": 18,
+   "refs": [
+    "word:0x0DFD48"
+   ],
+   "jp": "メニューの絵　移動モード用",
+   "en": "Menu icon for travel mode.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0171",
+   "offset": "0x0DF5C8",
+   "ram": "0x8037DB08",
+   "length": 6,
+   "refs": [
+    "word:0x0DFD50"
+   ],
+   "jp": "落ち葉",
+   "en": "Fallen Leaves",
+   "notes": ""
+  },
+  {
+   "id": "menus_0172",
+   "offset": "0x0DF5D0",
+   "ram": "0x8037DB10",
+   "length": 17,
+   "refs": [
+    "word:0x0DFD54"
+   ],
+   "jp": "よく燃えそうな枯れ葉です。",
+   "en": "Dry leaves that look like they'd burn well.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0173",
+   "offset": "0x0DF5E4",
+   "ram": "0x8037DB24",
+   "length": 5,
+   "refs": [
+    "word:0x0DFD5C"
+   ],
+   "jp": "ヤキイモ",
+   "en": "Roasted Sweet Potato",
+   "notes": ""
+  },
+  {
+   "id": "menus_0174",
+   "offset": "0x0DF5EC",
+   "ram": "0x8037DB2C",
+   "length": 14,
+   "refs": [
+    "word:0x0DFD60"
+   ],
+   "jp": "おいしそうなヤキイモです。",
+   "en": "A tasty-looking roasted sweet potato.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0175",
+   "offset": "0x0DF5FC",
+   "ram": "0x8037DB3C",
+   "length": 5,
+   "refs": [
+    "word:0x0DFD68"
+   ],
+   "jp": "宝くじ",
+   "en": "Lottery Ticket",
+   "notes": ""
+  },
+  {
+   "id": "menus_0176",
+   "offset": "0x0DF604",
+   "ram": "0x8037DB44",
+   "length": 24,
+   "refs": [
+    "word:0x0DFD6C"
+   ],
+   "jp": "抽選所で景品と交換してくれます。",
+   "en": "Trade it for a prize at the lottery booth.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0177",
+   "offset": "0x0DF61C",
+   "ram": "0x8037DB5C",
+   "length": 5,
+   "refs": [
+    "word:0x0DFD74"
+   ],
+   "jp": "銅像",
+   "en": "Bronze Statue",
+   "notes": ""
+  },
+  {
+   "id": "menus_0178",
+   "offset": "0x0DF624",
+   "ram": "0x8037DB64",
+   "length": 18,
+   "refs": [
+    "word:0x0DFD78"
+   ],
+   "jp": "金属製の立派な像です。",
+   "en": "A fine statue made of metal.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0179",
+   "offset": "0x0DF638",
+   "ram": "0x8037DB78",
+   "length": 9,
+   "refs": [
+    "word:0x0DFD80"
+   ],
+   "jp": "大工道具",
+   "en": "Carpentry Tools",
+   "notes": ""
+  },
+  {
+   "id": "menus_0180",
+   "offset": "0x0DF644",
+   "ram": "0x8037DB84",
+   "length": 20,
+   "refs": [
+    "word:0x0DFD84"
+   ],
+   "jp": "使い易そうな大工道具です。",
+   "en": "Carpentry tools that look easy to use.",
+   "notes": ""
+  },
+  {
+   "id": "menus_kDF658",
+   "offset": "0x0DF658",
+   "ram": "0x8037DB98",
+   "length": 4,
+   "refs": [],
+   "jp": "笠",
+   "en": "Straw Hat",
+   "notes": "single-kanji string missed by the dump (found 2026-11-23)"
+  },
+  {
+   "id": "menus_0181",
+   "offset": "0x0DF65C",
+   "ram": "0x8037DB9C",
+   "length": 21,
+   "refs": [
+    "word:0x0DFD90"
+   ],
+   "jp": "日差しや雨をしのげそうな笠です。",
+   "en": "A straw hat to keep off sun and rain.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0182",
+   "offset": "0x0DF674",
+   "ram": "0x8037DBB4",
+   "length": 5,
+   "refs": [
+    "word:0x0DFD98"
+   ],
+   "jp": "宝くじ",
+   "en": "Lottery Ticket",
+   "notes": ""
+  },
+  {
+   "id": "menus_0183",
+   "offset": "0x0DF67C",
+   "ram": "0x8037DBBC",
+   "length": 24,
+   "refs": [
+    "word:0x0DFD9C"
+   ],
+   "jp": "抽選所で景品と交換してくれます。",
+   "en": "Trade it for a prize at the lottery booth.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0184",
+   "offset": "0x0DF694",
+   "ram": "0x8037DBD4",
+   "length": 9,
+   "refs": [
+    "word:0x0DFDA4"
+   ],
+   "jp": "通行手形",
+   "en": "Travel Pass",
+   "notes": ""
+  },
+  {
+   "id": "menus_0185",
+   "offset": "0x0DF6A0",
+   "ram": "0x8037DBE0",
+   "length": 21,
+   "refs": [
+    "word:0x0DFDA8"
+   ],
+   "jp": "沼へ行くための通行手形です。",
+   "en": "A travel pass for going to the Marsh.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0186",
+   "offset": "0x0DF6B8",
+   "ram": "0x8037DBF8",
+   "length": 5,
+   "refs": [
+    "word:0x0DFDB0"
+   ],
+   "jp": "石ころ",
+   "en": "Pebble",
+   "notes": ""
+  },
+  {
+   "id": "menus_0187",
+   "offset": "0x0DF6C0",
+   "ram": "0x8037DC00",
+   "length": 13,
+   "refs": [
+    "word:0x0DFDB4"
+   ],
+   "jp": "普通の石ころです。",
+   "en": "An ordinary pebble.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0188",
+   "offset": "0x0DF6D0",
+   "ram": "0x8037DC10",
+   "length": 5,
+   "refs": [
+    "word:0x0DFDBC"
+   ],
+   "jp": "石けん",
+   "en": "Soap",
+   "notes": ""
+  },
+  {
+   "id": "menus_0189",
+   "offset": "0x0DF6D8",
+   "ram": "0x8037DC18",
+   "length": 13,
+   "refs": [
+    "word:0x0DFDC0"
+   ],
+   "jp": "普通の石けんです。",
+   "en": "An ordinary bar of soap.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0190",
+   "offset": "0x0DF6E8",
+   "ram": "0x8037DC28",
+   "length": 6,
+   "refs": [
+    "word:0x0DFDC8"
+   ],
+   "jp": "赤い石",
+   "en": "Red Stone",
+   "notes": ""
+  },
+  {
+   "id": "menus_0191",
+   "offset": "0x0DF6F0",
+   "ram": "0x8037DC30",
+   "length": 19,
+   "refs": [
+    "word:0x0DFDCC"
+   ],
+   "jp": "赤く光るとてもキレイな石です。",
+   "en": "A beautiful stone that glows red.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0192",
+   "offset": "0x0DF704",
+   "ram": "0x8037DC44",
+   "length": 6,
+   "refs": [
+    "word:0x0DFDD4"
+   ],
+   "jp": "青い石",
+   "en": "Blue Stone",
+   "notes": ""
+  },
+  {
+   "id": "menus_0193",
+   "offset": "0x0DF70C",
+   "ram": "0x8037DC4C",
+   "length": 19,
+   "refs": [
+    "word:0x0DFDD8"
+   ],
+   "jp": "青く光るとてもキレイな石です。",
+   "en": "A beautiful stone that glows blue.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0194",
+   "offset": "0x0DF720",
+   "ram": "0x8037DC60",
+   "length": 6,
+   "refs": [
+    "word:0x0DFDE0"
+   ],
+   "jp": "白い石",
+   "en": "White Stone",
+   "notes": ""
+  },
+  {
+   "id": "menus_0195",
+   "offset": "0x0DF728",
+   "ram": "0x8037DC68",
+   "length": 19,
+   "refs": [
+    "word:0x0DFDE4"
+   ],
+   "jp": "白く光るとてもキレイな石です。",
+   "en": "A beautiful stone that glows white.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0196",
+   "offset": "0x0DF73C",
+   "ram": "0x8037DC7C",
+   "length": 6,
+   "refs": [
+    "word:0x0DFDEC"
+   ],
+   "jp": "緑の石",
+   "en": "Green Stone",
+   "notes": ""
+  },
+  {
+   "id": "menus_0197",
+   "offset": "0x0DF744",
+   "ram": "0x8037DC84",
+   "length": 19,
+   "refs": [
+    "word:0x0DFDF0"
+   ],
+   "jp": "緑に光るとてもキレイな石です。",
+   "en": "A beautiful stone that glows green.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0198",
+   "offset": "0x0DF758",
+   "ram": "0x8037DC98",
+   "length": 6,
+   "refs": [
+    "word:0x0DFDF8"
+   ],
+   "jp": "金の石",
+   "en": "Gold Stone",
+   "notes": ""
+  },
+  {
+   "id": "menus_0199",
+   "offset": "0x0DF760",
+   "ram": "0x8037DCA0",
+   "length": 21,
+   "refs": [
+    "word:0x0DFDFC"
+   ],
+   "jp": "金色に光るとてもキレイな石です。",
+   "en": "A beautiful stone that glows gold.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0200",
+   "offset": "0x0DF778",
+   "ram": "0x8037DCB8",
+   "length": 6,
+   "refs": [
+    "word:0x0DFE04"
+   ],
+   "jp": "黒の石",
+   "en": "Black Stone",
+   "notes": ""
+  },
+  {
+   "id": "menus_0201",
+   "offset": "0x0DF780",
+   "ram": "0x8037DCC0",
+   "length": 19,
+   "refs": [
+    "word:0x0DFE08"
+   ],
+   "jp": "黒く光るとてもキレイな石です。",
+   "en": "A beautiful stone that glows black.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0202",
+   "offset": "0x0DF794",
+   "ram": "0x8037DCD4",
+   "length": 6,
+   "refs": [
+    "word:0x0DFE10"
+   ],
+   "jp": "銅の石",
+   "en": "Copper Stone",
+   "notes": ""
+  },
+  {
+   "id": "menus_0203",
+   "offset": "0x0DF79C",
+   "ram": "0x8037DCDC",
+   "length": 21,
+   "refs": [
+    "word:0x0DFE14"
+   ],
+   "jp": "銅色に光るとてもキレイな石です。",
+   "en": "A beautiful stone that glows copper.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0204",
+   "offset": "0x0DF7B4",
+   "ram": "0x8037DCF4",
+   "length": 5,
+   "refs": [
+    "word:0x0DFE1C"
+   ],
+   "jp": "珊瑚",
+   "en": "Coral",
+   "notes": ""
+  },
+  {
+   "id": "menus_0205",
+   "offset": "0x0DF7BC",
+   "ram": "0x8037DCFC",
+   "length": 15,
+   "refs": [
+    "word:0x0DFE20"
+   ],
+   "jp": "とても美しい珊瑚です。",
+   "en": "Very beautiful coral.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0206",
+   "offset": "0x0DF7CC",
+   "ram": "0x8037DD0C",
+   "length": 8,
+   "refs": [
+    "word:0x0DFE28"
+   ],
+   "jp": "河童の皿",
+   "en": "Kappa's Plate",
+   "notes": ""
+  },
+  {
+   "id": "menus_0207",
+   "offset": "0x0DF7D4",
+   "ram": "0x8037DD14",
+   "length": 19,
+   "refs": [
+    "word:0x0DFE2C"
+   ],
+   "jp": "カッパの頭にのっているお皿です。",
+   "en": "The plate that sits on a kappa's head.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0208",
+   "offset": "0x0DF7E8",
+   "ram": "0x8037DD28",
+   "length": 9,
+   "refs": [
+    "word:0x0DFE34"
+   ],
+   "jp": "昆虫水槽",
+   "en": "Bug Tank",
+   "notes": ""
+  },
+  {
+   "id": "menus_0209",
+   "offset": "0x0DF7F4",
+   "ram": "0x8037DD34",
+   "length": 24,
+   "refs": [
+    "word:0x0DFE38"
+   ],
+   "jp": "採集した虫を育成・鑑賞できます。",
+   "en": "Raise and watch the bugs you catch.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0210",
+   "offset": "0x0DF80C",
+   "ram": "0x8037DD4C",
+   "length": 5,
+   "refs": [
+    "word:0x0DFE40"
+   ],
+   "jp": "新聞",
+   "en": "Newspaper",
+   "notes": ""
+  },
+  {
+   "id": "menus_0211",
+   "offset": "0x0DF814",
+   "ram": "0x8037DD54",
+   "length": 15,
+   "refs": [
+    "word:0x0DFE44"
+   ],
+   "jp": "釣り情報が見れます。",
+   "en": "Read the fishing news.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0212",
+   "offset": "0x0DF824",
+   "ram": "0x8037DD64",
+   "length": 8,
+   "refs": [
+    "word:0x0DFE4C"
+   ],
+   "jp": "釣り新聞",
+   "en": "Fishing News",
+   "notes": ""
+  },
+  {
+   "id": "menus_0213",
+   "offset": "0x0DF82C",
+   "ram": "0x8037DD6C",
+   "length": 18,
+   "refs": [
+    "word:0x0DFE50"
+   ],
+   "jp": "釣りの情報が載っています。",
+   "en": "Full of fishing information.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0214",
+   "offset": "0x0DF840",
+   "ram": "0x8037DD80",
+   "length": 7,
+   "refs": [
+    "word:0x0DFE58"
+   ],
+   "jp": "七草カゴ",
+   "en": "Herb Basket",
+   "notes": ""
+  },
+  {
+   "id": "menus_0215",
+   "offset": "0x0DF848",
+   "ram": "0x8037DD88",
+   "length": 15,
+   "refs": [
+    "word:0x0DFE5C"
+   ],
+   "jp": "七草用の花カゴです。",
+   "en": "A flower basket for the seven herbs.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0216",
+   "offset": "0x0DF858",
+   "ram": "0x8037DD98",
+   "length": 9,
+   "refs": [
+    "word:0x0DFE64"
+   ],
+   "jp": "ナミテントウカゴ",
+   "en": "Ladybug Cage",
+   "notes": ""
+  },
+  {
+   "id": "menus_0217",
+   "offset": "0x0DF864",
+   "ram": "0x8037DDA4",
+   "length": 19,
+   "refs": [
+    "word:0x0DFE68"
+   ],
+   "jp": "ナミテントウムシ用の虫カゴです。",
+   "en": "A bug cage for Asian lady beetles.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0218",
+   "offset": "0x0DF878",
+   "ram": "0x8037DDB8",
+   "length": 8,
+   "refs": [
+    "word:0x0DFE70"
+   ],
+   "jp": "光る石袋",
+   "en": "Glowing Stone Bag",
+   "notes": ""
+  },
+  {
+   "id": "menus_0219",
+   "offset": "0x0DF880",
+   "ram": "0x8037DDC0",
+   "length": 19,
+   "refs": [
+    "word:0x0DFE74"
+   ],
+   "jp": "光る石を入れるための袋です。",
+   "en": "A bag for holding glowing stones.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0220",
+   "offset": "0x0DF894",
+   "ram": "0x8037DDD4",
+   "length": 7,
+   "refs": [
+    "word:0x0DFE7C"
+   ],
+   "jp": "通信簿",
+   "en": "Report Card",
+   "notes": ""
+  },
+  {
+   "id": "menus_0221",
+   "offset": "0x0DF89C",
+   "ram": "0x8037DDDC",
+   "length": 18,
+   "refs": [
+    "word:0x0DFE80"
+   ],
+   "jp": "1年間の評価が見れます。",
+   "en": "View your evaluation for the year.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0222",
+   "offset": "0x0DF8B0",
+   "ram": "0x8037DDF0",
+   "length": 14,
+   "refs": [
+    "word:0x0DFE88"
+   ],
+   "jp": "コントローラパック水槽",
+   "en": "Controller Pak Tank",
+   "notes": ""
+  },
+  {
+   "id": "menus_0223",
+   "offset": "0x0DF8C0",
+   "ram": "0x8037DE00",
+   "length": 21,
+   "refs": [
+    "word:0x0DFE8C"
+   ],
+   "jp": "コントローラパックに水槽を保存。",
+   "en": "Save a tank to the Controller Pak.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0224",
+   "offset": "0x0DF8D8",
+   "ram": "0x8037DE18",
+   "length": 7,
+   "refs": [
+    "word:0x0DFE94"
+   ],
+   "jp": "魚水槽",
+   "en": "Fish Tank",
+   "notes": ""
+  },
+  {
+   "id": "menus_0225",
+   "offset": "0x0DF8E0",
+   "ram": "0x8037DE20",
+   "length": 24,
+   "refs": [
+    "word:0x0DFE98"
+   ],
+   "jp": "採集した魚を育成・鑑賞できます。",
+   "en": "Raise and watch the fish you catch.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0226",
+   "offset": "0x0DF8F8",
+   "ram": "0x8037DE38",
+   "length": 9,
+   "refs": [
+    "word:0x0DFEA0"
+   ],
+   "jp": "昆虫水槽",
+   "en": "Bug Tank",
+   "notes": ""
+  },
+  {
+   "id": "menus_0227",
+   "offset": "0x0DF904",
+   "ram": "0x8037DE44",
+   "length": 24,
+   "refs": [
+    "word:0x0DFEA4"
+   ],
+   "jp": "採集した虫を育成・鑑賞できます。",
+   "en": "Raise and watch the bugs you catch.",
+   "notes": ""
+  },
+  {
+   "id": "menus_kDF91C",
+   "offset": "0x0DF91C",
+   "ram": "0x8037DE5C",
+   "length": 4,
+   "refs": [],
+   "jp": "笠",
+   "en": "Straw Hat",
+   "notes": "single-kanji string missed by the dump (found 2026-11-23)"
+  },
+  {
+   "id": "menus_0228",
+   "offset": "0x0DF920",
+   "ram": "0x8037DE60",
+   "length": 10,
+   "refs": [
+    "word:0x0DFEB0"
+   ],
+   "jp": "売り切れです。",
+   "en": "Sold out.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0229",
+   "offset": "0x0DF92C",
+   "ram": "0x8037DE6C",
+   "length": 7,
+   "refs": [
+    "word:0x0DFEB8"
+   ],
+   "jp": "通信簿",
+   "en": "Report Card",
+   "notes": ""
+  },
+  {
+   "id": "menus_0230",
+   "offset": "0x0DF934",
+   "ram": "0x8037DE74",
+   "length": 17,
+   "refs": [
+    "word:0x0DFEBC"
+   ],
+   "jp": "一年間の成績表です。",
+   "en": "Your report card for the year.",
+   "notes": ""
+  },
+  {
+   "id": "menus_0231",
+   "offset": "0x0E1CB6",
+   "ram": "0x803801F6",
+   "length": 5,
+   "refs": [],
+   "jp": "ずずすあ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  }
+ ]
+}

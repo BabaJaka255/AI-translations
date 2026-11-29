@@ -1,0 +1,100 @@
+@story_0012
+Rumble, rumble... RUMBLE RUMBLE!
+
+@story_0013
+{name} set out to catch the River King!
+
+@story_0014
+Dad:
+An earthquake!!!
+
+@story_0015
+Dad:
+Everybody okay?
+
+@story_0016
+Dad:
+The priest at the shrine says the quakes are caused by a huge fish thrashing around underground. Supposedly it's the River King of these parts.
+
+@story_0017
+A River King big enough to cause earthquakes... That won't be an easy catch.
+
+@story_0018
+Everyone:
+We're fine!
+
+@story_0019
+{name}:
+...Hey, Dad. What makes earthquakes happen?
+
+@story_0020
+{name}:
+...All right! I'm gonna catch that fish myself!
+
+@story_0021
+Fishing for a River King isn't like normal fishing. You might never even get to meet it...
+
+@story_0022
+Mom:
+Thrashing around underground? River Kings sure are rowdy these days.
+
+@story_0023
+I wonder if there really is a River King that causes earthquakes.
+
+@story_0024
+Sis:
+So many earthquakes lately. Ugh!
+
+@story_0025
+You're going to catch the River King? That's so cool, big brother!
+
+@story_0026
+Lil Sis:
+Wow, that earthquake was huge!
+
+@story_0027
+{name}, if you want to catch the River King, you'd better be able to catch every other fish with your eyes closed first.
+
+@story_0028
+Bro:
+Yeah. Had to be at least a 5.
+
+@story_0029
+Meow, meow.
+
+@story_0030
+Zappa:
+Meow, meow.
+
+@story_0031
+One day, Shigesato from next door came to visit...
+
+@story_0032
+{name} set out to catch the River King!
+
+@story_0033
+Shigesato:
+Hey, {name}!
+
+@story_0034
+Shigesato:
+Nope, not even close. Have you heard of the fish they call the legendary River King?
+
+@story_0035
+Shigesato:
+Yep, the River King. They say it's a redspot trout that went to sea and got HUGE, and when it comes back up the river to spawn, that's what they call it. It barely eats while it's spawning, so it's SUPER hard to catch. Guess the only one who can catch it is me, the boy-genius angler. See ya!
+
+@story_0036
+{name}:
+Oh, it's you, Shigesato. Let me guess, you want to go fishing again?
+
+@story_0037
+{name}:
+R-River King?
+
+@story_0038
+{name}:
+...Hmm, hmmm! All right! I'm the one who's gonna catch the River King!
+
+@story_0039
+Big talk from someone who's never beaten Shigesato even once!

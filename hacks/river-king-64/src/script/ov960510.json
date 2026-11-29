@@ -1,0 +1,82 @@
+{
+ "block": "ov960510",
+ "segment": "ov960510",
+ "entries": [
+  {
+   "id": "ov960510_0000",
+   "offset": "0x964CBC",
+   "ram": "0x801E659C",
+   "length": 13,
+   "refs": [
+    "word:0x97AC78"
+   ],
+   "jp": "げ<br>エ2ド0貧[08][07]ヂキ",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "ov960510_0001",
+   "offset": "0x97A590",
+   "ram": "0x801FBE70",
+   "length": 21,
+   "refs": [
+    "pair:0x97238C",
+    "pair:0x978554"
+   ],
+   "jp": "がぎぐげござじずぜぞだぢづでどばびぶべぼ",
+   "en": "",
+   "notes": "SKIP: name-entry kana table (handled in build.py)"
+  },
+  {
+   "id": "ov960510_0002",
+   "offset": "0x97A5A5",
+   "ram": "0x801FBE85",
+   "length": 21,
+   "refs": [
+    "pair:0x9723AC",
+    "pair:0x978574"
+   ],
+   "jp": "ガギグゲゴザジズゼゾダヂヅデドバビブベボ",
+   "en": "",
+   "notes": "SKIP: name-entry kana table (handled in build.py)"
+  },
+  {
+   "id": "ov960510_0003",
+   "offset": "0x97A5BC",
+   "ram": "0x801FBE9C",
+   "length": 6,
+   "refs": [
+    "pair:0x9723CC",
+    "pair:0x978594"
+   ],
+   "jp": "ぱぴぷぺぽ",
+   "en": "",
+   "notes": "SKIP: name-entry kana table (handled in build.py)"
+  },
+  {
+   "id": "ov960510_0004",
+   "offset": "0x97A5C2",
+   "ram": "0x801FBEA2",
+   "length": 6,
+   "refs": [
+    "pair:0x9723EC",
+    "pair:0x9785B4"
+   ],
+   "jp": "パピプペポ",
+   "en": "",
+   "notes": "SKIP: name-entry kana table (handled in build.py)"
+  },
+  {
+   "id": "ov960510_0005",
+   "offset": "0x97ADDC",
+   "ram": "0x801FC6BC",
+   "length": 11,
+   "refs": [
+    "pair:0x973364"
+   ],
+   "jp": "ョヨラリルＡ㎏％／Ｂ",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  }
+ ]
+}

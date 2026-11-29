@@ -1,0 +1,600 @@
+{
+ "block": "ov2bee50",
+ "segment": "ov2BEE50",
+ "entries": [
+  {
+   "id": "ov2bee50_0000",
+   "offset": "0x2C1284",
+   "ram": "0x801E4224",
+   "length": 5,
+   "refs": [
+    "word:0x309968"
+   ],
+   "jp": "[08][07]スゴ",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "ov2bee50_0001",
+   "offset": "0x2C1390",
+   "ram": "0x801E4330",
+   "length": 5,
+   "refs": [
+    "word:0x309970"
+   ],
+   "jp": "[08][07]ズ<name>",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "ov2bee50_0002",
+   "offset": "0x2C1398",
+   "ram": "0x801E4338",
+   "length": 5,
+   "refs": [
+    "word:0x309974"
+   ],
+   "jp": "[08][07]ズ<name>",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "ov2bee50_0003",
+   "offset": "0x2C13A0",
+   "ram": "0x801E4340",
+   "length": 5,
+   "refs": [
+    "word:0x309978"
+   ],
+   "jp": "[08][07]ズ<name>",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "ov2bee50_0004",
+   "offset": "0x2C1408",
+   "ram": "0x801E43A8",
+   "length": 5,
+   "refs": [
+    "word:0x309988"
+   ],
+   "jp": "[08][07]ズ<name>",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "ov2bee50_0005",
+   "offset": "0x2C1430",
+   "ram": "0x801E43D0",
+   "length": 5,
+   "refs": [
+    "word:0x309990"
+   ],
+   "jp": "[08][07]ズ<name>",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "ov2bee50_0006",
+   "offset": "0x2C14C4",
+   "ram": "0x801E4464",
+   "length": 5,
+   "refs": [
+    "word:0x3099A0"
+   ],
+   "jp": "[08][07]ズほ",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "ov2bee50_0007",
+   "offset": "0x2C14CC",
+   "ram": "0x801E446C",
+   "length": 5,
+   "refs": [
+    "word:0x3099A4"
+   ],
+   "jp": "[08][07]ズほ",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "ov2bee50_0008",
+   "offset": "0x2C14D4",
+   "ram": "0x801E4474",
+   "length": 5,
+   "refs": [
+    "word:0x3099A8"
+   ],
+   "jp": "[08][07]ズほ",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "ov2bee50_0009",
+   "offset": "0x2C1560",
+   "ram": "0x801E4500",
+   "length": 5,
+   "refs": [
+    "word:0x3099B8"
+   ],
+   "jp": "[08][07]ズほ",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "ov2bee50_0010",
+   "offset": "0x2C1594",
+   "ram": "0x801E4534",
+   "length": 5,
+   "refs": [
+    "word:0x3099C0"
+   ],
+   "jp": "[08][07]ズほ",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "ov2bee50_0011",
+   "offset": "0x2DD9E4",
+   "ram": "0x80200984",
+   "length": 3,
+   "refs": [
+    "word:0x309CF4"
+   ],
+   "jp": "グル",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "ov2bee50_0012",
+   "offset": "0x2DDA14",
+   "ram": "0x802009B4",
+   "length": 3,
+   "refs": [
+    "word:0x309CF8"
+   ],
+   "jp": "グル",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "ov2bee50_0013",
+   "offset": "0x2DDA48",
+   "ram": "0x802009E8",
+   "length": 3,
+   "refs": [
+    "word:0x309CFC"
+   ],
+   "jp": "グル",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "ov2bee50_0014",
+   "offset": "0x2DDA78",
+   "ram": "0x80200A18",
+   "length": 3,
+   "refs": [
+    "word:0x309D1C",
+    "word:0x309D20",
+    "word:0x309D24"
+   ],
+   "jp": "ダル",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "ov2bee50_0015",
+   "offset": "0x2DDA90",
+   "ram": "0x80200A30",
+   "length": 3,
+   "refs": [
+    "word:0x309D00",
+    "word:0x309D04",
+    "word:0x309D08",
+    "word:0x309D0C",
+    "word:0x309D10",
+    "word:0x309D14",
+    "word:0x309D18"
+   ],
+   "jp": "ダル",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "ov2bee50_0016",
+   "offset": "0x2E6DAC",
+   "ram": "0x80209D4C",
+   "length": 11,
+   "refs": [
+    "word:0x309DE0"
+   ],
+   "jp": "げ[03]エ34べモケヘレ",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "ov2bee50_0017",
+   "offset": "0x2E6DC0",
+   "ram": "0x80209D60",
+   "length": 11,
+   "refs": [
+    "word:0x309DE4"
+   ],
+   "jp": "げ[03]エ34べモチヘレ",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "ov2bee50_0018",
+   "offset": "0x2E6DD4",
+   "ram": "0x80209D74",
+   "length": 11,
+   "refs": [
+    "word:0x309DE8"
+   ],
+   "jp": "げ[03]エ34べモパヘレ",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "ov2bee50_0019",
+   "offset": "0x2E6DE8",
+   "ram": "0x80209D88",
+   "length": 11,
+   "refs": [
+    "word:0x309DEC"
+   ],
+   "jp": "げ[03]エ34べモメヘレ",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "ov2bee50_0020",
+   "offset": "0x2E6DFC",
+   "ram": "0x80209D9C",
+   "length": 11,
+   "refs": [
+    "word:0x309DF0"
+   ],
+   "jp": "げ[03]エ34べモ・ヘレ",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "ov2bee50_0021",
+   "offset": "0x2E6E10",
+   "ram": "0x80209DB0",
+   "length": 11,
+   "refs": [
+    "word:0x309DF4"
+   ],
+   "jp": "げ[03]エ34べモ㎏ヘレ",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "ov2bee50_0022",
+   "offset": "0x2E6E24",
+   "ram": "0x80209DC4",
+   "length": 11,
+   "refs": [
+    "word:0x309DF8"
+   ],
+   "jp": "げ[03]エ34べモ］ヘレ",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "ov2bee50_0023",
+   "offset": "0x2E6E4C",
+   "ram": "0x80209DEC",
+   "length": 11,
+   "refs": [
+    "word:0x309E00"
+   ],
+   "jp": "げ[03]エ34べャ[08]ヘレ",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "ov2bee50_0024",
+   "offset": "0x2E6E74",
+   "ram": "0x80209E14",
+   "length": 11,
+   "refs": [
+    "word:0x309E08"
+   ],
+   "jp": "げ[03]エ34べャ8ヘレ",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "ov2bee50_0025",
+   "offset": "0x2E6E88",
+   "ram": "0x80209E28",
+   "length": 11,
+   "refs": [
+    "word:0x309E0C"
+   ],
+   "jp": "げ[03]エ34べャぎヘレ",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "ov2bee50_0026",
+   "offset": "0x2E6E9C",
+   "ram": "0x80209E3C",
+   "length": 11,
+   "refs": [
+    "word:0x309E10"
+   ],
+   "jp": "げ[03]エ34べャぞヘレ",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "ov2bee50_0027",
+   "offset": "0x2E6EB0",
+   "ram": "0x80209E50",
+   "length": 3,
+   "refs": [
+    "word:0x309E14"
+   ],
+   "jp": "グレ",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "ov2bee50_0028",
+   "offset": "0x307650",
+   "ram": "0x8022A5F0",
+   "length": 10,
+   "refs": [
+    "pair:0x2C0F80"
+   ],
+   "jp": "[0A]を<br>捕まえた。",
+   "en": "Caught {sA}.",
+   "notes": ""
+  },
+  {
+   "id": "ov2bee50_0029",
+   "offset": "0x30765C",
+   "ram": "0x8022A5FC",
+   "length": 18,
+   "refs": [
+    "pair:0x2C0FC4"
+   ],
+   "jp": "[0A]は<br>元気よく逃げていった。",
+   "en": "The {sA} flew off happily.",
+   "notes": ""
+  },
+  {
+   "id": "ov2bee50_0030",
+   "offset": "0x307670",
+   "ram": "0x8022A610",
+   "length": 13,
+   "refs": [
+    "pair:0x2C1008"
+   ],
+   "jp": "[0A]を<br>逃がしてあげた。",
+   "en": "You let the {sA} go.",
+   "notes": ""
+  },
+  {
+   "id": "ov2bee50_0031",
+   "offset": "0x307680",
+   "ram": "0x8022A620",
+   "length": 20,
+   "refs": [
+    "pair:0x2C1020"
+   ],
+   "jp": "虫カゴはいっぱいに<br>なってしまった。",
+   "en": "The bug cage is full.",
+   "notes": ""
+  },
+  {
+   "id": "ov2bee50_0032",
+   "offset": "0x307694",
+   "ram": "0x8022A634",
+   "length": 28,
+   "refs": [
+    "pair:0x2C10CC"
+   ],
+   "jp": "[04]にいれた。<br>あと[03]種類で、7種類になります。",
+   "en": "Put it in the {s4}. {num} more kinds to make 7.",
+   "notes": ""
+  },
+  {
+   "id": "ov2bee50_0033",
+   "offset": "0x3076B0",
+   "ram": "0x8022A650",
+   "length": 23,
+   "refs": [
+    "pair:0x2C10F0"
+   ],
+   "jp": "[04]にいれた。<br>ついに、7種類を集めた。",
+   "en": "Put it in the {s4}. You've collected all 7 kinds!",
+   "notes": ""
+  },
+  {
+   "id": "ov2bee50_0034",
+   "offset": "0x3076C8",
+   "ram": "0x8022A668",
+   "length": 10,
+   "refs": [
+    "pair:0x2C1134"
+   ],
+   "jp": "[0A]に逃げられた。",
+   "en": "The {sA} got away.",
+   "notes": ""
+  },
+  {
+   "id": "ov2bee50_0035",
+   "offset": "0x3076D4",
+   "ram": "0x8022A674",
+   "length": 17,
+   "refs": [
+    "pair:0x2C114C"
+   ],
+   "jp": "昆虫はすべて逃げていった。",
+   "en": "All the bugs got away.",
+   "notes": ""
+  },
+  {
+   "id": "ov2bee50_0036",
+   "offset": "0x3076E8",
+   "ram": "0x8022A688",
+   "length": 25,
+   "refs": [
+    "pair:0x2C1234"
+   ],
+   "jp": "[0A]に刺された。<br>体力が[03]ポイントになった。",
+   "en": "The {sA} stung you. Your stamina dropped to {num}.",
+   "notes": ""
+  },
+  {
+   "id": "ov2bee50_0037",
+   "offset": "0x307704",
+   "ram": "0x8022A6A4",
+   "length": 12,
+   "refs": [
+    "pair:0x2C1270"
+   ],
+   "jp": "<name>は<br>立ち去った。",
+   "en": "{name} walked away.",
+   "notes": ""
+  },
+  {
+   "id": "ov2bee50_0038",
+   "offset": "0x307710",
+   "ram": "0x8022A6B0",
+   "length": 16,
+   "refs": [
+    "pair:0x2C1258"
+   ],
+   "jp": "<name>は、力を使い果たした。",
+   "en": "{name} is completely worn out.",
+   "notes": ""
+  },
+  {
+   "id": "ov2bee50_0039",
+   "offset": "0x307720",
+   "ram": "0x8022A6C0",
+   "length": 42,
+   "refs": [
+    "pair:0x2DACAC"
+   ],
+   "jp": "コントローラパックが<br>差し込まれていません。<br>書き込みに失敗しました。",
+   "en": "No Controller Pak is inserted. Saving failed.",
+   "notes": ""
+  },
+  {
+   "id": "ov2bee50_0040",
+   "offset": "0x30774C",
+   "ram": "0x8022A6EC",
+   "length": 41,
+   "refs": [
+    "pair:0x2DACC4"
+   ],
+   "jp": "コントローラパックが<br>差し替えられました。<br>書き込みに失敗しました。",
+   "en": "The Controller Pak was swapped. Saving failed.",
+   "notes": ""
+  },
+  {
+   "id": "ov2bee50_0041",
+   "offset": "0x307778",
+   "ram": "0x8022A718",
+   "length": 43,
+   "refs": [
+    "pair:0x2DACDC"
+   ],
+   "jp": "コントローラパックに<br>空き容量がありません。<br>書き込みに失敗しました。",
+   "en": "The Controller Pak is full. Saving failed.",
+   "notes": ""
+  },
+  {
+   "id": "ov2bee50_0042",
+   "offset": "0x3077A4",
+   "ram": "0x8022A744",
+   "length": 42,
+   "refs": [
+    "pair:0x2DAD0C"
+   ],
+   "jp": "接触に異常があります。<br>コントローラパックを<br>接続しなおしてください。",
+   "en": "Bad connection. Please reconnect the Controller Pak.",
+   "notes": ""
+  },
+  {
+   "id": "ov2bee50_0043",
+   "offset": "0x3077D0",
+   "ram": "0x8022A770",
+   "length": 20,
+   "refs": [
+    "pair:0x2DACF4"
+   ],
+   "jp": "コントローラパックが<br>こわれています。",
+   "en": "The Controller Pak is damaged.",
+   "notes": ""
+  },
+  {
+   "id": "ov2bee50_0044",
+   "offset": "0x307870",
+   "ram": "0x8022A810",
+   "length": 3,
+   "refs": [
+    "pair:0x2CAD3C"
+   ],
+   "jp": "㎜[08]",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "ov2bee50_0045",
+   "offset": "0x3095B8",
+   "ram": "0x8022C558",
+   "length": 10,
+   "refs": [
+    "pair:0x307140"
+   ],
+   "jp": "<br><br>エあエ2レ㎏[05]",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "ov2bee50_0046",
+   "offset": "0x309D60",
+   "ram": "0x8022CD00",
+   "length": 75,
+   "refs": [
+    "pair:0x2E089C"
+   ],
+   "jp": "エ0ぎてエ0ぎぺエ0ぎ・エ0けぶエ0くロエ0ぐげさｇヂヂヂヂヂッさｇヂヂヂヂヂッさｇヂヂヂヂヂッさｇヂヂヂヂヂッさｇヂヂヂヂヂッさｇヂヂヂヂヂッざぞ",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "ov2bee50_0047",
+   "offset": "0x309E88",
+   "ram": "0x8022CE28",
+   "length": 49,
+   "refs": [
+    "pair:0x2F1C08"
+   ],
+   "jp": "エ1ちュエ1なぺエ1な㎏エ1にのエ1に㎏エ1ぬのエ1ぬ㎏エ1ねのエ1ね㎏エ1ののエ1の㎏エ1はの",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "ov2bee50_0048",
+   "offset": "0x309F70",
+   "ram": "0x8022CF10",
+   "length": 12,
+   "refs": [],
+   "jp": "さァええええええざソて",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  }
+ ]
+}

@@ -1,0 +1,2114 @@
+{
+ "block": "bait",
+ "segment": "ov0E3730",
+ "entries": [
+  {
+   "id": "bait_0000",
+   "offset": "0x0E3830",
+   "ram": "0x8037D100",
+   "length": 7,
+   "refs": [
+    "word:0x0E3DCC"
+   ],
+   "jp": "キジ　カット",
+   "en": "Worms, Cut",
+   "notes": ""
+  },
+  {
+   "id": "bait_0001",
+   "offset": "0x0E3838",
+   "ram": "0x8037D108",
+   "length": 3,
+   "refs": [
+    "word:0x0E3DE0"
+   ],
+   "jp": "キジ",
+   "en": "Worms",
+   "notes": "real text (was false junk SKIP)"
+  },
+  {
+   "id": "bait_0002",
+   "offset": "0x0E383C",
+   "ram": "0x8037D10C",
+   "length": 9,
+   "refs": [
+    "word:0x0E3DF4"
+   ],
+   "jp": "キジ　房掛け",
+   "en": "Worms, Bunch",
+   "notes": ""
+  },
+  {
+   "id": "bait_0003",
+   "offset": "0x0E3848",
+   "ram": "0x8037D118",
+   "length": 3,
+   "refs": [
+    "word:0x0E3E08"
+   ],
+   "jp": "サシ",
+   "en": "Maggots",
+   "notes": "real text (was false junk SKIP)"
+  },
+  {
+   "id": "bait_0004",
+   "offset": "0x0E384C",
+   "ram": "0x8037D11C",
+   "length": 9,
+   "refs": [
+    "word:0x0E3E1C"
+   ],
+   "jp": "サシ　房掛け",
+   "en": "Maggots, Bunch",
+   "notes": ""
+  },
+  {
+   "id": "bait_0005",
+   "offset": "0x0E3858",
+   "ram": "0x8037D128",
+   "length": 5,
+   "refs": [
+    "word:0x0E3E30"
+   ],
+   "jp": "紅サシ",
+   "en": "Red Maggots",
+   "notes": ""
+  },
+  {
+   "id": "bait_0006",
+   "offset": "0x0E3860",
+   "ram": "0x8037D130",
+   "length": 11,
+   "refs": [
+    "word:0x0E3E44"
+   ],
+   "jp": "紅サシ　房掛け",
+   "en": "Red Maggots, Bunch",
+   "notes": ""
+  },
+  {
+   "id": "bait_0007",
+   "offset": "0x0E386C",
+   "ram": "0x8037D13C",
+   "length": 5,
+   "refs": [
+    "word:0x0E3E58"
+   ],
+   "jp": "アカムシ",
+   "en": "Bloodworm",
+   "notes": ""
+  },
+  {
+   "id": "bait_0008",
+   "offset": "0x0E3874",
+   "ram": "0x8037D144",
+   "length": 11,
+   "refs": [
+    "word:0x0E3E6C"
+   ],
+   "jp": "アカムシ　房掛け",
+   "en": "Bloodworm, Bunch",
+   "notes": ""
+  },
+  {
+   "id": "bait_0009",
+   "offset": "0x0E3880",
+   "ram": "0x8037D150",
+   "length": 8,
+   "refs": [
+    "word:0x0E3E80"
+   ],
+   "jp": "ゴカイ　カット",
+   "en": "Ragworm, Cut",
+   "notes": ""
+  },
+  {
+   "id": "bait_0010",
+   "offset": "0x0E3888",
+   "ram": "0x8037D158",
+   "length": 4,
+   "refs": [
+    "word:0x0E3E94"
+   ],
+   "jp": "ゴカイ",
+   "en": "Ragworm",
+   "notes": ""
+  },
+  {
+   "id": "bait_0011",
+   "offset": "0x0E388C",
+   "ram": "0x8037D15C",
+   "length": 10,
+   "refs": [
+    "word:0x0E3EA8"
+   ],
+   "jp": "ゴカイ　房掛け",
+   "en": "Ragworm, Bunch",
+   "notes": ""
+  },
+  {
+   "id": "bait_0012",
+   "offset": "0x0E3898",
+   "ram": "0x8037D168",
+   "length": 6,
+   "refs": [
+    "word:0x0E3EBC"
+   ],
+   "jp": "ピンチョロ",
+   "en": "Mayfly Nymph",
+   "notes": ""
+  },
+  {
+   "id": "bait_0013",
+   "offset": "0x0E38A0",
+   "ram": "0x8037D170",
+   "length": 13,
+   "refs": [
+    "word:0x0E3ED0"
+   ],
+   "jp": "ピンチョロ　2尾掛け",
+   "en": "Mayfly Nymph x2",
+   "notes": ""
+  },
+  {
+   "id": "bait_0014",
+   "offset": "0x0E38B0",
+   "ram": "0x8037D180",
+   "length": 6,
+   "refs": [
+    "word:0x0E3EE4"
+   ],
+   "jp": "オニチョロ",
+   "en": "Big Nymph",
+   "notes": ""
+  },
+  {
+   "id": "bait_0015",
+   "offset": "0x0E38B8",
+   "ram": "0x8037D188",
+   "length": 7,
+   "refs": [
+    "word:0x0E3EF8"
+   ],
+   "jp": "クロカワムシ",
+   "en": "Black Stream Bug",
+   "notes": ""
+  },
+  {
+   "id": "bait_0016",
+   "offset": "0x0E38C0",
+   "ram": "0x8037D190",
+   "length": 4,
+   "refs": [
+    "word:0x0E3F0C"
+   ],
+   "jp": "イクラ",
+   "en": "Salmon Roe",
+   "notes": ""
+  },
+  {
+   "id": "bait_0017",
+   "offset": "0x0E38C4",
+   "ram": "0x8037D194",
+   "length": 11,
+   "refs": [
+    "word:0x0E3F20"
+   ],
+   "jp": "イクラ　2個掛け",
+   "en": "Salmon Roe x2",
+   "notes": ""
+  },
+  {
+   "id": "bait_0018",
+   "offset": "0x0E38D0",
+   "ram": "0x8037D1A0",
+   "length": 10,
+   "refs": [
+    "word:0x0E3F34"
+   ],
+   "jp": "ドバミミズ　カット",
+   "en": "Nightcrawler, Cut",
+   "notes": ""
+  },
+  {
+   "id": "bait_0019",
+   "offset": "0x0E38DC",
+   "ram": "0x8037D1AC",
+   "length": 6,
+   "refs": [
+    "word:0x0E3F48"
+   ],
+   "jp": "ドバミミズ",
+   "en": "Nightcrawler",
+   "notes": ""
+  },
+  {
+   "id": "bait_0020",
+   "offset": "0x0E38E4",
+   "ram": "0x8037D1B4",
+   "length": 12,
+   "refs": [
+    "word:0x0E3F5C"
+   ],
+   "jp": "ドバミミズ　房掛け",
+   "en": "Nightcrawler, Bunch",
+   "notes": ""
+  },
+  {
+   "id": "bait_0021",
+   "offset": "0x0E38F0",
+   "ram": "0x8037D1C0",
+   "length": 6,
+   "refs": [
+    "word:0x0E3F70"
+   ],
+   "jp": "ブドウムシ",
+   "en": "Grape Grub",
+   "notes": ""
+  },
+  {
+   "id": "bait_0022",
+   "offset": "0x0E38F8",
+   "ram": "0x8037D1C8",
+   "length": 12,
+   "refs": [
+    "word:0x0E3F84"
+   ],
+   "jp": "ブドウムシ　房掛け",
+   "en": "Grape Grub, Bunch",
+   "notes": ""
+  },
+  {
+   "id": "bait_0023",
+   "offset": "0x0E3904",
+   "ram": "0x8037D1D4",
+   "length": 6,
+   "refs": [
+    "word:0x0E3F98"
+   ],
+   "jp": "ハチの子",
+   "en": "Wasp Larvae",
+   "notes": ""
+  },
+  {
+   "id": "bait_0024",
+   "offset": "0x0E390C",
+   "ram": "0x8037D1DC",
+   "length": 12,
+   "refs": [
+    "word:0x0E3FAC"
+   ],
+   "jp": "ハチの子　房掛け",
+   "en": "Wasp Larvae, Bunch",
+   "notes": ""
+  },
+  {
+   "id": "bait_0025",
+   "offset": "0x0E3918",
+   "ram": "0x8037D1E8",
+   "length": 6,
+   "refs": [
+    "word:0x0E3FC0"
+   ],
+   "jp": "練り餌",
+   "en": "Paste Bait",
+   "notes": ""
+  },
+  {
+   "id": "bait_0026",
+   "offset": "0x0E3920",
+   "ram": "0x8037D1F0",
+   "length": 5,
+   "refs": [
+    "word:0x0E3FD4"
+   ],
+   "jp": "ヘラネリ",
+   "en": "Herabuna Paste",
+   "notes": ""
+  },
+  {
+   "id": "bait_0027",
+   "offset": "0x0E3928",
+   "ram": "0x8037D1F8",
+   "length": 5,
+   "refs": [
+    "word:0x0E3FE8"
+   ],
+   "jp": "コイネリ",
+   "en": "Carp Paste",
+   "notes": ""
+  },
+  {
+   "id": "bait_0028",
+   "offset": "0x0E3930",
+   "ram": "0x8037D200",
+   "length": 6,
+   "refs": [
+    "word:0x0E3FFC"
+   ],
+   "jp": "おかゆネリ",
+   "en": "Rice Paste",
+   "notes": ""
+  },
+  {
+   "id": "bait_0029",
+   "offset": "0x0E3938",
+   "ram": "0x8037D208",
+   "length": 3,
+   "refs": [
+    "word:0x0E4010"
+   ],
+   "jp": "イモ",
+   "en": "Potato",
+   "notes": "real text (was false junk SKIP)"
+  },
+  {
+   "id": "bait_0030",
+   "offset": "0x0E393C",
+   "ram": "0x8037D20C",
+   "length": 5,
+   "refs": [
+    "word:0x0E4024"
+   ],
+   "jp": "ドジョウ",
+   "en": "Loach",
+   "notes": ""
+  },
+  {
+   "id": "bait_0031",
+   "offset": "0x0E3944",
+   "ram": "0x8037D214",
+   "length": 4,
+   "refs": [
+    "word:0x0E4038"
+   ],
+   "jp": "カエル",
+   "en": "Frog",
+   "notes": ""
+  },
+  {
+   "id": "bait_0032",
+   "offset": "0x0E3948",
+   "ram": "0x8037D218",
+   "length": 3,
+   "refs": [
+    "word:0x0E404C"
+   ],
+   "jp": "エビ",
+   "en": "Shrimp",
+   "notes": "real text (was false junk SKIP)"
+  },
+  {
+   "id": "bait_0033",
+   "offset": "0x0E394C",
+   "ram": "0x8037D21C",
+   "length": 8,
+   "refs": [
+    "word:0x0E4060"
+   ],
+   "jp": "貝のむき身",
+   "en": "Shellfish",
+   "notes": ""
+  },
+  {
+   "id": "bait_0034",
+   "offset": "0x0E3954",
+   "ram": "0x8037D224",
+   "length": 14,
+   "refs": [
+    "word:0x0E4074"
+   ],
+   "jp": "貝のむき身重ね掛け",
+   "en": "Shellfish, Stacked",
+   "notes": ""
+  },
+  {
+   "id": "bait_0035",
+   "offset": "0x0E3964",
+   "ram": "0x8037D234",
+   "length": 8,
+   "refs": [
+    "word:0x0E4088"
+   ],
+   "jp": "トンボ　チョウ",
+   "en": "Dragonfly / Butterfly",
+   "notes": ""
+  },
+  {
+   "id": "bait_0036",
+   "offset": "0x0E396C",
+   "ram": "0x8037D23C",
+   "length": 10,
+   "refs": [
+    "word:0x0E409C"
+   ],
+   "jp": "カブトムシ　バッタ",
+   "en": "Beetle / Grasshopper",
+   "notes": ""
+  },
+  {
+   "id": "bait_0037",
+   "offset": "0x0E3978",
+   "ram": "0x8037D248",
+   "length": 7,
+   "refs": [
+    "word:0x0E40B0"
+   ],
+   "jp": "小さな魚",
+   "en": "Small Fish",
+   "notes": ""
+  },
+  {
+   "id": "bait_0038",
+   "offset": "0x0E3980",
+   "ram": "0x8037D250",
+   "length": 13,
+   "refs": [
+    "word:0x0E40C4"
+   ],
+   "jp": "小さな魚　切り身",
+   "en": "Small Fish, Cut",
+   "notes": ""
+  },
+  {
+   "id": "bait_kE3990",
+   "offset": "0x0E3990",
+   "ram": "0x8037D260",
+   "length": 4,
+   "refs": [],
+   "jp": "魚",
+   "en": "Fish",
+   "notes": "single-kanji string missed by the dump (found 2026-11-23)"
+  },
+  {
+   "id": "bait_0039",
+   "offset": "0x0E3994",
+   "ram": "0x8037D264",
+   "length": 9,
+   "refs": [
+    "word:0x0E40EC"
+   ],
+   "jp": "魚　切り身",
+   "en": "Fish, Cut",
+   "notes": ""
+  },
+  {
+   "id": "bait_0040",
+   "offset": "0x0E39A0",
+   "ram": "0x8037D270",
+   "length": 7,
+   "refs": [
+    "word:0x0E4100"
+   ],
+   "jp": "大きな魚",
+   "en": "Big Fish",
+   "notes": ""
+  },
+  {
+   "id": "bait_0041",
+   "offset": "0x0E39A8",
+   "ram": "0x8037D278",
+   "length": 13,
+   "refs": [
+    "word:0x0E4114"
+   ],
+   "jp": "大きな魚　切り身",
+   "en": "Big Fish, Cut",
+   "notes": ""
+  },
+  {
+   "id": "bait_0042",
+   "offset": "0x0E39B8",
+   "ram": "0x8037D288",
+   "length": 5,
+   "refs": [
+    "word:0x0E4128"
+   ],
+   "jp": "友鮎",
+   "en": "Decoy Sweetfish",
+   "notes": ""
+  },
+  {
+   "id": "bait_0043",
+   "offset": "0x0E39C0",
+   "ram": "0x8037D290",
+   "length": 10,
+   "refs": [
+    "word:0x0E413C"
+   ],
+   "jp": "アオイソメ　カット",
+   "en": "Blue Ragworm, Cut",
+   "notes": ""
+  },
+  {
+   "id": "bait_0044",
+   "offset": "0x0E39CC",
+   "ram": "0x8037D29C",
+   "length": 6,
+   "refs": [
+    "word:0x0E4150"
+   ],
+   "jp": "アオイソメ",
+   "en": "Blue Ragworm",
+   "notes": ""
+  },
+  {
+   "id": "bait_0045",
+   "offset": "0x0E39D4",
+   "ram": "0x8037D2A4",
+   "length": 12,
+   "refs": [
+    "word:0x0E4164"
+   ],
+   "jp": "アオイソメ　房掛け",
+   "en": "Blue Ragworm, Bunch",
+   "notes": ""
+  },
+  {
+   "id": "bait_0046",
+   "offset": "0x0E39E0",
+   "ram": "0x8037D2B0",
+   "length": 10,
+   "refs": [
+    "word:0x0E4178"
+   ],
+   "jp": "イワイソメ　カット",
+   "en": "Rock Worm, Cut",
+   "notes": ""
+  },
+  {
+   "id": "bait_0047",
+   "offset": "0x0E39EC",
+   "ram": "0x8037D2BC",
+   "length": 6,
+   "refs": [
+    "word:0x0E418C"
+   ],
+   "jp": "イワイソメ",
+   "en": "Rock Worm",
+   "notes": ""
+  },
+  {
+   "id": "bait_0048",
+   "offset": "0x0E39F4",
+   "ram": "0x8037D2C4",
+   "length": 12,
+   "refs": [
+    "word:0x0E41A0"
+   ],
+   "jp": "イワイソメ　房掛け",
+   "en": "Rock Worm, Bunch",
+   "notes": ""
+  },
+  {
+   "id": "bait_0049",
+   "offset": "0x0E3A00",
+   "ram": "0x8037D2D0",
+   "length": 9,
+   "refs": [
+    "word:0x0E41B4"
+   ],
+   "jp": "ジャリメ　カット",
+   "en": "Sandworm, Cut",
+   "notes": ""
+  },
+  {
+   "id": "bait_0050",
+   "offset": "0x0E3A0C",
+   "ram": "0x8037D2DC",
+   "length": 5,
+   "refs": [
+    "word:0x0E41C8"
+   ],
+   "jp": "ジャリメ",
+   "en": "Sandworm",
+   "notes": ""
+  },
+  {
+   "id": "bait_0051",
+   "offset": "0x0E3A14",
+   "ram": "0x8037D2E4",
+   "length": 11,
+   "refs": [
+    "word:0x0E41DC"
+   ],
+   "jp": "ジャリメ　房掛け",
+   "en": "Sandworm, Bunch",
+   "notes": ""
+  },
+  {
+   "id": "bait_0052",
+   "offset": "0x0E3A20",
+   "ram": "0x8037D2F0",
+   "length": 11,
+   "refs": [
+    "word:0x0E41F0"
+   ],
+   "jp": "フクロイソメ　カット",
+   "en": "Lugworm, Cut",
+   "notes": ""
+  },
+  {
+   "id": "bait_0053",
+   "offset": "0x0E3A2C",
+   "ram": "0x8037D2FC",
+   "length": 7,
+   "refs": [
+    "word:0x0E4204"
+   ],
+   "jp": "フクロイソメ",
+   "en": "Lugworm",
+   "notes": ""
+  },
+  {
+   "id": "bait_0054",
+   "offset": "0x0E3A34",
+   "ram": "0x8037D304",
+   "length": 13,
+   "refs": [
+    "word:0x0E4218"
+   ],
+   "jp": "フクロイソメ　房掛け",
+   "en": "Lugworm, Bunch",
+   "notes": ""
+  },
+  {
+   "id": "bait_0055",
+   "offset": "0x0E3A44",
+   "ram": "0x8037D314",
+   "length": 8,
+   "refs": [
+    "word:0x0E422C"
+   ],
+   "jp": "エラコ　カット",
+   "en": "Fan Worm, Cut",
+   "notes": ""
+  },
+  {
+   "id": "bait_0056",
+   "offset": "0x0E3A4C",
+   "ram": "0x8037D31C",
+   "length": 4,
+   "refs": [
+    "word:0x0E4240"
+   ],
+   "jp": "エラコ",
+   "en": "Fan Worm",
+   "notes": ""
+  },
+  {
+   "id": "bait_0057",
+   "offset": "0x0E3A50",
+   "ram": "0x8037D320",
+   "length": 10,
+   "refs": [
+    "word:0x0E4254"
+   ],
+   "jp": "エラコ　房掛け",
+   "en": "Fan Worm, Bunch",
+   "notes": ""
+  },
+  {
+   "id": "bait_0058",
+   "offset": "0x0E3A5C",
+   "ram": "0x8037D32C",
+   "length": 4,
+   "refs": [
+    "word:0x0E4268"
+   ],
+   "jp": "イガイ",
+   "en": "Mussel",
+   "notes": ""
+  },
+  {
+   "id": "bait_0059",
+   "offset": "0x0E3A60",
+   "ram": "0x8037D330",
+   "length": 9,
+   "refs": [
+    "word:0x0E427C"
+   ],
+   "jp": "イガイのむき身",
+   "en": "Shucked Mussel",
+   "notes": ""
+  },
+  {
+   "id": "bait_0060",
+   "offset": "0x0E3A6C",
+   "ram": "0x8037D33C",
+   "length": 4,
+   "refs": [
+    "word:0x0E4290"
+   ],
+   "jp": "サザエ",
+   "en": "Turban Shell",
+   "notes": ""
+  },
+  {
+   "id": "bait_0061",
+   "offset": "0x0E3A70",
+   "ram": "0x8037D340",
+   "length": 4,
+   "refs": [
+    "word:0x0E42A4"
+   ],
+   "jp": "アサリ",
+   "en": "Clam",
+   "notes": ""
+  },
+  {
+   "id": "bait_0062",
+   "offset": "0x0E3A74",
+   "ram": "0x8037D344",
+   "length": 6,
+   "refs": [
+    "word:0x0E42B8"
+   ],
+   "jp": "クロアワビ",
+   "en": "Black Abalone",
+   "notes": ""
+  },
+  {
+   "id": "bait_0063",
+   "offset": "0x0E3A7C",
+   "ram": "0x8037D34C",
+   "length": 5,
+   "refs": [
+    "word:0x0E42CC"
+   ],
+   "jp": "トコブシ",
+   "en": "Small Abalone",
+   "notes": ""
+  },
+  {
+   "id": "bait_0064",
+   "offset": "0x0E3A84",
+   "ram": "0x8037D354",
+   "length": 12,
+   "refs": [
+    "word:0x0E42E0"
+   ],
+   "jp": "人工ワーム　カット",
+   "en": "Artificial Worm, Cut",
+   "notes": ""
+  },
+  {
+   "id": "bait_0065",
+   "offset": "0x0E3A90",
+   "ram": "0x8037D360",
+   "length": 8,
+   "refs": [
+    "word:0x0E42F4"
+   ],
+   "jp": "人工ワーム",
+   "en": "Artificial Worm",
+   "notes": ""
+  },
+  {
+   "id": "bait_0066",
+   "offset": "0x0E3A98",
+   "ram": "0x8037D368",
+   "length": 14,
+   "refs": [
+    "word:0x0E4308"
+   ],
+   "jp": "人工ワーム　房掛け",
+   "en": "Artificial Worm, Bunch",
+   "notes": ""
+  },
+  {
+   "id": "bait_0067",
+   "offset": "0x0E3AA8",
+   "ram": "0x8037D378",
+   "length": 4,
+   "refs": [
+    "word:0x0E431C"
+   ],
+   "jp": "モエビ",
+   "en": "Grass Shrimp",
+   "notes": ""
+  },
+  {
+   "id": "bait_0068",
+   "offset": "0x0E3AAC",
+   "ram": "0x8037D37C",
+   "length": 5,
+   "refs": [
+    "word:0x0E4330"
+   ],
+   "jp": "ザリガニ",
+   "en": "Crayfish",
+   "notes": ""
+  },
+  {
+   "id": "bait_0069",
+   "offset": "0x0E3AB4",
+   "ram": "0x8037D384",
+   "length": 5,
+   "refs": [
+    "word:0x0E4344"
+   ],
+   "jp": "オキアミ",
+   "en": "Krill",
+   "notes": ""
+  },
+  {
+   "id": "bait_0070",
+   "offset": "0x0E3ABC",
+   "ram": "0x8037D38C",
+   "length": 12,
+   "refs": [
+    "word:0x0E4358"
+   ],
+   "jp": "オキアミ　2尾掛け",
+   "en": "Krill x2",
+   "notes": ""
+  },
+  {
+   "id": "bait_0071",
+   "offset": "0x0E3AC8",
+   "ram": "0x8037D398",
+   "length": 9,
+   "refs": [
+    "word:0x0E436C"
+   ],
+   "jp": "大粒アカアミ",
+   "en": "Big Red Krill",
+   "notes": ""
+  },
+  {
+   "id": "bait_0072",
+   "offset": "0x0E3AD4",
+   "ram": "0x8037D3A4",
+   "length": 15,
+   "refs": [
+    "word:0x0E4380"
+   ],
+   "jp": "大粒アカアミ　房掛け",
+   "en": "Big Red Krill, Bunch",
+   "notes": ""
+  },
+  {
+   "id": "bait_0073",
+   "offset": "0x0E3AE4",
+   "ram": "0x8037D3B4",
+   "length": 5,
+   "refs": [
+    "word:0x0E4394"
+   ],
+   "jp": "サイマキ",
+   "en": "Young Prawn",
+   "notes": ""
+  },
+  {
+   "id": "bait_0074",
+   "offset": "0x0E3AEC",
+   "ram": "0x8037D3BC",
+   "length": 11,
+   "refs": [
+    "word:0x0E43A8"
+   ],
+   "jp": "サイマキ　尾掛け",
+   "en": "Young Prawn, Tail-Hooked",
+   "notes": ""
+  },
+  {
+   "id": "bait_0075",
+   "offset": "0x0E3AF8",
+   "ram": "0x8037D3C8",
+   "length": 5,
+   "refs": [
+    "word:0x0E43BC"
+   ],
+   "jp": "イセエビ",
+   "en": "Spiny Lobster",
+   "notes": ""
+  },
+  {
+   "id": "bait_0076",
+   "offset": "0x0E3B00",
+   "ram": "0x8037D3D0",
+   "length": 11,
+   "refs": [
+    "word:0x0E43D0"
+   ],
+   "jp": "イセエビ　切り身",
+   "en": "Spiny Lobster, Cut",
+   "notes": ""
+  },
+  {
+   "id": "bait_0077",
+   "offset": "0x0E3B0C",
+   "ram": "0x8037D3DC",
+   "length": 5,
+   "refs": [
+    "word:0x0E43E4"
+   ],
+   "jp": "マメガニ",
+   "en": "Pea Crab",
+   "notes": ""
+  },
+  {
+   "id": "bait_0078",
+   "offset": "0x0E3B14",
+   "ram": "0x8037D3E4",
+   "length": 6,
+   "refs": [
+    "word:0x0E43F8"
+   ],
+   "jp": "タンクガニ",
+   "en": "Tank Crab",
+   "notes": ""
+  },
+  {
+   "id": "bait_0079",
+   "offset": "0x0E3B1C",
+   "ram": "0x8037D3EC",
+   "length": 6,
+   "refs": [
+    "word:0x0E440C"
+   ],
+   "jp": "カニの爪",
+   "en": "Crab Claw",
+   "notes": ""
+  },
+  {
+   "id": "bait_0080",
+   "offset": "0x0E3B24",
+   "ram": "0x8037D3F4",
+   "length": 5,
+   "refs": [
+    "word:0x0E4420"
+   ],
+   "jp": "イソガニ",
+   "en": "Shore Crab",
+   "notes": ""
+  },
+  {
+   "id": "bait_0081",
+   "offset": "0x0E3B2C",
+   "ram": "0x8037D3FC",
+   "length": 4,
+   "refs": [
+    "word:0x0E4434"
+   ],
+   "jp": "シャコ",
+   "en": "Mantis Shrimp",
+   "notes": ""
+  },
+  {
+   "id": "bait_0082",
+   "offset": "0x0E3B30",
+   "ram": "0x8037D400",
+   "length": 5,
+   "refs": [
+    "word:0x0E4448"
+   ],
+   "jp": "フナムシ",
+   "en": "Sea Slater",
+   "notes": ""
+  },
+  {
+   "id": "bait_0083",
+   "offset": "0x0E3B38",
+   "ram": "0x8037D408",
+   "length": 5,
+   "refs": [
+    "word:0x0E445C"
+   ],
+   "jp": "青ノリ",
+   "en": "Green Laver",
+   "notes": ""
+  },
+  {
+   "id": "bait_0084",
+   "offset": "0x0E3B40",
+   "ram": "0x8037D410",
+   "length": 5,
+   "refs": [
+    "word:0x0E4470"
+   ],
+   "jp": "ハバノリ",
+   "en": "Haba Laver",
+   "notes": ""
+  },
+  {
+   "id": "bait_0085",
+   "offset": "0x0E3B48",
+   "ram": "0x8037D418",
+   "length": 6,
+   "refs": [
+    "word:0x0E4484"
+   ],
+   "jp": "ホンダワラ",
+   "en": "Sargassum",
+   "notes": ""
+  },
+  {
+   "id": "bait_0086",
+   "offset": "0x0E3B50",
+   "ram": "0x8037D420",
+   "length": 4,
+   "refs": [
+    "word:0x0E4498"
+   ],
+   "jp": "サナギ",
+   "en": "Silkworm Pupa",
+   "notes": ""
+  },
+  {
+   "id": "bait_0087",
+   "offset": "0x0E3B54",
+   "ram": "0x8037D424",
+   "length": 3,
+   "refs": [
+    "word:0x0E44AC"
+   ],
+   "jp": "ウニ",
+   "en": "Sea Urchin",
+   "notes": "real text (was false junk SKIP)"
+  },
+  {
+   "id": "bait_0088",
+   "offset": "0x0E3B58",
+   "ram": "0x8037D428",
+   "length": 5,
+   "refs": [
+    "word:0x0E44C0"
+   ],
+   "jp": "ヤドカリ",
+   "en": "Hermit Crab",
+   "notes": ""
+  },
+  {
+   "id": "bait_0089",
+   "offset": "0x0E3B60",
+   "ram": "0x8037D430",
+   "length": 4,
+   "refs": [
+    "word:0x0E44D4"
+   ],
+   "jp": "スイカ",
+   "en": "Watermelon",
+   "notes": ""
+  },
+  {
+   "id": "bait_0090",
+   "offset": "0x0E3B64",
+   "ram": "0x8037D434",
+   "length": 7,
+   "refs": [
+    "word:0x0E44E8"
+   ],
+   "jp": "ほうれん草",
+   "en": "Spinach",
+   "notes": ""
+  },
+  {
+   "id": "bait_0091",
+   "offset": "0x0E3B6C",
+   "ram": "0x8037D43C",
+   "length": 4,
+   "refs": [
+    "word:0x0E44FC"
+   ],
+   "jp": "イワシ",
+   "en": "Sardine",
+   "notes": ""
+  },
+  {
+   "id": "bait_0092",
+   "offset": "0x0E3B70",
+   "ram": "0x8037D440",
+   "length": 10,
+   "refs": [
+    "word:0x0E4510"
+   ],
+   "jp": "イワシの切り身",
+   "en": "Sardine, Cut",
+   "notes": ""
+  },
+  {
+   "id": "bait_0093",
+   "offset": "0x0E3B7C",
+   "ram": "0x8037D44C",
+   "length": 3,
+   "refs": [
+    "word:0x0E4524"
+   ],
+   "jp": "アジ",
+   "en": "Jack Mackerel",
+   "notes": "real text (was false junk SKIP)"
+  },
+  {
+   "id": "bait_0094",
+   "offset": "0x0E3B80",
+   "ram": "0x8037D450",
+   "length": 9,
+   "refs": [
+    "word:0x0E4538"
+   ],
+   "jp": "アジの切り身",
+   "en": "Jack Mackerel, Cut",
+   "notes": ""
+  },
+  {
+   "id": "bait_0095",
+   "offset": "0x0E3B8C",
+   "ram": "0x8037D45C",
+   "length": 5,
+   "refs": [
+    "word:0x0E454C"
+   ],
+   "jp": "ムロアジ",
+   "en": "Round Scad",
+   "notes": ""
+  },
+  {
+   "id": "bait_0096",
+   "offset": "0x0E3B94",
+   "ram": "0x8037D464",
+   "length": 11,
+   "refs": [
+    "word:0x0E4560"
+   ],
+   "jp": "ムロアジの切り身",
+   "en": "Round Scad, Cut",
+   "notes": ""
+  },
+  {
+   "id": "bait_0097",
+   "offset": "0x0E3BA0",
+   "ram": "0x8037D470",
+   "length": 4,
+   "refs": [
+    "word:0x0E4574"
+   ],
+   "jp": "タカベ",
+   "en": "Takabe",
+   "notes": ""
+  },
+  {
+   "id": "bait_0098",
+   "offset": "0x0E3BA4",
+   "ram": "0x8037D474",
+   "length": 10,
+   "refs": [
+    "word:0x0E4588"
+   ],
+   "jp": "タカベの切り身",
+   "en": "Takabe, Cut",
+   "notes": ""
+  },
+  {
+   "id": "bait_0099",
+   "offset": "0x0E3BB0",
+   "ram": "0x8037D480",
+   "length": 3,
+   "refs": [
+    "word:0x0E459C"
+   ],
+   "jp": "イカ",
+   "en": "Squid",
+   "notes": "real text (was false junk SKIP)"
+  },
+  {
+   "id": "bait_0100",
+   "offset": "0x0E3BB4",
+   "ram": "0x8037D484",
+   "length": 9,
+   "refs": [
+    "word:0x0E45B0"
+   ],
+   "jp": "イカの切り身",
+   "en": "Squid, Cut",
+   "notes": ""
+  },
+  {
+   "id": "bait_0101",
+   "offset": "0x0E3BC0",
+   "ram": "0x8037D490",
+   "length": 3,
+   "refs": [
+    "word:0x0E45C4"
+   ],
+   "jp": "サバ",
+   "en": "Mackerel",
+   "notes": "real text (was false junk SKIP)"
+  },
+  {
+   "id": "bait_0102",
+   "offset": "0x0E3BC4",
+   "ram": "0x8037D494",
+   "length": 9,
+   "refs": [
+    "word:0x0E45D8"
+   ],
+   "jp": "サバの切り身",
+   "en": "Mackerel, Cut",
+   "notes": ""
+  },
+  {
+   "id": "bait_0103",
+   "offset": "0x0E3BD0",
+   "ram": "0x8037D4A0",
+   "length": 5,
+   "refs": [
+    "word:0x0E45EC"
+   ],
+   "jp": "ラッキョ",
+   "en": "Rakkyo",
+   "notes": ""
+  },
+  {
+   "id": "bait_0104",
+   "offset": "0x0E3BD8",
+   "ram": "0x8037D4A8",
+   "length": 3,
+   "refs": [
+    "word:0x0E4600"
+   ],
+   "jp": "キジ",
+   "en": "Worms",
+   "notes": "real text (was false junk SKIP)"
+  },
+  {
+   "id": "bait_0105",
+   "offset": "0x0E3BDC",
+   "ram": "0x8037D4AC",
+   "length": 3,
+   "refs": [
+    "word:0x0E4614"
+   ],
+   "jp": "サシ",
+   "en": "Maggots",
+   "notes": "real text (was false junk SKIP)"
+  },
+  {
+   "id": "bait_0106",
+   "offset": "0x0E3BE0",
+   "ram": "0x8037D4B0",
+   "length": 5,
+   "refs": [
+    "word:0x0E4628"
+   ],
+   "jp": "紅サシ",
+   "en": "Red Maggots",
+   "notes": ""
+  },
+  {
+   "id": "bait_0107",
+   "offset": "0x0E3BE8",
+   "ram": "0x8037D4B8",
+   "length": 5,
+   "refs": [
+    "word:0x0E463C"
+   ],
+   "jp": "アカムシ",
+   "en": "Bloodworm",
+   "notes": ""
+  },
+  {
+   "id": "bait_0108",
+   "offset": "0x0E3BF0",
+   "ram": "0x8037D4C0",
+   "length": 4,
+   "refs": [
+    "word:0x0E4650"
+   ],
+   "jp": "ゴカイ",
+   "en": "Ragworm",
+   "notes": ""
+  },
+  {
+   "id": "bait_0109",
+   "offset": "0x0E3BF4",
+   "ram": "0x8037D4C4",
+   "length": 6,
+   "refs": [
+    "word:0x0E4664"
+   ],
+   "jp": "ピンチョロ",
+   "en": "Mayfly Nymph",
+   "notes": ""
+  },
+  {
+   "id": "bait_0110",
+   "offset": "0x0E3BFC",
+   "ram": "0x8037D4CC",
+   "length": 6,
+   "refs": [
+    "word:0x0E4678"
+   ],
+   "jp": "オニチョロ",
+   "en": "Big Nymph",
+   "notes": ""
+  },
+  {
+   "id": "bait_0111",
+   "offset": "0x0E3C04",
+   "ram": "0x8037D4D4",
+   "length": 7,
+   "refs": [
+    "word:0x0E468C"
+   ],
+   "jp": "クロカワムシ",
+   "en": "Black Stream Bug",
+   "notes": ""
+  },
+  {
+   "id": "bait_0112",
+   "offset": "0x0E3C0C",
+   "ram": "0x8037D4DC",
+   "length": 4,
+   "refs": [
+    "word:0x0E46A0"
+   ],
+   "jp": "イクラ",
+   "en": "Salmon Roe",
+   "notes": ""
+  },
+  {
+   "id": "bait_0113",
+   "offset": "0x0E3C10",
+   "ram": "0x8037D4E0",
+   "length": 6,
+   "refs": [
+    "word:0x0E46B4"
+   ],
+   "jp": "ドバミミズ",
+   "en": "Nightcrawler",
+   "notes": ""
+  },
+  {
+   "id": "bait_0114",
+   "offset": "0x0E3C18",
+   "ram": "0x8037D4E8",
+   "length": 6,
+   "refs": [
+    "word:0x0E46C8"
+   ],
+   "jp": "ブドウムシ",
+   "en": "Grape Grub",
+   "notes": ""
+  },
+  {
+   "id": "bait_0115",
+   "offset": "0x0E3C20",
+   "ram": "0x8037D4F0",
+   "length": 6,
+   "refs": [
+    "word:0x0E46DC"
+   ],
+   "jp": "ハチの子",
+   "en": "Wasp Larvae",
+   "notes": ""
+  },
+  {
+   "id": "bait_0116",
+   "offset": "0x0E3C28",
+   "ram": "0x8037D4F8",
+   "length": 6,
+   "refs": [
+    "word:0x0E46F0"
+   ],
+   "jp": "練り餌",
+   "en": "Paste Bait",
+   "notes": ""
+  },
+  {
+   "id": "bait_0117",
+   "offset": "0x0E3C30",
+   "ram": "0x8037D500",
+   "length": 5,
+   "refs": [
+    "word:0x0E4704"
+   ],
+   "jp": "ヘラネリ",
+   "en": "Herabuna Paste",
+   "notes": ""
+  },
+  {
+   "id": "bait_0118",
+   "offset": "0x0E3C38",
+   "ram": "0x8037D508",
+   "length": 5,
+   "refs": [
+    "word:0x0E4718"
+   ],
+   "jp": "コイネリ",
+   "en": "Carp Paste",
+   "notes": ""
+  },
+  {
+   "id": "bait_0119",
+   "offset": "0x0E3C40",
+   "ram": "0x8037D510",
+   "length": 6,
+   "refs": [
+    "word:0x0E472C"
+   ],
+   "jp": "おかゆネリ",
+   "en": "Rice Paste",
+   "notes": ""
+  },
+  {
+   "id": "bait_0120",
+   "offset": "0x0E3C48",
+   "ram": "0x8037D518",
+   "length": 3,
+   "refs": [
+    "word:0x0E4740"
+   ],
+   "jp": "イモ",
+   "en": "Potato",
+   "notes": "real text (was false junk SKIP)"
+  },
+  {
+   "id": "bait_0121",
+   "offset": "0x0E3C4C",
+   "ram": "0x8037D51C",
+   "length": 5,
+   "refs": [
+    "word:0x0E4754"
+   ],
+   "jp": "ドジョウ",
+   "en": "Loach",
+   "notes": ""
+  },
+  {
+   "id": "bait_0122",
+   "offset": "0x0E3C54",
+   "ram": "0x8037D524",
+   "length": 4,
+   "refs": [
+    "word:0x0E4768"
+   ],
+   "jp": "カエル",
+   "en": "Frog",
+   "notes": ""
+  },
+  {
+   "id": "bait_0123",
+   "offset": "0x0E3C58",
+   "ram": "0x8037D528",
+   "length": 3,
+   "refs": [
+    "word:0x0E477C"
+   ],
+   "jp": "エビ",
+   "en": "Shrimp",
+   "notes": "real text (was false junk SKIP)"
+  },
+  {
+   "id": "bait_0124",
+   "offset": "0x0E3C5C",
+   "ram": "0x8037D52C",
+   "length": 8,
+   "refs": [
+    "word:0x0E4790"
+   ],
+   "jp": "貝のむき身",
+   "en": "Shellfish",
+   "notes": ""
+  },
+  {
+   "id": "bait_0125",
+   "offset": "0x0E3C64",
+   "ram": "0x8037D534",
+   "length": 8,
+   "refs": [
+    "word:0x0E47A4"
+   ],
+   "jp": "トンボ　チョウ",
+   "en": "Dragonfly / Butterfly",
+   "notes": ""
+  },
+  {
+   "id": "bait_0126",
+   "offset": "0x0E3C6C",
+   "ram": "0x8037D53C",
+   "length": 10,
+   "refs": [
+    "word:0x0E47B8"
+   ],
+   "jp": "カブトムシ　バッタ",
+   "en": "Beetle / Grasshopper",
+   "notes": ""
+  },
+  {
+   "id": "bait_0127",
+   "offset": "0x0E3C78",
+   "ram": "0x8037D548",
+   "length": 7,
+   "refs": [
+    "word:0x0E47CC"
+   ],
+   "jp": "小さな魚",
+   "en": "Small Fish",
+   "notes": ""
+  },
+  {
+   "id": "bait_kE3C80",
+   "offset": "0x0E3C80",
+   "ram": "0x8037D550",
+   "length": 4,
+   "refs": [],
+   "jp": "魚",
+   "en": "Fish",
+   "notes": "single-kanji string missed by the dump (found 2026-11-23)"
+  },
+  {
+   "id": "bait_0128",
+   "offset": "0x0E3C84",
+   "ram": "0x8037D554",
+   "length": 7,
+   "refs": [
+    "word:0x0E47F4"
+   ],
+   "jp": "大きな魚",
+   "en": "Big Fish",
+   "notes": ""
+  },
+  {
+   "id": "bait_0129",
+   "offset": "0x0E3C8C",
+   "ram": "0x8037D55C",
+   "length": 5,
+   "refs": [
+    "word:0x0E4808"
+   ],
+   "jp": "友鮎",
+   "en": "Decoy Sweetfish",
+   "notes": ""
+  },
+  {
+   "id": "bait_0130",
+   "offset": "0x0E3C94",
+   "ram": "0x8037D564",
+   "length": 6,
+   "refs": [
+    "word:0x0E481C"
+   ],
+   "jp": "アオイソメ",
+   "en": "Blue Ragworm",
+   "notes": ""
+  },
+  {
+   "id": "bait_0131",
+   "offset": "0x0E3C9C",
+   "ram": "0x8037D56C",
+   "length": 6,
+   "refs": [
+    "word:0x0E4830"
+   ],
+   "jp": "イワイソメ",
+   "en": "Rock Worm",
+   "notes": ""
+  },
+  {
+   "id": "bait_0132",
+   "offset": "0x0E3CA4",
+   "ram": "0x8037D574",
+   "length": 5,
+   "refs": [
+    "word:0x0E4844"
+   ],
+   "jp": "ジャリメ",
+   "en": "Sandworm",
+   "notes": ""
+  },
+  {
+   "id": "bait_0133",
+   "offset": "0x0E3CAC",
+   "ram": "0x8037D57C",
+   "length": 7,
+   "refs": [
+    "word:0x0E4858"
+   ],
+   "jp": "フクロイソメ",
+   "en": "Lugworm",
+   "notes": ""
+  },
+  {
+   "id": "bait_0134",
+   "offset": "0x0E3CB4",
+   "ram": "0x8037D584",
+   "length": 4,
+   "refs": [
+    "word:0x0E486C"
+   ],
+   "jp": "エラコ",
+   "en": "Fan Worm",
+   "notes": ""
+  },
+  {
+   "id": "bait_0135",
+   "offset": "0x0E3CB8",
+   "ram": "0x8037D588",
+   "length": 8,
+   "refs": [
+    "word:0x0E4880"
+   ],
+   "jp": "人工ワーム",
+   "en": "Artificial Worm",
+   "notes": ""
+  },
+  {
+   "id": "bait_0136",
+   "offset": "0x0E3CC0",
+   "ram": "0x8037D590",
+   "length": 4,
+   "refs": [
+    "word:0x0E4894"
+   ],
+   "jp": "モエビ",
+   "en": "Grass Shrimp",
+   "notes": ""
+  },
+  {
+   "id": "bait_0137",
+   "offset": "0x0E3CC4",
+   "ram": "0x8037D594",
+   "length": 5,
+   "refs": [
+    "word:0x0E48A8"
+   ],
+   "jp": "ザリガニ",
+   "en": "Crayfish",
+   "notes": ""
+  },
+  {
+   "id": "bait_0138",
+   "offset": "0x0E3CCC",
+   "ram": "0x8037D59C",
+   "length": 5,
+   "refs": [
+    "word:0x0E48BC"
+   ],
+   "jp": "オキアミ",
+   "en": "Krill",
+   "notes": ""
+  },
+  {
+   "id": "bait_0139",
+   "offset": "0x0E3CD4",
+   "ram": "0x8037D5A4",
+   "length": 9,
+   "refs": [
+    "word:0x0E48D0"
+   ],
+   "jp": "大粒アカアミ",
+   "en": "Big Red Krill",
+   "notes": ""
+  },
+  {
+   "id": "bait_0140",
+   "offset": "0x0E3CE0",
+   "ram": "0x8037D5B0",
+   "length": 5,
+   "refs": [
+    "word:0x0E48E4"
+   ],
+   "jp": "サイマキ",
+   "en": "Young Prawn",
+   "notes": ""
+  },
+  {
+   "id": "bait_0141",
+   "offset": "0x0E3CE8",
+   "ram": "0x8037D5B8",
+   "length": 5,
+   "refs": [
+    "word:0x0E48F8"
+   ],
+   "jp": "マメガニ",
+   "en": "Pea Crab",
+   "notes": ""
+  },
+  {
+   "id": "bait_0142",
+   "offset": "0x0E3CF0",
+   "ram": "0x8037D5C0",
+   "length": 6,
+   "refs": [
+    "word:0x0E490C"
+   ],
+   "jp": "タンクガニ",
+   "en": "Tank Crab",
+   "notes": ""
+  },
+  {
+   "id": "bait_0143",
+   "offset": "0x0E3CF8",
+   "ram": "0x8037D5C8",
+   "length": 6,
+   "refs": [
+    "word:0x0E4920"
+   ],
+   "jp": "カニの爪",
+   "en": "Crab Claw",
+   "notes": ""
+  },
+  {
+   "id": "bait_0144",
+   "offset": "0x0E3D00",
+   "ram": "0x8037D5D0",
+   "length": 5,
+   "refs": [
+    "word:0x0E4934"
+   ],
+   "jp": "イソガニ",
+   "en": "Shore Crab",
+   "notes": ""
+  },
+  {
+   "id": "bait_0145",
+   "offset": "0x0E3D08",
+   "ram": "0x8037D5D8",
+   "length": 4,
+   "refs": [
+    "word:0x0E4948"
+   ],
+   "jp": "シャコ",
+   "en": "Mantis Shrimp",
+   "notes": ""
+  },
+  {
+   "id": "bait_0146",
+   "offset": "0x0E3D0C",
+   "ram": "0x8037D5DC",
+   "length": 5,
+   "refs": [
+    "word:0x0E495C"
+   ],
+   "jp": "フナムシ",
+   "en": "Sea Slater",
+   "notes": ""
+  },
+  {
+   "id": "bait_0147",
+   "offset": "0x0E3D14",
+   "ram": "0x8037D5E4",
+   "length": 5,
+   "refs": [
+    "word:0x0E4970"
+   ],
+   "jp": "青ノリ",
+   "en": "Green Laver",
+   "notes": ""
+  },
+  {
+   "id": "bait_0148",
+   "offset": "0x0E3D1C",
+   "ram": "0x8037D5EC",
+   "length": 4,
+   "refs": [
+    "word:0x0E4984"
+   ],
+   "jp": "サナギ",
+   "en": "Silkworm Pupa",
+   "notes": ""
+  },
+  {
+   "id": "bait_0149",
+   "offset": "0x0E3D20",
+   "ram": "0x8037D5F0",
+   "length": 3,
+   "refs": [
+    "word:0x0E4998"
+   ],
+   "jp": "ウニ",
+   "en": "Sea Urchin",
+   "notes": "real text (was false junk SKIP)"
+  },
+  {
+   "id": "bait_0150",
+   "offset": "0x0E3D24",
+   "ram": "0x8037D5F4",
+   "length": 5,
+   "refs": [
+    "word:0x0E49AC"
+   ],
+   "jp": "ヤドカリ",
+   "en": "Hermit Crab",
+   "notes": ""
+  },
+  {
+   "id": "bait_0151",
+   "offset": "0x0E3D2C",
+   "ram": "0x8037D5FC",
+   "length": 4,
+   "refs": [
+    "word:0x0E49C0"
+   ],
+   "jp": "スイカ",
+   "en": "Watermelon",
+   "notes": ""
+  },
+  {
+   "id": "bait_0152",
+   "offset": "0x0E3D30",
+   "ram": "0x8037D600",
+   "length": 7,
+   "refs": [
+    "word:0x0E49D4"
+   ],
+   "jp": "ほうれん草",
+   "en": "Spinach",
+   "notes": ""
+  },
+  {
+   "id": "bait_0153",
+   "offset": "0x0E3D38",
+   "ram": "0x8037D608",
+   "length": 4,
+   "refs": [
+    "word:0x0E49E8"
+   ],
+   "jp": "イワシ",
+   "en": "Sardine",
+   "notes": ""
+  },
+  {
+   "id": "bait_0154",
+   "offset": "0x0E3D3C",
+   "ram": "0x8037D60C",
+   "length": 3,
+   "refs": [
+    "word:0x0E49FC"
+   ],
+   "jp": "アジ",
+   "en": "Jack Mackerel",
+   "notes": "real text (was false junk SKIP)"
+  },
+  {
+   "id": "bait_0155",
+   "offset": "0x0E3D40",
+   "ram": "0x8037D610",
+   "length": 5,
+   "refs": [
+    "word:0x0E4A10"
+   ],
+   "jp": "ムロアジ",
+   "en": "Round Scad",
+   "notes": ""
+  },
+  {
+   "id": "bait_0156",
+   "offset": "0x0E3D48",
+   "ram": "0x8037D618",
+   "length": 4,
+   "refs": [
+    "word:0x0E4A24"
+   ],
+   "jp": "タカベ",
+   "en": "Takabe",
+   "notes": ""
+  },
+  {
+   "id": "bait_0157",
+   "offset": "0x0E3D4C",
+   "ram": "0x8037D61C",
+   "length": 3,
+   "refs": [
+    "word:0x0E4A38"
+   ],
+   "jp": "イカ",
+   "en": "Squid",
+   "notes": "real text (was false junk SKIP)"
+  },
+  {
+   "id": "bait_0158",
+   "offset": "0x0E3D50",
+   "ram": "0x8037D620",
+   "length": 3,
+   "refs": [
+    "word:0x0E4A4C"
+   ],
+   "jp": "サバ",
+   "en": "Mackerel",
+   "notes": "real text (was false junk SKIP)"
+  },
+  {
+   "id": "bait_0159",
+   "offset": "0x0E3D54",
+   "ram": "0x8037D624",
+   "length": 9,
+   "refs": [
+    "word:0x0E4A60"
+   ],
+   "jp": "ササエのむき身",
+   "en": "Shucked Turban",
+   "notes": ""
+  },
+  {
+   "id": "bait_0160",
+   "offset": "0x0E3D60",
+   "ram": "0x8037D630",
+   "length": 9,
+   "refs": [
+    "word:0x0E4A74"
+   ],
+   "jp": "アサリのむき身",
+   "en": "Shucked Clam",
+   "notes": ""
+  },
+  {
+   "id": "bait_0161",
+   "offset": "0x0E3D6C",
+   "ram": "0x8037D63C",
+   "length": 11,
+   "refs": [
+    "word:0x0E4A88"
+   ],
+   "jp": "クロアワビのむき身",
+   "en": "Shucked Abalone",
+   "notes": ""
+  },
+  {
+   "id": "bait_0162",
+   "offset": "0x0E3D78",
+   "ram": "0x8037D648",
+   "length": 10,
+   "refs": [
+    "word:0x0E4A9C"
+   ],
+   "jp": "トコブシのむき身",
+   "en": "Shucked Small Abalone",
+   "notes": ""
+  },
+  {
+   "id": "bait_0163",
+   "offset": "0x0E3D84",
+   "ram": "0x8037D654",
+   "length": 5,
+   "refs": [
+    "word:0x0E4AB0"
+   ],
+   "jp": "ハバノリ",
+   "en": "Haba Laver",
+   "notes": ""
+  },
+  {
+   "id": "bait_0164",
+   "offset": "0x0E3D8C",
+   "ram": "0x8037D65C",
+   "length": 6,
+   "refs": [
+    "word:0x0E4AC4"
+   ],
+   "jp": "ホンダワラ",
+   "en": "Sargassum",
+   "notes": ""
+  },
+  {
+   "id": "bait_0165",
+   "offset": "0x0E3D94",
+   "ram": "0x8037D664",
+   "length": 5,
+   "refs": [
+    "word:0x0E4AD8"
+   ],
+   "jp": "ラッキョ",
+   "en": "Rakkyo",
+   "notes": ""
+  },
+  {
+   "id": "bait_0166",
+   "offset": "0x0E3D9C",
+   "ram": "0x8037D66C",
+   "length": 8,
+   "refs": [
+    "word:0x0E4AEC"
+   ],
+   "jp": "極上イクラ",
+   "en": "Prime Salmon Roe",
+   "notes": ""
+  },
+  {
+   "id": "bait_0167",
+   "offset": "0x0E3DA4",
+   "ram": "0x8037D674",
+   "length": 8,
+   "refs": [
+    "word:0x0E4B00"
+   ],
+   "jp": "極上イクラ",
+   "en": "Prime Salmon Roe",
+   "notes": ""
+  },
+  {
+   "id": "bait_0168",
+   "offset": "0x0E3DAC",
+   "ram": "0x8037D67C",
+   "length": 14,
+   "refs": [
+    "word:0x0E4B14"
+   ],
+   "jp": "極上イクラ二つ掛け",
+   "en": "Prime Salmon Roe x2",
+   "notes": ""
+  },
+  {
+   "id": "bait_0169",
+   "offset": "0x0E3DBC",
+   "ram": "0x8037D68C",
+   "length": 6,
+   "refs": [
+    "word:0x0E4B28"
+   ],
+   "jp": "ウシガエル",
+   "en": "Bullfrog",
+   "notes": ""
+  },
+  {
+   "id": "bait_0170",
+   "offset": "0x0E3DC4",
+   "ram": "0x8037D694",
+   "length": 6,
+   "refs": [
+    "word:0x0E4B3C"
+   ],
+   "jp": "ウシガエル",
+   "en": "Bullfrog",
+   "notes": ""
+  },
+  {
+   "id": "bait_0171",
+   "offset": "0x0E3DCC",
+   "ram": "0x8037D69C",
+   "length": 4,
+   "refs": [
+    "word:0x0E4B50"
+   ],
+   "jp": "エきｍ",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "bait_0172",
+   "offset": "0x0E76F8",
+   "ram": "0x80380FC8",
+   "length": 3,
+   "refs": [
+    "word:0x0EBBF4"
+   ],
+   "jp": "<br>ほ",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "bait_0173",
+   "offset": "0x0E8734",
+   "ram": "0x80382004",
+   "length": 3,
+   "refs": [
+    "word:0x0EBC44"
+   ],
+   "jp": "<br>じ",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  }
+ ]
+}

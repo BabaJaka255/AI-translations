@@ -1,0 +1,344 @@
+@events_0292
+I switched rods and I still can't catch a thing. Maybe I've got no talent.
+
+@events_0293
+I've never eaten a roasted sweet potato in my whole life.
+
+@events_0294
+I ate a roasted sweet potato for the first time in my life. I'm so happy.
+
+@events_0295
+I-I don't fart.
+
+@events_0296
+I-I can't stop farting.
+
+@events_0297
+There's a roasted-sweet-potato fanatic named Imotaro at the Breakwater. His farts are pretty powerful. Tee-hee-hee.
+
+@events_0298
+His farts rival Imotaro's at the Breakwater. Tee-hee-hee.
+
+@events_0299
+I want a roasted sweet potato, but gathering fallen leaves is a pain. Gather them myself, you say? Don't say that.
+
+@events_0300
+Huh, you'll give me fallen leaves...? That's great. Wait here a sec.
+
+@events_0301
+Here's a roasted sweet potato as thanks. But why were you carrying fallen leaves around?
+
+@events_0302
+The man next door yelled at us for making a bonfire with no grown-ups around.
+
+@events_0303
+The three brothers who love white crucian fishing are known as the Hera Brothers. They goof around a lot, but they sure can fish.
+
+@events_0304
+I'm Herakichi! Leave white crucian fishing to me.
+
+@events_0305
+I'm Herata! I'm striving for innovative white crucian fishing. Check out this innovative rig!!
+
+@events_0306
+I am Herao. I strive for sincere white crucian fishing. Herata's rig is too innovative. It lacks sincerity...
+
+@events_0307
+Black bass are greedy fish. They'll even eat bitterling and ninespine.
+
+@events_0308
+You can't catch river prawns by setting the hook like you do with ordinary fish. Gently, gently does it.
+
+@events_0309
+Bitterling live in schools in shallows where the current is slow.
+
+@events_0310
+I hear loaches have some devoted fans. They never get tired of watching them.
+
+@events_0311
+When you say crayfish, people think of the American crayfish, but there are still some native Japanese crayfish left, and some of them are even protected as natural monuments.
+
+@events_0312
+We're holding the White Crucian Fishing Tournament. It runs until sunset today. Whoever catches the most wins. The entry fee is 20 yen.
+
+@events_0316
+That's {num} fish in all.
+
+@events_0318
+You win!!! You receive 500 yen as your prize!
+
+@events_0324
+You haven't caught a single fish!
+
+@events_0326
+Too bad! You didn't place. Please try again!
+
+@events_0327
+{name}:
+But...
+
+@events_0328
+{name}:
+Aww, they ate the Big Catfish I worked so hard for. I wanted to put it in my tank and look at it.
+
+@events_0329
+Dad:
+Honestly, I wondered where you'd gone, and you really went off to catch the catfish! You take after your mother, you know.
+
+@events_0330
+Priest:
+{name}-kun, thank you. Now this area won't be plagued by earthquakes anymore. You're the hero who saved us all!!!
+
+@events_0331
+Priest:
+By the way, {name}-kun, they say eating the Big Catfish gives you strength and keeps you from getting sick. Why don't we make catfish hot pot and all celebrate together?
+
+@events_0332
+Priest:
+Very well, it's decided. Catfish hot pot! No ranks tonight, everyone celebrates!!
+
+@events_0333
+Priest:
+Hic, you're still too young for sake, my boy.
+
+@events_0334
+Everyone:
+Hooray! Hooray!
+
+@events_0335
+Sis:
+Eating the Big Catfish? Won't that bring a curse on us?
+
+@events_0336
+Lil Sis:
+Eat it and you'll be fine!!
+
+@events_0337
+Mayor:
+{name}-kun is the pride of our village!
+
+@events_0338
+Bro:
+Yeah, this is actually pretty good.
+
+@events_0339
+Mom:
+What are you talking about? It's you they take after, dear. You.
+
+@events_0340
+I want to fly free, anywhere I like, like a swallow, and see all kinds of worlds. I don't want to stay in one forest my whole life like an Asian lady beetle.
+
+@events_0341
+Planting rice did a number on my back.
+
+@events_0342
+I hope this means no more earthquakes.
+
+@events_0343
+If you want to pass through here, bring the Travel Pass from the shrine.
+
+@events_0344
+You've brought the Travel Pass? Eh, Asian lady beetles? Seven herbs? I don't really follow, but you may pass.
+
+@events_0345
+Treat me to catfish hot pot again sometime!
+
+@events_0346
+I come every day to visit my late husband's grave. He loved daikon radish, so I still offer it at his grave. I picked this daikon by the river on the way here, too.
+
+@events_0347
+But I'm sure you know: the daikon is what they call suzushiro, one of the seven spring herbs.
+
+@events_0348
+I'm sure my late husband would've loved some catfish hot pot too.
+
+@events_0349
+I come every day to visit my late husband's grave. He loved daikon radish, you see. I still offer it at his grave.
+
+@events_0355
+I'm gonna become a first-class carpenter and pay my parents back for all the trouble I've caused them.
+
+@events_0356
+It's dangerous, go over there. If you want to talk, ask the master carpenter.
+
+@events_0357
+The villagers came asking me to rebuild the bridge, but that kind of job's tough. And they want it done for free! Well, if somebody gave me a top-notch tool, I might be willing to build it.
+
+@events_0358
+Hmm, this is a top-notch tool, all right. You've got some nerve, actually bringing one. ...All right, I get it! I'll take care of the bridge to the Creek. Stay at the inn or something and wait.
+
+@events_0359
+I'll take care of the bridge to the Creek. Stay at the inn or something and wait.
+
+@events_0360
+Busy, busy. We're short-handed.
+
+@events_0361
+Grass carp grow up to about 2 meters. Better use a sturdy rig.
+
+@events_0362
+I caught a wataka, but it's not very tasty.
+
+@events_0363
+What? You had hot pot? You should've invited me!
+
+@events_0364
+There's a fish called the dark sleeper on the drop-off at the deep pool.
+
+@events_0365
+No good. The bites have stopped. Maybe I'll go catch crayfish in the rice paddies.
+
+@events_0366
+At this confluence, there might be gold crucian and crucian carp.
+
+@events_0367
+Wow, you caught the Big Catfish? That's amazing!
+
+@events_0368
+There's a fish called the bagrid catfish on the shady mud bottom under the rocks, but it's venomous, so be very careful when you land one.
+
+@events_0369
+So you're the boy who caught the Big Catfish! Hmm, I see. You've got a fine face.
+
+@events_0370
+Nobody else knows this is a hidden gem.
+
+@events_0371
+This season, no matter how many weeds you pull, more keep sprouting. It happens every year, but I still hate it.
+
+@events_0372
+Harvest time, harvest time. Another good crop this year. That's why I can't quit growing rice.
+
+@events_0373
+For a little while until spring, I've got lots of free time. Maybe I'll go fishing.
+
+@events_0374
+The earthquake the other day broke the bridge. This village doesn't have the money to rebuild it. What on earth are we going to do?
+
+@events_0375
+Thank you. Thanks to you, we can travel to the village upstream.
+
+@events_0376
+I never knew catfish could be so tasty.
+
+@events_0381
+All I've got is fallen leaves. If that's all right with you, want to take some?
+
+@events_0382
+You really don't want them?
+
+@events_0383
+You sure have odd tastes.
+
+@events_0392
+Cave Guard:
+Ooh, I ate, I ate.
+
+@events_0393
+I wanted to feed chickweed to my little bird, but when you go looking for it, it's hard to find.
+
+@events_0394
+You can find chickweed come spring, but I don't think you'll find any now.
+
+@events_0397
+Asian lady beetles? I saw some by the tackle shop. By the way, could you not talk to me so much while I'm running?
+
+@events_0398
+Ah, ahh... You found them, huh. Don't bother someone while they're running.
+
+@events_0399
+You won't find any Asian lady beetles this time of year.
+
+@events_0400
+Shall we talk about our future together, out on the boat?
+
+@events_0401
+I'm starving. Let's get something to eat at that sushi shop.
+
+@events_0402
+On my days off, there's nothing better than lying by the lake and meditating to the call of the kingfishers.
+
+@events_0403
+I'm gonna thrash around underwater and get in the anglers' way! But actually, I can't dive. When I look at the water, my legs freeze up.
+
+@events_0404
+Look at my baby. Isn't she cute?
+
+@events_0405
+Goo-goo, ga-ga!!
+
+@events_0406
+I read in a book that black bass hang around obstacles, but I can't catch a single one.
+
+@events_0407
+I just saw a bass jump over there. I'll catch it for sure.
+
+@events_0408
+I hear the winner of the Black Bass Fishing Tournament gets a mountain bike as the prize!
+
+@events_0409
+Fishing isn't for patient people. You space out, and next thing you know, your bait's gone.
+
+@events_0410
+Bass can see everything except straight down and straight behind. So anglers should wear natural colors so they don't spook them.
+
+@events_0411
+After this one, I'm done for today. How many times have I said that already?
+
+@events_0412
+Hey! Check out my creel. I caught bluegill, black bass, and pond smelt.
+
+@events_0413
+A weird old guy lives all alone in that well over there. He was going on about copper stones or something, but he gave me the creeps, so I didn't take one.
+
+@events_0416
+Once the lake freezes over, you can't ride the boats.
+
+@events_0417
+Black Bass Tournament!! Whoever's five black bass weigh the most wins. The entry fee is 80 yen. Will you enter?
+
+@events_0421
+That's {num} grams in all. Is that all right?
+
+@events_0423
+You win!!! You receive a mountain bike as your prize!
+
+@events_0424
+You win!!! You receive 1500 yen as your prize!
+
+@events_0427
+You haven't caught any black bass. Go out there and catch some!
+
+@events_0429
+You've only caught {num} so far. Go out there and catch some more!
+
+@events_0456
+In winter, pond smelt fishing is the only way to go.
+
+@events_0457
+Hey! If you fish dressed like that, you'll catch a cold.
+
+@events_0458
+With this many people on it, I'm worried the ice will crack.
+
+@events_0459
+I'm not letting a cold stop me from fishing for pond smelt! Ah-CHOO!
+
+@events_0460
+If you sit right on the ice, you'll get chilblains.
+
+@events_0461
+Pond smelt fishing in winter has such charm!
+
+@events_0462
+Brrr, it's cold. It's really getting chilly.
+
+@events_0463
+Pond Smelt Fishing Tournament!! Whoever catches the most pond smelt wins. The entry fee is 30 yen. Will you enter?
+
+@events_0467
+That's {num} fish in all. Is that all right?
+
+@events_0469
+You win!!! You receive 1000 yen as your prize!!
+

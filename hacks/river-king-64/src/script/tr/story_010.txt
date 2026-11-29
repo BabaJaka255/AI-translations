@@ -1,0 +1,330 @@
+@story_0970
+Hey there, welcome!!
+
+@story_0971
+We're just running short on fish for sushi. I'll buy all your sea fish for {num} yen. How about it?
+
+@story_0972
+...Well, this is a sushi shop. We don't really need river fish. Fresh sea fish, though, I'd buy at a good price.
+
+@story_0973
+Hey! Thanks a bunch!!
+
+@story_0974
+I see, that's too bad.
+
+@story_0975
+If you catch any sea fish, bring 'em here. I'll pay a good price.
+
+@story_0976
+Hey! Welcome! The boss can't handle wasabi.
+
+@story_0977
+Welcome! Man, it's hot!
+
+@story_0978
+Welcome! Today I recommend the black porgy sashimi. One of our regulars caught it.
+
+@story_0979
+Welcome! Man, it's gotten cold.
+
+@story_0980
+I just love jack mackerel tataki! *munch munch*
+
+@story_0981
+*munch munch* Hm? Oh, hello. How's the fishing been lately?
+
+@story_0982
+*munch munch* Hm? Oh, we meet again. How've you been doing lately?
+
+@story_0983
+*munch munch* Hm? Oh, we sure run into each other a lot! Next time, it's my treat!
+
+@story_0984
+River fish taste muddy, so they're hardly ever used for sushi.
+
+@story_0986
+Snakehead meat is crawling with germs, so you'd better not eat it raw!
+
+@story_0987
+Fresh sea bass can even be eaten as sashimi!
+
+@story_0988
+Mmmph... delicious.
+
+@story_0989
+Nnnngh... spicy.
+
+@story_0990
+Oho-ho-hooo... delicious.
+
+@story_0991
+Mmmmm... delicious!!
+
+@story_0992
+This sushi shop only uses fresh fish. I come once a week.
+
+@story_0993
+Hey, don't you think crab-innards sushi is super tasty?
+
+@story_0994
+Heh heh. The black porgy sashimi I'm eating right now is one I caught today.
+
+@story_0995
+Hey, what fish did you come to sell today?
+
+@story_0998
+The Black Bass Tournament has deluxe prizes!
+
+@story_1001
+This lake freezes over thick, so you can enjoy fishing for pond smelt.
+
+@story_1002
+There are all kinds of lures, from ones that float on the surface to ones that sink to the bottom, so you need to choose one to suit the spot and the fish.
+
+@story_1005
+Hardly any fish bite this time of year, and it's cold, so I hate it.
+
+@story_1006
+Hmph, hmph.
+
+@story_1007
+I wish I could grow up fast.
+
+@story_1008
+I'm gonna grow up fast and become a catfish-fishing master.
+
+@story_1009
+I'm gonna become a catfish-fishing master fast and make my parents proud.
+
+@story_1010
+I hear there's a catfish-fishing master somewhere at the Stream.
+
+@story_1011
+The other day I went and met the catfish-fishing master at the Stream.
+
+@story_1012
+I hear the catfish-fishing master lives in a hidden hut at the Stream.
+
+@story_1013
+The catfish-fishing master lives in a hidden hut in the upper left of the Stream.
+
+@story_1014
+Nice weather! Nice air!! Maybe I'll go pick some flowers.
+
+@story_1015
+I like summer best.
+
+@story_1016
+The autumn leaves are so pretty.
+
+@story_1017
+Brrr, it's cold! I'm gonna freeze to death!
+
+@story_1018
+Hic. No, fishing isn't about the gear! If you can't outwit the fish, all the good gear in the world won't... catch you... anything!!
+
+@story_1020
+Hic. No-no-no, absolutely not! Fishing is NOT about the gear!! Even with a rod that snaps when you hook one, a real angler still catches fish!
+
+@story_1022
+Fishing really starts with the gear, right? With good gear, anyone can catch fish. Hic, anyone at all...
+
+@story_1025
+Hmm... hic. Even with a rod that snaps when you hook one, a real angler still catches fish... Then maybe fishing isn't about the gear.
+
+@story_1032
+Every lure has its own features and action. Try to fish in a way that makes the most of each lure.
+
+@story_1033
+Even if one lure doesn't work, there are all kinds out there. I recommend changing the color, action, and size.
+
+@story_1034
+My recommended lures would be the deep vibration, the spinnerbait, and the spinner.
+
+@story_1043
+You can understand cats? You're quite a human.
+
+@story_1047
+That was the last one. I'm sorry.
+
+@story_1048
+We won't get any more straw hats in for a while.
+
+@story_1049
+You can't carry any more.
+
+@story_1050
+I hear the straw hats at the souvenir shop are handmade, so they don't get many in.
+
+@story_1051
+Meow, meow.
+
+@story_1052
+Letting go the fish you catch... Humans sure are strange.
+
+@story_1053
+Just because I live down a well doesn't make me a weirdo. There are lots of copper-colored stones down here, and it's cool and comfy. If you want one of these stones, I've got plenty, so I'll give you one!
+
+@story_1054
+Got the Copper Stone.
+
+@story_1055
+I've lived here ten years. It's pretty nice, actually.
+
+@story_1057
+I guess you don't need this.
+
+@story_1058
+Got the Polarized Glasses.
+
+@story_1061
+I'll give you one of these two treasure chests. Only one, mind you!
+
+@story_1062
+Oh, hello. Did the thing in that treasure chest come in handy? If you like, I'll give you the other one too!!
+
+@story_1063
+How've you been lately?
+
+@story_1064
+You're an honest one.
+
+@story_1065
+I said only one! What a scoundrel! I can't trust you anymore!
+
+@story_1066
+I can't trust you anymore!
+
+@story_1067
+Open this treasure chest?
+
+@story_1068
+Got 150 yen.
+
+@story_1069
+Give back the money?
+
+@story_1070
+You gave back the money.
+
+@story_1072
+Got the Old Pocket Watch.
+
+@story_1073
+Give back the Old Pocket Watch?
+
+@story_1074
+You gave back the Old Pocket Watch.
+
+@story_1076
+Ahh, I'm dying for a big masu trout! Bring me a masu trout over 25 cm and I'll trade you something good!
+
+@story_1077
+Ohh, you brought me a masu trout! I'll let you in on a secret: I'm a legendary rod maker. I'll trade you this legendary sweetfish rod for it.
+
+@story_1078
+That's too bad... Come again.
+
+@story_1079
+Got the Sweetfish Rod.
+
+@story_1080
+Bottom-bouncing's fine, but a real pro catches sweetfish with decoy fishing, using their habits against them.
+
+@story_1081
+A masu trout this size isn't gonna fill me up...
+
+@story_1083
+Sweetfish bite best this time of year. Bottom-bouncing's fine, but a real pro catches them with decoy fishing, using their habits against them.
+
+@story_1085
+Sweetfish don't bite much this time of year. If you're going after them, it's gotta be summer. Summer.
+
+@story_1087
+Sweetfish don't bite this time of year. If you're going after them, it's gotta be summer. Summer.
+
+@story_1089
+We want to eat too.
+
+@story_1090
+The other day I caught 10 sweetfish near the little dam. For a decoy, you want a lively one.
+
+@story_1091
+Sweetfish this time of year are big and tasty.
+
+@story_1093
+Sweetfish don't bite this time of year, so I've got nothing to do.
+
+@story_1094
+Come back when you're so hungry you could die. Then I'll treat you to a big meal.
+
+@story_1095
+Oh my, you're so hungry. Here, have some of our dango and get your strength back.
+
+@story_1099
+The girl at this dango shop can't leave a hungry person alone.
+
+@story_1100
+Mew, mew.
+
+@story_1101
+Mrrrow, mrrrow.
+
+@story_1104
+Ahh, the dango here are the best. *munch munch*
+
+@story_1105
+Ahh, it's hot. *munch munch*
+
+@story_1106
+Ahh, I can't eat another bite. *munch munch*
+
+@story_1107
+All I get to eat every day is dango. Maybe I'll run away from home.
+
+@story_1108
+Ahh, it's awfully cold. Terribly cold. If I fall asleep, I'm done for. *munch munch*
+
+@story_1119
+With flies, you have to try all kinds to suit the fish, the place, and the season.
+
+@story_1120
+There are dry flies that float on the surface and wet flies that sink underwater. Naturally, you'll have to change how you work them to match.
+
+@story_1121
+Fly fishing came from Britain, but Japan has tenkara fishing, which works the same way.
+
+@story_1122
+Fishing runs deep. If you're interested, look into it yourself. You'll learn a lot.
+
+@story_1123
+Hic. No, fishing isn't about the gear! If you can't outwit the fish, all the good gear in the world won't... catch you... anything!!
+
+@story_1124
+Hic. No-no-no! Fishing IS about the gear!! If your rod snaps when you hook one, you're not fishing at all!
+
+@story_1128
+But maybe fishing isn't about the gear. Even with good gear, someone who can't outwit the fish won't catch a thing. Hic, won't catch...
+
+@story_1133
+Should I make curry? Or maybe... No, curry it is.
+
+@story_1138
+Eh? You're looking for an albino rainbow trout? In that case, I'll tell you all about it, meow. I love rainbow trout, I'm famous for it around here, meow!
+
+@story_1139
+Rainbow trout are often called "rainbow trout," so an albino one would be a "white trout," meow.
+
+@story_1140
+You can catch albino rainbow trout near the Alpine Lake dam from spring to early autumn, meow. If you want, I'll give you a fly I found.
+
+@story_1141
+Got the Cat Fly.
+
+@story_1142
+I hope you catch one soon.
+
+@story_1143
+Amazing, meow! I totally look up to you, meow.
+

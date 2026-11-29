@@ -1,0 +1,197 @@
+@lures_0000
+Swisher
+
+@lures_0003
+Noisy
+
+@lures_0006
+Popper
+
+@lures_0009
+Pencil Bait
+
+@lures_0012
+Pencil
+
+@lures_0013
+Shallow Floating Minnow
+
+@lures_0014
+Shallow Suspend Minnow
+
+@lures_0018
+Floating Minnow
+
+@lures_0019
+Suspend Minnow
+
+@lures_0023
+Shallow Crank
+
+@lures_0026
+Crank
+
+@lures_0031
+Shallow Vibration
+
+@lures_0034
+Sinking Minnow
+
+@lures_0039
+Deep Crank
+
+@lures_0044
+Deep Vibration
+
+@lures_0048
+Spoon
+
+@lures_0053
+Spinner
+
+@lures_0058
+Worm
+
+@lures_0060
+Shrimp
+
+@lures_0064
+Claw
+
+@lures_0066
+Frog
+
+@lures_0067
+Mouse
+
+@lures_0068
+Grub
+
+@lures_0072
+Rubber Jig
+
+@lures_0077
+Minnow Jig
+
+@lures_0079
+Minnow
+
+@lures_0080
+Buzzbait
+
+@lures_0082
+Spinnerbait
+
+@lures_0085
+Yumizuno Steel Hook
+
+@lures_0086
+Yumizuno Hook, Feathered
+
+@lures_0087
+Fake-Bait Hook
+
+@lures_0088
+Squid Jig
+
+@lures_0089
+Kagura: Jr. Yellowtail
+
+@lures_0090
+Kagura: Bonito
+
+@lures_0091
+Kagura: Young Tuna
+
+@lures_0092
+Kagura: Mahi-mahi
+
+@lures_0093
+Kagura: Seerfish
+
+@lures_0094
+Kagura: Striped Marlin
+
+@lures_0095
+Kagura: Blue Marlin
+
+@lures_0097
+Spear Squid
+
+@lures_0098
+Flying Fish
+
+@lures_0100
+Blood Finch
+
+@lures_0101
+Copper
+
+@lures_0102
+Haniwa Lure
+
+@lures_0103
+Octopus Lure
+
+@lures_0104
+Jizo Lure
+
+@lures_0105
+Hamster Lure
+
+@lures_0106
+Mirror Lure
+
+@flies_0000
+Mayfly: Wet
+
+@flies_0008
+Mayfly: Dry
+
+@flies_0015
+Caddis: Wet
+
+@flies_0024
+Caddis: Case
+
+@flies_0027
+Caddis: Dry
+
+@flies_0032
+Diptera: Wet
+
+@flies_0034
+Midge: Wet
+
+@flies_0037
+Diptera: Dry
+
+@flies_0041
+Stonefly: Wet
+
+@flies_0047
+Leech
+
+@flies_0049
+Stonefly: Dry
+
+@flies_0053
+Ant
+
+@flies_0055
+Beetle
+
+@flies_0062
+Worm
+
+@flies_0065
+Hopper
+
+@flies_0068
+Spider
+
+@flies_0069
+Tenkara Fly
+
+@flies_0074
+!SKIP not text (code/data bytes)

@@ -1,0 +1,276 @@
+@events_0000
+!SKIP not text (manual)
+
+@events_0050
+!SKIP not text (manual)
+
+@events_0051
+!SKIP not text (manual)
+
+@events_0053
+!SKIP not text (manual)
+
+@events_0060
+You don't have a hook.
+
+@events_0061
+You can't leave while you're in a fishing tournament.
+
+@events_0062
+Going to the Coast.
+
+@events_0063
+Going to the Breakwater.
+
+@events_0064
+Going to the Plains.
+
+@events_0065
+Going to the Marsh.
+
+@events_0066
+Going to the Pond.
+
+@events_0067
+Going to Midstream.
+
+@events_0068
+Going to the Lake.
+
+@events_0069
+Going to the Creek.
+
+@events_0070
+Going to Alpine Lake.
+
+@events_0071
+Going to the Stream.
+
+@events_0072
+You can't leave during a fishing tournament.
+
+@events_0073
+Game saved.
+
+@events_0074
+What will you offer?
+
+@events_0075
+You don't have any bait on.
+
+@events_0076
+Busy, busy. I'm so busy making washtubs that I can't feed my old man his favorite, goby tempura. Could you catch some for me instead?
+
+@events_0077
+Thank you. My old man really loves goby. It's not much of a thank-you, but here, take a washtub I made.
+
+@events_0078
+Rowing a washtub uses up stamina, so let the current carry you and take your time fishing.
+
+@events_0079
+1st Prize: Statue of a Great Man
+2nd Prize: Corn
+3rd Prize: Mandarin Orange
+Bring a lottery ticket for a chance to win a prize.
+
+@events_0080
+Ta-da-daaa! 2nd Prize, corn! Congratulations!
+
+@events_0081
+Ta-da-daaa! 3rd Prize, a mandarin orange! Congratulations!
+
+@events_0082
+Sorry, no luck. Better luck next time.
+
+@events_0083
+Wow, amazing! First prize! Here's your prize, the Statue of a Great Man. Congratulations!
+
+@events_0084
+1st Prize: Pineapple
+2nd Prize: Corn
+3rd Prize: Mandarin Orange
+Bring a lottery ticket for a chance to win a prize.
+
+@events_0085
+1st Prize, a pineapple! Congratulations!
+
+@events_0086
+So Lates-san isn't really a bad fish after all.
+
+@events_0087
+You can't carry any more.
+
+@events_0088
+They say the earthquakes are caused by the Big Catfish. Where the Big Catfish lives is... where was it again?
+
+@events_0089
+Aren't you a dear. Where the Big Catfish lives is... ......the Marsh, I'd say.
+
+@events_0090
+What a mess, what a mess! A huge Japanese Lates is running wild and we can't do a thing. We can't fish for a living, and the anglers have all gone. Even a master angler like you couldn't catch that one, I'd wager.
+
+@events_0091
+How have you been lately?
+
+@events_0092
+What, you let the Japanese Lates go? I'd have salt-grilled it and eaten it.
+
+@events_0093
+Every time I saw a starfish I fed it, and then they started swarming out by the dozen. I didn't know what to do!
+
+@events_0094
+Thank you. Now the kids can play in the sea without worrying.
+
+@events_0095
+Mmm, I'm gonna tan myself pitch black and win first prize in the suntan contest.
+
+@events_0096
+Zzz... zzz... The night sea breeze feels so nice...
+
+@events_0097
+The beach is like a giant sandbox. While Daddy's fishing, I always play on the beach.
+
+@events_0098
+When Daddy's fishing he forgets all about us, and Mommy always scolds him.
+
+@events_0099
+Even if you catch a grass puffer, don't eat it. Puffers are poisonous.
+
+@events_0100
+Thank you! Now I can dive without worrying!
+
+@events_0101
+We're holding the Opaleye Fishing Tournament. Whoever catches the longest opaleye wins. The entry fee is 50 yen. Will you enter?
+
+@events_0102
+No money, you say? Oh, all right.
+
+@events_0103
+Good luck out there!
+
+@events_0104
+That's too bad.
+
+@events_0105
+That's {num} cm. Is this the fish you want to enter?
+
+@events_0106
+You placed number {num}. Congratulations!
+
+@events_0107
+You win!! You receive the 1000-yen prize!
+
+@events_0108
+If you want to enter the tournament, come back with your creel empty.
+
+@events_0109
+To protect the environment, all fish caught will be released. We hope to see you again!
+
+@events_0110
+You haven't caught an opaleye yet. Go out there and catch one!
+
+@events_0112
+{name}-san, you're really something. I look up to you.
+
+@events_0113
+You actually caught that huge Japanese Lates!! {name}-san, you're too amazing!!!
+
+@events_0114
+And here I was going to cook a feast if you brought the Japanese Lates home.
+
+@events_0115
+The Big Japanese Lates, huh. I wish I could've seen it, just once.
+
+@events_0116
+{name}, you really did great this time. Teach me the trick to catching big ones sometime.
+
+@events_0117
+Letting the fish you caught go... You're really practicing catch-and-release.
+
+@events_0118
+Now there's nothing to be afraid of.
+
+@events_0119
+Amazing, amazing! You actually caught Lates-chan!!!
+
+@events_0120
+Hooray! Hooray!
+
+@events_0121
+Maybe I'll quit making washtubs and become an angler too.
+
+@events_0122
+Hooray! Hooray! I have to write to Taku-san and tell him!
+
+@events_0123
+{name}-san, about this festive cooking showdown: I absolutely won't lose. My party dishes are a hit with my daughter's friends.
+
+@events_0124
+{name}-san, looks like you've got your ingredients together. Come on, everyone's waiting inside. Let's go in.
+
+@events_0125
+A sea bream for a festive dish? That's a little too on the nose. But your dish really was delicious. I'll admit defeat this time.
+
+@events_0126
+Thank you. Now the kids can play in the sea without worrying.
+
+@events_0127
+If you catch a goby with a belly full of eggs, the roe makes a salted delicacy. Really.
+
+@events_0129
+Koppa, seigo, fukko, suzuki... Sea bass get a new name as they grow bigger. They're a "promotion fish."
+
+@events_0130
+Thanks. Now I can fish in peace. All right, time to reel 'em in!
+
+@events_0131
+Lazy goby fishing. Nothing better. It's easy, so why don't you give it a try?
+
+@events_0133
+"Flounder left, flatfish right." Lay the fish belly-down and you can tell them apart by which way they face.
+
+@events_0135
+If you want to enjoy surf casting, flatfish is the way to go. I'm having it for dinner tonight!
+
+@events_0137
+On this beach, you can catch fish without casting your rig very far. Even beginners can do it.
+
+@events_0138
+Now I can fish in peace. Thank you. All right, let's catch some!
+
+@events_0139
+I was after flounder, but all I keep hooking are dragonets. Maybe you'll catch a flathead.
+
+@events_0141
+When a spot beakfish gets big, its beak turns white, and they call it a Whitemouth.
+
+@events_0142
+Thank you. Now I can fish in peace. All right, let's catch some!
+
+@events_0143
+For opaleye, aim for the white water, where the waves crash and foam up. But don't get so focused on it that you slip and get swept away.
+
+@events_0145
+With a mountain bike, the animals won't get in your way, and you can get around much faster than walking. It's so handy.
+
+@events_0147
+Nanakusa porridge is so good.
+
+@events_0148
+You're a good person.
+
+@events_0149
+What a mess, what a mess! A huge Japanese Lates is running wild and we can't do a thing. We can't fish for a living, and the anglers have all gone. Even a master angler like you couldn't catch that one, I'd wager.
+
+@events_0151
+Well, I'll be! Landing a fish that big all by yourself!
+
+@events_0152
+We're holding the Variety Fishing Tournament. It runs until sunset. Whoever catches the most species of fish wins. The entry fee is 50 yen. Will you enter?
+
+@events_0153
+You don't have any money? Oh, all right.
+
+@events_0156
+Your creel holds {num} species in all.
+

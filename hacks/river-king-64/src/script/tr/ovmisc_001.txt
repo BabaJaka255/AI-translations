@@ -1,0 +1,176 @@
+@ov2bee50_0028
+Caught {sA}.
+
+@ov2bee50_0029
+The {sA} flew off happily.
+
+@ov2bee50_0030
+You let the {sA} go.
+
+@ov2bee50_0031
+The bug cage is full.
+
+@ov2bee50_0032
+Put it in the {s4}. {num} more kinds to make 7.
+
+@ov2bee50_0033
+Put it in the {s4}. You've collected all 7 kinds!
+
+@ov2bee50_0034
+The {sA} got away.
+
+@ov2bee50_0035
+All the bugs got away.
+
+@ov2bee50_0036
+The {sA} stung you. Your stamina dropped to {num}.
+
+@ov2bee50_0037
+{name} walked away.
+
+@ov2bee50_0038
+{name} is completely worn out.
+
+@ov2bee50_0039
+No Controller Pak is inserted. Saving failed.
+
+@ov2bee50_0040
+The Controller Pak was swapped. Saving failed.
+
+@ov2bee50_0041
+The Controller Pak is full. Saving failed.
+
+@ov2bee50_0042
+Bad connection. Please reconnect the Controller Pak.
+
+@ov2bee50_0043
+The Controller Pak is damaged.
+
+@ov580640_0007
+Put it in the {s4}. {num} more to complete the seven flowers.
+
+@ov580640_0008
+Put it in the {s4}. You've gathered all seven flowers!
+
+@ov580640_0009
+The flower basket is full.
+
+@ov580640_0010
+A {s7} appeared!
+
+@ov580640_0011
+ thrown!
+
+@ov580640_0012
+ given.
+
+@ov580640_0013
+ didn't reach.
+
+@ov580640_0014
+ missed.
+
+@ov580640_0015
+ wasn't eaten.
+
+@ov580640_0016
+The {s7} is angry.
+
+@ov580640_0017
+{name} ran away.
+
+@ov580640_0018
+The {s7} fights back!
+
+@ov580640_0019
+The {s7} attacks!
+
+@ov580640_0020
+The {s7} ran away.
+
+@ov580640_0021
+The {s7} ran off as fast as it could.
+
+@ov580640_0022
+The {s7} is scared.
+
+@ov580640_0023
+{name} walked away.
+
+@ov580640_0024
+You took {num} points of damage.
+
+@ov580640_0025
+You dealt {num} points of damage.
+
+@ov580640_0026
+The {s7} walked away.
+
+@ov580640_0027
+The {s7} walked away happily.
+
+@ov580640_0028
+{name} is completely worn out.
+
+@ov580640_0029
+The {s7} is relaxing.
+
+@ov580640_0030
+The {s7} is happy.
+
+@ov580640_0031
+The {s7} is pleased. Friendship up {num} points.
+
+@ov580640_0032
+The {s7} is pleased. Stamina up {num} points.
+
+@ov580640_0033
+The {s7} is delighted. You're best friends now.
+
+@ov580640_0034
+The {s7} looked at you with cute eyes.
+
+@ov580640_0035
+A {s8} is blooming.
+
+@ov580640_0036
+You picked it, so the {s8} lost {num} points of vigor.
+
+@ov580640_0037
+You can't reach the {s8}.
+
+@ov580640_0038
+You watered the {s8}. It gained {num} points of vigor.
+
+@ov580640_0039
+ ran out.
+
+@ov37bf30_0003
+!SKIP not text (code/data bytes)
+
+@ov37bf30_0004
+!SKIP not text (code/data bytes)
+
+@ov37bf30_0023
+!SKIP not text (code/data bytes)
+
+@ov37bf30_0074
+!SKIP not text (code/data bytes)
+
+@ov6d5cd0_0004
+!SKIP not text (code/data bytes)
+
+@ov6d5cd0_0022
+!SKIP not text (code/data bytes)
+
+@ov960510_0001
+!SKIP name-entry kana table (handled in build.py)
+
+@ov960510_0002
+!SKIP name-entry kana table (handled in build.py)
+
+@ov960510_0003
+!SKIP name-entry kana table (handled in build.py)
+
+@ov960510_0004
+!SKIP name-entry kana table (handled in build.py)

@@ -1,0 +1,291 @@
+@events_0472
+You haven't caught any pond smelt yet. Go out there and catch some!
+
+@events_0474
+.........
+
+@events_0475
+Would you put hats on my companions too?
+
+@events_0476
+Thank you for the straw hats. To someone as caring as you, I shall give something good. Go to Alpine Lake.
+
+@events_0477
+Did you like the gift? By the way, the fish you're looking for lives in Alpine Lake.
+
+@events_0478
+Did you like the gift?
+
+@events_0482
+Did you like the gift? By the way, the fish you're looking for lives in the Creek.
+
+@events_0487
+Did you like the gift? By the way, the fish you're looking for lives at the Coast.
+
+@events_0492
+Did you like the gift? By the way, the fish you're looking for lives at the Breakwater.
+
+@events_0494
+We're holding the Sweetfish Fishing Tournament. It runs until sunset. Whoever catches the most wins. The entry fee is 100 yen. Will you enter?
+
+@events_0500
+You win! You receive 2000 yen as your prize!
+
+@events_0509
+There's no Sweetfish Fishing Tournament until next spring.
+
+@events_0510
+Upriver from here is a forest where bears live. It's very dangerous, so don't go if you value your life.
+
+@events_0511
+Ogyo is cudweed. Cudweed is ogyo. Funny names either way. It grows around here.
+
+@events_0512
+Ogyo is cudweed. Cudweed is ogyo. Funny names either way. But it's not growing right now.
+
+@events_0515
+I saw some Asian lady beetles behind the dango shop.
+
+@events_0518
+There's nothing behind the dango shop right now.
+
+@events_0519
+I hear the old man in this house is a famous master rod maker. I wish he'd make me a rod.
+
+@events_0520
+Jizo is the guardian of travelers, so you should leave offerings and talk to him.
+
+@events_0521
+The monkeys around here are thieves. Let your guard down and they'll swipe your stuff.
+
+@events_0522
+Kokanee often swim at the head of the rapids.
+
+@events_0523
+Where there's current, don't aim straight for the spot. Let your rig drift there.
+
+@events_0524
+Dark sleepers only eat live bait.
+
+@events_0525
+They swim upstream when the satsuki azaleas bloom, so they're called satsukimasu, Redspot Salmon.
+
+@events_0527
+Redspot Salmon that swim upstream usually die after spawning.
+
+@events_0529
+Did you know wild sweetfish grow up in the sea when they're young?
+
+@events_0530
+Tenkara fishing, a traditional Japanese art. Rich and deep.
+
+@events_0531
+If you're going to fly fish, you should at least learn the types of flies.
+
+@events_0549
+Thank you for the straw hats. To someone as caring as you, I shall give something good. Go to Alpine Lake.
+
+@events_0550
+Did you like the gift? By the way, the fish you're looking for lives in the Marsh.
+
+@events_0555
+Did you like the gift? By the way, the fish you're looking for lives in the Creek.
+
+@events_0557
+Pale chub are timid, so they hide in the shadow of big rocks... zzz... zzz...
+
+@events_0558
+Dace are also called "winter haya." In winter, you can sometimes catch big ones over 40 cm.
+
+@events_0559
+Taku's house. It's locked, so you can't get in.
+
+@events_0560
+In winter, our dinner table often has pond smelt on it.
+
+@events_0561
+Brown trout are way greedier than rainbow trout.
+
+@events_0562
+Rainbow trout came from Alaska, but now they breed in the wild all over Japan.
+
+@events_0563
+This is terrible! The lake water vanished in no time at all!
+
+@events_0564
+Look, look at this! How can this be?!
+
+@events_0565
+Twin (R): Whoaaa.
+Twin (L): Amaaazing!!
+
+@events_0566
+Ahh, what a shock, jeez. There was water here a minute ago.
+
+@events_0567
+Hmm. Strange things do happen.
+
+@events_0568
+So this lake was this deep.
+
+@events_0569
+Look, you can see all the way to the lake bottom.
+
+@events_0570
+Huh, you're looking for Asian lady beetles too? I'm collecting 7 kinds of ladybugs for homework too.
+
+@events_0573
+Shhh! Don't talk to me. I'm looking for something important.
+
+@events_0574
+Hotokenoza? That's what's growing just before the inn across the bridge.
+
+@events_0575
+Everybody knows you look for the seven spring herbs in spring, of course.
+
+@events_0578
+Looking at the bottom of the lake like this, I feel like a yokai might pop out.
+
+@events_0579
+What! You met a kappa? Hmm, I can't believe it just like that! Would you let me look into your eyes?
+
+@events_0580
+It's true... So kappa do exist...
+
+@events_0581
+You don't want me to see your eyes? Could it be... YOU are a kappa?!
+
+@events_0582
+The lake water vanishing! Only a kappa could pull off something like this!
+
+@events_0583
+There are two inns in this village. If you have time, stop by both.
+
+@events_0584
+The old man at the inn on the edge of the village is way more devout than me. Or maybe he just loves Jizo statues?
+
+@events_0585
+In this lake, the houses that sank when the dam was built are still there, not yet rotted away. Mind you, you'd never see them unless the lake ran dry.
+
+@events_0586
+Well, I never!! The dam lake's water gone! I've lived ninety years, and this is a first. I got to see something rare. It pays to live a long life.
+
+@events_0587
+I like a lake with water better than a dried-up one.
+
+@events_0588
+I'm a kappa. For a kappa, the plate is our life. It's a big deal if it breaks or gets lost. Not that it matters to a human like you.
+
+@events_0589
+Is the mandarinfish doing well?
+
+@events_0590
+Th-that's so mean.
+
+@events_0591
+Isn't the mandarinfish cute? Keep taking good care of it.
+
+@events_0592
+Rainbow trout are actually pretty friendly fish.
+
+@events_0593
+Kokanee live deeper than other trout.
+
+@events_0594
+Twin (R): When masu trout grow up, they become masu salmon, right?
+Twin (L): Yep.
+
+@events_0597
+Twin (R): It's s-s-so cold, even the f-f-fish are freezing.
+Twin (L): Y-y-yeah.
+
+@events_0598
+So rainbow trout eat grass shrimp and pond smelt too.
+
+@events_0600
+Rainbow trout keep on living even after they spawn. Tough, huh?
+
+@events_0602
+Besides trout, there are char and pond smelt around here.
+
+@events_0605
+I want to tie a fly modeled on a dragonfly nymph. Would you catch me a nymph near the village?
+
+@events_0606
+I've been meaning to tie a fly modeled on a dragonfly nymph. Would you give me that nymph?
+
+@events_0607
+Is that so, thank you! As thanks, I'll give you this fly. It's a masterpiece I made myself.
+
+@events_0608
+I see, what a pity.
+
+@events_0609
+How's the fly I gave you? Caught a big char with it yet?
+
+@events_0610
+You can't carry any more flies.
+
+@events_0623
+I want to tie a fly modeled on a dragonfly nymph, but you can't catch nymphs in winter.
+
+@events_0624
+How's the fly I gave you? Caught a big char with it yet?
+
+@events_0626
+Ladybugs? Oh, I know. On the way to the master fly-tyer's house upstream, I often see them on the cliff where the river forks in two.
+
+@events_0627
+The scenery here is beautiful and the air is fresh, so I love making deliveries every day.
+
+@events_0629
+On summer nights, you can see Genji fireflies around here. Firefly light is so mysterious.
+
+@events_0632
+Ladybugs? I don't see them in winter. You'd better wait until spring.
+
+@events_0634
+Seri? I know all about it. It's one of the seven herbs, right? It grows on the riverbank just a little upstream from here.
+
+@events_0635
+I love relaxing here.
+
+@events_0638
+Seri? I know all about it. It's one of the seven spring herbs, right? It only grows in spring or summer.
+
+@events_0642
+I visit the grave every single day. My grandma was such a wonderful person.
+
+@events_0643
+Honestly, anglers these days. Somebody left a canoe abandoned by the waterfall.
+
+@events_0644
+If you ring a bear bell as you walk, you won't startle a bear and get attacked.
+
+@events_0645
+Men! Doh!! If you're going to fish, you should strengthen your legs and back with kendo.
+
+@events_0646
+Making a canoe is hard work. It's a shame when people don't take care of them. The other day I gave a canoe I made to an angler, and he lost it. Hmph!
+
+@events_0647
+I made that canoe. Take good care of it.
+
+@events_0648
+Got the stranded canoe. It doesn't seem to be damaged anywhere.
+
+@events_0649
+They say the Catfish Master lives near here, but nobody's ever seen his house.
+
+@events_0650
+The water's clear, so keep low so the fish don't notice you, and quietly fish the deep pool.
+
+@events_0651
+Big char eat everything from beetles to snakes. They're more like monsters than fish.
+
+@events_0652
+In the morning and evening or when the water's muddy, use a flashy lure. In the daytime or when the water's clear, a plain one.
+
+@events_0653
+Char eat river bugs, and masu trout eat grape-vine borers. You'll find lots of river bugs under the stones in the shallow riffles.
+

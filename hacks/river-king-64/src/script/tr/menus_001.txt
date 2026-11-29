@@ -1,0 +1,575 @@
+@menus_0000
+Stereo
+
+@menus_0001
+Set sound output to stereo.
+
+@menus_0002
+Mono
+
+@menus_0003
+Set sound output to mono.
+
+@menus_0004
+Fishing Note
+
+@menus_0005
+View your records about fish.
+
+@menus_0006
+Bug Note
+
+@menus_0007
+View your records about bugs.
+
+@menus_0008
+Plant Note
+
+@menus_0009
+View your records about plants.
+
+@menus_0010
+Animal Note
+
+@menus_0011
+View your records about animals.
+
+@menus_0012
+Washtub
+
+@menus_0013
+Uses less stamina than swimming.
+
+@menus_0014
+Canoe
+
+@menus_0015
+Lets you cross water at different levels.
+
+@menus_0016
+Mountain Bike
+
+@menus_0017
+Get around faster than walking.
+
+@menus_0018
+Anchor
+
+@menus_0019
+Keeps you from drifting with the current.
+
+@menus_0020
+Motor
+
+@menus_0021
+Vehicle aid: propels your canoe.
+Limited fuel.
+
+@menus_0022
+Compass
+
+@menus_0023
+Points you to special spots.
+
+@menus_0024
+Clock
+
+@menus_0025
+Lets you change the season.
+
+@menus_0026
+Postcard
+
+@menus_0027
+Send a letter to your family.
+
+@menus_0028
+Received Postcards
+
+@menus_0029
+Read letters from your family.
+
+@menus_0030
+Newspaper
+
+@menus_0031
+Read the fishing news.
+
+@menus_0032
+Canteen
+
+@menus_0033
+Carry food and drinks.
+
+@menus_0034
+Gold Net
+
+@menus_0035
+Catch water bugs and the like.
+
+@menus_0037
+Fishing aid. Shortens fights.
+Prevents injury when landing.
+
+@menus_0038
+Gaff
+
+@menus_0039
+Used to haul in big fish.
+
+@menus_0040
+Rod Bell
+
+@menus_0041
+Rings when you get a bite. Oddly rare.
+
+@menus_0042
+Creel (10)
+
+@menus_0043
+Carry 10 fish you've caught.
+
+@menus_0044
+Creel (20)
+
+@menus_0045
+Carry 20 fish you've caught.
+
+@menus_0046
+Creel (30)
+
+@menus_0047
+Carry 30 fish you've caught.
+
+@menus_0048
+Cooler (20)
+
+@menus_0049
+Carry 20 fish.
+Keeps them fresher than a creel.
+
+@menus_0050
+Cooler (30)
+
+@menus_0051
+Carry 30 fish.
+Keeps them fresher than a creel.
+
+@menus_0052
+Keep Box
+
+@menus_0053
+Keeps a single fish alive.
+
+@menus_0054
+Fish Tank
+
+@menus_0055
+Raise and watch the fish you catch.
+
+@menus_0056
+Fish Lamp
+
+@menus_0057
+Draws fish when night fishing from a boat.
+
+@menus_0058
+Chum
+
+@menus_0059
+Scatter it to draw fish. For river fish.
+
+@menus_0066
+Komase Chum
+
+@menus_0067
+Scatter it to draw fish. For sea fish.
+
+@menus_0074
+Diving License
+
+@menus_0075
+Required to go diving.
+
+@menus_0076
+Bug Cage (5)
+
+@menus_0077
+Carry 5 bugs you've caught.
+
+@menus_0078
+Bug Cage (10)
+
+@menus_0079
+Carry 10 bugs you've caught.
+
+@menus_0080
+Flower Basket (5)
+
+@menus_0081
+Carry 5 plants you've picked.
+
+@menus_0082
+Flower Basket (10)
+
+@menus_0083
+Carry 10 plants you've picked.
+
+@menus_0084
+Old Pocket Watch
+
+@menus_0085
+Shows the current date and time.
+
+@menus_0086
+Polarized Glasses
+
+@menus_0087
+Wear them to see fish shadows easily.
+
+@menus_0088
+Life Jacket
+
+@menus_0089
+Required on boats.
+
+@menus_0090
+Leather Gloves
+
+@menus_0091
+Protect your hands from fierce fish.
+
+@menus_0092
+Rock Tabi
+
+@menus_0093
+Wear them for steadier footing.
+
+@menus_0094
+Hiking Boots
+
+@menus_0095
+Lets you climb steep slopes.
+
+@menus_0096
+Waders
+
+@menus_0097
+Feels warmer. Eases the cold.
+
+@menus_0098
+Fins
+
+@menus_0099
+Makes swimming easier. Swim like a pro.
+
+@menus_0100
+Straw Hat
+
+@menus_0101
+Feels cooler. Eases the heat.
+
+@menus_0102
+Fringed Pink
+
+@menus_0103
+One of the seven autumn flowers.
+
+@menus_0106
+Balloon Flower
+
+@menus_0110
+Pampas Grass
+
+@menus_0112
+Golden Lace
+
+@menus_0114
+Thoroughwort
+
+@menus_0116
+Bear Bell
+
+@menus_0117
+Makes meeting bears less likely.
+
+@menus_0118
+Snake Repellent
+
+@menus_0119
+Makes meeting snakes less likely.
+
+@menus_0120
+Bug Spray
+
+@menus_0121
+Keeps bugs away. Time limit.
+
+@menus_0122
+Mosquito Coil
+
+@menus_0123
+Keeps bugs away. Lasts half a day.
+
+@menus_0124
+Red Shark Loincloth
+
+@menus_0125
+Keeps sharks away while swimming.
+
+@menus_0126
+Lost Item
+
+@menus_0127
+Dropped at the bottom of the Creek.
+To the top of Midstream.
+
+@menus_0128
+Granny's Diary
+
+@menus_0129
+Clears up the Midstream and Pond mayors' misunderstanding.
+
+@menus_0130
+Medicinal Herb
+
+@menus_0131
+Solves beehive event 1.
+
+@menus_0132
+Ember
+
+@menus_0133
+Solves beehive event 2.
+
+@menus_0134
+Gold Medal
+
+@menus_0135
+Given for winning the Lake triathlon.
+
+@menus_0136
+Snorkel
+
+@menus_0137
+Scuba Gear
+
+@menus_0138
+Aqualung
+
+@menus_0140
+Wetsuit
+
+@menus_0142
+Overcoat
+
+@menus_0144
+Pebble
+
+@menus_0145
+Used to attack animals.
+
+@menus_0147
+Snowball
+
+@menus_0148
+Used to attack animals. Gather on the spot.
+
+@menus_0151
+Greens
+
+@menus_0152
+Food for animals. You can't eat it.
+
+@menus_0153
+Frog
+
+@menus_0155
+Grasshopper
+
+@menus_0157
+Earthworm
+
+@menus_0159
+Butterfly
+
+@menus_0161
+Bird Feed
+
+@menus_0163
+Bread Crumbs
+
+@menus_0165
+Bug Catching
+
+@menus_0166
+Menu icon for bug catching mode.
+
+@menus_0167
+Flower Picking
+
+@menus_0168
+Menu icon for flower picking mode.
+
+@menus_0169
+Travel
+
+@menus_0170
+Menu icon for travel mode.
+
+@menus_0171
+Fallen Leaves
+
+@menus_0172
+Dry leaves that look like they'd burn well.
+
+@menus_0173
+Roasted Sweet Potato
+
+@menus_0174
+A tasty-looking roasted sweet potato.
+
+@menus_0175
+Lottery Ticket
+
+@menus_0176
+Trade it for a prize at the lottery booth.
+
+@menus_0177
+Bronze Statue
+
+@menus_0178
+A fine statue made of metal.
+
+@menus_0179
+Carpentry Tools
+
+@menus_0180
+Carpentry tools that look easy to use.
+
+@menus_0181
+A straw hat to keep off sun and rain.
+
+@menus_0184
+Travel Pass
+
+@menus_0185
+A travel pass for going to the Marsh.
+
+@menus_0186
+Pebble
+
+@menus_0187
+An ordinary pebble.
+
+@menus_0188
+Soap
+
+@menus_0189
+An ordinary bar of soap.
+
+@menus_0190
+Red Stone
+
+@menus_0191
+A beautiful stone that glows red.
+
+@menus_0192
+Blue Stone
+
+@menus_0193
+A beautiful stone that glows blue.
+
+@menus_0194
+White Stone
+
+@menus_0195
+A beautiful stone that glows white.
+
+@menus_0196
+Green Stone
+
+@menus_0197
+A beautiful stone that glows green.
+
+@menus_0198
+Gold Stone
+
+@menus_0199
+A beautiful stone that glows gold.
+
+@menus_0200
+Black Stone
+
+@menus_0201
+A beautiful stone that glows black.
+
+@menus_0202
+Copper Stone
+
+@menus_0203
+A beautiful stone that glows copper.
+
+@menus_0204
+Coral
+
+@menus_0205
+Very beautiful coral.
+
+@menus_0206
+Kappa's Plate
+
+@menus_0207
+The plate that sits on a kappa's head.
+
+@menus_0208
+Bug Tank
+
+@menus_0209
+Raise and watch the bugs you catch.
+
+@menus_0212
+Fishing News
+
+@menus_0213
+Full of fishing information.
+
+@menus_0214
+Herb Basket
+
+@menus_0215
+A flower basket for the seven herbs.
+
+@menus_0216
+Ladybug Cage
+
+@menus_0217
+A bug cage for Asian lady beetles.
+
+@menus_0218
+Glowing Stone Bag
+
+@menus_0219
+A bag for holding glowing stones.
+
+@menus_0220
+Report Card
+
+@menus_0221
+View your evaluation for the year.
+
+@menus_0222
+Controller Pak Tank
+
+@menus_0223
+Save a tank to the Controller Pak.
+
+@menus_0225
+Raise and watch the fish you catch.
+
+@menus_0228
+Sold out.
+
+@menus_0230
+Your report card for the year.
+

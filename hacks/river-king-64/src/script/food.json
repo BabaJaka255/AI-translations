@@ -1,0 +1,640 @@
+{
+ "block": "food",
+ "segment": "ov0DCC40",
+ "entries": [
+  {
+   "id": "food_0000",
+   "offset": "0x0DCD20",
+   "ram": "0x8037D0E0",
+   "length": 5,
+   "refs": [
+    "word:0x0DCEA0"
+   ],
+   "jp": "おむすび",
+   "en": "Rice Ball",
+   "notes": ""
+  },
+  {
+   "id": "food_0001",
+   "offset": "0x0DCD28",
+   "ram": "0x8037D0E8",
+   "length": 4,
+   "refs": [
+    "word:0x0DCEA8"
+   ],
+   "jp": "ダンゴ",
+   "en": "Dango",
+   "notes": ""
+  },
+  {
+   "id": "food_0002",
+   "offset": "0x0DCD2C",
+   "ram": "0x8037D0EC",
+   "length": 5,
+   "refs": [
+    "word:0x0DCEB0"
+   ],
+   "jp": "やきそば",
+   "en": "Yakisoba",
+   "notes": ""
+  },
+  {
+   "id": "food_0003",
+   "offset": "0x0DCD34",
+   "ram": "0x8037D0F4",
+   "length": 8,
+   "refs": [
+    "word:0x0DCEB8"
+   ],
+   "jp": "サンドウィッチ",
+   "en": "Sandwich",
+   "notes": ""
+  },
+  {
+   "id": "food_0004",
+   "offset": "0x0DCD3C",
+   "ram": "0x8037D0FC",
+   "length": 10,
+   "refs": [
+    "word:0x0DCEC0"
+   ],
+   "jp": "日の丸弁当",
+   "en": "Plum Bento",
+   "notes": ""
+  },
+  {
+   "id": "food_0005",
+   "offset": "0x0DCD48",
+   "ram": "0x8037D108",
+   "length": 6,
+   "refs": [
+    "word:0x0DCEC8"
+   ],
+   "jp": "シャケ弁",
+   "en": "Salmon Bento",
+   "notes": ""
+  },
+  {
+   "id": "food_0006",
+   "offset": "0x0DCD50",
+   "ram": "0x8037D110",
+   "length": 7,
+   "refs": [
+    "word:0x0DCED0"
+   ],
+   "jp": "いそべ焼き",
+   "en": "Isobe Mochi",
+   "notes": ""
+  },
+  {
+   "id": "food_0007",
+   "offset": "0x0DCD58",
+   "ram": "0x8037D118",
+   "length": 11,
+   "refs": [
+    "word:0x0DCED8"
+   ],
+   "jp": "アマゴ押し寿司",
+   "en": "Redspot Pressed Sushi",
+   "notes": ""
+  },
+  {
+   "id": "food_0008",
+   "offset": "0x0DCD64",
+   "ram": "0x8037D124",
+   "length": 9,
+   "refs": [
+    "word:0x0DCEE0"
+   ],
+   "jp": "ニジマス弁当",
+   "en": "Rainbow Trout Bento",
+   "notes": ""
+  },
+  {
+   "id": "food_0009",
+   "offset": "0x0DCD70",
+   "ram": "0x8037D130",
+   "length": 7,
+   "refs": [
+    "word:0x0DCEE8"
+   ],
+   "jp": "鮎寿司",
+   "en": "Sweetfish Sushi",
+   "notes": ""
+  },
+  {
+   "id": "food_0010",
+   "offset": "0x0DCD78",
+   "ram": "0x8037D138",
+   "length": 8,
+   "refs": [
+    "word:0x0DCEF0"
+   ],
+   "jp": "Ｂバス弁当",
+   "en": "Black Bass Bento",
+   "notes": ""
+  },
+  {
+   "id": "food_0011",
+   "offset": "0x0DCD80",
+   "ram": "0x8037D140",
+   "length": 4,
+   "refs": [
+    "word:0x0DCEF8"
+   ],
+   "jp": "チマキ",
+   "en": "Chimaki",
+   "notes": ""
+  },
+  {
+   "id": "food_0012",
+   "offset": "0x0DCD84",
+   "ram": "0x8037D144",
+   "length": 6,
+   "refs": [
+    "word:0x0DCF00"
+   ],
+   "jp": "ナマズ丼",
+   "en": "Catfish Rice Bowl",
+   "notes": ""
+  },
+  {
+   "id": "food_0013",
+   "offset": "0x0DCD8C",
+   "ram": "0x8037D14C",
+   "length": 9,
+   "refs": [
+    "word:0x0DCF08"
+   ],
+   "jp": "柳川弁当",
+   "en": "Yanagawa Bento",
+   "notes": ""
+  },
+  {
+   "id": "food_0014",
+   "offset": "0x0DCD98",
+   "ram": "0x8037D158",
+   "length": 5,
+   "refs": [
+    "word:0x0DCF10"
+   ],
+   "jp": "スズシロ",
+   "en": "Suzushiro",
+   "notes": ""
+  },
+  {
+   "id": "food_0015",
+   "offset": "0x0DCDA0",
+   "ram": "0x8037D160",
+   "length": 4,
+   "refs": [
+    "word:0x0DCF18"
+   ],
+   "jp": "スズナ",
+   "en": "Suzuna",
+   "notes": ""
+  },
+  {
+   "id": "food_0016",
+   "offset": "0x0DCDA4",
+   "ram": "0x8037D164",
+   "length": 3,
+   "refs": [
+    "word:0x0DCF20"
+   ],
+   "jp": "セリ",
+   "en": "Seri",
+   "notes": "real text (was false junk SKIP)"
+  },
+  {
+   "id": "food_0017",
+   "offset": "0x0DCDA8",
+   "ram": "0x8037D168",
+   "length": 4,
+   "refs": [
+    "word:0x0DCF28"
+   ],
+   "jp": "ハコベ",
+   "en": "Hakobe",
+   "notes": ""
+  },
+  {
+   "id": "food_0018",
+   "offset": "0x0DCDAC",
+   "ram": "0x8037D16C",
+   "length": 4,
+   "refs": [
+    "word:0x0DCF30"
+   ],
+   "jp": "ナズナ",
+   "en": "Nazuna",
+   "notes": ""
+  },
+  {
+   "id": "food_0019",
+   "offset": "0x0DCDB0",
+   "ram": "0x8037D170",
+   "length": 5,
+   "refs": [
+    "word:0x0DCF38"
+   ],
+   "jp": "ゴギョウ",
+   "en": "Gogyo",
+   "notes": ""
+  },
+  {
+   "id": "food_0020",
+   "offset": "0x0DCDB8",
+   "ram": "0x8037D178",
+   "length": 6,
+   "refs": [
+    "word:0x0DCF40"
+   ],
+   "jp": "ホトケノザ",
+   "en": "Hotokenoza",
+   "notes": ""
+  },
+  {
+   "id": "food_0021",
+   "offset": "0x0DCDC0",
+   "ram": "0x8037D180",
+   "length": 4,
+   "refs": [
+    "word:0x0DCF48"
+   ],
+   "jp": "ミカン",
+   "en": "Mandarin",
+   "notes": ""
+  },
+  {
+   "id": "food_0022",
+   "offset": "0x0DCDC4",
+   "ram": "0x8037D184",
+   "length": 4,
+   "refs": [
+    "word:0x0DCF50"
+   ],
+   "jp": "バナナ",
+   "en": "Banana",
+   "notes": ""
+  },
+  {
+   "id": "food_0023",
+   "offset": "0x0DCDC8",
+   "ram": "0x8037D188",
+   "length": 6,
+   "refs": [
+    "word:0x0DCF58"
+   ],
+   "jp": "干し柿",
+   "en": "Dried Persimmon",
+   "notes": ""
+  },
+  {
+   "id": "food_0024",
+   "offset": "0x0DCDD0",
+   "ram": "0x8037D190",
+   "length": 5,
+   "refs": [
+    "word:0x0DCF60"
+   ],
+   "jp": "ダイコン",
+   "en": "Daikon",
+   "notes": ""
+  },
+  {
+   "id": "food_0025",
+   "offset": "0x0DCDD8",
+   "ram": "0x8037D198",
+   "length": 4,
+   "refs": [
+    "word:0x0DCF68"
+   ],
+   "jp": "ブドウ",
+   "en": "Grapes",
+   "notes": ""
+  },
+  {
+   "id": "food_0026",
+   "offset": "0x0DCDDC",
+   "ram": "0x8037D19C",
+   "length": 7,
+   "refs": [
+    "word:0x0DCF70"
+   ],
+   "jp": "トウモロコシ",
+   "en": "Corn",
+   "notes": ""
+  },
+  {
+   "id": "food_0027",
+   "offset": "0x0DCDE4",
+   "ram": "0x8037D1A4",
+   "length": 7,
+   "refs": [
+    "word:0x0DCF78"
+   ],
+   "jp": "パイナップル",
+   "en": "Pineapple",
+   "notes": ""
+  },
+  {
+   "id": "food_0028",
+   "offset": "0x0DCDEC",
+   "ram": "0x8037D1AC",
+   "length": 5,
+   "refs": [
+    "word:0x0DCF80"
+   ],
+   "jp": "食パン",
+   "en": "Bread",
+   "notes": ""
+  },
+  {
+   "id": "food_0029",
+   "offset": "0x0DCDF4",
+   "ram": "0x8037D1B4",
+   "length": 5,
+   "refs": [
+    "word:0x0DCF88"
+   ],
+   "jp": "牛乳",
+   "en": "Milk",
+   "notes": ""
+  },
+  {
+   "id": "food_0030",
+   "offset": "0x0DCDFC",
+   "ram": "0x8037D1BC",
+   "length": 5,
+   "refs": [
+    "word:0x0DCF90"
+   ],
+   "jp": "ジュース",
+   "en": "Juice",
+   "notes": ""
+  },
+  {
+   "id": "food_0031",
+   "offset": "0x0DCE04",
+   "ram": "0x8037D1C4",
+   "length": 5,
+   "refs": [
+    "word:0x0DCF98"
+   ],
+   "jp": "甘酒",
+   "en": "Amazake",
+   "notes": ""
+  },
+  {
+   "id": "food_0032",
+   "offset": "0x0DCE0C",
+   "ram": "0x8037D1CC",
+   "length": 5,
+   "refs": [
+    "word:0x0DCFA0"
+   ],
+   "jp": "コーヒー",
+   "en": "Coffee",
+   "notes": ""
+  },
+  {
+   "id": "food_0033",
+   "offset": "0x0DCE14",
+   "ram": "0x8037D1D4",
+   "length": 7,
+   "refs": [
+    "word:0x0DCFA8"
+   ],
+   "jp": "岩清水",
+   "en": "Spring Water",
+   "notes": ""
+  },
+  {
+   "id": "food_0034",
+   "offset": "0x0DCE1C",
+   "ram": "0x8037D1DC",
+   "length": 7,
+   "refs": [
+    "word:0x0DCFB0"
+   ],
+   "jp": "七草粥",
+   "en": "Nanakusa Porridge",
+   "notes": ""
+  },
+  {
+   "id": "food_0035",
+   "offset": "0x0DCE24",
+   "ram": "0x8037D1E4",
+   "length": 4,
+   "refs": [
+    "word:0x0DCFB8"
+   ],
+   "jp": "お米",
+   "en": "Rice",
+   "notes": ""
+  },
+  {
+   "id": "food_0036",
+   "offset": "0x0DCE28",
+   "ram": "0x8037D1E8",
+   "length": 6,
+   "refs": [
+    "word:0x0DCFC0"
+   ],
+   "jp": "予備3",
+   "en": "",
+   "notes": "SKIP: unused placeholder name (予備3)"
+  },
+  {
+   "id": "food_0037",
+   "offset": "0x0DCE30",
+   "ram": "0x8037D1F0",
+   "length": 6,
+   "refs": [
+    "word:0x0DCFC8"
+   ],
+   "jp": "予備4",
+   "en": "",
+   "notes": "SKIP: unused placeholder name (予備4)"
+  },
+  {
+   "id": "food_0038",
+   "offset": "0x0DCE38",
+   "ram": "0x8037D1F8",
+   "length": 6,
+   "refs": [
+    "word:0x0DCFD0"
+   ],
+   "jp": "ビクの魚",
+   "en": "Fish in Creel",
+   "notes": ""
+  },
+  {
+   "id": "food_0039",
+   "offset": "0x0DCE40",
+   "ram": "0x8037D200",
+   "length": 10,
+   "refs": [
+    "word:0x0DCFD8"
+   ],
+   "jp": "花カゴの植物",
+   "en": "Plants in Basket",
+   "notes": ""
+  },
+  {
+   "id": "food_0040",
+   "offset": "0x0DCE4C",
+   "ram": "0x8037D20C",
+   "length": 5,
+   "refs": [
+    "word:0x0DCFE0"
+   ],
+   "jp": "ハチミツ",
+   "en": "Honey",
+   "notes": ""
+  },
+  {
+   "id": "food_0041",
+   "offset": "0x0DCE54",
+   "ram": "0x8037D214",
+   "length": 6,
+   "refs": [
+    "word:0x0DCFE8"
+   ],
+   "jp": "干し肉",
+   "en": "Jerky",
+   "notes": ""
+  },
+  {
+   "id": "food_0042",
+   "offset": "0x0DCE5C",
+   "ram": "0x8037D21C",
+   "length": 5,
+   "refs": [
+    "word:0x0DCFF0"
+   ],
+   "jp": "小魚",
+   "en": "Small Fish",
+   "notes": ""
+  },
+  {
+   "id": "food_0043",
+   "offset": "0x0DCE64",
+   "ram": "0x8037D224",
+   "length": 6,
+   "refs": [
+    "word:0x0DCFF8"
+   ],
+   "jp": "木の実",
+   "en": "Nuts",
+   "notes": ""
+  },
+  {
+   "id": "food_0044",
+   "offset": "0x0DCE6C",
+   "ram": "0x8037D22C",
+   "length": 6,
+   "refs": [
+    "word:0x0DD000"
+   ],
+   "jp": "サツマイモ",
+   "en": "Sweet Potato",
+   "notes": ""
+  },
+  {
+   "id": "food_kDCE74",
+   "offset": "0x0DCE74",
+   "ram": "0x8037D234",
+   "length": 4,
+   "refs": [],
+   "jp": "豆",
+   "en": "Beans",
+   "notes": "single-kanji string missed by the dump (found 2026-11-23)"
+  },
+  {
+   "id": "food_0045",
+   "offset": "0x0DCE78",
+   "ram": "0x8037D238",
+   "length": 6,
+   "refs": [
+    "word:0x0DD010"
+   ],
+   "jp": "パンの耳",
+   "en": "Bread Crusts",
+   "notes": ""
+  },
+  {
+   "id": "food_0046",
+   "offset": "0x0DCE80",
+   "ram": "0x8037D240",
+   "length": 6,
+   "refs": [
+    "word:0x0DD018"
+   ],
+   "jp": "煮干し",
+   "en": "Dried Sardines",
+   "notes": ""
+  },
+  {
+   "id": "food_0047",
+   "offset": "0x0DCE88",
+   "ram": "0x8037D248",
+   "length": 4,
+   "refs": [
+    "word:0x0DD020"
+   ],
+   "jp": "チーズ",
+   "en": "Cheese",
+   "notes": ""
+  },
+  {
+   "id": "food_0048",
+   "offset": "0x0DCE8C",
+   "ram": "0x8037D24C",
+   "length": 5,
+   "refs": [
+    "word:0x0DD028"
+   ],
+   "jp": "ニンジン",
+   "en": "Carrot",
+   "notes": ""
+  },
+  {
+   "id": "food_0049",
+   "offset": "0x0DCE94",
+   "ram": "0x8037D254",
+   "length": 5,
+   "refs": [
+    "word:0x0DD030"
+   ],
+   "jp": "キュウリ",
+   "en": "Cucumber",
+   "notes": ""
+  },
+  {
+   "id": "food_0050",
+   "offset": "0x0DCE9C",
+   "ram": "0x8037D25C",
+   "length": 4,
+   "refs": [
+    "word:0x0DD038"
+   ],
+   "jp": "お茶",
+   "en": "Green Tea",
+   "notes": ""
+  },
+  {
+   "id": "food_0051",
+   "offset": "0x0DCEA0",
+   "ram": "0x8037D260",
+   "length": 5,
+   "refs": [
+    "word:0x0DD040"
+   ],
+   "jp": "エき㎝ゥ",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  }
+ ]
+}

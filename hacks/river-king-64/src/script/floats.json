@@ -1,0 +1,698 @@
+{
+ "block": "floats",
+ "segment": "ov0F6AA0",
+ "entries": [
+  {
+   "id": "floats_0000",
+   "offset": "0x0F6B90",
+   "ram": "0x8037D0F0",
+   "length": 5,
+   "refs": [
+    "word:0x0F6DB8"
+   ],
+   "jp": "玉ウキ",
+   "en": "Ball Float",
+   "notes": ""
+  },
+  {
+   "id": "floats_0001",
+   "offset": "0x0F6B98",
+   "ram": "0x8037D0F8",
+   "length": 10,
+   "refs": [
+    "word:0x0F6DC4"
+   ],
+   "jp": "柄付き玉ウキ",
+   "en": "Stemmed Ball Float",
+   "notes": ""
+  },
+  {
+   "id": "floats_0002",
+   "offset": "0x0F6BA4",
+   "ram": "0x8037D104",
+   "length": 7,
+   "refs": [
+    "word:0x0F6DD0"
+   ],
+   "jp": "ドングリウキ",
+   "en": "Acorn Float",
+   "notes": ""
+  },
+  {
+   "id": "floats_0003",
+   "offset": "0x0F6BAC",
+   "ram": "0x8037D10C",
+   "length": 8,
+   "refs": [
+    "word:0x0F6DDC"
+   ],
+   "jp": "トウガラシウキ",
+   "en": "Chili Float",
+   "notes": ""
+  },
+  {
+   "id": "floats_0004",
+   "offset": "0x0F6BB4",
+   "ram": "0x8037D114",
+   "length": 5,
+   "refs": [
+    "word:0x0F6DE8"
+   ],
+   "jp": "棒ウキ",
+   "en": "Stick Float",
+   "notes": ""
+  },
+  {
+   "id": "floats_0005",
+   "offset": "0x0F6BBC",
+   "ram": "0x8037D11C",
+   "length": 6,
+   "refs": [
+    "word:0x0F6DF4"
+   ],
+   "jp": "ナツメウキ",
+   "en": "Jujube Float",
+   "notes": ""
+  },
+  {
+   "id": "floats_0006",
+   "offset": "0x0F6BC4",
+   "ram": "0x8037D124",
+   "length": 5,
+   "refs": [
+    "word:0x0F6E00"
+   ],
+   "jp": "瀬ウキ",
+   "en": "Current Float",
+   "notes": ""
+  },
+  {
+   "id": "floats_0007",
+   "offset": "0x0F6BCC",
+   "ram": "0x8037D12C",
+   "length": 5,
+   "refs": [
+    "word:0x0F6E0C"
+   ],
+   "jp": "糸ウキ",
+   "en": "Yarn Float",
+   "notes": ""
+  },
+  {
+   "id": "floats_0008",
+   "offset": "0x0F6BD4",
+   "ram": "0x8037D134",
+   "length": 6,
+   "refs": [
+    "word:0x0F6E18"
+   ],
+   "jp": "シモリウキ",
+   "en": "Shimori Float",
+   "notes": ""
+  },
+  {
+   "id": "floats_0009",
+   "offset": "0x0F6BDC",
+   "ram": "0x8037D13C",
+   "length": 7,
+   "refs": [
+    "word:0x0F6E24"
+   ],
+   "jp": "遠投ウキ",
+   "en": "Long-Cast Float",
+   "notes": ""
+  },
+  {
+   "id": "floats_0010",
+   "offset": "0x0F6BE4",
+   "ram": "0x8037D144",
+   "length": 5,
+   "refs": [
+    "word:0x0F6E30"
+   ],
+   "jp": "ヘラウキ",
+   "en": "Herabuna Float",
+   "notes": ""
+  },
+  {
+   "id": "floats_0011",
+   "offset": "0x0F6BEC",
+   "ram": "0x8037D14C",
+   "length": 11,
+   "refs": [
+    "word:0x0F6E3C"
+   ],
+   "jp": "中通しシモリウキ",
+   "en": "Through Shimori Float",
+   "notes": ""
+  },
+  {
+   "id": "floats_0012",
+   "offset": "0x0F6BF8",
+   "ram": "0x8037D158",
+   "length": 8,
+   "refs": [
+    "word:0x0F6E48"
+   ],
+   "jp": "丸型シモリ",
+   "en": "Round Shimori",
+   "notes": ""
+  },
+  {
+   "id": "floats_0013",
+   "offset": "0x0F6C00",
+   "ram": "0x8037D160",
+   "length": 8,
+   "refs": [
+    "word:0x0F6E54"
+   ],
+   "jp": "流線シモリ",
+   "en": "Teardrop Shimori",
+   "notes": ""
+  },
+  {
+   "id": "floats_0014",
+   "offset": "0x0F6C08",
+   "ram": "0x8037D168",
+   "length": 7,
+   "refs": [
+    "word:0x0F6E60"
+   ],
+   "jp": "セル目印",
+   "en": "Plastic Marker",
+   "notes": ""
+  },
+  {
+   "id": "floats_0015",
+   "offset": "0x0F6C10",
+   "ram": "0x8037D170",
+   "length": 7,
+   "refs": [
+    "word:0x0F6E6C"
+   ],
+   "jp": "糸目印",
+   "en": "Yarn Marker",
+   "notes": ""
+  },
+  {
+   "id": "floats_0016",
+   "offset": "0x0F6C18",
+   "ram": "0x8037D178",
+   "length": 11,
+   "refs": [
+    "word:0x0F6E78"
+   ],
+   "jp": "環付き立ちウキ",
+   "en": "Ringed Stand Float",
+   "notes": ""
+  },
+  {
+   "id": "floats_0017",
+   "offset": "0x0F6C24",
+   "ram": "0x8037D184",
+   "length": 6,
+   "refs": [
+    "word:0x0F6E84"
+   ],
+   "jp": "ブダイウキ",
+   "en": "Parrotfish Float",
+   "notes": ""
+  },
+  {
+   "id": "floats_0018",
+   "offset": "0x0F6C2C",
+   "ram": "0x8037D18C",
+   "length": 7,
+   "refs": [
+    "word:0x0F6E90"
+   ],
+   "jp": "円錐ウキ",
+   "en": "Cone Float",
+   "notes": ""
+  },
+  {
+   "id": "floats_0019",
+   "offset": "0x0F6C34",
+   "ram": "0x8037D194",
+   "length": 11,
+   "refs": [
+    "word:0x0F6E9C"
+   ],
+   "jp": "発泡円錐ウキ",
+   "en": "Foam Cone Float",
+   "notes": ""
+  },
+  {
+   "id": "floats_0020",
+   "offset": "0x0F6C40",
+   "ram": "0x8037D1A0",
+   "length": 11,
+   "refs": [
+    "word:0x0F6EA8"
+   ],
+   "jp": "水中円錐ウキ",
+   "en": "Sinking Cone Float",
+   "notes": ""
+  },
+  {
+   "id": "floats_0021",
+   "offset": "0x0F6C4C",
+   "ram": "0x8037D1AC",
+   "length": 7,
+   "refs": [
+    "word:0x0F6EB4"
+   ],
+   "jp": "飛ばしウキ",
+   "en": "Casting Float",
+   "notes": ""
+  },
+  {
+   "id": "floats_0022",
+   "offset": "0x0F6C54",
+   "ram": "0x8037D1B4",
+   "length": 7,
+   "refs": [
+    "word:0x0F6EC0"
+   ],
+   "jp": "電気ウキ",
+   "en": "Electric Float",
+   "notes": ""
+  },
+  {
+   "id": "floats_0023",
+   "offset": "0x0F6C5C",
+   "ram": "0x8037D1BC",
+   "length": 6,
+   "refs": [
+    "word:0x0F6ECC"
+   ],
+   "jp": "ケミホタル",
+   "en": "Glow Stick",
+   "notes": ""
+  },
+  {
+   "id": "floats_0024",
+   "offset": "0x0F6C64",
+   "ram": "0x8037D1C4",
+   "length": 14,
+   "refs": [
+    "word:0x0F6ED8"
+   ],
+   "jp": "ケミホタル用発泡ウキ",
+   "en": "Foam Glow Float",
+   "notes": ""
+  },
+  {
+   "id": "floats_0025",
+   "offset": "0x0F6C74",
+   "ram": "0x8037D1D4",
+   "length": 6,
+   "refs": [
+    "word:0x0F6EE4"
+   ],
+   "jp": "板オモリ",
+   "en": "Sheet Sinker",
+   "notes": ""
+  },
+  {
+   "id": "floats_0026",
+   "offset": "0x0F6C7C",
+   "ram": "0x8037D1DC",
+   "length": 8,
+   "refs": [
+    "word:0x0F6EF0"
+   ],
+   "jp": "短冊オモリ",
+   "en": "Strip Sinker",
+   "notes": ""
+  },
+  {
+   "id": "floats_0027",
+   "offset": "0x0F6C84",
+   "ram": "0x8037D1E4",
+   "length": 8,
+   "refs": [
+    "word:0x0F6EFC"
+   ],
+   "jp": "ブラクリオモリ",
+   "en": "Burakuri Sinker",
+   "notes": ""
+  },
+  {
+   "id": "floats_0028",
+   "offset": "0x0F6C8C",
+   "ram": "0x8037D1EC",
+   "length": 10,
+   "refs": [
+    "word:0x0F6F08"
+   ],
+   "jp": "ナス型オモリ小",
+   "en": "Bell Sinker S",
+   "notes": ""
+  },
+  {
+   "id": "floats_0029",
+   "offset": "0x0F6C98",
+   "ram": "0x8037D1F8",
+   "length": 10,
+   "refs": [
+    "word:0x0F6F14"
+   ],
+   "jp": "ナス型オモリ大",
+   "en": "Bell Sinker L",
+   "notes": ""
+  },
+  {
+   "id": "floats_0030",
+   "offset": "0x0F6CA4",
+   "ram": "0x8037D204",
+   "length": 8,
+   "refs": [
+    "word:0x0F6F20"
+   ],
+   "jp": "球型オモリ",
+   "en": "Ball Sinker",
+   "notes": ""
+  },
+  {
+   "id": "floats_0031",
+   "offset": "0x0F6CAC",
+   "ram": "0x8037D20C",
+   "length": 6,
+   "refs": [
+    "word:0x0F6F2C"
+   ],
+   "jp": "中オモリ",
+   "en": "Mid Sinker",
+   "notes": ""
+  },
+  {
+   "id": "floats_0032",
+   "offset": "0x0F6CB4",
+   "ram": "0x8037D214",
+   "length": 12,
+   "refs": [
+    "word:0x0F6F38"
+   ],
+   "jp": "小田原型オモリ",
+   "en": "Odawara Sinker",
+   "notes": ""
+  },
+  {
+   "id": "floats_0033",
+   "offset": "0x0F6CC0",
+   "ram": "0x8037D220",
+   "length": 11,
+   "refs": [
+    "word:0x0F6F44"
+   ],
+   "jp": "胴突き型オモリ",
+   "en": "Dropper Sinker",
+   "notes": ""
+  },
+  {
+   "id": "floats_0034",
+   "offset": "0x0F6CCC",
+   "ram": "0x8037D22C",
+   "length": 9,
+   "refs": [
+    "word:0x0F6F50"
+   ],
+   "jp": "中通しオモリ",
+   "en": "Running Sinker",
+   "notes": ""
+  },
+  {
+   "id": "floats_0035",
+   "offset": "0x0F6CD8",
+   "ram": "0x8037D238",
+   "length": 10,
+   "refs": [
+    "word:0x0F6F5C"
+   ],
+   "jp": "釣鐘型オモリ",
+   "en": "Temple-Bell Sinker",
+   "notes": ""
+  },
+  {
+   "id": "floats_0036",
+   "offset": "0x0F6CE4",
+   "ram": "0x8037D244",
+   "length": 6,
+   "refs": [
+    "word:0x0F6F68"
+   ],
+   "jp": "割りビシ",
+   "en": "Split Lead",
+   "notes": ""
+  },
+  {
+   "id": "floats_0037",
+   "offset": "0x0F6CEC",
+   "ram": "0x8037D24C",
+   "length": 5,
+   "refs": [
+    "word:0x0F6F74"
+   ],
+   "jp": "ガン玉",
+   "en": "Split Shot",
+   "notes": ""
+  },
+  {
+   "id": "floats_0038",
+   "offset": "0x0F6CF4",
+   "ram": "0x8037D254",
+   "length": 10,
+   "refs": [
+    "word:0x0F6F80"
+   ],
+   "jp": "小判型オモリ",
+   "en": "Oval Sinker",
+   "notes": ""
+  },
+  {
+   "id": "floats_0039",
+   "offset": "0x0F6D00",
+   "ram": "0x8037D260",
+   "length": 9,
+   "refs": [
+    "word:0x0F6F8C"
+   ],
+   "jp": "ナツメ型オモリ",
+   "en": "Olive Sinker",
+   "notes": ""
+  },
+  {
+   "id": "floats_0040",
+   "offset": "0x0F6D0C",
+   "ram": "0x8037D26C",
+   "length": 5,
+   "refs": [
+    "word:0x0F6F98"
+   ],
+   "jp": "アミカゴ",
+   "en": "Mesh Basket",
+   "notes": ""
+  },
+  {
+   "id": "floats_0041",
+   "offset": "0x0F6D14",
+   "ram": "0x8037D274",
+   "length": 7,
+   "refs": [
+    "word:0x0F6FA4"
+   ],
+   "jp": "金網カゴ",
+   "en": "Wire Basket",
+   "notes": ""
+  },
+  {
+   "id": "floats_0042",
+   "offset": "0x0F6D1C",
+   "ram": "0x8037D27C",
+   "length": 9,
+   "refs": [
+    "word:0x0F6FB0"
+   ],
+   "jp": "プラスチックカゴ",
+   "en": "Plastic Basket",
+   "notes": ""
+  },
+  {
+   "id": "floats_0043",
+   "offset": "0x0F6D28",
+   "ram": "0x8037D288",
+   "length": 7,
+   "refs": [
+    "word:0x0F6FBC"
+   ],
+   "jp": "金網ビシ",
+   "en": "Wire Feeder",
+   "notes": ""
+  },
+  {
+   "id": "floats_0044",
+   "offset": "0x0F6D30",
+   "ram": "0x8037D290",
+   "length": 9,
+   "refs": [
+    "word:0x0F6FC8"
+   ],
+   "jp": "プラスチックビシ",
+   "en": "Plastic Feeder",
+   "notes": ""
+  },
+  {
+   "id": "floats_0045",
+   "offset": "0x0F6D3C",
+   "ram": "0x8037D29C",
+   "length": 10,
+   "refs": [
+    "word:0x0F6FD4"
+   ],
+   "jp": "ステンレス缶ビシ",
+   "en": "Steel Can Feeder",
+   "notes": ""
+  },
+  {
+   "id": "floats_0046",
+   "offset": "0x0F6D48",
+   "ram": "0x8037D2A8",
+   "length": 7,
+   "refs": [
+    "word:0x0F6FE0"
+   ],
+   "jp": "反転カゴ",
+   "en": "Flip Basket",
+   "notes": ""
+  },
+  {
+   "id": "floats_0047",
+   "offset": "0x0F6D50",
+   "ram": "0x8037D2B0",
+   "length": 9,
+   "refs": [
+    "word:0x0F6FEC"
+   ],
+   "jp": "ジェットテンビン",
+   "en": "Jet Boom",
+   "notes": ""
+  },
+  {
+   "id": "floats_0048",
+   "offset": "0x0F6D5C",
+   "ram": "0x8037D2BC",
+   "length": 9,
+   "refs": [
+    "word:0x0F6FF8"
+   ],
+   "jp": "スパイクテンビン",
+   "en": "Spike Boom",
+   "notes": ""
+  },
+  {
+   "id": "floats_0049",
+   "offset": "0x0F6D68",
+   "ram": "0x8037D2C8",
+   "length": 11,
+   "refs": [
+    "word:0x0F7004"
+   ],
+   "jp": "胴突型テンビン",
+   "en": "Dropper Boom",
+   "notes": ""
+  },
+  {
+   "id": "floats_0050",
+   "offset": "0x0F6D74",
+   "ram": "0x8037D2D4",
+   "length": 7,
+   "refs": [
+    "word:0x0F7010"
+   ],
+   "jp": "片テンビン",
+   "en": "Single Boom",
+   "notes": ""
+  },
+  {
+   "id": "floats_0051",
+   "offset": "0x0F6D7C",
+   "ram": "0x8037D2DC",
+   "length": 9,
+   "refs": [
+    "word:0x0F701C"
+   ],
+   "jp": "海草テンビン",
+   "en": "Weed Boom",
+   "notes": ""
+  },
+  {
+   "id": "floats_0052",
+   "offset": "0x0F6D88",
+   "ram": "0x8037D2E8",
+   "length": 9,
+   "refs": [
+    "word:0x0F7028"
+   ],
+   "jp": "松葉テンビン",
+   "en": "Pine-Needle Boom",
+   "notes": ""
+  },
+  {
+   "id": "floats_0053",
+   "offset": "0x0F6D94",
+   "ram": "0x8037D2F4",
+   "length": 10,
+   "refs": [
+    "word:0x0F7034"
+   ],
+   "jp": "鋳込みテンビン",
+   "en": "Cast Lead Boom",
+   "notes": ""
+  },
+  {
+   "id": "floats_0054",
+   "offset": "0x0F6DA0",
+   "ram": "0x8037D300",
+   "length": 9,
+   "refs": [
+    "word:0x0F7040"
+   ],
+   "jp": "三徳テンビン",
+   "en": "3-Way Boom",
+   "notes": ""
+  },
+  {
+   "id": "floats_0055",
+   "offset": "0x0F6DAC",
+   "ram": "0x8037D30C",
+   "length": 9,
+   "refs": [
+    "word:0x0F704C"
+   ],
+   "jp": "フロートテンビン",
+   "en": "Float Boom",
+   "notes": ""
+  },
+  {
+   "id": "floats_0056",
+   "offset": "0x0F7290",
+   "ram": "0x8037D7F0",
+   "length": 7,
+   "refs": [],
+   "jp": "ぬろれほどゆ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "floats_0057",
+   "offset": "0x0F7305",
+   "ram": "0x8037D865",
+   "length": 7,
+   "refs": [],
+   "jp": "かにににあう",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  }
+ ]
+}

@@ -1,0 +1,1710 @@
+{
+ "block": "lures",
+ "segment": "ov0C2BC0",
+ "entries": [
+  {
+   "id": "lures_0000",
+   "offset": "0x0C2CE0",
+   "ram": "0x8037D120",
+   "length": 7,
+   "refs": [
+    "word:0x0C30E8"
+   ],
+   "jp": "スイッシャー",
+   "en": "Swisher",
+   "notes": ""
+  },
+  {
+   "id": "lures_0001",
+   "offset": "0x0C2CE8",
+   "ram": "0x8037D128",
+   "length": 7,
+   "refs": [
+    "word:0x0C3108"
+   ],
+   "jp": "スイッシャー",
+   "en": "Swisher",
+   "notes": ""
+  },
+  {
+   "id": "lures_0002",
+   "offset": "0x0C2CF0",
+   "ram": "0x8037D130",
+   "length": 7,
+   "refs": [
+    "word:0x0C3128"
+   ],
+   "jp": "スイッシャー",
+   "en": "Swisher",
+   "notes": ""
+  },
+  {
+   "id": "lures_0003",
+   "offset": "0x0C2CF8",
+   "ram": "0x8037D138",
+   "length": 5,
+   "refs": [
+    "word:0x0C3148"
+   ],
+   "jp": "ノイジー",
+   "en": "Noisy",
+   "notes": ""
+  },
+  {
+   "id": "lures_0004",
+   "offset": "0x0C2D00",
+   "ram": "0x8037D140",
+   "length": 5,
+   "refs": [
+    "word:0x0C3168"
+   ],
+   "jp": "ノイジー",
+   "en": "Noisy",
+   "notes": ""
+  },
+  {
+   "id": "lures_0005",
+   "offset": "0x0C2D08",
+   "ram": "0x8037D148",
+   "length": 5,
+   "refs": [
+    "word:0x0C3188"
+   ],
+   "jp": "ノイジー",
+   "en": "Noisy",
+   "notes": ""
+  },
+  {
+   "id": "lures_0006",
+   "offset": "0x0C2D10",
+   "ram": "0x8037D150",
+   "length": 5,
+   "refs": [
+    "word:0x0C31A8"
+   ],
+   "jp": "ポッパー",
+   "en": "Popper",
+   "notes": ""
+  },
+  {
+   "id": "lures_0007",
+   "offset": "0x0C2D18",
+   "ram": "0x8037D158",
+   "length": 5,
+   "refs": [
+    "word:0x0C31C8"
+   ],
+   "jp": "ポッパー",
+   "en": "Popper",
+   "notes": ""
+  },
+  {
+   "id": "lures_0008",
+   "offset": "0x0C2D20",
+   "ram": "0x8037D160",
+   "length": 5,
+   "refs": [
+    "word:0x0C31E8"
+   ],
+   "jp": "ポッパー",
+   "en": "Popper",
+   "notes": ""
+  },
+  {
+   "id": "lures_0009",
+   "offset": "0x0C2D28",
+   "ram": "0x8037D168",
+   "length": 8,
+   "refs": [
+    "word:0x0C3208"
+   ],
+   "jp": "ペンシルベイト",
+   "en": "Pencil Bait",
+   "notes": ""
+  },
+  {
+   "id": "lures_0010",
+   "offset": "0x0C2D30",
+   "ram": "0x8037D170",
+   "length": 8,
+   "refs": [
+    "word:0x0C3228"
+   ],
+   "jp": "ペンシルベイト",
+   "en": "Pencil Bait",
+   "notes": ""
+  },
+  {
+   "id": "lures_0011",
+   "offset": "0x0C2D38",
+   "ram": "0x8037D178",
+   "length": 8,
+   "refs": [
+    "word:0x0C3248"
+   ],
+   "jp": "ペンシルベイト",
+   "en": "Pencil Bait",
+   "notes": ""
+  },
+  {
+   "id": "lures_0012",
+   "offset": "0x0C2D40",
+   "ram": "0x8037D180",
+   "length": 5,
+   "refs": [
+    "word:0x0C3268"
+   ],
+   "jp": "エンピツ",
+   "en": "Pencil",
+   "notes": ""
+  },
+  {
+   "id": "lures_0013",
+   "offset": "0x0C2D48",
+   "ram": "0x8037D188",
+   "length": 15,
+   "refs": [
+    "word:0x0C3288"
+   ],
+   "jp": "シャローフローティングミノー",
+   "en": "Shallow Floating Minnow",
+   "notes": ""
+  },
+  {
+   "id": "lures_0014",
+   "offset": "0x0C2D58",
+   "ram": "0x8037D198",
+   "length": 13,
+   "refs": [
+    "word:0x0C32A8"
+   ],
+   "jp": "シャローサスペンドミノー",
+   "en": "Shallow Suspend Minnow",
+   "notes": ""
+  },
+  {
+   "id": "lures_0015",
+   "offset": "0x0C2D68",
+   "ram": "0x8037D1A8",
+   "length": 15,
+   "refs": [
+    "word:0x0C32C8"
+   ],
+   "jp": "シャローフローティングミノー",
+   "en": "Shallow Floating Minnow",
+   "notes": ""
+  },
+  {
+   "id": "lures_0016",
+   "offset": "0x0C2D78",
+   "ram": "0x8037D1B8",
+   "length": 13,
+   "refs": [
+    "word:0x0C32E8"
+   ],
+   "jp": "シャローサスペンドミノー",
+   "en": "Shallow Suspend Minnow",
+   "notes": ""
+  },
+  {
+   "id": "lures_0017",
+   "offset": "0x0C2D88",
+   "ram": "0x8037D1C8",
+   "length": 15,
+   "refs": [
+    "word:0x0C3308"
+   ],
+   "jp": "シャローフローティングミノー",
+   "en": "Shallow Floating Minnow",
+   "notes": ""
+  },
+  {
+   "id": "lures_0018",
+   "offset": "0x0C2D98",
+   "ram": "0x8037D1D8",
+   "length": 11,
+   "refs": [
+    "word:0x0C3328"
+   ],
+   "jp": "フローティングミノー",
+   "en": "Floating Minnow",
+   "notes": ""
+  },
+  {
+   "id": "lures_0019",
+   "offset": "0x0C2DA4",
+   "ram": "0x8037D1E4",
+   "length": 9,
+   "refs": [
+    "word:0x0C3348"
+   ],
+   "jp": "サスペンドミノー",
+   "en": "Suspend Minnow",
+   "notes": ""
+  },
+  {
+   "id": "lures_0020",
+   "offset": "0x0C2DB0",
+   "ram": "0x8037D1F0",
+   "length": 11,
+   "refs": [
+    "word:0x0C3368"
+   ],
+   "jp": "フローティングミノー",
+   "en": "Floating Minnow",
+   "notes": ""
+  },
+  {
+   "id": "lures_0021",
+   "offset": "0x0C2DBC",
+   "ram": "0x8037D1FC",
+   "length": 9,
+   "refs": [
+    "word:0x0C3388"
+   ],
+   "jp": "サスペンドミノー",
+   "en": "Suspend Minnow",
+   "notes": ""
+  },
+  {
+   "id": "lures_0022",
+   "offset": "0x0C2DC8",
+   "ram": "0x8037D208",
+   "length": 11,
+   "refs": [
+    "word:0x0C33A8"
+   ],
+   "jp": "フローティングミノー",
+   "en": "Floating Minnow",
+   "notes": ""
+  },
+  {
+   "id": "lures_0023",
+   "offset": "0x0C2DD4",
+   "ram": "0x8037D214",
+   "length": 9,
+   "refs": [
+    "word:0x0C33C8"
+   ],
+   "jp": "シャロークランク",
+   "en": "Shallow Crank",
+   "notes": ""
+  },
+  {
+   "id": "lures_0024",
+   "offset": "0x0C2DE0",
+   "ram": "0x8037D220",
+   "length": 9,
+   "refs": [
+    "word:0x0C33E8"
+   ],
+   "jp": "シャロークランク",
+   "en": "Shallow Crank",
+   "notes": ""
+  },
+  {
+   "id": "lures_0025",
+   "offset": "0x0C2DEC",
+   "ram": "0x8037D22C",
+   "length": 9,
+   "refs": [
+    "word:0x0C3408"
+   ],
+   "jp": "シャロークランク",
+   "en": "Shallow Crank",
+   "notes": ""
+  },
+  {
+   "id": "lures_0026",
+   "offset": "0x0C2DF8",
+   "ram": "0x8037D238",
+   "length": 5,
+   "refs": [
+    "word:0x0C3428"
+   ],
+   "jp": "クランク",
+   "en": "Crank",
+   "notes": ""
+  },
+  {
+   "id": "lures_0027",
+   "offset": "0x0C2E00",
+   "ram": "0x8037D240",
+   "length": 5,
+   "refs": [
+    "word:0x0C3448"
+   ],
+   "jp": "クランク",
+   "en": "Crank",
+   "notes": ""
+  },
+  {
+   "id": "lures_0028",
+   "offset": "0x0C2E08",
+   "ram": "0x8037D248",
+   "length": 5,
+   "refs": [
+    "word:0x0C3468"
+   ],
+   "jp": "クランク",
+   "en": "Crank",
+   "notes": ""
+  },
+  {
+   "id": "lures_0029",
+   "offset": "0x0C2E10",
+   "ram": "0x8037D250",
+   "length": 5,
+   "refs": [
+    "word:0x0C3488"
+   ],
+   "jp": "クランク",
+   "en": "Crank",
+   "notes": ""
+  },
+  {
+   "id": "lures_0030",
+   "offset": "0x0C2E18",
+   "ram": "0x8037D258",
+   "length": 5,
+   "refs": [
+    "word:0x0C34A8"
+   ],
+   "jp": "クランク",
+   "en": "Crank",
+   "notes": ""
+  },
+  {
+   "id": "lures_0031",
+   "offset": "0x0C2E20",
+   "ram": "0x8037D260",
+   "length": 13,
+   "refs": [
+    "word:0x0C34C8"
+   ],
+   "jp": "シャローバイブレーション",
+   "en": "Shallow Vibration",
+   "notes": ""
+  },
+  {
+   "id": "lures_0032",
+   "offset": "0x0C2E30",
+   "ram": "0x8037D270",
+   "length": 13,
+   "refs": [
+    "word:0x0C34E8"
+   ],
+   "jp": "シャローバイブレーション",
+   "en": "Shallow Vibration",
+   "notes": ""
+  },
+  {
+   "id": "lures_0033",
+   "offset": "0x0C2E40",
+   "ram": "0x8037D280",
+   "length": 13,
+   "refs": [
+    "word:0x0C3508"
+   ],
+   "jp": "シャローバイブレーション",
+   "en": "Shallow Vibration",
+   "notes": ""
+  },
+  {
+   "id": "lures_0034",
+   "offset": "0x0C2E50",
+   "ram": "0x8037D290",
+   "length": 9,
+   "refs": [
+    "word:0x0C3528"
+   ],
+   "jp": "シンキングミノー",
+   "en": "Sinking Minnow",
+   "notes": ""
+  },
+  {
+   "id": "lures_0035",
+   "offset": "0x0C2E5C",
+   "ram": "0x8037D29C",
+   "length": 9,
+   "refs": [
+    "word:0x0C3548"
+   ],
+   "jp": "シンキングミノー",
+   "en": "Sinking Minnow",
+   "notes": ""
+  },
+  {
+   "id": "lures_0036",
+   "offset": "0x0C2E68",
+   "ram": "0x8037D2A8",
+   "length": 9,
+   "refs": [
+    "word:0x0C3568"
+   ],
+   "jp": "シンキングミノー",
+   "en": "Sinking Minnow",
+   "notes": ""
+  },
+  {
+   "id": "lures_0037",
+   "offset": "0x0C2E74",
+   "ram": "0x8037D2B4",
+   "length": 9,
+   "refs": [
+    "word:0x0C3588"
+   ],
+   "jp": "シンキングミノー",
+   "en": "Sinking Minnow",
+   "notes": ""
+  },
+  {
+   "id": "lures_0038",
+   "offset": "0x0C2E80",
+   "ram": "0x8037D2C0",
+   "length": 9,
+   "refs": [
+    "word:0x0C35A8"
+   ],
+   "jp": "シンキングミノー",
+   "en": "Sinking Minnow",
+   "notes": ""
+  },
+  {
+   "id": "lures_0039",
+   "offset": "0x0C2E8C",
+   "ram": "0x8037D2CC",
+   "length": 9,
+   "refs": [
+    "word:0x0C35C8"
+   ],
+   "jp": "ディープクランク",
+   "en": "Deep Crank",
+   "notes": ""
+  },
+  {
+   "id": "lures_0040",
+   "offset": "0x0C2E98",
+   "ram": "0x8037D2D8",
+   "length": 9,
+   "refs": [
+    "word:0x0C35E8"
+   ],
+   "jp": "ディープクランク",
+   "en": "Deep Crank",
+   "notes": ""
+  },
+  {
+   "id": "lures_0041",
+   "offset": "0x0C2EA4",
+   "ram": "0x8037D2E4",
+   "length": 9,
+   "refs": [
+    "word:0x0C3608"
+   ],
+   "jp": "ディープクランク",
+   "en": "Deep Crank",
+   "notes": ""
+  },
+  {
+   "id": "lures_0042",
+   "offset": "0x0C2EB0",
+   "ram": "0x8037D2F0",
+   "length": 9,
+   "refs": [
+    "word:0x0C3628"
+   ],
+   "jp": "ディープクランク",
+   "en": "Deep Crank",
+   "notes": ""
+  },
+  {
+   "id": "lures_0043",
+   "offset": "0x0C2EBC",
+   "ram": "0x8037D2FC",
+   "length": 9,
+   "refs": [
+    "word:0x0C3648"
+   ],
+   "jp": "ディープクランク",
+   "en": "Deep Crank",
+   "notes": ""
+  },
+  {
+   "id": "lures_0044",
+   "offset": "0x0C2EC8",
+   "ram": "0x8037D308",
+   "length": 13,
+   "refs": [
+    "word:0x0C3668"
+   ],
+   "jp": "ディープバイブレーション",
+   "en": "Deep Vibration",
+   "notes": ""
+  },
+  {
+   "id": "lures_0045",
+   "offset": "0x0C2ED8",
+   "ram": "0x8037D318",
+   "length": 13,
+   "refs": [
+    "word:0x0C3688"
+   ],
+   "jp": "ディープバイブレーション",
+   "en": "Deep Vibration",
+   "notes": ""
+  },
+  {
+   "id": "lures_0046",
+   "offset": "0x0C2EE8",
+   "ram": "0x8037D328",
+   "length": 13,
+   "refs": [
+    "word:0x0C36A8"
+   ],
+   "jp": "ディープバイブレーション",
+   "en": "Deep Vibration",
+   "notes": ""
+  },
+  {
+   "id": "lures_0047",
+   "offset": "0x0C2EF8",
+   "ram": "0x8037D338",
+   "length": 13,
+   "refs": [
+    "word:0x0C36C8"
+   ],
+   "jp": "ディープバイブレーション",
+   "en": "Deep Vibration",
+   "notes": ""
+  },
+  {
+   "id": "lures_0048",
+   "offset": "0x0C2F08",
+   "ram": "0x8037D348",
+   "length": 5,
+   "refs": [
+    "word:0x0C36E8"
+   ],
+   "jp": "スプーン",
+   "en": "Spoon",
+   "notes": ""
+  },
+  {
+   "id": "lures_0049",
+   "offset": "0x0C2F10",
+   "ram": "0x8037D350",
+   "length": 5,
+   "refs": [
+    "word:0x0C3708"
+   ],
+   "jp": "スプーン",
+   "en": "Spoon",
+   "notes": ""
+  },
+  {
+   "id": "lures_0050",
+   "offset": "0x0C2F18",
+   "ram": "0x8037D358",
+   "length": 5,
+   "refs": [
+    "word:0x0C3728"
+   ],
+   "jp": "スプーン",
+   "en": "Spoon",
+   "notes": ""
+  },
+  {
+   "id": "lures_0051",
+   "offset": "0x0C2F20",
+   "ram": "0x8037D360",
+   "length": 5,
+   "refs": [
+    "word:0x0C3748"
+   ],
+   "jp": "スプーン",
+   "en": "Spoon",
+   "notes": ""
+  },
+  {
+   "id": "lures_0052",
+   "offset": "0x0C2F28",
+   "ram": "0x8037D368",
+   "length": 5,
+   "refs": [
+    "word:0x0C3768"
+   ],
+   "jp": "スプーン",
+   "en": "Spoon",
+   "notes": ""
+  },
+  {
+   "id": "lures_0053",
+   "offset": "0x0C2F30",
+   "ram": "0x8037D370",
+   "length": 5,
+   "refs": [
+    "word:0x0C3788"
+   ],
+   "jp": "スピナー",
+   "en": "Spinner",
+   "notes": ""
+  },
+  {
+   "id": "lures_0054",
+   "offset": "0x0C2F38",
+   "ram": "0x8037D378",
+   "length": 5,
+   "refs": [
+    "word:0x0C37A8"
+   ],
+   "jp": "スピナー",
+   "en": "Spinner",
+   "notes": ""
+  },
+  {
+   "id": "lures_0055",
+   "offset": "0x0C2F40",
+   "ram": "0x8037D380",
+   "length": 5,
+   "refs": [
+    "word:0x0C37C8"
+   ],
+   "jp": "スピナー",
+   "en": "Spinner",
+   "notes": ""
+  },
+  {
+   "id": "lures_0056",
+   "offset": "0x0C2F48",
+   "ram": "0x8037D388",
+   "length": 5,
+   "refs": [
+    "word:0x0C37E8"
+   ],
+   "jp": "スピナー",
+   "en": "Spinner",
+   "notes": ""
+  },
+  {
+   "id": "lures_0057",
+   "offset": "0x0C2F50",
+   "ram": "0x8037D390",
+   "length": 5,
+   "refs": [
+    "word:0x0C3808"
+   ],
+   "jp": "スピナー",
+   "en": "Spinner",
+   "notes": ""
+  },
+  {
+   "id": "lures_0058",
+   "offset": "0x0C2F58",
+   "ram": "0x8037D398",
+   "length": 4,
+   "refs": [
+    "word:0x0C3828"
+   ],
+   "jp": "ワーム",
+   "en": "Worm",
+   "notes": ""
+  },
+  {
+   "id": "lures_0059",
+   "offset": "0x0C2F5C",
+   "ram": "0x8037D39C",
+   "length": 4,
+   "refs": [
+    "word:0x0C3848"
+   ],
+   "jp": "ワーム",
+   "en": "Worm",
+   "notes": ""
+  },
+  {
+   "id": "lures_0060",
+   "offset": "0x0C2F60",
+   "ram": "0x8037D3A0",
+   "length": 6,
+   "refs": [
+    "word:0x0C3868"
+   ],
+   "jp": "シュリンプ",
+   "en": "Shrimp",
+   "notes": ""
+  },
+  {
+   "id": "lures_0061",
+   "offset": "0x0C2F68",
+   "ram": "0x8037D3A8",
+   "length": 10,
+   "refs": [
+    "word:0x0C3888"
+   ],
+   "jp": "グラブ＋ジグヘッド",
+   "en": "Grub + Jig Head",
+   "notes": "real text (was false junk SKIP; hardware test 2026-11-23)"
+  },
+  {
+   "id": "lures_0062",
+   "offset": "0x0C2F74",
+   "ram": "0x8037D3B4",
+   "length": 10,
+   "refs": [
+    "word:0x0C38A8"
+   ],
+   "jp": "ワーム＋ジグヘッド",
+   "en": "Worm + Jig Head",
+   "notes": "real text (was false junk SKIP; hardware test 2026-11-23)"
+  },
+  {
+   "id": "lures_0063",
+   "offset": "0x0C2F80",
+   "ram": "0x8037D3C0",
+   "length": 10,
+   "refs": [
+    "word:0x0C38C8"
+   ],
+   "jp": "ワーム＋ジグヘッド",
+   "en": "Worm + Jig Head",
+   "notes": "real text (was false junk SKIP; hardware test 2026-11-23)"
+  },
+  {
+   "id": "lures_0064",
+   "offset": "0x0C2F8C",
+   "ram": "0x8037D3CC",
+   "length": 4,
+   "refs": [
+    "word:0x0C38E8"
+   ],
+   "jp": "クロー",
+   "en": "Claw",
+   "notes": ""
+  },
+  {
+   "id": "lures_0065",
+   "offset": "0x0C2F90",
+   "ram": "0x8037D3D0",
+   "length": 6,
+   "refs": [
+    "word:0x0C3908"
+   ],
+   "jp": "シュリンプ",
+   "en": "Shrimp",
+   "notes": ""
+  },
+  {
+   "id": "lures_0066",
+   "offset": "0x0C2F98",
+   "ram": "0x8037D3D8",
+   "length": 5,
+   "refs": [
+    "word:0x0C3928"
+   ],
+   "jp": "フロッグ",
+   "en": "Frog",
+   "notes": ""
+  },
+  {
+   "id": "lures_0067",
+   "offset": "0x0C2FA0",
+   "ram": "0x8037D3E0",
+   "length": 4,
+   "refs": [
+    "word:0x0C3948"
+   ],
+   "jp": "マウス",
+   "en": "Mouse",
+   "notes": ""
+  },
+  {
+   "id": "lures_0068",
+   "offset": "0x0C2FA4",
+   "ram": "0x8037D3E4",
+   "length": 4,
+   "refs": [
+    "word:0x0C3968"
+   ],
+   "jp": "グラブ",
+   "en": "Grub",
+   "notes": ""
+  },
+  {
+   "id": "lures_0069",
+   "offset": "0x0C2FA8",
+   "ram": "0x8037D3E8",
+   "length": 4,
+   "refs": [
+    "word:0x0C3988"
+   ],
+   "jp": "グラブ",
+   "en": "Grub",
+   "notes": ""
+  },
+  {
+   "id": "lures_0070",
+   "offset": "0x0C2FAC",
+   "ram": "0x8037D3EC",
+   "length": 10,
+   "refs": [
+    "word:0x0C39A8"
+   ],
+   "jp": "グラブ＋ジグヘッド",
+   "en": "Grub + Jig Head",
+   "notes": "real text (was false junk SKIP; hardware test 2026-11-23)"
+  },
+  {
+   "id": "lures_0071",
+   "offset": "0x0C2FB8",
+   "ram": "0x8037D3F8",
+   "length": 10,
+   "refs": [
+    "word:0x0C39C8"
+   ],
+   "jp": "グラブ＋ジグヘッド",
+   "en": "Grub + Jig Head",
+   "notes": "real text (was false junk SKIP; hardware test 2026-11-23)"
+  },
+  {
+   "id": "lures_0072",
+   "offset": "0x0C2FC4",
+   "ram": "0x8037D404",
+   "length": 6,
+   "refs": [
+    "word:0x0C39E8"
+   ],
+   "jp": "ラバージグ",
+   "en": "Rubber Jig",
+   "notes": ""
+  },
+  {
+   "id": "lures_0073",
+   "offset": "0x0C2FCC",
+   "ram": "0x8037D40C",
+   "length": 6,
+   "refs": [
+    "word:0x0C3A08"
+   ],
+   "jp": "ラバージグ",
+   "en": "Rubber Jig",
+   "notes": ""
+  },
+  {
+   "id": "lures_0074",
+   "offset": "0x0C2FD4",
+   "ram": "0x8037D414",
+   "length": 3,
+   "refs": [
+    "word:0x0C3A28"
+   ],
+   "jp": "ジグ",
+   "en": "Jig",
+   "notes": "real text (was false junk SKIP)"
+  },
+  {
+   "id": "lures_0075",
+   "offset": "0x0C2FD8",
+   "ram": "0x8037D418",
+   "length": 3,
+   "refs": [
+    "word:0x0C3A48"
+   ],
+   "jp": "ジグ",
+   "en": "Jig",
+   "notes": "real text (was false junk SKIP)"
+  },
+  {
+   "id": "lures_0076",
+   "offset": "0x0C2FDC",
+   "ram": "0x8037D41C",
+   "length": 3,
+   "refs": [
+    "word:0x0C3A68"
+   ],
+   "jp": "ジグ",
+   "en": "Jig",
+   "notes": "real text (was false junk SKIP)"
+  },
+  {
+   "id": "lures_0077",
+   "offset": "0x0C2FE0",
+   "ram": "0x8037D420",
+   "length": 6,
+   "refs": [
+    "word:0x0C3A88"
+   ],
+   "jp": "ミノージグ",
+   "en": "Minnow Jig",
+   "notes": ""
+  },
+  {
+   "id": "lures_0078",
+   "offset": "0x0C2FE8",
+   "ram": "0x8037D428",
+   "length": 6,
+   "refs": [
+    "word:0x0C3AA8"
+   ],
+   "jp": "ミノージグ",
+   "en": "Minnow Jig",
+   "notes": ""
+  },
+  {
+   "id": "lures_0079",
+   "offset": "0x0C2FF0",
+   "ram": "0x8037D430",
+   "length": 4,
+   "refs": [
+    "word:0x0C3AC8"
+   ],
+   "jp": "ミノー",
+   "en": "Minnow",
+   "notes": ""
+  },
+  {
+   "id": "lures_0080",
+   "offset": "0x0C2FF4",
+   "ram": "0x8037D434",
+   "length": 6,
+   "refs": [
+    "word:0x0C3AE8"
+   ],
+   "jp": "バズベイト",
+   "en": "Buzzbait",
+   "notes": ""
+  },
+  {
+   "id": "lures_0081",
+   "offset": "0x0C2FFC",
+   "ram": "0x8037D43C",
+   "length": 6,
+   "refs": [
+    "word:0x0C3B08"
+   ],
+   "jp": "バズベイト",
+   "en": "Buzzbait",
+   "notes": ""
+  },
+  {
+   "id": "lures_0082",
+   "offset": "0x0C3004",
+   "ram": "0x8037D444",
+   "length": 8,
+   "refs": [
+    "word:0x0C3B28"
+   ],
+   "jp": "スピナーベイト",
+   "en": "Spinnerbait",
+   "notes": ""
+  },
+  {
+   "id": "lures_0083",
+   "offset": "0x0C300C",
+   "ram": "0x8037D44C",
+   "length": 8,
+   "refs": [
+    "word:0x0C3B48"
+   ],
+   "jp": "スピナーベイト",
+   "en": "Spinnerbait",
+   "notes": ""
+  },
+  {
+   "id": "lures_0084",
+   "offset": "0x0C3014",
+   "ram": "0x8037D454",
+   "length": 3,
+   "refs": [
+    "word:0x0C3B68"
+   ],
+   "jp": "イカ",
+   "en": "Squid",
+   "notes": "real text (was false junk SKIP)"
+  },
+  {
+   "id": "lures_0085",
+   "offset": "0x0C3018",
+   "ram": "0x8037D458",
+   "length": 10,
+   "refs": [
+    "word:0x0C3B88"
+   ],
+   "jp": "弓角ステン針",
+   "en": "Yumizuno Steel Hook",
+   "notes": ""
+  },
+  {
+   "id": "lures_0086",
+   "offset": "0x0C3024",
+   "ram": "0x8037D464",
+   "length": 14,
+   "refs": [
+    "word:0x0C3BA8"
+   ],
+   "jp": "弓角ステン針毛付",
+   "en": "Yumizuno Hook, Feathered",
+   "notes": ""
+  },
+  {
+   "id": "lures_0087",
+   "offset": "0x0C3034",
+   "ram": "0x8037D474",
+   "length": 7,
+   "refs": [
+    "word:0x0C3BC8"
+   ],
+   "jp": "擬餌針",
+   "en": "Fake-Bait Hook",
+   "notes": ""
+  },
+  {
+   "id": "lures_0088",
+   "offset": "0x0C303C",
+   "ram": "0x8037D47C",
+   "length": 5,
+   "refs": [
+    "word:0x0C3BE8"
+   ],
+   "jp": "餌木",
+   "en": "Squid Jig",
+   "notes": ""
+  },
+  {
+   "id": "lures_0089",
+   "offset": "0x0C3044",
+   "ram": "0x8037D484",
+   "length": 8,
+   "refs": [
+    "word:0x0C3C08"
+   ],
+   "jp": "カグラ　イナダ",
+   "en": "Kagura: Jr. Yellowtail",
+   "notes": ""
+  },
+  {
+   "id": "lures_0090",
+   "offset": "0x0C304C",
+   "ram": "0x8037D48C",
+   "length": 8,
+   "refs": [
+    "word:0x0C3C28"
+   ],
+   "jp": "カグラ　カツオ",
+   "en": "Kagura: Bonito",
+   "notes": ""
+  },
+  {
+   "id": "lures_0091",
+   "offset": "0x0C3054",
+   "ram": "0x8037D494",
+   "length": 7,
+   "refs": [
+    "word:0x0C3C48"
+   ],
+   "jp": "カグラ　メジ",
+   "en": "Kagura: Young Tuna",
+   "notes": ""
+  },
+  {
+   "id": "lures_0092",
+   "offset": "0x0C305C",
+   "ram": "0x8037D49C",
+   "length": 8,
+   "refs": [
+    "word:0x0C3C68"
+   ],
+   "jp": "カグラ　シイラ",
+   "en": "Kagura: Mahi-mahi",
+   "notes": ""
+  },
+  {
+   "id": "lures_0093",
+   "offset": "0x0C3064",
+   "ram": "0x8037D4A4",
+   "length": 8,
+   "refs": [
+    "word:0x0C3C88"
+   ],
+   "jp": "カグラ　サワラ",
+   "en": "Kagura: Seerfish",
+   "notes": ""
+  },
+  {
+   "id": "lures_0094",
+   "offset": "0x0C306C",
+   "ram": "0x8037D4AC",
+   "length": 9,
+   "refs": [
+    "word:0x0C3CA8"
+   ],
+   "jp": "カグラ　マカジキ",
+   "en": "Kagura: Striped Marlin",
+   "notes": ""
+  },
+  {
+   "id": "lures_0095",
+   "offset": "0x0C3078",
+   "ram": "0x8037D4B8",
+   "length": 10,
+   "refs": [
+    "word:0x0C3CC8"
+   ],
+   "jp": "カグラ　クロカジキ",
+   "en": "Kagura: Blue Marlin",
+   "notes": ""
+  },
+  {
+   "id": "lures_0096",
+   "offset": "0x0C3084",
+   "ram": "0x8037D4C4",
+   "length": 3,
+   "refs": [
+    "word:0x0C3CE8"
+   ],
+   "jp": "イカ",
+   "en": "Squid",
+   "notes": "real text (was false junk SKIP)"
+  },
+  {
+   "id": "lures_0097",
+   "offset": "0x0C3088",
+   "ram": "0x8037D4C8",
+   "length": 5,
+   "refs": [
+    "word:0x0C3D08"
+   ],
+   "jp": "ヤリイカ",
+   "en": "Spear Squid",
+   "notes": ""
+  },
+  {
+   "id": "lures_0098",
+   "offset": "0x0C3090",
+   "ram": "0x8037D4D0",
+   "length": 5,
+   "refs": [
+    "word:0x0C3D28"
+   ],
+   "jp": "トビウオ",
+   "en": "Flying Fish",
+   "notes": ""
+  },
+  {
+   "id": "lures_0099",
+   "offset": "0x0C3098",
+   "ram": "0x8037D4D8",
+   "length": 3,
+   "refs": [
+    "word:0x0C3D48"
+   ],
+   "jp": "タコ",
+   "en": "Octopus",
+   "notes": "real text (was false junk SKIP)"
+  },
+  {
+   "id": "lures_0100",
+   "offset": "0x0C309C",
+   "ram": "0x8037D4DC",
+   "length": 9,
+   "refs": [
+    "word:0x0C3D68"
+   ],
+   "jp": "ブラッドフィンチ",
+   "en": "Blood Finch",
+   "notes": ""
+  },
+  {
+   "id": "lures_0101",
+   "offset": "0x0C30A8",
+   "ram": "0x8037D4E8",
+   "length": 5,
+   "refs": [
+    "word:0x0C3D88"
+   ],
+   "jp": "カッパー",
+   "en": "Copper",
+   "notes": ""
+  },
+  {
+   "id": "lures_0102",
+   "offset": "0x0C30B0",
+   "ram": "0x8037D4F0",
+   "length": 7,
+   "refs": [
+    "word:0x0C3DA8"
+   ],
+   "jp": "ハニワルアー",
+   "en": "Haniwa Lure",
+   "notes": ""
+  },
+  {
+   "id": "lures_0103",
+   "offset": "0x0C30B8",
+   "ram": "0x8037D4F8",
+   "length": 9,
+   "refs": [
+    "word:0x0C3DC8"
+   ],
+   "jp": "タコちゃんルアー",
+   "en": "Octopus Lure",
+   "notes": ""
+  },
+  {
+   "id": "lures_0104",
+   "offset": "0x0C30C4",
+   "ram": "0x8037D504",
+   "length": 10,
+   "refs": [
+    "word:0x0C3DE8"
+   ],
+   "jp": "御地蔵ルアー",
+   "en": "Jizo Lure",
+   "notes": ""
+  },
+  {
+   "id": "lures_0105",
+   "offset": "0x0C30D0",
+   "ram": "0x8037D510",
+   "length": 9,
+   "refs": [
+    "word:0x0C3E08"
+   ],
+   "jp": "ハムスタールアー",
+   "en": "Hamster Lure",
+   "notes": ""
+  },
+  {
+   "id": "lures_0106",
+   "offset": "0x0C30DC",
+   "ram": "0x8037D51C",
+   "length": 7,
+   "refs": [
+    "word:0x0C3E28"
+   ],
+   "jp": "ミラールアー",
+   "en": "Mirror Lure",
+   "notes": ""
+  },
+  {
+   "id": "lures_0107",
+   "offset": "0x0C4BC8",
+   "ram": "0x8037F008",
+   "length": 3,
+   "refs": [
+    "word:0x0CCE74"
+   ],
+   "jp": "<br>せ",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "lures_0108",
+   "offset": "0x0C4D80",
+   "ram": "0x8037F1C0",
+   "length": 3,
+   "refs": [
+    "word:0x0CCE78"
+   ],
+   "jp": "<br>プ",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "lures_0109",
+   "offset": "0x0C4EBC",
+   "ram": "0x8037F2FC",
+   "length": 3,
+   "refs": [
+    "word:0x0CCE7C"
+   ],
+   "jp": "<br>い",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "lures_0110",
+   "offset": "0x0C500C",
+   "ram": "0x8037F44C",
+   "length": 3,
+   "refs": [
+    "word:0x0CCE80"
+   ],
+   "jp": "<br>せ",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "lures_0111",
+   "offset": "0x0C5148",
+   "ram": "0x8037F588",
+   "length": 3,
+   "refs": [
+    "word:0x0CCE84"
+   ],
+   "jp": "<br>え",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "lures_0112",
+   "offset": "0x0C539C",
+   "ram": "0x8037F7DC",
+   "length": 3,
+   "refs": [
+    "word:0x0CCE8C"
+   ],
+   "jp": "<br>ぐ",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "lures_0113",
+   "offset": "0x0C5748",
+   "ram": "0x8037FB88",
+   "length": 3,
+   "refs": [
+    "word:0x0CCE98"
+   ],
+   "jp": "<br>く",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "lures_0114",
+   "offset": "0x0C6670",
+   "ram": "0x80380AB0",
+   "length": 3,
+   "refs": [
+    "word:0x0CCEC8"
+   ],
+   "jp": "<br>え",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "lures_0115",
+   "offset": "0x0C67B0",
+   "ram": "0x80380BF0",
+   "length": 3,
+   "refs": [
+    "word:0x0CCECC"
+   ],
+   "jp": "<br>が",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "lures_0116",
+   "offset": "0x0C68F4",
+   "ram": "0x80380D34",
+   "length": 3,
+   "refs": [
+    "word:0x0CCED0"
+   ],
+   "jp": "<br>ぐ",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "lures_0117",
+   "offset": "0x0C6A3C",
+   "ram": "0x80380E7C",
+   "length": 3,
+   "refs": [
+    "word:0x0CCED4"
+   ],
+   "jp": "<br>さ",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "lures_0118",
+   "offset": "0x0C6B78",
+   "ram": "0x80380FB8",
+   "length": 3,
+   "refs": [
+    "word:0x0CCED8"
+   ],
+   "jp": "<br>お",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "lures_0119",
+   "offset": "0x0C6CB4",
+   "ram": "0x803810F4",
+   "length": 3,
+   "refs": [
+    "word:0x0CCEDC"
+   ],
+   "jp": "<br>お",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "lures_0120",
+   "offset": "0x0C6E04",
+   "ram": "0x80381244",
+   "length": 3,
+   "refs": [
+    "word:0x0CCEE0"
+   ],
+   "jp": "<br>そ",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "lures_0121",
+   "offset": "0x0C6F40",
+   "ram": "0x80381380",
+   "length": 3,
+   "refs": [
+    "word:0x0CCEE4"
+   ],
+   "jp": "<br>え",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "lures_0122",
+   "offset": "0x0C707C",
+   "ram": "0x803814BC",
+   "length": 3,
+   "refs": [
+    "word:0x0CCEE8"
+   ],
+   "jp": "<br>お",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "lures_0123",
+   "offset": "0x0C77F8",
+   "ram": "0x80381C38",
+   "length": 3,
+   "refs": [
+    "word:0x0CCF00"
+   ],
+   "jp": "<br>ぐ",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "lures_0124",
+   "offset": "0x0C7930",
+   "ram": "0x80381D70",
+   "length": 3,
+   "refs": [
+    "word:0x0CCF04"
+   ],
+   "jp": "<br>あ",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "lures_0125",
+   "offset": "0x0C7A70",
+   "ram": "0x80381EB0",
+   "length": 3,
+   "refs": [
+    "word:0x0CCF08"
+   ],
+   "jp": "<br>が",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "lures_0126",
+   "offset": "0x0C7BAC",
+   "ram": "0x80381FEC",
+   "length": 3,
+   "refs": [
+    "word:0x0CCF0C"
+   ],
+   "jp": "<br>う",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "lures_0127",
+   "offset": "0x0C7CF4",
+   "ram": "0x80382134",
+   "length": 3,
+   "refs": [
+    "word:0x0CCF10"
+   ],
+   "jp": "<br>こ",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "lures_0128",
+   "offset": "0x0C88A8",
+   "ram": "0x80382CE8",
+   "length": 3,
+   "refs": [
+    "word:0x0CCF38"
+   ],
+   "jp": "<br>す",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "lures_0129",
+   "offset": "0x0C94F4",
+   "ram": "0x80383934",
+   "length": 3,
+   "refs": [
+    "word:0x0CCF5C"
+   ],
+   "jp": "<br>ウ",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "lures_0130",
+   "offset": "0x0C9C3C",
+   "ram": "0x8038407C",
+   "length": 3,
+   "refs": [
+    "word:0x0CCF70"
+   ],
+   "jp": "<br>て",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "lures_0131",
+   "offset": "0x0C9D84",
+   "ram": "0x803841C4",
+   "length": 3,
+   "refs": [
+    "word:0x0CCF74"
+   ],
+   "jp": "<br>ご",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "lures_0132",
+   "offset": "0x0C9F28",
+   "ram": "0x80384368",
+   "length": 3,
+   "refs": [
+    "word:0x0CCF78"
+   ],
+   "jp": "<br>ヂ",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "lures_0133",
+   "offset": "0x0CA540",
+   "ram": "0x80384980",
+   "length": 3,
+   "refs": [
+    "word:0x0CCF8C"
+   ],
+   "jp": "<br>の",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "lures_0134",
+   "offset": "0x0CA914",
+   "ram": "0x80384D54",
+   "length": 3,
+   "refs": [
+    "word:0x0CCF98"
+   ],
+   "jp": "<br>ギ",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "lures_0135",
+   "offset": "0x0CAA94",
+   "ram": "0x80384ED4",
+   "length": 3,
+   "refs": [
+    "word:0x0CCF9C"
+   ],
+   "jp": "<br>る",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "lures_0136",
+   "offset": "0x0CAC0C",
+   "ram": "0x8038504C",
+   "length": 3,
+   "refs": [
+    "word:0x0CCFA0"
+   ],
+   "jp": "<br>ゅ",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "lures_0137",
+   "offset": "0x0CAD64",
+   "ram": "0x803851A4",
+   "length": 3,
+   "refs": [
+    "word:0x0CCFA4"
+   ],
+   "jp": "<br>っ",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "lures_0138",
+   "offset": "0x0CB0EC",
+   "ram": "0x8038552C",
+   "length": 3,
+   "refs": [
+    "word:0x0CCFB0"
+   ],
+   "jp": "<br>い",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "lures_0139",
+   "offset": "0x0CC124",
+   "ram": "0x80386564",
+   "length": 3,
+   "refs": [
+    "word:0x0CCFE4"
+   ],
+   "jp": "<br>ず",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "lures_0140",
+   "offset": "0x0CC54C",
+   "ram": "0x8038698C",
+   "length": 3,
+   "refs": [
+    "word:0x0CCFEC"
+   ],
+   "jp": "<br>ネ",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "lures_0141",
+   "offset": "0x0CC8B0",
+   "ram": "0x80386CF0",
+   "length": 3,
+   "refs": [
+    "word:0x0CCFF4"
+   ],
+   "jp": "<br>ジ",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  }
+ ]
+}

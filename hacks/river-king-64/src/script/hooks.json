@@ -1,0 +1,988 @@
+{
+ "block": "hooks",
+ "segment": "ov0F0CB0",
+ "entries": [
+  {
+   "id": "hooks_0000",
+   "offset": "0x0F0DA0",
+   "ram": "0x8037D0F0",
+   "length": 7,
+   "refs": [
+    "word:0x0F104C"
+   ],
+   "jp": "狐両掛",
+   "en": "Kitsune Double",
+   "notes": ""
+  },
+  {
+   "id": "hooks_0001",
+   "offset": "0x0F0DA8",
+   "ram": "0x8037D0F8",
+   "length": 7,
+   "refs": [
+    "word:0x0F1058"
+   ],
+   "jp": "三本錨",
+   "en": "3-Point Anchor",
+   "notes": ""
+  },
+  {
+   "id": "hooks_0002",
+   "offset": "0x0F0DB0",
+   "ram": "0x8037D100",
+   "length": 7,
+   "refs": [
+    "word:0x0F1064"
+   ],
+   "jp": "四本錨",
+   "en": "4-Point Anchor",
+   "notes": ""
+  },
+  {
+   "id": "hooks_kF0DB8",
+   "offset": "0x0F0DB8",
+   "ram": "0x8037D108",
+   "length": 4,
+   "refs": [],
+   "jp": "袖",
+   "en": "Sode",
+   "notes": "single-kanji string missed by the dump (found 2026-11-23)"
+  },
+  {
+   "id": "hooks_0003",
+   "offset": "0x0F0DBC",
+   "ram": "0x8037D10C",
+   "length": 7,
+   "refs": [
+    "word:0x0F107C"
+   ],
+   "jp": "秋田袖",
+   "en": "Akita Sode",
+   "notes": ""
+  },
+  {
+   "id": "hooks_0004",
+   "offset": "0x0F0DC4",
+   "ram": "0x8037D114",
+   "length": 7,
+   "refs": [
+    "word:0x0F1088"
+   ],
+   "jp": "ハヤ　ヤマベ",
+   "en": "Dace / Chub",
+   "notes": ""
+  },
+  {
+   "id": "hooks_0005",
+   "offset": "0x0F0DCC",
+   "ram": "0x8037D11C",
+   "length": 8,
+   "refs": [
+    "word:0x0F1094"
+   ],
+   "jp": "練り餌バリ",
+   "en": "Dough-Bait Hook",
+   "notes": ""
+  },
+  {
+   "id": "hooks_0006",
+   "offset": "0x0F0DD4",
+   "ram": "0x8037D124",
+   "length": 5,
+   "refs": [
+    "word:0x0F10A0"
+   ],
+   "jp": "フナバリ",
+   "en": "Crucian Hook",
+   "notes": ""
+  },
+  {
+   "id": "hooks_0007",
+   "offset": "0x0F0DDC",
+   "ram": "0x8037D12C",
+   "length": 6,
+   "refs": [
+    "word:0x0F10AC"
+   ],
+   "jp": "タナゴバリ",
+   "en": "Bitterling Hook",
+   "notes": ""
+  },
+  {
+   "id": "hooks_0008",
+   "offset": "0x0F0DE4",
+   "ram": "0x8037D134",
+   "length": 5,
+   "refs": [
+    "word:0x0F10B8"
+   ],
+   "jp": "エビバリ",
+   "en": "Prawn Hook",
+   "notes": ""
+  },
+  {
+   "id": "hooks_0009",
+   "offset": "0x0F0DEC",
+   "ram": "0x8037D13C",
+   "length": 6,
+   "refs": [
+    "word:0x0F10C4"
+   ],
+   "jp": "ウナギバリ",
+   "en": "Eel Hook",
+   "notes": ""
+  },
+  {
+   "id": "hooks_0010",
+   "offset": "0x0F0DF4",
+   "ram": "0x8037D144",
+   "length": 6,
+   "refs": [
+    "word:0x0F10D0"
+   ],
+   "jp": "ヤマメバリ",
+   "en": "Masu Hook",
+   "notes": ""
+  },
+  {
+   "id": "hooks_0011",
+   "offset": "0x0F0DFC",
+   "ram": "0x8037D14C",
+   "length": 6,
+   "refs": [
+    "word:0x0F10DC"
+   ],
+   "jp": "アマゴバリ",
+   "en": "Redspot Hook",
+   "notes": ""
+  },
+  {
+   "id": "hooks_0012",
+   "offset": "0x0F0E04",
+   "ram": "0x8037D154",
+   "length": 7,
+   "refs": [
+    "word:0x0F10E8"
+   ],
+   "jp": "渓流バリ",
+   "en": "Stream Hook",
+   "notes": ""
+  },
+  {
+   "id": "hooks_0013",
+   "offset": "0x0F0E0C",
+   "ram": "0x8037D15C",
+   "length": 6,
+   "refs": [
+    "word:0x0F10F4"
+   ],
+   "jp": "イワナバリ",
+   "en": "Char Hook",
+   "notes": ""
+  },
+  {
+   "id": "hooks_0014",
+   "offset": "0x0F0E14",
+   "ram": "0x8037D164",
+   "length": 5,
+   "refs": [
+    "word:0x0F1100"
+   ],
+   "jp": "マスバリ",
+   "en": "Trout Hook",
+   "notes": ""
+  },
+  {
+   "id": "hooks_0015",
+   "offset": "0x0F0E1C",
+   "ram": "0x8037D16C",
+   "length": 7,
+   "refs": [
+    "word:0x0F110C"
+   ],
+   "jp": "ニジマスバリ",
+   "en": "Rainbow Hook",
+   "notes": ""
+  },
+  {
+   "id": "hooks_0016",
+   "offset": "0x0F0E24",
+   "ram": "0x8037D174",
+   "length": 5,
+   "refs": [
+    "word:0x0F1118"
+   ],
+   "jp": "ヘラスレ",
+   "en": "Herabuna Barbless",
+   "notes": ""
+  },
+  {
+   "id": "hooks_0017",
+   "offset": "0x0F0E2C",
+   "ram": "0x8037D17C",
+   "length": 5,
+   "refs": [
+    "word:0x0F1124"
+   ],
+   "jp": "カッツケ",
+   "en": "Kattsuke",
+   "notes": ""
+  },
+  {
+   "id": "hooks_0018",
+   "offset": "0x0F0E34",
+   "ram": "0x8037D184",
+   "length": 5,
+   "refs": [
+    "word:0x0F1130"
+   ],
+   "jp": "コイバリ",
+   "en": "Carp Hook",
+   "notes": ""
+  },
+  {
+   "id": "hooks_0019",
+   "offset": "0x0F0E3C",
+   "ram": "0x8037D18C",
+   "length": 5,
+   "refs": [
+    "word:0x0F113C"
+   ],
+   "jp": "コイスレ",
+   "en": "Carp Barbless",
+   "notes": ""
+  },
+  {
+   "id": "hooks_0020",
+   "offset": "0x0F0E44",
+   "ram": "0x8037D194",
+   "length": 6,
+   "refs": [
+    "word:0x0F1148"
+   ],
+   "jp": "海タナゴ",
+   "en": "Surfperch",
+   "notes": ""
+  },
+  {
+   "id": "hooks_0021",
+   "offset": "0x0F0E4C",
+   "ram": "0x8037D19C",
+   "length": 3,
+   "refs": [
+    "word:0x0F1154"
+   ],
+   "jp": "チヌ",
+   "en": "Black Porgy",
+   "notes": "real text (was false junk SKIP)"
+  },
+  {
+   "id": "hooks_0022",
+   "offset": "0x0F0E50",
+   "ram": "0x8037D1A0",
+   "length": 4,
+   "refs": [
+    "word:0x0F1160"
+   ],
+   "jp": "メバル",
+   "en": "Rockfish",
+   "notes": ""
+  },
+  {
+   "id": "hooks_0023",
+   "offset": "0x0F0E54",
+   "ram": "0x8037D1A4",
+   "length": 4,
+   "refs": [
+    "word:0x0F116C"
+   ],
+   "jp": "サヨリ",
+   "en": "Halfbeak",
+   "notes": ""
+  },
+  {
+   "id": "hooks_0024",
+   "offset": "0x0F0E58",
+   "ram": "0x8037D1A8",
+   "length": 4,
+   "refs": [
+    "word:0x0F1178"
+   ],
+   "jp": "カレイ",
+   "en": "Flatfish",
+   "notes": ""
+  },
+  {
+   "id": "hooks_0025",
+   "offset": "0x0F0E5C",
+   "ram": "0x8037D1AC",
+   "length": 5,
+   "refs": [
+    "word:0x0F1184"
+   ],
+   "jp": "極小",
+   "en": "Extra Small",
+   "notes": ""
+  },
+  {
+   "id": "hooks_0026",
+   "offset": "0x0F0E64",
+   "ram": "0x8037D1B4",
+   "length": 3,
+   "refs": [
+    "word:0x0F1190"
+   ],
+   "jp": "キス",
+   "en": "Whiting",
+   "notes": "real text (was false junk SKIP)"
+  },
+  {
+   "id": "hooks_0027",
+   "offset": "0x0F0E68",
+   "ram": "0x8037D1B8",
+   "length": 3,
+   "refs": [
+    "word:0x0F119C"
+   ],
+   "jp": "ハゼ",
+   "en": "Goby",
+   "notes": "real text (was false junk SKIP)"
+  },
+  {
+   "id": "hooks_0028",
+   "offset": "0x0F0E6C",
+   "ram": "0x8037D1BC",
+   "length": 6,
+   "refs": [
+    "word:0x0F11A8"
+   ],
+   "jp": "丸セイゴ",
+   "en": "Seigo Hook",
+   "notes": ""
+  },
+  {
+   "id": "hooks_0029",
+   "offset": "0x0F0E74",
+   "ram": "0x8037D1C4",
+   "length": 3,
+   "refs": [
+    "word:0x0F11B4"
+   ],
+   "jp": "グレ",
+   "en": "Opaleye",
+   "notes": "real text (was false junk SKIP)"
+  },
+  {
+   "id": "hooks_0030",
+   "offset": "0x0F0E78",
+   "ram": "0x8037D1C8",
+   "length": 7,
+   "refs": [
+    "word:0x0F11C0"
+   ],
+   "jp": "伊勢尼",
+   "en": "Iseama",
+   "notes": ""
+  },
+  {
+   "id": "hooks_0031",
+   "offset": "0x0F0E80",
+   "ram": "0x8037D1D0",
+   "length": 5,
+   "refs": [
+    "word:0x0F11CC"
+   ],
+   "jp": "海津",
+   "en": "Kaizu",
+   "notes": ""
+  },
+  {
+   "id": "hooks_0032",
+   "offset": "0x0F0E88",
+   "ram": "0x8037D1D8",
+   "length": 5,
+   "refs": [
+    "word:0x0F11D8"
+   ],
+   "jp": "磯バリ",
+   "en": "Shore Hook",
+   "notes": ""
+  },
+  {
+   "id": "hooks_0033",
+   "offset": "0x0F0E90",
+   "ram": "0x8037D1E0",
+   "length": 7,
+   "refs": [
+    "word:0x0F11E4"
+   ],
+   "jp": "アイナメバリ",
+   "en": "Greenling Hook",
+   "notes": ""
+  },
+  {
+   "id": "hooks_0034",
+   "offset": "0x0F0E98",
+   "ram": "0x8037D1E8",
+   "length": 5,
+   "refs": [
+    "word:0x0F11F0"
+   ],
+   "jp": "ヒラマサ",
+   "en": "Kingfish",
+   "notes": ""
+  },
+  {
+   "id": "hooks_0035",
+   "offset": "0x0F0EA0",
+   "ram": "0x8037D1F0",
+   "length": 4,
+   "refs": [
+    "word:0x0F11FC"
+   ],
+   "jp": "マダイ",
+   "en": "Red Sea Bream",
+   "notes": ""
+  },
+  {
+   "id": "hooks_0036",
+   "offset": "0x0F0EA4",
+   "ram": "0x8037D1F4",
+   "length": 7,
+   "refs": [
+    "word:0x0F1208"
+   ],
+   "jp": "丸海津",
+   "en": "Round Kaizu",
+   "notes": ""
+  },
+  {
+   "id": "hooks_0037",
+   "offset": "0x0F0EAC",
+   "ram": "0x8037D1FC",
+   "length": 3,
+   "refs": [
+    "word:0x0F1214"
+   ],
+   "jp": "ムツ",
+   "en": "Mutsu",
+   "notes": "real text (was false junk SKIP)"
+  },
+  {
+   "id": "hooks_0038",
+   "offset": "0x0F0EB0",
+   "ram": "0x8037D200",
+   "length": 7,
+   "refs": [
+    "word:0x0F1220"
+   ],
+   "jp": "深海バリ",
+   "en": "Deep-Sea Hook",
+   "notes": ""
+  },
+  {
+   "id": "hooks_0039",
+   "offset": "0x0F0EB8",
+   "ram": "0x8037D208",
+   "length": 9,
+   "refs": [
+    "word:0x0F122C"
+   ],
+   "jp": "胴突流線",
+   "en": "Dropper Streamline",
+   "notes": ""
+  },
+  {
+   "id": "hooks_0040",
+   "offset": "0x0F0EC4",
+   "ram": "0x8037D214",
+   "length": 7,
+   "refs": [
+    "word:0x0F1238"
+   ],
+   "jp": "カワハギバリ",
+   "en": "Filefish Hook",
+   "notes": ""
+  },
+  {
+   "id": "hooks_0041",
+   "offset": "0x0F0ECC",
+   "ram": "0x8037D21C",
+   "length": 6,
+   "refs": [
+    "word:0x0F1244"
+   ],
+   "jp": "スズキバリ",
+   "en": "Sea Bass Hook",
+   "notes": ""
+  },
+  {
+   "id": "hooks_0042",
+   "offset": "0x0F0ED4",
+   "ram": "0x8037D224",
+   "length": 5,
+   "refs": [
+    "word:0x0F1250"
+   ],
+   "jp": "ボラ掛",
+   "en": "Mullet Snag",
+   "notes": ""
+  },
+  {
+   "id": "hooks_0043",
+   "offset": "0x0F0EDC",
+   "ram": "0x8037D22C",
+   "length": 5,
+   "refs": [
+    "word:0x0F125C"
+   ],
+   "jp": "イシダイ",
+   "en": "Beakfish",
+   "notes": ""
+  },
+  {
+   "id": "hooks_0044",
+   "offset": "0x0F0EE4",
+   "ram": "0x8037D234",
+   "length": 5,
+   "refs": [
+    "word:0x0F1268"
+   ],
+   "jp": "シマアジ",
+   "en": "Striped Jack",
+   "notes": ""
+  },
+  {
+   "id": "hooks_0045",
+   "offset": "0x0F0EEC",
+   "ram": "0x8037D23C",
+   "length": 5,
+   "refs": [
+    "word:0x0F1274"
+   ],
+   "jp": "ムロアジ",
+   "en": "Round Scad",
+   "notes": ""
+  },
+  {
+   "id": "hooks_0046",
+   "offset": "0x0F0EF4",
+   "ram": "0x8037D244",
+   "length": 4,
+   "refs": [
+    "word:0x0F1280"
+   ],
+   "jp": "サワラ",
+   "en": "Seerfish",
+   "notes": ""
+  },
+  {
+   "id": "hooks_0047",
+   "offset": "0x0F0EF8",
+   "ram": "0x8037D248",
+   "length": 6,
+   "refs": [
+    "word:0x0F128C"
+   ],
+   "jp": "ムロネムリ",
+   "en": "Muro Circle",
+   "notes": ""
+  },
+  {
+   "id": "hooks_0048",
+   "offset": "0x0F0F00",
+   "ram": "0x8037D250",
+   "length": 3,
+   "refs": [
+    "word:0x0F1298"
+   ],
+   "jp": "クエ",
+   "en": "Kelp Grouper",
+   "notes": "real text (was false junk SKIP)"
+  },
+  {
+   "id": "hooks_0049",
+   "offset": "0x0F0F04",
+   "ram": "0x8037D254",
+   "length": 7,
+   "refs": [
+    "word:0x0F12A4"
+   ],
+   "jp": "大型ムツ",
+   "en": "Big Mutsu",
+   "notes": ""
+  },
+  {
+   "id": "hooks_0050",
+   "offset": "0x0F0F0C",
+   "ram": "0x8037D25C",
+   "length": 3,
+   "refs": [
+    "word:0x0F12B0"
+   ],
+   "jp": "シビ",
+   "en": "Tuna",
+   "notes": "real text (was false junk SKIP)"
+  },
+  {
+   "id": "hooks_0051",
+   "offset": "0x0F0F10",
+   "ram": "0x8037D260",
+   "length": 3,
+   "refs": [
+    "word:0x0F12BC"
+   ],
+   "jp": "フカ",
+   "en": "Shark",
+   "notes": "real text (was false junk SKIP)"
+  },
+  {
+   "id": "hooks_0052",
+   "offset": "0x0F0F14",
+   "ram": "0x8037D264",
+   "length": 7,
+   "refs": [
+    "word:0x0F12C8"
+   ],
+   "jp": "ブラクリ型",
+   "en": "Burakuri",
+   "notes": ""
+  },
+  {
+   "id": "hooks_0053",
+   "offset": "0x0F0F1C",
+   "ram": "0x8037D26C",
+   "length": 9,
+   "refs": [
+    "word:0x0F12D4"
+   ],
+   "jp": "カッタクリ　ハモ",
+   "en": "Jig: Pike Conger",
+   "notes": ""
+  },
+  {
+   "id": "hooks_0054",
+   "offset": "0x0F0F28",
+   "ram": "0x8037D278",
+   "length": 11,
+   "refs": [
+    "word:0x0F12E0"
+   ],
+   "jp": "カッタクリ　バラフグ",
+   "en": "Jig: Puffer",
+   "notes": ""
+  },
+  {
+   "id": "hooks_0055",
+   "offset": "0x0F0F34",
+   "ram": "0x8037D284",
+   "length": 10,
+   "refs": [
+    "word:0x0F12EC"
+   ],
+   "jp": "カッタクリ　ナマズ",
+   "en": "Jig: Catfish",
+   "notes": ""
+  },
+  {
+   "id": "hooks_0056",
+   "offset": "0x0F0F40",
+   "ram": "0x8037D290",
+   "length": 8,
+   "refs": [
+    "word:0x0F12F8"
+   ],
+   "jp": "サビキ　ワーム",
+   "en": "Sabiki: Worm",
+   "notes": ""
+  },
+  {
+   "id": "hooks_0057",
+   "offset": "0x0F0F48",
+   "ram": "0x8037D298",
+   "length": 12,
+   "refs": [
+    "word:0x0F1304"
+   ],
+   "jp": "サビキ　ワーム夜光",
+   "en": "Sabiki: Glow Worm",
+   "notes": ""
+  },
+  {
+   "id": "hooks_0058",
+   "offset": "0x0F0F54",
+   "ram": "0x8037D2A4",
+   "length": 9,
+   "refs": [
+    "word:0x0F1310"
+   ],
+   "jp": "サビキ　サバ皮",
+   "en": "Sabiki: Mackerel Skin",
+   "notes": ""
+  },
+  {
+   "id": "hooks_0059",
+   "offset": "0x0F0F60",
+   "ram": "0x8037D2B0",
+   "length": 11,
+   "refs": [
+    "word:0x0F131C"
+   ],
+   "jp": "サビキ　船胴突",
+   "en": "Sabiki: Boat Dropper",
+   "notes": ""
+  },
+  {
+   "id": "hooks_0060",
+   "offset": "0x0F0F6C",
+   "ram": "0x8037D2BC",
+   "length": 15,
+   "refs": [
+    "word:0x0F1328"
+   ],
+   "jp": "サビキ　胴突伊勢尼",
+   "en": "Sabiki: Iseama Dropper",
+   "notes": ""
+  },
+  {
+   "id": "hooks_0061",
+   "offset": "0x0F0F7C",
+   "ram": "0x8037D2CC",
+   "length": 13,
+   "refs": [
+    "word:0x0F1334"
+   ],
+   "jp": "サビキ　キス投げ釣り",
+   "en": "Sabiki: Whiting Surf",
+   "notes": ""
+  },
+  {
+   "id": "hooks_0062",
+   "offset": "0x0F0F8C",
+   "ram": "0x8037D2DC",
+   "length": 14,
+   "refs": [
+    "word:0x0F1340"
+   ],
+   "jp": "サビキ　カレイ投げ釣り",
+   "en": "Sabiki: Flatfish Surf",
+   "notes": ""
+  },
+  {
+   "id": "hooks_0063",
+   "offset": "0x0F0F9C",
+   "ram": "0x8037D2EC",
+   "length": 15,
+   "refs": [
+    "word:0x0F134C"
+   ],
+   "jp": "サビキ　アイナメ投げ釣り",
+   "en": "Sabiki: Greenling Surf",
+   "notes": ""
+  },
+  {
+   "id": "hooks_0064",
+   "offset": "0x0F0FAC",
+   "ram": "0x8037D2FC",
+   "length": 11,
+   "refs": [
+    "word:0x0F1358"
+   ],
+   "jp": "セイゴ2本仕掛",
+   "en": "Seigo 2-Hook Rig",
+   "notes": ""
+  },
+  {
+   "id": "hooks_0065",
+   "offset": "0x0F0FB8",
+   "ram": "0x8037D308",
+   "length": 12,
+   "refs": [
+    "word:0x0F1364"
+   ],
+   "jp": "投げ胴突仕掛",
+   "en": "Surf Dropper Rig",
+   "notes": ""
+  },
+  {
+   "id": "hooks_0066",
+   "offset": "0x0F0FC4",
+   "ram": "0x8037D314",
+   "length": 7,
+   "refs": [
+    "word:0x0F1370"
+   ],
+   "jp": "キス船釣",
+   "en": "Whiting Boat Rig",
+   "notes": ""
+  },
+  {
+   "id": "hooks_0067",
+   "offset": "0x0F0FCC",
+   "ram": "0x8037D31C",
+   "length": 8,
+   "refs": [
+    "word:0x0F137C"
+   ],
+   "jp": "カレイ船釣",
+   "en": "Flatfish Boat Rig",
+   "notes": ""
+  },
+  {
+   "id": "hooks_0068",
+   "offset": "0x0F0FD4",
+   "ram": "0x8037D324",
+   "length": 6,
+   "refs": [
+    "word:0x0F1388"
+   ],
+   "jp": "2本バリ",
+   "en": "2-Hook Rig",
+   "notes": ""
+  },
+  {
+   "id": "hooks_0069",
+   "offset": "0x0F0FDC",
+   "ram": "0x8037D32C",
+   "length": 12,
+   "refs": [
+    "word:0x0F1394"
+   ],
+   "jp": "イカ仕掛　串角",
+   "en": "Squid Rig: Kushizuno",
+   "notes": ""
+  },
+  {
+   "id": "hooks_0070",
+   "offset": "0x0F0FE8",
+   "ram": "0x8037D338",
+   "length": 11,
+   "refs": [
+    "word:0x0F13A0"
+   ],
+   "jp": "イカ仕掛　スッテ",
+   "en": "Squid Rig: Sutte",
+   "notes": ""
+  },
+  {
+   "id": "hooks_0071",
+   "offset": "0x0F0FF4",
+   "ram": "0x8037D344",
+   "length": 16,
+   "refs": [
+    "word:0x0F13AC"
+   ],
+   "jp": "タコ仕掛　ソフトカニ付き",
+   "en": "Octopus Rig + Soft Crab",
+   "notes": ""
+  },
+  {
+   "id": "hooks_0072",
+   "offset": "0x0F1004",
+   "ram": "0x8037D354",
+   "length": 7,
+   "refs": [
+    "word:0x0F13B8"
+   ],
+   "jp": "タコ仕掛",
+   "en": "Octopus Rig",
+   "notes": ""
+  },
+  {
+   "id": "hooks_0073",
+   "offset": "0x0F100C",
+   "ram": "0x8037D35C",
+   "length": 7,
+   "refs": [
+    "word:0x0F13C4"
+   ],
+   "jp": "フカセ2本",
+   "en": "Drift Rig, 2 Hooks",
+   "notes": ""
+  },
+  {
+   "id": "hooks_0074",
+   "offset": "0x0F1014",
+   "ram": "0x8037D364",
+   "length": 7,
+   "refs": [
+    "word:0x0F13D0"
+   ],
+   "jp": "フカセ1本",
+   "en": "Drift Rig, 1 Hook",
+   "notes": ""
+  },
+  {
+   "id": "hooks_0075",
+   "offset": "0x0F101C",
+   "ram": "0x8037D36C",
+   "length": 5,
+   "refs": [
+    "word:0x0F13DC"
+   ],
+   "jp": "鼻カン",
+   "en": "Nose Ring",
+   "notes": ""
+  },
+  {
+   "id": "hooks_0076",
+   "offset": "0x0F1024",
+   "ram": "0x8037D374",
+   "length": 10,
+   "refs": [
+    "word:0x0F13E8"
+   ],
+   "jp": "ワカサギ仕掛け",
+   "en": "Pond Smelt Rig",
+   "notes": ""
+  },
+  {
+   "id": "hooks_0077",
+   "offset": "0x0F1030",
+   "ram": "0x8037D380",
+   "length": 12,
+   "refs": [
+    "word:0x0F13F4"
+   ],
+   "jp": "吸い込み仕掛け",
+   "en": "Suikomi Rig",
+   "notes": ""
+  },
+  {
+   "id": "hooks_0078",
+   "offset": "0x0F103C",
+   "ram": "0x8037D38C",
+   "length": 5,
+   "refs": [
+    "word:0x0F1400"
+   ],
+   "jp": "友鮎",
+   "en": "Decoy Sweetfish",
+   "notes": ""
+  },
+  {
+   "id": "hooks_0079",
+   "offset": "0x0F1044",
+   "ram": "0x8037D394",
+   "length": 8,
+   "refs": [
+    "word:0x0F140C"
+   ],
+   "jp": "友鮎ルアー",
+   "en": "Decoy Sweetfish Lure",
+   "notes": ""
+  },
+  {
+   "id": "hooks_0080",
+   "offset": "0x0F104C",
+   "ram": "0x8037D39C",
+   "length": 6,
+   "refs": [
+    "word:0x0F1418"
+   ],
+   "jp": "エき㎝見",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  }
+ ]
+}

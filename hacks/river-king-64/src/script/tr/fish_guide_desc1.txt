@@ -1,0 +1,398 @@
+@fish_guide_0001
+Albinos turn up now and then, a lovely yellow rather than white. They're born without melanin.
+
+@fish_guide_0004
+Originally from China, it grows fast like the grass carp. Lives in slow water on the Plains. Omnivore; loves shellfish.
+
+@fish_guide_0007
+Nocturnal; lives in upper rivers. Venomous dorsal and pectoral spines sting, so be careful. Reddish brown.
+
+@fish_guide_0009
+A rare fish found only in a few places. Named for its red eyes. Nocturnal; adults grow quite large.
+
+@fish_guide_0012
+Named for its red eyes. A rare fish found only in Japan. Nocturnal; adults reach 30 kg and 150 cm.
+
+@fish_guide_0015
+Lives in upper and middle rivers. Easy to catch, so anglers find it a pest. Edible, but not very tasty.
+
+@fish_guide_0018
+A favorite with lure and fly anglers. Usually lives below the char and likes faster water than they do.
+
+@fish_guide_0021
+Lives in cold water. The sea-run form is called amemasu, the landlocked one Ezo char. A popular lure fish. Predator.
+
+@fish_guide_0024
+Lives in cold rivers and eats water and land insects. Found from central Honshu north. A popular lure fish.
+
+@fish_guide_0027
+Common in riffles over bedrock and gravel. Unusually, it grazes algae off rocks. Only the young eat insects.
+
+@fish_guide_0030
+Lives in slow gravelly water in middle and lower rivers. Spawns in May-June. A loner and omnivore.
+
+@fish_guide_0033
+A favorite of fly anglers. Wild char are fast declining, so please release the young. Great salt-grilled.
+
+@fish_guide_0036
+Like the taimen, it no longer reaches 60 cm as habitats decline. Char are sea-run char landlocked in the Ice Age.
+
+@fish_guide_0039
+Omnivore with a broad diet. Easy to catch and a strong puller, so it's popular. Fun on lures and flies; tasty too.
+
+@fish_guide_0042
+Nocturnal predator found from upper rivers to river mouths. Found all over Japan, but rare in the north. Tasty.
+
+@fish_guide_0045
+Likes slow gravelly water. Eats almost anything its habitat offers. The sexes differ in color; males are prettier.
+
+@fish_guide_0048
+Pollution made it rare; it is now a protected species. Edible but not as tasty as eel. A different species from eel.
+
+@fish_guide_0051
+A char found in Japan only in Hokkaido. Its diet and habits are much like the char's. Usually fished with lures.
+
+@fish_guide_0054
+Eats bottom critters like the char. A rare species, so please release the young. Lives in cold Hokkaido water.
+
+@fish_guide_0057
+Lives in clean, warm stretches of big rivers' middle reaches. An eyespot by the gill looks like a big fish's face.
+
+@fish_guide_0060
+Predator that mostly eats water insects. Found in upper, middle and lower rivers alike. Tasty too.
+
+@fish_guide_0063
+Sensitive to pollution, so it's common in clean water. Often caught as bycatch by dace or chub anglers.
+
+@fish_guide_0066
+Brought over from America in 1902. It likes warmer water than char. A favorite target of fly anglers.
+
+@fish_guide_0069
+Lives in warm stretches of rivers. Fairly colorful and often mistaken for the pale chub. Bites small lures. Tastes bad.
+
+@fish_guide_0072
+Its flesh isn't poisonous, but it's not usually eaten. Covered in long spines, it swallows water to puff into a ball.
+
+@fish_guide_0075
+Strongly nocturnal; lives on shady sand and mud. Venomous fin spines, so take care when landing it. A rare species.
+
+@fish_guide_0077
+Gold Crucian
+
+@fish_guide_0078
+Japan's smallest crucian, found only here. Swims alone near the bottom of ponds, marshes and rivers. Tastes a bit off.
+
+@fish_guide_0081
+Schools over weedy bottoms; likes cloudy water. Wild carp are yellowish and can top 1 m. Edible, but a bit muddy.
+
+@fish_guide_0084
+Many so-called wild carp are crossed with farmed ones. There are even carp-crucian hybrids, called koibuna.
+
+@fish_guide_0087
+From China; a popular big-game target. Schools near the surface eating drifting food, like the herabuna. Edible.
+
+@fish_guide_0090
+Its big eyes sit low on its face. Big ones top 1 m. Brought from China as food, but it isn't very tasty.
+
+@fish_guide_0093
+Most female masu trout go to sea and grow into masu salmon. The parr marks fade to silver with small black spots.
+
+@fish_guide_0096
+Masu trout that go to sea grow into masu salmon. Spawners darken with cherry-pink marks and, unlike char, die after.
+
+@fish_guide_0099
+Redspot trout go to sea in fall, winter in bays and brackish water, run upriver when azaleas bloom and spawn in October.
+
+@fish_guide_0102
+Today 90% are American crayfish. The native kind is fast declining and protected in places like Akita.
+
+@fish_guide_0105
+Its color varies by region; it's also kept as a pet. Lives on sand and gravel in lower rivers, eating food in the sand.
+
+@fish_guide_0108
+From China, brought in large numbers as food. A plant eater, but huge; some top 2 m. A carp, and eaten too.
+
+@fish_guide_0111
+Said to taste better than silver carp. A plant eater that even eats clover and horsetail. Lives in lower rivers and lakes.
+
+@fish_guide_0114
+Found only in Japan, in weedy shallows of slow water. Omnivore that eats small critters and algae. A popular catch.
+
+@fish_guide_0117
+Has long barbels. Lives in middle and lower rivers and near pond shores. Edible, but not as tasty as Biwa gudgeon.
+
+@fish_guide_0120
+Omnivore of sandy-mud bottoms on the Plains. Often confused with the pike gudgeon, but it likes muddier bottoms.
+
+@fish_guide_0123
+Lives on sandy mud in slow water. A nocturnal omnivore that hunts small critters after dark. Tasty; also used as bait.
+
+@fish_guide_0126
+Often stewed. Has a strong, slightly muddy taste. Its body is slimy with mucus, and it has barbels. Omnivore.
+
+@fish_guide_0129
+A cold-water fish of springs and brooks. Pollution has cut its habitat and numbers; some say it may die out.
+
+@fish_guide_0132
+Nocturnal; hides under rocks by day. Quite tasty stewed. A predator that only eats live prey.
+
+@fish_guide_0135
+Strongly nocturnal; active after sunset. A quick predator. Rarely targeted, but easy to catch and a fun puller.
+
+@fish_guide_0138
+Lives alone on sandy mud. Strongly nocturnal; eats frogs and small fish. Some say it's tastier than eel as kabayaki.
+
+@fish_guide_0141
+Found only in Japan, on gravel in murky water. Predator that eats worms too. Usually caught by casting. Odd face.
+
+@fish_guide_0144
+The young have parr marks like masu trout. Likes cold water; some go down to lakes. A popular game fish. Predator.
+
+@fish_guide_0147
+A popular game fish; big ones top 80 cm. Grows fast and is widely farmed. Eaten too.
+
+@fish_guide_0150
+From China, brought in as food. Often confused with the bighead carp. Schools near the surface. Not very tasty.
+
+@fish_guide_0153
+Schools near the surface. Brought from China as food, but not very tasty. Eats like the herabuna.
+
+@fish_guide_0156
+A carp often confused with the pale chub. Fun on lures and flies. Found all over Japan except Hokkaido.
+
+@fish_guide_0159
+Its numbers have crashed due to pollution. Builds a nest of weed and moss bits to spawn. Lovely breeding colors.
+
+@fish_guide_0162
+A nervous fish that can't stand pollution. Common bycatch for dace and chub. Likes sand and gravel; enters brackish water.
+
+@fish_guide_0165
+Likes cold water around 10 C, so it lives in clear lakes like Alpine Lake. The tastiest of the salmon family.
+
+@fish_guide_0168
+Swims up inflowing rivers to spawn in September, turning dark with red mottling. Sea-run kokanee are sockeye salmon.
+
+@fish_guide_0171
+Said to have come from America in the early Showa era. Now farmed in many places. A tasty member of the salmon family.
+
+@fish_guide_0174
+Predator that can top 1 m. Prefers slow water. Big and good to eat, so it's a popular game fish.
+
+@fish_guide_0177
+Its proper Japanese name is oguchibasu. A curious, aggressive predator, and fast becoming a top lure fish.
+
+@fish_guide_0180
+Introduced in 1925, it has spread nationwide. A fierce predator; native fish are declining. 60 cm is huge in Japan.
+
+@fish_guide_0183
+Easy to catch and good to eat, with mild, tasty meat. Lives in weedy, slow parts of rivers. Predator.
+
+@fish_guide_0186
+Herabuna is a bred form of the Gengoro crucian. Small head, tall body. Now stocked just for fishing.
+
+@fish_guide_0189
+Grows fast and is popular with anglers. Big ones top 50 cm. Its build makes it easy to tell from others.
+
+@fish_guide_0192
+Said to be the tastiest of all the carp family. Eats zooplankton. Schools mid-water to bottom over sandy mud.
+
+@fish_guide_0195
+Its proper name is ginbuna. Often mixed up with the gold crucian, but it's silvery with a taller body. Omnivore.
+
+@fish_guide_0198
+Common bycatch for pale chub and dark chub anglers. A nervous, timid fish. Eaten stewed and so on.
+
+@fish_guide_0201
+Pollution has made it rare. Found all over Japan except Hokkaido. A bred form, the himedaka, is kept as a pet.
+
+@fish_guide_0204
+Common bycatch, so anglers dislike it. Rare albinos with odd colors turn up and are kept in aquariums.
+
+@fish_guide_0207
+Prized as food in China, but little used in Japan. Goes to sea in winter, so fish for it from spring. Eats crustaceans.
+
+@fish_guide_0210
+At drop-offs where food is easy, they line up with the current, biggest first. They fiercely defend their turf.
+
+@fish_guide_0213
+Anglers call both snakeheads raigyo, but there are really two species: the blotched and the small snakehead.
+
+@fish_guide_0216
+Fierce predator and a popular lure target. Has parasites, so don't eat it raw. It breathes air.
+
+@fish_guide_0219
+A favorite of ice-hole anglers. Black bass sometimes grab a hooked one. Tasty, though big ones aren't.
+
+@fish_guide_0222
+Adults eat mostly water weeds and some water insects. Eaten, but not tasty. Schools in weedy areas.
+
+@fish_guide_0225
+Predator, so it can be fished with lures, but it takes skill. It changes color to match its surroundings. Edible.
+
+@fish_guide_0228
+Schools along the coasts of all Japan, mid-water to bottom. Spiny scutes line its sides. Best in summer.
+
+@fish_guide_0231
+Like eels, it grows from a leptocephalus larva. Scaleless and slimy. By day it pokes its head from sand; feeds at night.
+
+@fish_guide_0234
+Lives on weedy rocky shores and shallow reefs. Bycatch when fishing for scorpionfish or rockfish. Colors vary wildly.
+
+@fish_guide_0237
+Boiled, the female's eggs look like grains of rice, hence "rice octopus." Lives in shells on shallow sandy bay floors.
+
+@fish_guide_0240
+The young have 3 brown stripes like a baby boar, so they're called uribo. Schools near the bottom by day, rising at night.
+
+@fish_guide_0243
+Lives on coastal reefs. Its beak crunches turban shells, barnacles, urchins and crabs, shells and all. Tasty.
+
+@fish_guide_0246
+Prefers sand to mud. Has stony plates and smooth skin. Males are small. Best in summer; some dislike its smell.
+
+@fish_guide_0249
+Predator whose strong beak-like teeth crush urchins and shellfish. Fish near the bottom of reefs where currents hit.
+
+@fish_guide_0252
+Schools on rough shores and outer islands; a winter shore-fishing favorite. Omnivore eating shrimp, crabs and seaweed.
+
+@fish_guide_0255
+Roams near the surface in small schools, eating sardines, mackerel, squid and flying fish. Edible, but not very tasty.
+
+@fish_guide_0258
+It changes names as it grows: wakashi, inada, warasa, buri. Inada are 40 cm. Swims 20-50 m deep, mid-water to bottom.
+
+@fish_guide_0261
+Roams near the surface along the coast. Was once Japan's biggest catch. Fish off breakwater tips with good current.
+
+@fish_guide_0264
+Bad-tempered with sharp teeth; its bite really hurts. No pectoral or pelvic fins. Hides in rock holes by day.
+
+@fish_guide_0267
+Gives birth to live young: it mates in fall and has its babies in spring. Fish over weedy rocky bottoms.
+
+@fish_guide_0270
+Hides in shallow sand, eating small fish and crustaceans. Common bycatch for whiting or flathead. Nocturnal.
+
+@fish_guide_0273
+Has black bands on its back and anal fins. Digs up worms, shrimp and shellfish on sandy mud from shallow to deep.
+
+@fish_guide_0276
+Pounces on any food in front of it. Beware its sharp dorsal fin. Mates in winter and bears live young.
+
+@fish_guide_0279
+Huge schools race over 40 km/h near the surface. Moves north in spring-summer, south in fall-winter. Eats sardines.
+
+@fish_guide_0282
+Has black scutes on its side by the tail. Lives on current-swept slopes of rocky shores and coral reefs. Eats small fish.
+
+@fish_guide_0285
+Covered in rough skin like sandpaper. A master bait thief. Omnivore eating small fish, crustaceans, shellfish, seaweed.
+
+@fish_guide_0288
+Lives on the bottom from shallow to fairly deep. Males have 1 row of tail spines, females 3. Trawled for fish cakes.
+
+@fish_guide_0291
+A dark band through its eye looks like the character for eight from above, hence kanpachi. Big ones aren't tasty.
+
+@fish_guide_0294
+Its second dorsal and anal fins are tall, yellow and sickle-shaped. Its pale pink meat is lean and firm.
+
+@fish_guide_0297
+Red body with big golden eyes. Lives in the deep by day and rises to the surface at night. Eats fish, squid and shrimp.
+
+@fish_guide_0300
+Lives in shallow coastal water, bays, reefs and seaweed beds, even brackish water. So poisonous it isn't eaten.
+
+@fish_guide_0303
+A hard puller, king of the rocky shore. An old beakfish whose stripes have faded and whose mouth has turned black.
+
+@fish_guide_0306
+An old spot beakfish whose spots have faded and whose mouth has turned white. Pulls even harder than a beakfish.
+
+@fish_guide_0309
+Shows a cobalt blue in life, hence "blue marlin." Puts up a tremendous fight once hooked. A billfish.
+
+@fish_guide_0312
+The young poop the moment they're landed, earning a rude nickname. Changes from male to female. Eats anything.
+
+@fish_guide_0315
+When people say tuna, they mean bluefin. Swims from Japan to the US west coast and back. Adults hit 150 km/h. Edible.
+
+@fish_guide_0318
+Has an oval shell inside its body, hence its name. Squirts a lot of ink when landed, so be careful. Lives on sandy mud.
+
+@fish_guide_0321
+Eats small fish like goatfish and gobies, or cut bait. Don't strike too early. Best in summer: soft, mild white meat.
+
+@fish_guide_0324
+The young are called kohada. Has a black spot behind the head. Near shore in summer, in bays in winter. Eats plankton.
+
+@fish_guide_0327
+Common on sandy mud in bays and river mouths. In the Seto Inland Sea it's mamakari, so tasty you borrow rice. Pickled.
+
+@fish_guide_0330
+Mackerel spoils fast, as the saying goes. Huge schools roam the coast, eating mainly small fish and big plankton.
+
+@fish_guide_0333
+Swims in small schools near the surface. Its lower jaw tip looks like red lipstick. Scoops up plankton and shrimp.
+
+@fish_guide_0336
+It changes names as it grows: sagoshi, nagi, sawara. Roams near the surface on the coast; moves offshore in winter.
+
+@fish_guide_0339
+Schools near the surface of the open ocean in the Kuroshio and eats fish. Gathers under driftwood and other flotsam.
+
+@fish_guide_0342
+Lives on sandy mud in bays. At night it leaves its hole to catch crustaceans and fish with sickle legs. Mothers hold eggs.
+
+@fish_guide_0345
+White tilefish live shallowest, then the red and yellow tilefish deeper down. The biggest and tastiest tilefish.
+
+@fish_guide_0348
+Very wary; dives into the sand when startled. Fish varied spots with sand and rocks near shore. Tasty.
+
+@fish_guide_0351
+Fished deep on the continental shelf of cold northern seas. Roams mid-water in big schools. Its salted roe is tarako.
+
+@fish_guide_0354
+It changes names as it grows: seigo, fukko, suzuki. A favorite sea lure fish. Most active at night.
+
+@fish_guide_0357
+Lives on sandy mud around reefs and gravel. Rare bycatch on offshore boats. A lone predator. A wrasse.
+
+@fish_guide_0360
+Red around the belly. Has several big venomous spines; a sting is dangerous. Predator that eats worms, shrimp, crabs.
+
+@fish_guide_0363
+Its dorsal fin looks like a banana leaf and spreads like a yacht's sail, hence "sailfish." Best in summer.
+
+@fish_guide_0366
+Eats worms and algae. Spawns in winter in a mud burrow with several exits. Lives only about one year.
+
+@fish_guide_0372
+Rare bycatch when fishing for whiting, but its meat is very tasty. Eats small critters; small schools enter river mouths.
+
+@fish_guide_0375
+The ultimate fighter in speed and power. Arrives from summer to fall. Predator that loves small fish and squid.
+
+@fish_guide_0378
+A nocturnal hunter of sardines, jack mackerel, whiting and flatfish. Its eyes are on the left. Its fin meat is a delicacy.
+
+@fish_guide_0381
+Eats crustaceans, shellfish and other bottom critters. Males are bluish, females reddish. Looks tropical but lives up north.
+
+@fish_guide_0384
+It changes names as it grows; over 10 kg it's buri. Take it trolling or on lures. Fatty winter yellowtail is delicious.
+
+@fish_guide_0387
+An omnivore of sand near reefs that sleeps buried at night. Properly called kyusen, a prized fish in Kansai cooking.
+
+@fish_guide_0390
+Mullet change names as they grow, ending as todo, so "todo no tsumari" (in the end) comes from this fish.
+
+@fish_guide_0240
+The young have 3 brown stripes like a baby boar, so they're called uribo. Schools near the bottom by day, rises at night.
+
+@fish_guide_0339
+Schools near the surface of the open sea in the Kuroshio, eating fish. Gathers under driftwood and flotsam.

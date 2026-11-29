@@ -1,0 +1,15 @@
+{
+  "slug": "river-king-64",
+  "name": "River King 64 (Nushi Tsuri 64, English)",
+  "platform": "Nintendo 64",
+  "type": "translation",
+  "version": "1.0",
+  "summary": "Complete English translation of Nushi Tsuri 64 (1998), the Nintendo 64 River King game: all 4,436 strings, a new proportional text engine, hand-lettered menus, signs and pages, and an English title logo.",
+  "base": {"name": "Nushi Zuri 64 (Japan) (Rev 1).z64", "size": 16777216, "crc32": "16414AE4", "sha1": "a33d47bf0007467c7380c9a37d9a0c30abc67df5", "header": false},
+  "patches": [{"file": "patches/river-king-64-v1.0.bps", "format": "bps", "result_crc32": "D2A8B236", "result_sha1": "7bfe428151b49ef96d34b9b70b6e3c8e5812f859"}],
+  "tested_on": "hardware",
+  "source": "verified",
+  "devlog": true,
+  "ai_assisted": true,
+  "updated": "2026-11-29"
+}

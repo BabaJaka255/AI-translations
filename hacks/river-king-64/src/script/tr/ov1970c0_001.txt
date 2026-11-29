@@ -1,0 +1,310 @@
+@ov1970c0_0025
+!SKIP not text (code/data bytes)
+
+@ov1970c0_0041
+!SKIP not text (code/data bytes)
+
+@ov1970c0_0042
+!SKIP not text (code/data bytes)
+
+@ov1970c0_0148
+!SKIP not text (code/data bytes)
+
+@ov1970c0_0047
+It's {num} cm. Now I can show off to Shigesato!
+
+@ov1970c0_0048
+Let's hurry home and tell everyone about catching the {s5}!
+
+@ov1970c0_0049
+Yes! I finally beat the {s5} that's been causing the earthquakes!
+
+@ov1970c0_0050
+It's {num} cm. No more earthquakes now.
+
+@ov1970c0_0051
+Let's go tell everyone so they can rest easy!
+
+@ov1970c0_0052
+Yes! I finally caught a pure white {s5}! It's {num} cm.
+
+@ov1970c0_0053
+If Zappa eats this, she can become the white cat she's always dreamed of being.
+
+@ov1970c0_0054
+Let's hurry home. Zappa's going to be so happy!
+
+@ov1970c0_0055
+Ah!
+
+@ov1970c0_0056
+...Hmm, I like it simmered sweet better than salt-grilled. What should I do?
+
+@ov1970c0_0057
+...I don't like salt-grilled. I like it simmered sweet. But Mom says no being picky.
+
+@ov1970c0_0058
+It's Akame's last wish, so let's all salt-grill it and eat...
+
+@ov1970c0_0059
+Eek!
+
+@ov1970c0_0060
+Caught a {num} cm {s5}.
+
+@ov1970c0_0061
+A new record for {s5}!
+
+@ov1970c0_0062
+Family fun! Gobies are biting. Goby fishing is great for beginners. Scale, behead and butterfly them for tasty tempura.
+
+@ov1970c0_0063
+Opaleye biting! Lots of bycatch too. Even beginners hook them. That hard pull bending your rod is the best!
+
+@ov1970c0_0064
+Black porgy boom by the lighthouse breakwater. Droppings from the young fish raise hygiene worries. Action needed!
+
+@ov1970c0_0065
+Filefish feature: the liver is a delicacy. Best from fall to winter in hot pots, soups or stews. Thin sashimi is tasty too.
+
+@ov1970c0_0066
+Season's biggest bighead carp on the Plains! A shocking 120 cm! Silver carp biting too. Rig for big fish!
+
+@ov1970c0_0067
+Carp frenzy near the Coast's river weir! Miss B landed 15, including one over 1 m, in about an hour.
+
+@ov1970c0_0068
+Catfish sightings: 1. A {num} cm catfish was seen calmly swimming in the shallows behind the fish shop. (4 reports)
+
+@ov1970c0_0069
+Eel fishing tips: aim between rocks and into holes, and keep moving. At night, a rod bell will ring at a bite.
+
+@ov1970c0_0070
+Herabuna season! Herao of the Hera Brothers says they'll bite any minute. Pick an honest rig to suit the spot.
+
+@ov1970c0_0071
+Loach comeback? They seemed fished out by anglers and kids, but now they're back. Released by someone craving loach stew?
+
+@ov1970c0_0072
+Big grass carp spotted! An angler lost a {num} cm grass carp in the river by the rice fields. The bait: crayfish.
+
+@ov1970c0_0073
+Crucian tips: 1. Don't let your bait float. 2. Aim for the spring spawn. 3. Fish where rivers meet.
+
+@ov1970c0_0074
+Black bass special! They're sensitive to sound. Lure them with spinners or worms. Try far out. Shrimp bait works too.
+
+@ov1970c0_0075
+Pond smelt showdown on the ice! Winter fun for the family. Tasty and lively, they swim in schools. Catch them all!
+
+@ov1970c0_0076
+Masu salmon are back home in our village! Tenkara, flies or bait. Not many, but there's a shot at a big one.
+
+@ov1970c0_0077
+Sweetfish season opens! The once-a-year opening day! Sneaky anglers and honest ones alike, fish away!
+
+@ov1970c0_0078
+A fish over 1 m was seen at dawn by the big falls north of Alpine Lake. Maybe a brown trout? It's still a mystery.
+
+@ov1970c0_0079
+Rainbow trout on the rise! Flies and lures both work. Fish over 70 cm keep coming. Best by the dam and Old Shoji's inn.
+
+@ov1970c0_0080
+Char's fearsome appetite: one was found dead still biting a snake's head. They say a 60 cm Big Char lives below these falls.
+
+@ov1970c0_0081
+Masu trout time! Set the hook fast! Bring 2 or 3 baits: 2 salmon eggs, river bugs, worms. Grubs are the classic.
+
+@ov1970c0_0082
+Opaleye tournament thriller! {name} landed a {num} cm opaleye with a pull so fierce, {name} shouted "It's a big one!"
+
+@ov1970c0_0083
+A family-friendly any-fish tournament drew beginners, women and children. {name} won with {num} species!
+
+@ov1970c0_0084
+New herabuna champion! {name} beat the usual champs, the Hera Brothers, with {num} fish. Congratulations!
+
+@ov1970c0_0085
+This black bass tournament was even fiercer than the last. {name} took the top spot with {num} g!
+
+@ov1970c0_0086
+The annual sweetfish tournament! {name} won with {num} fish and posed happily with the big haul.
+
+@ov1970c0_0087
+!SKIP packed table: 好調 / 堪能 / 順調 newspaper tags, 2 cells each (atlas)
+
+@ov1970c0_0088
+Total {num} g
+
+@ov1970c0_0089
+Record: {num}
+
+@ov1970c0_0090
+Record {num} cm
+
+@ov1970c0_0091
+You caught the Big Japanese Lates!
+
+@ov1970c0_0092
+You're the first one ever to catch me. I give up. I'm sorry I troubled the villagers.
+
+@ov1970c0_0093
+Boil me or grill me, do as you like. ...But I do have one last request.
+
+@ov1970c0_0094
+If you're going to eat me anyway, would you grill me with salt? They say that's the tastiest.
+
+@ov1970c0_0095
+...Hmm, I like it simmered sweet better than salt-grilled. What should I do?
+
+@ov1970c0_0096
+Well, it's its last wish, so let's all salt-grill it and eat...
+
+@ov1970c0_0097
+Thank you!
+
+@ov1970c0_0098
+You'd really spare someone like me! I'll never cause trouble again. I promise. Thank you so much.
+
+@ov1970c0_0099
+When the fish tries to move left, release the button and let it run.
+
+@ov1970c0_0100
+When the fish slows down, press the button to reel in the line.
+
+@ov1970c0_0101
+Release the button and let the fish run before it thrashes.
+
+@ov1970c0_0102
+Caught a young {s5}. It's {num} cm.
+
+@ov1970c0_0103
+The {s5} swam off happily.
+
+@ov1970c0_0104
+The {s5} got away. It stole the bait.
+
+@ov1970c0_0105
+The {s5} got away. It took the hook.
+
+@ov1970c0_0106
+The {s5} got away. It took the lure.
+
+@ov1970c0_0107
+The {s5} got away. It took the fly.
+
+@ov1970c0_0108
+The hook is ruined.
+
+@ov1970c0_0109
+The lure broke.
+
+@ov1970c0_0110
+The rig broke.
+
+@ov1970c0_0111
+The fly broke.
+
+@ov1970c0_0112
+The creel is full.
+
+@ov1970c0_0113
+The live bait died.
+
+@ov1970c0_0114
+The live bait got away.
+
+@ov1970c0_0115
+The bait is no good anymore.
+
+@ov1970c0_0116
+You hurt your hand. You took {num} points of damage.
+
+@ov1970c0_0117
+Yes! I finally caught a fine {s5}.
+
+@ov1970c0_0118
+It's {num} cm. With a {s5} this big, I'll win this year for sure!
+
+@ov1970c0_0119
+Now, let's hurry to the Breakwater!
+
+@ov1970c0_0120
+Yes! I finally caught a fine {s5}.
+
+@ov1970c0_0121
+It's {num} cm. With a {s5} this big, I can make a wonderful dish.
+
+@ov1970c0_0122
+Let's head straight to the Cooking Club and make a festive dish. The contest starts now!
+
+@ov1970c0_0123
+At last! I've met the River King, the {s5}!
+
+@ov1970c0_0124
+Let's gently put it back in the river. The {s5} has precious young to raise.
+
+@ov1970c0_0125
+Let's hurry and tell Taku at Alpine Lake that the {s5} is alive and well.
+
+@ov1970c0_0126
+Yes! I finally caught the River King, a huge {s5}!
+
+@ov1970c0_0127
+The 64GB Pak was swapped. Loading failed.
+
+@ov1970c0_0128
+A different game is in the 64GB Pak. Please insert "Legend of the River King 2."
+
+@ov1970c0_0129
+Bad connection. Please reconnect the 64GB Pak.
+
+@ov1970c0_0130
+The Game Boy cartridge connector has a problem. Turn the power off and see the 64GB Pak manual.
+
+@ov1970c0_0131
+
+"Legend of the River King 2"
+    File 1                    File 2
+Load which fishing memo?
+
+@ov1970c0_0132
+The fishing memo has been loaded.
+
+@ov1970c0_0133
+Put "Legend of the River King 2" in the 64GB Pak to load fish from its fishing memo.
+
+@ov1970c0_0134
+There is no data saved in "Legend of the River King 2."
+
+@ov1970c0_0135
+No Controller Pak is inserted. Saving failed.
+
+@ov1970c0_0136
+The Controller Pak was swapped. Saving failed.
+
+@ov1970c0_0137
+The Controller Pak is full. Saving failed.
+
+@ov1970c0_0138
+Bad connection. Please reconnect the Controller Pak.
+
+@ov1970c0_0139
+Big haul! {name} won the beginner-friendly pond smelt tournament with {num} fish. Pond smelt tempura is delicious.
+
+@ov1970c0_0140
+{num} species
+
+@ov1970c0_0141
+Fishing
+
+@ov1970c0_0142
+Caught {s5} x{num}.
+
+@ov1970c0_0143
+The decoy sweetfish died.
+
+@ov1970c0_0144
+The Controller Pak is damaged.
+@ov1970c0_0027
+!SKIP not text (code/data bytes)

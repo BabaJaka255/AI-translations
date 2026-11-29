@@ -1,0 +1,461 @@
+@bait_0000
+Worms, Cut
+
+@bait_0002
+Worms, Bunch
+
+@bait_0004
+Maggots, Bunch
+
+@bait_0005
+Red Maggots
+
+@bait_0006
+Red Maggots, Bunch
+
+@bait_0007
+Bloodworm
+
+@bait_0008
+Bloodworm, Bunch
+
+@bait_0009
+Ragworm, Cut
+
+@bait_0010
+Ragworm
+
+@bait_0011
+Ragworm, Bunch
+
+@bait_0012
+Mayfly Nymph
+
+@bait_0013
+Mayfly Nymph x2
+
+@bait_0014
+Big Nymph
+
+@bait_0015
+Black Stream Bug
+
+@bait_0016
+Salmon Roe
+
+@bait_0017
+Salmon Roe x2
+
+@bait_0018
+Nightcrawler, Cut
+
+@bait_0019
+Nightcrawler
+
+@bait_0020
+Nightcrawler, Bunch
+
+@bait_0021
+Grape Grub
+
+@bait_0022
+Grape Grub, Bunch
+
+@bait_0023
+Wasp Larvae
+
+@bait_0024
+Wasp Larvae, Bunch
+
+@bait_0025
+Paste Bait
+
+@bait_0026
+Herabuna Paste
+
+@bait_0027
+Carp Paste
+
+@bait_0028
+Rice Paste
+
+@bait_0030
+Loach
+
+@bait_0031
+Frog
+
+@bait_0033
+Shellfish
+
+@bait_0034
+Shellfish, Stacked
+
+@bait_0035
+Dragonfly / Butterfly
+
+@bait_0036
+Beetle / Grasshopper
+
+@bait_0037
+Small Fish
+
+@bait_0038
+Small Fish, Cut
+
+@bait_0039
+Fish, Cut
+
+@bait_0040
+Big Fish
+
+@bait_0041
+Big Fish, Cut
+
+@bait_0042
+Decoy Sweetfish
+
+@bait_0043
+Blue Ragworm, Cut
+
+@bait_0044
+Blue Ragworm
+
+@bait_0045
+Blue Ragworm, Bunch
+
+@bait_0046
+Rock Worm, Cut
+
+@bait_0047
+Rock Worm
+
+@bait_0048
+Rock Worm, Bunch
+
+@bait_0049
+Sandworm, Cut
+
+@bait_0050
+Sandworm
+
+@bait_0051
+Sandworm, Bunch
+
+@bait_0052
+Lugworm, Cut
+
+@bait_0053
+Lugworm
+
+@bait_0054
+Lugworm, Bunch
+
+@bait_0055
+Fan Worm, Cut
+
+@bait_0056
+Fan Worm
+
+@bait_0057
+Fan Worm, Bunch
+
+@bait_0058
+Mussel
+
+@bait_0059
+Shucked Mussel
+
+@bait_0060
+Turban Shell
+
+@bait_0061
+Clam
+
+@bait_0062
+Black Abalone
+
+@bait_0063
+Small Abalone
+
+@bait_0064
+Artificial Worm, Cut
+
+@bait_0065
+Artificial Worm
+
+@bait_0066
+Artificial Worm, Bunch
+
+@bait_0067
+Grass Shrimp
+
+@bait_0068
+Crayfish
+
+@bait_0069
+Krill
+
+@bait_0070
+Krill x2
+
+@bait_0071
+Big Red Krill
+
+@bait_0072
+Big Red Krill, Bunch
+
+@bait_0073
+Young Prawn
+
+@bait_0074
+Young Prawn, Tail-Hooked
+
+@bait_0075
+Spiny Lobster
+
+@bait_0076
+Spiny Lobster, Cut
+
+@bait_0077
+Pea Crab
+
+@bait_0078
+Tank Crab
+
+@bait_0079
+Crab Claw
+
+@bait_0080
+Shore Crab
+
+@bait_0081
+Mantis Shrimp
+
+@bait_0082
+Sea Slater
+
+@bait_0083
+Green Laver
+
+@bait_0084
+Haba Laver
+
+@bait_0085
+Sargassum
+
+@bait_0086
+Silkworm Pupa
+
+@bait_0088
+Hermit Crab
+
+@bait_0089
+Watermelon
+
+@bait_0090
+Spinach
+
+@bait_0091
+Sardine
+
+@bait_0092
+Sardine, Cut
+
+@bait_0094
+Jack Mackerel, Cut
+
+@bait_0095
+Round Scad
+
+@bait_0096
+Round Scad, Cut
+
+@bait_0097
+Takabe
+
+@bait_0098
+Takabe, Cut
+
+@bait_0100
+Squid, Cut
+
+@bait_0102
+Mackerel, Cut
+
+@bait_0103
+Rakkyo
+
+@bait_0159
+Shucked Turban
+
+@bait_0160
+Shucked Clam
+
+@bait_0161
+Shucked Abalone
+
+@bait_0162
+Shucked Small Abalone
+
+@bait_0166
+Prime Salmon Roe
+
+@bait_0168
+Prime Salmon Roe x2
+
+@bait_0169
+Bullfrog
+
+@food_0000
+Rice Ball
+
+@food_0001
+Dango
+
+@food_0002
+Yakisoba
+
+@food_0003
+Sandwich
+
+@food_0004
+Plum Bento
+
+@food_0005
+Salmon Bento
+
+@food_0006
+Isobe Mochi
+
+@food_0007
+Redspot Pressed Sushi
+
+@food_0008
+Rainbow Trout Bento
+
+@food_0009
+Sweetfish Sushi
+
+@food_0010
+Black Bass Bento
+
+@food_0011
+Chimaki
+
+@food_0012
+Catfish Rice Bowl
+
+@food_0013
+Yanagawa Bento
+
+@food_0014
+Suzushiro
+
+@food_0015
+Suzuna
+
+@food_0017
+Hakobe
+
+@food_0018
+Nazuna
+
+@food_0019
+Gogyo
+
+@food_0020
+Hotokenoza
+
+@food_0021
+Mandarin
+
+@food_0022
+Banana
+
+@food_0023
+Dried Persimmon
+
+@food_0024
+Daikon
+
+@food_0025
+Grapes
+
+@food_0026
+Corn
+
+@food_0027
+Pineapple
+
+@food_0028
+Bread
+
+@food_0029
+Milk
+
+@food_0030
+Juice
+
+@food_0031
+Amazake
+
+@food_0032
+Coffee
+
+@food_0033
+Spring Water
+
+@food_0034
+Nanakusa Porridge
+
+@food_0035
+Rice
+
+@food_0038
+Fish in Creel
+
+@food_0039
+Plants in Basket
+
+@food_0040
+Honey
+
+@food_0041
+Jerky
+
+@food_0042
+Small Fish
+
+@food_0043
+Nuts
+
+@food_0044
+Sweet Potato
+
+@food_0045
+Bread Crusts
+
+@food_0046
+Dried Sardines
+
+@food_0047
+Cheese
+
+@food_0048
+Carrot
+
+@food_0049
+Cucumber
+
+@food_0050
+Green Tea
+
+@food_0036
+!SKIP unused placeholder name (予備3)
+
+@food_0037
+!SKIP unused placeholder name (予備4)
+
+@hooks_0028
+Seigo Hook

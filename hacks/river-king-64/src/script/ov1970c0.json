@@ -1,0 +1,2057 @@
+{
+ "block": "ov1970c0",
+ "segment": "ov1970C0",
+ "entries": [
+  {
+   "id": "ov1970c0_0000",
+   "offset": "0x1980FC",
+   "ram": "0x801E2E2C",
+   "length": 5,
+   "refs": [
+    "word:0x20BF50"
+   ],
+   "jp": "[08][07]ゴザ",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "ov1970c0_0001",
+   "offset": "0x19818C",
+   "ram": "0x801E2EBC",
+   "length": 3,
+   "refs": [
+    "word:0x20BF58"
+   ],
+   "jp": "グル",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "ov1970c0_0002",
+   "offset": "0x1981B0",
+   "ram": "0x801E2EE0",
+   "length": 3,
+   "refs": [
+    "word:0x20BF5C",
+    "word:0x20BF64",
+    "word:0x20BF68",
+    "word:0x20BF6C",
+    "word:0x20BF70",
+    "word:0x20BF78"
+   ],
+   "jp": "グル",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "ov1970c0_0003",
+   "offset": "0x1981D4",
+   "ram": "0x801E2F04",
+   "length": 3,
+   "refs": [
+    "word:0x20BF60",
+    "word:0x20BF74",
+    "word:0x20BF7C"
+   ],
+   "jp": "グル",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "ov1970c0_0004",
+   "offset": "0x1CA49C",
+   "ram": "0x802151CC",
+   "length": 3,
+   "refs": [
+    "word:0x20C580",
+    "word:0x20C58C",
+    "word:0x20C590",
+    "word:0x20C598",
+    "word:0x20C59C"
+   ],
+   "jp": "ゼル",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "ov1970c0_0005",
+   "offset": "0x1CA4C4",
+   "ram": "0x802151F4",
+   "length": 5,
+   "refs": [
+    "word:0x20C584",
+    "word:0x20C588",
+    "word:0x20C594"
+   ],
+   "jp": "[08][08]なウ",
+   "en": "",
+   "notes": "SKIP: not text (pointer into the middle of another string)"
+  },
+  {
+   "id": "ov1970c0_0006",
+   "offset": "0x1CD0B0",
+   "ram": "0x80217DE0",
+   "length": 3,
+   "refs": [
+    "word:0x20C720"
+   ],
+   "jp": "ジロ",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "ov1970c0_0007",
+   "offset": "0x1CD0D0",
+   "ram": "0x80217E00",
+   "length": 3,
+   "refs": [
+    "word:0x20C724"
+   ],
+   "jp": "ジロ",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "ov1970c0_0008",
+   "offset": "0x1CD0F0",
+   "ram": "0x80217E20",
+   "length": 3,
+   "refs": [
+    "word:0x20C72C"
+   ],
+   "jp": "ジロ",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "ov1970c0_0009",
+   "offset": "0x1CD110",
+   "ram": "0x80217E40",
+   "length": 3,
+   "refs": [
+    "word:0x20C728"
+   ],
+   "jp": "ジロ",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "ov1970c0_0010",
+   "offset": "0x1CD130",
+   "ram": "0x80217E60",
+   "length": 3,
+   "refs": [
+    "word:0x20C730"
+   ],
+   "jp": "ジロ",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "ov1970c0_0011",
+   "offset": "0x1CD150",
+   "ram": "0x80217E80",
+   "length": 3,
+   "refs": [
+    "word:0x20C734"
+   ],
+   "jp": "ジル",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "ov1970c0_0012",
+   "offset": "0x1CE1D4",
+   "ram": "0x80218F04",
+   "length": 3,
+   "refs": [
+    "word:0x20C7AC"
+   ],
+   "jp": "ジル",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "ov1970c0_0013",
+   "offset": "0x1CE1F8",
+   "ram": "0x80218F28",
+   "length": 3,
+   "refs": [
+    "word:0x20C7C0"
+   ],
+   "jp": "ジル",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "ov1970c0_0014",
+   "offset": "0x1CE21C",
+   "ram": "0x80218F4C",
+   "length": 3,
+   "refs": [
+    "word:0x20C7B0"
+   ],
+   "jp": "ジル",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "ov1970c0_0015",
+   "offset": "0x1CE28C",
+   "ram": "0x80218FBC",
+   "length": 3,
+   "refs": [
+    "word:0x20C7BC"
+   ],
+   "jp": "ジル",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "ov1970c0_0016",
+   "offset": "0x1CE2B0",
+   "ram": "0x80218FE0",
+   "length": 3,
+   "refs": [
+    "word:0x20C7B8"
+   ],
+   "jp": "ジル",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "ov1970c0_0017",
+   "offset": "0x1CE2C0",
+   "ram": "0x80218FF0",
+   "length": 3,
+   "refs": [
+    "word:0x20C7C4"
+   ],
+   "jp": "ジル",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "ov1970c0_0018",
+   "offset": "0x1CEB3C",
+   "ram": "0x8021986C",
+   "length": 3,
+   "refs": [
+    "word:0x20C870"
+   ],
+   "jp": "ジル",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "ov1970c0_0019",
+   "offset": "0x1CEB50",
+   "ram": "0x80219880",
+   "length": 3,
+   "refs": [
+    "word:0x20C874"
+   ],
+   "jp": "ジル",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "ov1970c0_0020",
+   "offset": "0x1CEB64",
+   "ram": "0x80219894",
+   "length": 3,
+   "refs": [
+    "word:0x20C87C"
+   ],
+   "jp": "ジル",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "ov1970c0_0021",
+   "offset": "0x1CECF0",
+   "ram": "0x80219A20",
+   "length": 3,
+   "refs": [
+    "word:0x20C88C",
+    "word:0x20C894"
+   ],
+   "jp": "ジル",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "ov1970c0_0022",
+   "offset": "0x1CED04",
+   "ram": "0x80219A34",
+   "length": 3,
+   "refs": [
+    "word:0x20C888"
+   ],
+   "jp": "ジル",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "ov1970c0_0023",
+   "offset": "0x1CEE34",
+   "ram": "0x80219B64",
+   "length": 3,
+   "refs": [
+    "word:0x20C8D8",
+    "word:0x20C8DC",
+    "word:0x20C8EC"
+   ],
+   "jp": "ジル",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "ov1970c0_0024",
+   "offset": "0x1CEE48",
+   "ram": "0x80219B78",
+   "length": 3,
+   "refs": [
+    "word:0x20C8E0"
+   ],
+   "jp": "ジル",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "ov1970c0_0025",
+   "offset": "0x1CEFF4",
+   "ram": "0x80219D24",
+   "length": 10,
+   "refs": [
+    "word:0x20C908"
+   ],
+   "jp": "げ<br>エぁロ2じげぜ",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "ov1970c0_0026",
+   "offset": "0x1CFC94",
+   "ram": "0x8021A9C4",
+   "length": 5,
+   "refs": [
+    "word:0x20C920"
+   ],
+   "jp": "[08][08]むら",
+   "en": "",
+   "notes": "SKIP: not text (pointer into the middle of another string)"
+  },
+  {
+   "id": "ov1970c0_0027",
+   "offset": "0x1CFCD4",
+   "ram": "0x8021AA04",
+   "length": 10,
+   "refs": [
+    "word:0x20C9B0"
+   ],
+   "jp": "げ<br>エぁロ2じげぜ",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "ov1970c0_0028",
+   "offset": "0x1D063C",
+   "ram": "0x8021B36C",
+   "length": 5,
+   "refs": [
+    "word:0x20C9C8"
+   ],
+   "jp": "[08][08]もぉ",
+   "en": "",
+   "notes": "SKIP: not text (pointer into the middle of another string)"
+  },
+  {
+   "id": "ov1970c0_0029",
+   "offset": "0x1D0B44",
+   "ram": "0x8021B874",
+   "length": 3,
+   "refs": [
+    "word:0x20CA5C"
+   ],
+   "jp": "ジル",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "ov1970c0_0030",
+   "offset": "0x1D0B5C",
+   "ram": "0x8021B88C",
+   "length": 3,
+   "refs": [
+    "word:0x20CA60"
+   ],
+   "jp": "ジル",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "ov1970c0_0031",
+   "offset": "0x1D22E8",
+   "ram": "0x8021D018",
+   "length": 3,
+   "refs": [
+    "word:0x20CB18",
+    "word:0x20CB1C"
+   ],
+   "jp": "ジレ",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "ov1970c0_0032",
+   "offset": "0x1D2318",
+   "ram": "0x8021D048",
+   "length": 3,
+   "refs": [
+    "word:0x20CB38",
+    "word:0x20CB44"
+   ],
+   "jp": "ジル",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "ov1970c0_0033",
+   "offset": "0x1D52D7",
+   "ram": "0x80220007",
+   "length": 5,
+   "refs": [],
+   "jp": "ずずカド",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "ov1970c0_0034",
+   "offset": "0x1D5323",
+   "ram": "0x80220053",
+   "length": 5,
+   "refs": [],
+   "jp": "ずずカド",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "ov1970c0_0035",
+   "offset": "0x1E3873",
+   "ram": "0x8022E5A3",
+   "length": 4,
+   "refs": [],
+   "jp": "スジレ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "ov1970c0_0036",
+   "offset": "0x1ECE88",
+   "ram": "0x80237BB8",
+   "length": 7,
+   "refs": [
+    "word:0x20D128"
+   ],
+   "jp": "[03]ラ］1ジヨ",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "ov1970c0_0037",
+   "offset": "0x1EFBA4",
+   "ram": "0x8023A8D4",
+   "length": 13,
+   "refs": [
+    "word:0x20D228",
+    "word:0x20D22C",
+    "word:0x20D23C",
+    "word:0x20D254",
+    "word:0x20D258"
+   ],
+   "jp": "げ<br>エぁフ0しゥ[08][08]Ｇチ",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "ov1970c0_0038",
+   "offset": "0x1EFDEB",
+   "ram": "0x8023AB1B",
+   "length": 4,
+   "refs": [],
+   "jp": "メジレ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "ov1970c0_0039",
+   "offset": "0x1EFE1F",
+   "ram": "0x8023AB4F",
+   "length": 4,
+   "refs": [],
+   "jp": "メジレ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "ov1970c0_0040",
+   "offset": "0x1F0793",
+   "ram": "0x8023B4C3",
+   "length": 4,
+   "refs": [],
+   "jp": "メジレ",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "ov1970c0_0041",
+   "offset": "0x1F294C",
+   "ram": "0x8023D67C",
+   "length": 7,
+   "refs": [
+    "word:0x20D350"
+   ],
+   "jp": "げ<br>じタずオ",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "ov1970c0_0042",
+   "offset": "0x1F2998",
+   "ram": "0x8023D6C8",
+   "length": 7,
+   "refs": [
+    "word:0x20D354"
+   ],
+   "jp": "げ<br>じおずオ",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "ov1970c0_0043",
+   "offset": "0x1F5290",
+   "ram": "0x8023FFC0",
+   "length": 10,
+   "refs": [
+    "pair:0x1B7D00"
+   ],
+   "jp": "げ<br>エぁロ2しパぜ",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "ov1970c0_0044",
+   "offset": "0x1F5310",
+   "ram": "0x80240040",
+   "length": 7,
+   "refs": [
+    "pair:0x1B7D40",
+    "pair:0x1BF998"
+   ],
+   "jp": "ロ0しパンル",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "ov1970c0_0045",
+   "offset": "0x1F8EF8",
+   "ram": "0x80243C28",
+   "length": 3,
+   "refs": [
+    "pair:0x19BE18"
+   ],
+   "jp": "㎜[08]",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "ov1970c0_0046",
+   "offset": "0x1F92D0",
+   "ram": "0x80244000",
+   "length": 3,
+   "refs": [
+    "pair:0x1B26FC"
+   ],
+   "jp": "㎜[08]",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "ov1970c0_0047",
+   "offset": "0x1FA210",
+   "ram": "0x80244F40",
+   "length": 34,
+   "refs": [
+    "pair:0x1EC834",
+    "pair:0x1EC868"
+   ],
+   "jp": "大きさは[03]㎝。<br>さあ！　これで重里くんに<br>自慢できるぞ。",
+   "en": "It's {num} cm. Now I can show off to Shigesato!",
+   "notes": ""
+  },
+  {
+   "id": "ov1970c0_0048",
+   "offset": "0x1FA234",
+   "ram": "0x80244F64",
+   "length": 39,
+   "refs": [
+    "pair:0x1EC81C",
+    "pair:0x1EC844"
+   ],
+   "jp": "さあ！　急いで家に帰って<br>[05]を釣り上げた<br>話をしてあげましょう。",
+   "en": "Let's hurry home and tell everyone about catching the {s5}!",
+   "notes": ""
+  },
+  {
+   "id": "ov1970c0_0049",
+   "offset": "0x1FA25C",
+   "ram": "0x80244F8C",
+   "length": 31,
+   "refs": [
+    "pair:0x1EBDA0"
+   ],
+   "jp": "やったーっ！<br>ついに地震を起こす<br>[05]を退治したぞ！",
+   "en": "Yes! I finally beat the {s5} that's been causing the earthquakes!",
+   "notes": ""
+  },
+  {
+   "id": "ov1970c0_0050",
+   "offset": "0x1FA27C",
+   "ram": "0x80244FAC",
+   "length": 27,
+   "refs": [
+    "pair:0x1EC7A0",
+    "pair:0x1EC7C8"
+   ],
+   "jp": "大きさは[03]㎝。<br>これでもう地震は起きません。",
+   "en": "It's {num} cm. No more earthquakes now.",
+   "notes": ""
+  },
+  {
+   "id": "ov1970c0_0051",
+   "offset": "0x1FA298",
+   "ram": "0x80244FC8",
+   "length": 29,
+   "refs": [
+    "pair:0x1EC788",
+    "pair:0x1EC7B0"
+   ],
+   "jp": "さあ！<br>みんなに知らせて安心させて<br>あげましょう。",
+   "en": "Let's go tell everyone so they can rest easy!",
+   "notes": ""
+  },
+  {
+   "id": "ov1970c0_0052",
+   "offset": "0x1FA2B8",
+   "ram": "0x80244FE8",
+   "length": 36,
+   "refs": [
+    "pair:0x1EBE44"
+   ],
+   "jp": "やったーっ！ついに<br>真っ白な[05]を釣り上げた。<br>大きさは[03]㎝。",
+   "en": "Yes! I finally caught a pure white {s5}! It's {num} cm.",
+   "notes": ""
+  },
+  {
+   "id": "ov1970c0_0053",
+   "offset": "0x1FA2DC",
+   "ram": "0x8024500C",
+   "length": 34,
+   "refs": [
+    "pair:0x1EC8D4",
+    "pair:0x1EC8FC"
+   ],
+   "jp": "これを食べれば、ネコのザッパは<br>あこがれの白いネコになれます。",
+   "en": "If Zappa eats this, she can become the white cat she's always dreamed of being.",
+   "notes": ""
+  },
+  {
+   "id": "ov1970c0_0054",
+   "offset": "0x1FA300",
+   "ram": "0x80245030",
+   "length": 35,
+   "refs": [
+    "pair:0x1EC8BC",
+    "pair:0x1EC8E4"
+   ],
+   "jp": "さあ、早く家に帰りましょう。<br>ネコのザッパもきっと喜びます。",
+   "en": "Let's hurry home. Zappa's going to be so happy!",
+   "notes": ""
+  },
+  {
+   "id": "ov1970c0_0055",
+   "offset": "0x1FA324",
+   "ram": "0x80245054",
+   "length": 10,
+   "refs": [
+    "pair:0x1EB368"
+   ],
+   "jp": "<br>　　　　　　あ！",
+   "en": "Ah!",
+   "notes": ""
+  },
+  {
+   "id": "ov1970c0_0056",
+   "offset": "0x1FA330",
+   "ram": "0x80245060",
+   "length": 43,
+   "refs": [
+    "pair:0x1ECD08",
+    "pair:0x1ECD8C"
+   ],
+   "jp": "・・・んー、塩焼きより<br>甘露煮のほうが好きなのよね。<br>どうしようかしら？",
+   "en": "...Hmm, I like it simmered sweet better than salt-grilled. What should I do?",
+   "notes": ""
+  },
+  {
+   "id": "ov1970c0_0057",
+   "offset": "0x1FA35C",
+   "ram": "0x8024508C",
+   "length": 49,
+   "refs": [
+    "pair:0x1ECCF0",
+    "pair:0x1ECD74"
+   ],
+   "jp": "・・・塩焼きはキライ。<br>甘露煮が好き。でもおかあさんは、<br>好き嫌いはだめだって。",
+   "en": "...I don't like salt-grilled. I like it simmered sweet. But Mom says no being picky.",
+   "notes": ""
+  },
+  {
+   "id": "ov1970c0_0058",
+   "offset": "0x1FA390",
+   "ram": "0x802450C0",
+   "length": 39,
+   "refs": [
+    "pair:0x1ECDEC",
+    "pair:0x1ECE4C"
+   ],
+   "jp": "アカメさんの、最後の望みだから、<br>みんなで塩焼きにして食べ・・・",
+   "en": "It's Akame's last wish, so let's all salt-grill it and eat...",
+   "notes": ""
+  },
+  {
+   "id": "ov1970c0_0059",
+   "offset": "0x1FA3B8",
+   "ram": "0x802450E8",
+   "length": 10,
+   "refs": [
+    "pair:0x1EB380"
+   ],
+   "jp": "<br>　　　　　キャ！",
+   "en": "Eek!",
+   "notes": ""
+  },
+  {
+   "id": "ov1970c0_0060",
+   "offset": "0x1FA3C4",
+   "ram": "0x802450F4",
+   "length": 15,
+   "refs": [
+    "pair:0x1EC4EC",
+    "pair:0x1EC51C",
+    "pair:0x1EC624"
+   ],
+   "jp": "[03]㎝の[05]を<br>釣り上げた。",
+   "en": "Caught a {num} cm {s5}.",
+   "notes": ""
+  },
+  {
+   "id": "ov1970c0_0061",
+   "offset": "0x1FA3D4",
+   "ram": "0x80245104",
+   "length": 13,
+   "refs": [
+    "pair:0x1EC688"
+   ],
+   "jp": "[05]の最高記録だ。",
+   "en": "A new record for {s5}!",
+   "notes": ""
+  },
+  {
+   "id": "ov1970c0_0062",
+   "offset": "0x1FA3E4",
+   "ram": "0x80245114",
+   "length": 79,
+   "refs": [
+    "word:0x1FB2A8"
+   ],
+   "jp": "家族で楽しめる釣り。ハゼが好調。<br>ビギナーにおすすめのハゼ釣り。<br>ウロコを取って、頭を落とし<br>背開きにして、天ぷらが美味しい。",
+   "en": "Family fun! Gobies are biting. Goby fishing is great for beginners. Scale, behead and butterfly them for tasty tempura.",
+   "notes": ""
+  },
+  {
+   "id": "ov1970c0_0063",
+   "offset": "0x1FA434",
+   "ram": "0x80245164",
+   "length": 84,
+   "refs": [
+    "word:0x1FB2B8"
+   ],
+   "jp": "メジナ好食い。他外道多数大釣り。<br>初心者にも釣れちゃう食いっぷり。<br>メジナは引きが強く、サオがグッと<br>しなる、この感覚が最高！",
+   "en": "Opaleye biting! Lots of bycatch too. Even beginners hook them. That hard pull bending your rod is the best!",
+   "notes": ""
+  },
+  {
+   "id": "ov1970c0_0064",
+   "offset": "0x1FA488",
+   "ram": "0x802451B8",
+   "length": 81,
+   "refs": [
+    "word:0x1FB2C8"
+   ],
+   "jp": "クロダイ大発生。灯台付近の防波堤<br>で、クロダイが異常繁殖。若魚の糞<br>で衛生的問題も。早急な対処が<br>必要。",
+   "en": "Black porgy boom by the lighthouse breakwater. Droppings from the young fish raise hygiene worries. Action needed!",
+   "notes": ""
+  },
+  {
+   "id": "ov1970c0_0065",
+   "offset": "0x1FA4DC",
+   "ram": "0x8024520C",
+   "length": 80,
+   "refs": [
+    "word:0x1FB2D8"
+   ],
+   "jp": "カワハギ料理特集。珍味の肝。<br>秋から冬場が最高。鍋、吸い物<br>煮物にするのが良い。身も<br>薄造りの刺し身が美味。",
+   "en": "Filefish feature: the liver is a delicacy. Best from fall to winter in hot pots, soups or stews. Thin sashimi is tasty too.",
+   "notes": ""
+  },
+  {
+   "id": "ov1970c0_0066",
+   "offset": "0x1FA52C",
+   "ram": "0x8024525C",
+   "length": 65,
+   "refs": [
+    "word:0x1FB2E8"
+   ],
+   "jp": "コクレン下流今期最大！<br>釣った当人もびっくり120㎝<br>ハクレンも好調、<br>仕掛けは大物ねらいでいけ！",
+   "en": "Season's biggest bighead carp on the Plains! A shocking 120 cm! Silver carp biting too. Rig for big fish!",
+   "notes": ""
+  },
+  {
+   "id": "ov1970c0_0067",
+   "offset": "0x1FA570",
+   "ram": "0x802452A0",
+   "length": 71,
+   "refs": [
+    "word:0x1FB2F8"
+   ],
+   "jp": "コイ爆釣！　河口堰付近<br>釣り人Ｂ子さん。<br>1ｍを超える大物を含み15匹を<br>1時間程度で釣り上げた。",
+   "en": "Carp frenzy near the Coast's river weir! Miss B landed 15, including one over 1 m, in about an hour.",
+   "notes": ""
+  },
+  {
+   "id": "ov1970c0_0068",
+   "offset": "0x1FA5B8",
+   "ram": "0x802452E8",
+   "length": 58,
+   "refs": [
+    "word:0x1FB308"
+   ],
+   "jp": "ナマズ目撃談。<br>1.魚屋裏の浅瀬で[03]センチの<br>ナマズが悠々と泳いでいるのを<br>みかけた。　4件",
+   "en": "Catfish sightings: 1. A {num} cm catfish was seen calmly swimming in the shallows behind the fish shop. (4 reports)",
+   "notes": ""
+  },
+  {
+   "id": "ov1970c0_0069",
+   "offset": "0x1FA5F4",
+   "ram": "0x80245324",
+   "length": 70,
+   "refs": [
+    "word:0x1FB318"
+   ],
+   "jp": "ウナギの釣り方。<br>石の間や、穴を狙う。ポイントを<br>変えて投げる。夜釣りは竿に鈴を<br>つけ、音でアタリを知らせる。",
+   "en": "Eel fishing tips: aim between rocks and into holes, and keep moving. At night, a rod bell will ring at a bite.",
+   "notes": ""
+  },
+  {
+   "id": "ov1970c0_0070",
+   "offset": "0x1FA63C",
+   "ram": "0x8024536C",
+   "length": 83,
+   "refs": [
+    "word:0x1FB328"
+   ],
+   "jp": "ヘラ始動！　ヘラ3兄弟の一人<br>ヘラ夫さんによるとそろそろヘラが<br>入れ食いの時期。釣り場に合わせた<br>誠実な仕掛け選びをとのこと。",
+   "en": "Herabuna season! Herao of the Hera Brothers says they'll bite any minute. Pick an honest rig to suit the spot.",
+   "notes": ""
+  },
+  {
+   "id": "ov1970c0_0071",
+   "offset": "0x1FA690",
+   "ram": "0x802453C0",
+   "length": 91,
+   "refs": [
+    "word:0x1FB338"
+   ],
+   "jp": "ドジョウ復活？　最近釣人や近所の<br>子どもの手で取り尽くされたかに<br>見えたドジョウが復活した。柳川鍋<br>を食べたくなった人の放流が原因？",
+   "en": "Loach comeback? They seemed fished out by anglers and kids, but now they're back. Released by someone craving loach stew?",
+   "notes": ""
+  },
+  {
+   "id": "ov1970c0_0072",
+   "offset": "0x1FA6EC",
+   "ram": "0x8024541C",
+   "length": 58,
+   "refs": [
+    "word:0x1FB348"
+   ],
+   "jp": "大ソウギョ発見。釣り人が田んぼ<br>付近の川で[03]センチのソウギョ<br>を釣り逃した。餌はザリガニ。",
+   "en": "Big grass carp spotted! An angler lost a {num} cm grass carp in the river by the rice fields. The bait: crayfish.",
+   "notes": ""
+  },
+  {
+   "id": "ov1970c0_0073",
+   "offset": "0x1FA728",
+   "ram": "0x80245458",
+   "length": 70,
+   "refs": [
+    "word:0x1FB358"
+   ],
+   "jp": "キンブナ、マブナ攻略法。<br>1.餌を浮かせてはならない。<br>2.春の産卵期を狙え。<br>3.川と川の合流点を狙え。",
+   "en": "Crucian tips: 1. Don't let your bait float. 2. Aim for the spring spawn. 3. Fish where rivers meet.",
+   "notes": ""
+  },
+  {
+   "id": "ov1970c0_0074",
+   "offset": "0x1FA770",
+   "ram": "0x802454A0",
+   "length": 64,
+   "refs": [
+    "word:0x1FB368"
+   ],
+   "jp": "人気絶頂ブラックバス特集。<br>音に敏感。スピナーやワームで<br>誘う。沖が穴場。エビを餌にしても<br>よい。",
+   "en": "Black bass special! They're sensitive to sound. Lure them with spinners or worms. Try far out. Shrimp bait works too.",
+   "notes": ""
+  },
+  {
+   "id": "ov1970c0_0075",
+   "offset": "0x1FA7B0",
+   "ram": "0x802454E0",
+   "length": 76,
+   "refs": [
+    "word:0x1FB378"
+   ],
+   "jp": "氷上穴釣りワカサギ対決。<br>家族で楽しめる冬のワカサギ釣り。<br>味よし、生きよし。群れで行動する<br>彼らを丸ごとゲット。",
+   "en": "Pond smelt showdown on the ice! Winter fun for the family. Tasty and lively, they swim in schools. Catch them all!",
+   "notes": ""
+  },
+  {
+   "id": "ov1970c0_0076",
+   "offset": "0x1FA7FC",
+   "ram": "0x8024552C",
+   "length": 68,
+   "refs": [
+    "word:0x1FB388"
+   ],
+   "jp": "サクラマス帰郷！<br>サクラマスが我が村に帰ってきた。<br>テンカラ・毛ばり・餌釣り<br>数は多くないが大物がねらえそう。",
+   "en": "Masu salmon are back home in our village! Tenkara, flies or bait. Not many, but there's a shot at a big one.",
+   "notes": ""
+  },
+  {
+   "id": "ov1970c0_0077",
+   "offset": "0x1FA840",
+   "ram": "0x80245570",
+   "length": 63,
+   "refs": [
+    "word:0x1FB398"
+   ],
+   "jp": "アユ解禁！<br>年に一度のアユの解禁日！<br>今まで隠れて釣っていた人も<br>そうでない人もガンガン釣ろう。",
+   "en": "Sweetfish season opens! The once-a-year opening day! Sneaky anglers and honest ones alike, fish away!",
+   "notes": ""
+  },
+  {
+   "id": "ov1970c0_0078",
+   "offset": "0x1FA880",
+   "ram": "0x802455B0",
+   "length": 85,
+   "refs": [
+    "word:0x1FB3A8"
+   ],
+   "jp": "山上湖北の大きな滝壷付近で1ｍを<br>超える魚影が早朝目撃されている。<br>形からブラウントラウトと想像され<br>るが真実は謎のままだ。",
+   "en": "A fish over 1 m was seen at dawn by the big falls north of Alpine Lake. Maybe a brown trout? It's still a mystery.",
+   "notes": ""
+  },
+  {
+   "id": "ov1970c0_0079",
+   "offset": "0x1FA8D8",
+   "ram": "0x80245608",
+   "length": 66,
+   "refs": [
+    "word:0x1FB3B8"
+   ],
+   "jp": "ニジマス上昇気配！<br>フライ・ルアーともに好調！<br>70㎝以上も続々と<br>ダム・正直爺さん宿付近がベスト。",
+   "en": "Rainbow trout on the rise! Flies and lures both work. Fish over 70 cm keep coming. Best by the dam and Old Shoji's inn.",
+   "notes": ""
+  },
+  {
+   "id": "ov1970c0_0080",
+   "offset": "0x1FA91C",
+   "ram": "0x8024564C",
+   "length": 84,
+   "refs": [
+    "word:0x1FB3C8"
+   ],
+   "jp": "イワナ脅威の食欲。ヘビの頭に<br>噛み付いたまま、息絶えたイワナが<br>発見された。この滝の落ち込みには<br>60㎝の大イワナ生息の噂もある。",
+   "en": "Char's fearsome appetite: one was found dead still biting a snake's head. They say a 60 cm Big Char lives below these falls.",
+   "notes": ""
+  },
+  {
+   "id": "ov1970c0_0081",
+   "offset": "0x1FA970",
+   "ram": "0x802456A0",
+   "length": 72,
+   "refs": [
+    "word:0x1FB3D8"
+   ],
+   "jp": "ヤマメ出番！ヤマメは早アワセ！<br>エサは2ー3種類を用意。<br>イクラを2粒掛け、カワムシ、キジ<br>定番のブドウムシが好調。",
+   "en": "Masu trout time! Set the hook fast! Bring 2 or 3 baits: 2 salmon eggs, river bugs, worms. Grubs are the classic.",
+   "notes": ""
+  },
+  {
+   "id": "ov1970c0_0082",
+   "offset": "0x1FA9B8",
+   "ram": "0x802456E8",
+   "length": 70,
+   "refs": [
+    "word:0x1FB3E8"
+   ],
+   "jp": "メジナ大漁、釣り大会激戦！<br>[03]㎝のメジナを仕留めた。<br>強烈な引きで、<name>氏は<br>「大物だ！」と思わず叫んだ！",
+   "en": "Opaleye tournament thriller! {name} landed a {num} cm opaleye after a fierce fight, shouting \"It's a big one!\"",
+   "notes": ""
+  },
+  {
+   "id": "ov1970c0_0083",
+   "offset": "0x1FAA00",
+   "ram": "0x80245730",
+   "length": 87,
+   "refs": [
+    "word:0x1FB3F8"
+   ],
+   "jp": "家族連れにもお勧めの五目釣り大会<br>が開催され、初心者をはじめ、女性<br>子供も参加した。[03]種釣り上げた<br><name>さんが優勝しました。",
+   "en": "A family-friendly any-fish tournament drew beginners, women and children. {name} won with {num} species!",
+   "notes": ""
+  },
+  {
+   "id": "ov1970c0_0084",
+   "offset": "0x1FAA58",
+   "ram": "0x80245788",
+   "length": 73,
+   "refs": [
+    "word:0x1FB408"
+   ],
+   "jp": "ヘラブナ釣り大会、新チャンピオン<br>例年のチャンピオン、へら3兄弟を<br>押え<name>さんが、[03]尾を<br>釣り上げ優勝。おめでとう！",
+   "en": "New herabuna champion! {name} beat the usual champs, the Hera Brothers, with {num} fish. Congratulations!",
+   "notes": ""
+  },
+  {
+   "id": "ov1970c0_0085",
+   "offset": "0x1FAAA4",
+   "ram": "0x802457D4",
+   "length": 69,
+   "refs": [
+    "word:0x1FB418"
+   ],
+   "jp": "今回のブラックバス大会は、前回<br>以上の激戦になりました。<br><name>さんが、見事[03]ｇを<br>釣り上げトップに出ました。",
+   "en": "This black bass tournament was even fiercer than the last. {name} took the top spot with {num} g!",
+   "notes": ""
+  },
+  {
+   "id": "ov1970c0_0086",
+   "offset": "0x1FAAEC",
+   "ram": "0x8024581C",
+   "length": 61,
+   "refs": [
+    "word:0x1FB438"
+   ],
+   "jp": "恒例のアユ釣り大会。<br>今年は<name>さんが<br>[03]尾を釣り上げ優勝！<br>大漁に大喜びで、ハイポーズ。",
+   "en": "The annual sweetfish tournament! {name} won with {num} fish and posed happily with the big haul.",
+   "notes": ""
+  },
+  {
+   "id": "ov1970c0_0087",
+   "offset": "0x1FAB2C",
+   "ram": "0x8024585C",
+   "length": 13,
+   "refs": [
+    "pair:0x1C4854"
+   ],
+   "jp": "好調堪能順調",
+   "en": "Biting well\nGreat sport\nGoing steady",
+   "notes": "newspaper status line: one line per article type, drawn by news_status() in the engine"
+  },
+  {
+   "id": "ov1970c0_0088",
+   "offset": "0x1FAB3C",
+   "ram": "0x8024586C",
+   "length": 7,
+   "refs": [
+    "pair:0x1C4C08"
+   ],
+   "jp": "合計[03]ｇ",
+   "en": "Total {num} g",
+   "notes": ""
+  },
+  {
+   "id": "ov1970c0_0089",
+   "offset": "0x1FAB44",
+   "ram": "0x80245874",
+   "length": 12,
+   "refs": [
+    "pair:0x1C4C28"
+   ],
+   "jp": "記録更新[03]尾",
+   "en": "Record: {num} fish",
+   "notes": ""
+  },
+  {
+   "id": "ov1970c0_0090",
+   "offset": "0x1FAB50",
+   "ram": "0x80245880",
+   "length": 9,
+   "refs": [
+    "pair:0x1C4C48"
+   ],
+   "jp": "新記録[03]㎝",
+   "en": "Record: {num} cm",
+   "notes": ""
+  },
+  {
+   "id": "ov1970c0_0091",
+   "offset": "0x1FAB5C",
+   "ram": "0x8024588C",
+   "length": 15,
+   "refs": [
+    "pair:0x1EC044",
+    "pair:0x1ECBA8"
+   ],
+   "jp": "大アカメを釣り上げた！",
+   "en": "You caught the Big Japanese Lates!",
+   "notes": ""
+  },
+  {
+   "id": "ov1970c0_0092",
+   "offset": "0x1FAB6C",
+   "ram": "0x8024589C",
+   "length": 50,
+   "refs": [
+    "pair:0x1ECBB8",
+    "pair:0x1ECBF8"
+   ],
+   "jp": "俺を釣り上げた奴は<br>お前が初めてだ。観念するよ。<br>村人を困らせて悪かった。",
+   "en": "You're the first one ever to catch me. I give up. I'm sorry I troubled the villagers.",
+   "notes": ""
+  },
+  {
+   "id": "ov1970c0_0093",
+   "offset": "0x1FABA0",
+   "ram": "0x802458D0",
+   "length": 49,
+   "refs": [
+    "pair:0x1ECC08",
+    "pair:0x1ECC48"
+   ],
+   "jp": "煮るなり焼くなり好きにしてくれ。<br>・・・でもやっぱり最後に一つだけ<br>お願いがある。",
+   "en": "Boil me or grill me, do as you like. ...But I do have one last request.",
+   "notes": ""
+  },
+  {
+   "id": "ov1970c0_0094",
+   "offset": "0x1FABD4",
+   "ram": "0x80245904",
+   "length": 49,
+   "refs": [
+    "pair:0x1ECC58",
+    "pair:0x1ECC98"
+   ],
+   "jp": "どうせ俺を食べるなら、<br>塩焼きにしてくれないか？<br>それが一番おいしいって話だから。",
+   "en": "If you're going to eat me anyway, would you grill me with salt? They say that's the tastiest.",
+   "notes": ""
+  },
+  {
+   "id": "ov1970c0_0095",
+   "offset": "0x1FAC08",
+   "ram": "0x80245938",
+   "length": 45,
+   "refs": [
+    "pair:0x1ECCD8",
+    "pair:0x1ECD5C"
+   ],
+   "jp": "・・・んー、塩焼きより<br>甘露煮のほうが好きなんだよなぁ。<br>どうしようかなー？",
+   "en": "...Hmm, I like it simmered sweet better than salt-grilled. What should I do?",
+   "notes": ""
+  },
+  {
+   "id": "ov1970c0_0096",
+   "offset": "0x1FAC38",
+   "ram": "0x80245968",
+   "length": 36,
+   "refs": [
+    "pair:0x1ECDD4",
+    "pair:0x1ECE34"
+   ],
+   "jp": "うーん、最後の望みだから、<br>みんなで塩焼きにして食べ・・・",
+   "en": "Well, it's its last wish, so let's all salt-grill it and eat...",
+   "notes": ""
+  },
+  {
+   "id": "ov1970c0_0097",
+   "offset": "0x1FAC5C",
+   "ram": "0x8024598C",
+   "length": 9,
+   "refs": [
+    "pair:0x1D36FC",
+    "pair:0x1D384C"
+   ],
+   "jp": "<br>　ありがとう！",
+   "en": "Thank you!",
+   "notes": ""
+  },
+  {
+   "id": "ov1970c0_0098",
+   "offset": "0x1FAC68",
+   "ram": "0x80245998",
+   "length": 54,
+   "refs": [
+    "pair:0x1D385C"
+   ],
+   "jp": "こんな俺を助けてくれるなんて！<br>もう絶対イジワルはしないよ。<br>約束する。本当にありがとう。",
+   "en": "You'd really spare someone like me! I'll never cause trouble again. I promise. Thank you so much.",
+   "notes": ""
+  },
+  {
+   "id": "ov1970c0_0099",
+   "offset": "0x1FACA0",
+   "ram": "0x802459D0",
+   "length": 36,
+   "refs": [
+    "pair:0x1D798C",
+    "pair:0x1D799C"
+   ],
+   "jp": "魚が左へ動こうとしている時は<br>ボタンを放して、泳がせます。",
+   "en": "When the fish tries to move left, release the button and let it run.",
+   "notes": ""
+  },
+  {
+   "id": "ov1970c0_0100",
+   "offset": "0x1FACC4",
+   "ram": "0x802459F4",
+   "length": 37,
+   "refs": [
+    "pair:0x1D7A50",
+    "pair:0x1D7A60"
+   ],
+   "jp": "魚の動きがゆっくりになったら、<br>ボタンを押して、糸を引きます。",
+   "en": "When the fish slows down, press the button to reel in the line.",
+   "notes": ""
+  },
+  {
+   "id": "ov1970c0_0101",
+   "offset": "0x1FACEC",
+   "ram": "0x80245A1C",
+   "length": 28,
+   "refs": [
+    "pair:0x1D7B20",
+    "pair:0x1D7B30"
+   ],
+   "jp": "魚が暴れる前に<br>ボタンを放して、泳がせます。",
+   "en": "Release the button and let the fish run before it thrashes.",
+   "notes": ""
+  },
+  {
+   "id": "ov1970c0_0102",
+   "offset": "0x1FAD08",
+   "ram": "0x80245A38",
+   "length": 26,
+   "refs": [
+    "pair:0x1EC504"
+   ],
+   "jp": "[05]の若魚を釣り上げた。<br>大きさは、[03]㎝。",
+   "en": "Caught a young {s5}. It's {num} cm.",
+   "notes": ""
+  },
+  {
+   "id": "ov1970c0_0103",
+   "offset": "0x1FAD24",
+   "ram": "0x80245A54",
+   "length": 18,
+   "refs": [
+    "pair:0x1D3AAC",
+    "pair:0x1D3B28"
+   ],
+   "jp": "[05]は<br>元気よく泳いでいった。",
+   "en": "The {s5} swam off happily.",
+   "notes": ""
+  },
+  {
+   "id": "ov1970c0_0104",
+   "offset": "0x1FAD38",
+   "ram": "0x80245A68",
+   "length": 24,
+   "refs": [
+    "pair:0x1D3AC4"
+   ],
+   "jp": "[05]に逃げられた。<br>エサが盗られてしまった。",
+   "en": "The {s5} got away. It stole the bait.",
+   "notes": ""
+  },
+  {
+   "id": "ov1970c0_0105",
+   "offset": "0x1FAD50",
+   "ram": "0x80245A80",
+   "length": 24,
+   "refs": [
+    "pair:0x1D3A18"
+   ],
+   "jp": "[05]に逃げられた。<br>ハリが盗られてしまった。",
+   "en": "The {s5} got away. It took the hook.",
+   "notes": ""
+  },
+  {
+   "id": "ov1970c0_0106",
+   "offset": "0x1FAD68",
+   "ram": "0x80245A98",
+   "length": 21,
+   "refs": [
+    "pair:0x1D3A30"
+   ],
+   "jp": "[05]に逃げられた。<br>ルアーが盗られた。",
+   "en": "The {s5} got away. It took the lure.",
+   "notes": ""
+  },
+  {
+   "id": "ov1970c0_u1FAD80",
+   "offset": "0x1FAD80",
+   "ram": "0x80245AB0",
+   "length": 21,
+   "refs": [],
+   "jp": "[05]に逃げられた。<br>シカケが盗られた。",
+   "en": "The {s5} got away. It took the rig.",
+   "notes": "found by the whole-ROM scan (no direct reference)"
+  },
+  {
+   "id": "ov1970c0_0107",
+   "offset": "0x1FAD98",
+   "ram": "0x80245AC8",
+   "length": 22,
+   "refs": [
+    "pair:0x1D3A48"
+   ],
+   "jp": "[05]に逃げられた。<br>毛バリが盗られた。",
+   "en": "The {s5} got away. It took the fly.",
+   "notes": ""
+  },
+  {
+   "id": "ov1970c0_0108",
+   "offset": "0x1FADB0",
+   "ram": "0x80245AE0",
+   "length": 15,
+   "refs": [
+    "pair:0x1D4904"
+   ],
+   "jp": "ハリがだめになってしまった。",
+   "en": "The hook is ruined.",
+   "notes": ""
+  },
+  {
+   "id": "ov1970c0_0109",
+   "offset": "0x1FADC0",
+   "ram": "0x80245AF0",
+   "length": 14,
+   "refs": [
+    "pair:0x1D491C"
+   ],
+   "jp": "ルアーが壊れてしまった。",
+   "en": "The lure broke.",
+   "notes": ""
+  },
+  {
+   "id": "ov1970c0_0110",
+   "offset": "0x1FADD0",
+   "ram": "0x80245B00",
+   "length": 14,
+   "refs": [
+    "pair:0x1D48EC"
+   ],
+   "jp": "シカケが壊れてしまった。",
+   "en": "The rig broke.",
+   "notes": ""
+  },
+  {
+   "id": "ov1970c0_0111",
+   "offset": "0x1FADE0",
+   "ram": "0x80245B10",
+   "length": 15,
+   "refs": [
+    "pair:0x1D4934"
+   ],
+   "jp": "毛バリが壊れてしまった。",
+   "en": "The fly broke.",
+   "notes": ""
+  },
+  {
+   "id": "ov1970c0_0112",
+   "offset": "0x1FADF0",
+   "ram": "0x80245B20",
+   "length": 18,
+   "refs": [
+    "pair:0x1D4664"
+   ],
+   "jp": "ビクがいっぱいに<br>なってしまった。",
+   "en": "The creel is full.",
+   "notes": ""
+  },
+  {
+   "id": "ov1970c0_0113",
+   "offset": "0x1FAE04",
+   "ram": "0x80245B34",
+   "length": 17,
+   "refs": [],
+   "jp": "生きエサが<br>死んでしまった。",
+   "en": "The live bait died.",
+   "notes": ""
+  },
+  {
+   "id": "ov1970c0_0114",
+   "offset": "0x1FAE18",
+   "ram": "0x80245B48",
+   "length": 14,
+   "refs": [],
+   "jp": "生きエサに逃げられた。",
+   "en": "The live bait got away.",
+   "notes": ""
+  },
+  {
+   "id": "ov1970c0_0115",
+   "offset": "0x1FAE28",
+   "ram": "0x80245B58",
+   "length": 15,
+   "refs": [],
+   "jp": "エサがだめになってしまった。",
+   "en": "The bait is no good anymore.",
+   "notes": ""
+  },
+  {
+   "id": "ov1970c0_u1FAE38",
+   "offset": "0x1FAE38",
+   "ram": "0x80245B68",
+   "length": 18,
+   "refs": [],
+   "jp": "[03]ポイントの<br>ダメージを受けた。",
+   "en": "You took {num} points of damage.",
+   "notes": "found by the whole-ROM scan (no direct reference)"
+  },
+  {
+   "id": "ov1970c0_0116",
+   "offset": "0x1FAE4C",
+   "ram": "0x80245B7C",
+   "length": 27,
+   "refs": [
+    "pair:0x1D474C"
+   ],
+   "jp": "手にけがをした。<br>[03]ポイントのダメージを受けた。",
+   "en": "You hurt your hand. You took {num} points of damage.",
+   "notes": ""
+  },
+  {
+   "id": "ov1970c0_u1FAE68",
+   "offset": "0x1FAE68",
+   "ram": "0x80245B98",
+   "length": 16,
+   "refs": [],
+   "jp": "<name>は、力を使い果たした。",
+   "en": "{name} is completely worn out.",
+   "notes": "found by the whole-ROM scan (no direct reference)"
+  },
+  {
+   "id": "ov1970c0_0117",
+   "offset": "0x1FAE78",
+   "ram": "0x80245BA8",
+   "length": 27,
+   "refs": [
+    "pair:0x1EBEEC"
+   ],
+   "jp": "やったーっ！　ついに<br>立派な[05]を釣り上げた。",
+   "en": "Yes! I finally caught a fine {s5}.",
+   "notes": ""
+  },
+  {
+   "id": "ov1970c0_0118",
+   "offset": "0x1FAE94",
+   "ram": "0x80245BC4",
+   "length": 37,
+   "refs": [
+    "pair:0x1EC9F0",
+    "pair:0x1ECA18"
+   ],
+   "jp": "大きさは[03]㎝。<br>これほど大きな[05]なら<br>今年は絶対優勝だ！",
+   "en": "It's {num} cm. With a {s5} this big, I'll win this year for sure!",
+   "notes": ""
+  },
+  {
+   "id": "ov1970c0_0119",
+   "offset": "0x1FAEBC",
+   "ram": "0x80245BEC",
+   "length": 25,
+   "refs": [
+    "pair:0x1EC9D8",
+    "pair:0x1ECA00"
+   ],
+   "jp": "さあ！　急いで防波堤に<br>行きましょう。",
+   "en": "Now, let's hurry to the Breakwater!",
+   "notes": ""
+  },
+  {
+   "id": "ov1970c0_0120",
+   "offset": "0x1FAED8",
+   "ram": "0x80245C08",
+   "length": 27,
+   "refs": [
+    "pair:0x1EBF38"
+   ],
+   "jp": "やったーっ！　ついに<br>立派な[05]を釣り上げた。",
+   "en": "Yes! I finally caught a fine {s5}.",
+   "notes": ""
+  },
+  {
+   "id": "ov1970c0_0121",
+   "offset": "0x1FAEF4",
+   "ram": "0x80245C24",
+   "length": 37,
+   "refs": [
+    "pair:0x1ECA90",
+    "pair:0x1ECAB8"
+   ],
+   "jp": "大きさは[03]㎝。<br>これほど大きな[05]なら<br>おいしい料理が作れます。",
+   "en": "It's {num} cm. With a {s5} this big, I can make a wonderful dish.",
+   "notes": ""
+  },
+  {
+   "id": "ov1970c0_0122",
+   "offset": "0x1FAF1C",
+   "ram": "0x80245C4C",
+   "length": 51,
+   "refs": [
+    "pair:0x1ECA78",
+    "pair:0x1ECAA0"
+   ],
+   "jp": "さあ！すぐに料理クラブへ行って<br>おめでたい料理を作りましょう。<br>勝負はこれからです。",
+   "en": "Let's head straight to the Cooking Club and make a festive dish. The contest starts now!",
+   "notes": ""
+  },
+  {
+   "id": "ov1970c0_0123",
+   "offset": "0x1FAF50",
+   "ram": "0x80245C80",
+   "length": 32,
+   "refs": [
+    "pair:0x1EBE90"
+   ],
+   "jp": "やったーっ！　ついに<br>「川のぬし」の[05]に<br>出会えました。",
+   "en": "At last! I've met the River King, the {s5}!",
+   "notes": ""
+  },
+  {
+   "id": "ov1970c0_0124",
+   "offset": "0x1FAF70",
+   "ram": "0x80245CA0",
+   "length": 48,
+   "refs": [
+    "pair:0x1EC95C",
+    "pair:0x1EC984"
+   ],
+   "jp": "そっと、川に戻しましょう。<br>これから、[05]は大切な子供を<br>育てなくてはなりません。",
+   "en": "Let's gently put it back in the river. The {s5} has precious young to raise.",
+   "notes": ""
+  },
+  {
+   "id": "ov1970c0_0125",
+   "offset": "0x1FAFA0",
+   "ram": "0x80245CD0",
+   "length": 46,
+   "refs": [
+    "pair:0x1EC944",
+    "pair:0x1EC96C"
+   ],
+   "jp": "山上湖の卓さんに早く教えて<br>あげましょう。<br>[05]が元気に泳いでいる事を。",
+   "en": "Let's hurry and tell Taku at Alpine Lake that the {s5} is alive and well.",
+   "notes": ""
+  },
+  {
+   "id": "ov1970c0_0126",
+   "offset": "0x1FAFD0",
+   "ram": "0x80245D00",
+   "length": 35,
+   "refs": [
+    "pair:0x1EBDEC"
+   ],
+   "jp": "やったーっ！　ついに<br>「川のぬし」のでっかい<br>[05]を釣り上げた。",
+   "en": "Yes! I finally caught the River King, a huge {s5}!",
+   "notes": ""
+  },
+  {
+   "id": "ov1970c0_0127",
+   "offset": "0x1FAFF4",
+   "ram": "0x80245D24",
+   "length": 39,
+   "refs": [
+    "pair:0x1BDE80"
+   ],
+   "jp": "64ＧＢパックが<br>差し替えられました。<br>読み込みに失敗しました。",
+   "en": "The Transfer Pak was swapped. Loading failed.",
+   "notes": ""
+  },
+  {
+   "id": "ov1970c0_0128",
+   "offset": "0x1FB01C",
+   "ram": "0x80245D4C",
+   "length": 55,
+   "refs": [
+    "pair:0x1BDE50"
+   ],
+   "jp": "64ＧＢパックに別のゲームが<br>差し込まれています。<br>「海のぬし釣り2」<br>に差し替えてください。",
+   "en": "A different game is in the Transfer Pak. Please insert \"Legend of the Sea King GB.\"",
+   "notes": ""
+  },
+  {
+   "id": "ov1970c0_0129",
+   "offset": "0x1FB054",
+   "ram": "0x80245D84",
+   "length": 41,
+   "refs": [
+    "pair:0x1BDE38"
+   ],
+   "jp": "<br>接触に異常があります。<br>64ＧＢパックを接続しなおして<br>ください。",
+   "en": "Bad connection. Please reconnect the Transfer Pak.",
+   "notes": ""
+  },
+  {
+   "id": "ov1970c0_0130",
+   "offset": "0x1FB080",
+   "ram": "0x80245DB0",
+   "length": 72,
+   "refs": [
+    "pair:0x1BDE68"
+   ],
+   "jp": "ゲームボーイカートリッジの<br>コネクタ部が異常です。<br>本体の電源を切り、64ＧＢパック<br>の取扱説明書をご覧ください。",
+   "en": "The Game Boy cartridge connector has a problem. Turn the power off and see the Transfer Pak manual.",
+   "notes": ""
+  },
+  {
+   "id": "ov1970c0_0131",
+   "offset": "0x1FB0C8",
+   "ram": "0x80245DF8",
+   "length": 44,
+   "refs": [
+    "pair:0x1BDC28"
+   ],
+   "jp": "<br>「海のぬし釣り2」<br>　ファイル1　　ファイル2<br>の釣りメモを読み込みます。",
+   "en": "\"Legend of the Sea King GB\"\n    File 1                    File 2\nLoad which Fishing Memo?",
+   "notes": ""
+  },
+  {
+   "id": "ov1970c0_0132",
+   "offset": "0x1FB0F4",
+   "ram": "0x80245E24",
+   "length": 25,
+   "refs": [
+    "pair:0x1B9984"
+   ],
+   "jp": "<br>釣りメモの読み込みが<br>完了しました。",
+   "en": "The fishing memo has been loaded.",
+   "notes": ""
+  },
+  {
+   "id": "ov1970c0_0133",
+   "offset": "0x1FB110",
+   "ram": "0x80245E40",
+   "length": 48,
+   "refs": [
+    "pair:0x1BDE20"
+   ],
+   "jp": "<br>「海のぬし釣り2」を<br>64ＧＢパックにセットすると<br>釣りメモの魚を読み込めます。",
+   "en": "Put \"Legend of the Sea King GB\" in\nthe Transfer Pak to load the fish\nin its Fishing Memo.",
+   "notes": ""
+  },
+  {
+   "id": "ov1970c0_0134",
+   "offset": "0x1FB140",
+   "ram": "0x80245E70",
+   "length": 32,
+   "refs": [
+    "pair:0x1BDE08"
+   ],
+   "jp": "<br>「海のぬし釣り2」に<br>記録されたデータがありません。",
+   "en": "There is no data saved in \"Legend of the Sea King GB.\"",
+   "notes": ""
+  },
+  {
+   "id": "ov1970c0_0135",
+   "offset": "0x1FB160",
+   "ram": "0x80245E90",
+   "length": 42,
+   "refs": [
+    "pair:0x1A84A0"
+   ],
+   "jp": "コントローラパックが<br>差し込まれていません。<br>書き込みに失敗しました。",
+   "en": "No Controller Pak is inserted. Saving failed.",
+   "notes": ""
+  },
+  {
+   "id": "ov1970c0_0136",
+   "offset": "0x1FB18C",
+   "ram": "0x80245EBC",
+   "length": 41,
+   "refs": [
+    "pair:0x1A84B8"
+   ],
+   "jp": "コントローラパックが<br>差し替えられました。<br>書き込みに失敗しました。",
+   "en": "The Controller Pak was swapped. Saving failed.",
+   "notes": ""
+  },
+  {
+   "id": "ov1970c0_0137",
+   "offset": "0x1FB1B8",
+   "ram": "0x80245EE8",
+   "length": 43,
+   "refs": [
+    "pair:0x1A84D0"
+   ],
+   "jp": "コントローラパックに<br>空き容量がありません。<br>書き込みに失敗しました。",
+   "en": "The Controller Pak is full. Saving failed.",
+   "notes": ""
+  },
+  {
+   "id": "ov1970c0_0138",
+   "offset": "0x1FB1E4",
+   "ram": "0x80245F14",
+   "length": 42,
+   "refs": [
+    "pair:0x1A8500"
+   ],
+   "jp": "接触に異常があります。<br>コントローラパックを<br>接続しなおしてください。",
+   "en": "Bad connection. Please reconnect the Controller Pak.",
+   "notes": ""
+  },
+  {
+   "id": "ov1970c0_0139",
+   "offset": "0x1FB210",
+   "ram": "0x80245F40",
+   "length": 68,
+   "refs": [
+    "word:0x1FB428"
+   ],
+   "jp": "大漁！初心者でも楽しめる<br>ワカサギ釣り大会で<name>さんが<br>[03]尾を釣り上げ優勝！<br>ワカサギは天ぷらが美味。",
+   "en": "Big haul! {name} won the beginner-friendly pond smelt tournament with {num} fish. Pond smelt tempura is delicious.",
+   "notes": ""
+  },
+  {
+   "id": "ov1970c0_0140",
+   "offset": "0x1FB254",
+   "ram": "0x80245F84",
+   "length": 8,
+   "refs": [
+    "pair:0x1C4C68"
+   ],
+   "jp": "大漁[03]種",
+   "en": "Haul: {num} species",
+   "notes": ""
+  },
+  {
+   "id": "ov1970c0_0141",
+   "offset": "0x1FB25C",
+   "ram": "0x80245F8C",
+   "length": 4,
+   "refs": [
+    "pair:0x1C475C"
+   ],
+   "jp": "釣り",
+   "en": "Fishing",
+   "notes": "\"<fish> Fishing\" in the newspaper header is drawn by news_name() in the engine; this label is no longer pasted"
+  },
+  {
+   "id": "ov1970c0_0142",
+   "offset": "0x1FB260",
+   "ram": "0x80245F90",
+   "length": 15,
+   "refs": [
+    "pair:0x1EC478"
+   ],
+   "jp": "[05]を[03]尾<br>釣り上げた。",
+   "en": "Caught {s5} x{num}.",
+   "notes": ""
+  },
+  {
+   "id": "ov1970c0_0143",
+   "offset": "0x1FB270",
+   "ram": "0x80245FA0",
+   "length": 15,
+   "refs": [
+    "pair:0x1D4870"
+   ],
+   "jp": "友鮎が死んでしまった。",
+   "en": "The decoy sweetfish died.",
+   "notes": ""
+  },
+  {
+   "id": "ov1970c0_u1FB280",
+   "offset": "0x1FB280",
+   "ram": "0x80245FB0",
+   "length": 16,
+   "refs": [],
+   "jp": "[05]と友鮎に<br>逃げられた。",
+   "en": "The {s5} and the decoy sweetfish got away.",
+   "notes": "found by the whole-ROM scan (no direct reference)"
+  },
+  {
+   "id": "ov1970c0_0144",
+   "offset": "0x1FB290",
+   "ram": "0x80245FC0",
+   "length": 20,
+   "refs": [
+    "pair:0x1A84E8"
+   ],
+   "jp": "コントローラパックが<br>こわれています。",
+   "en": "The Controller Pak is damaged.",
+   "notes": ""
+  },
+  {
+   "id": "ov1970c0_0145",
+   "offset": "0x1FC930",
+   "ram": "0x80247660",
+   "length": 10,
+   "refs": [
+    "pair:0x1EA554"
+   ],
+   "jp": "<br><br>エあエ4りゥ[05]",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "ov1970c0_0146",
+   "offset": "0x1FCB20",
+   "ram": "0x80247850",
+   "length": 10,
+   "refs": [
+    "pair:0x1EA518"
+   ],
+   "jp": "<br><br>エあエ4れ㎝[05]",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "ov1970c0_0147",
+   "offset": "0x201600",
+   "ram": "0x8024C330",
+   "length": 3,
+   "refs": [
+    "pair:0x1F794C"
+   ],
+   "jp": "[03]エ",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "ov1970c0_0148",
+   "offset": "0x20C2C0",
+   "ram": "0x80256FF0",
+   "length": 17,
+   "refs": [
+    "pair:0x1B8E14"
+   ],
+   "jp": "にったつにどぞた00000000",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "ov1970c0_0149",
+   "offset": "0x20C310",
+   "ram": "0x80257040",
+   "length": 141,
+   "refs": [
+    "pair:0x1B8FA0"
+   ],
+   "jp": "エ0げＴエ0げ育0こもエ0こもエ0こ0エ0こもエ0こもエ0こもエ0こもエ0こもエ0こもエ0こ[08]エ0こてエ0こぎエ0イ・エ0サまエ0サ㎜エ0ザひエ0ザ㎜エ0シひエ0シ㎜エ0ジひエ0ジ㎜エ0スひエ0ス㎜エ0ズひエ0グげエ0ゴぢエ0ゴぢエ0ゴぺエ0ゴぢエ0ゴェエ0ゴロエ0ゴソエ0ゴフ",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "ov1970c0_0150",
+   "offset": "0x20C348",
+   "ram": "0x80257078",
+   "length": 85,
+   "refs": [
+    "pair:0x1BD184"
+   ],
+   "jp": "エ0イ・エ0サまエ0サ㎜エ0ザひエ0ザ㎜エ0シひエ0シ㎜エ0ジひエ0ジ㎜エ0スひエ0ス㎜エ0ズひエ0グげエ0ゴぢエ0ゴぢエ0ゴぺエ0ゴぢエ0ゴェエ0ゴロエ0ゴソエ0ゴフ",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "ov1970c0_0151",
+   "offset": "0x20C378",
+   "ram": "0x802570A8",
+   "length": 37,
+   "refs": [
+    "pair:0x1BD9F8"
+   ],
+   "jp": "エ0グげエ0ゴぢエ0ゴぢエ0ゴぺエ0ゴぢエ0ゴェエ0ゴロエ0ゴソエ0ゴフ",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "ov1970c0_0152",
+   "offset": "0x20C3A0",
+   "ram": "0x802570D0",
+   "length": 21,
+   "refs": [
+    "pair:0x1BF060"
+   ],
+   "jp": "エ0テネエ0デベエ0トュエ0ド[04]エ0ドぢ",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "ov1970c0_0153",
+   "offset": "0x20C3B8",
+   "ram": "0x802570E8",
+   "length": 21,
+   "refs": [
+    "pair:0x1C0B70"
+   ],
+   "jp": "エ0メポエ0モもエ0ャ］エ0ャ］エ0ラチ",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "ov1970c0_0154",
+   "offset": "0x20C580",
+   "ram": "0x802572B0",
+   "length": 35,
+   "refs": [
+    "pair:0x1CA488"
+   ],
+   "jp": "エ1で「エ1で腰1で腰1で「エ1で「エ1で腰1で「エ1で「さゥ",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "ov1970c0_0155",
+   "offset": "0x20C720",
+   "ram": "0x80257450",
+   "length": 8,
+   "refs": [
+    "pair:0x1CD09C"
+   ],
+   "jp": "エ1アゥエ1イ",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "ov1970c0_0156",
+   "offset": "0x20C738",
+   "ram": "0x80257468",
+   "length": 28,
+   "refs": [
+    "pair:0x1CD1A0"
+   ],
+   "jp": "エ1イＴエ1ウ8エ1ウもエ1ウもエ1ウベエ1ウスさ種",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "ov1970c0_0157",
+   "offset": "0x20C8D8",
+   "ram": "0x80257608",
+   "length": 99,
+   "refs": [
+    "pair:0x1CEE20"
+   ],
+   "jp": "エ1ツぺエ1ツぺエ1ツわエ1ツフエ1ツ］エ1ツぺエ1ツ］エ1ヅのエ1ヅ4エ1ヅのエ1ヅもエ1ヅのエ1テ4エ1トぶエ1トぶエ1ド㎝エ1ヌフエ1ノベエ1ヒロエ1バドエ1バドエ1バドエ1バドエ1バドさ㎝",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "ov1970c0_0158",
+   "offset": "0x20C908",
+   "ram": "0x80257638",
+   "length": 51,
+   "refs": [
+    "pair:0x1CEFE0"
+   ],
+   "jp": "エ1テ4エ1トぶエ1トぶエ1ド㎝エ1ヌフエ1ノベエ1ヒロエ1バドエ1バドエ1バドエ1バドエ1バドさ㎝",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "ov1970c0_0159",
+   "offset": "0x20C9B0",
+   "ram": "0x802576E0",
+   "length": 51,
+   "refs": [
+    "pair:0x1CFCC0"
+   ],
+   "jp": "エ1ビ[04]エ1ピ㎜エ1ピ㎜エ1フＴエ1プエエ1ベ、エ1ボもエ1ペフエ1ペフエ1ペフエ1ペフエ1ペフさ㎝",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "ov1970c0_0160",
+   "offset": "0x20CA58",
+   "ram": "0x80257788",
+   "length": 21,
+   "refs": [
+    "pair:0x1D0AF4"
+   ],
+   "jp": "エ1メぎエ1メりエ1メサエ1モぢエ1ャぞ",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "ov1970c0_0161",
+   "offset": "0x20CB10",
+   "ram": "0x80257840",
+   "length": 8,
+   "refs": [
+    "pair:0x1D1B7C"
+   ],
+   "jp": "エ1・ラエ1！",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "ov1970c0_0162",
+   "offset": "0x20CE18",
+   "ram": "0x80257B48",
+   "length": 12,
+   "refs": [],
+   "jp": "さ健えええええさ種",
+   "en": "",
+   "notes": "SKIP: not text (manual)"
+  },
+  {
+   "id": "ov1970c0_0163",
+   "offset": "0x20D158",
+   "ram": "0x80257E88",
+   "length": 99,
+   "refs": [
+    "pair:0x1EB91C"
+   ],
+   "jp": "エ3ぼぶエ3ぼ㎝エ3ぽぞエ3ぽぞエ3ぼぶエ3ぼぶエ3ぼぶエ3ぼぶエ3ぼぶエ3ぼぶエ3ぼぶエ3ぼぶエ3ぼぶエ3ぼぶエ3ぼぶエ3ぼぶエ3ぼぶエ3ぼぶエ3むネエ3む育3めげエ3めソエ3め育3もげざエ",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  },
+  {
+   "id": "ov1970c0_0164",
+   "offset": "0x20D1A0",
+   "ram": "0x80257ED0",
+   "length": 27,
+   "refs": [
+    "pair:0x1EBD60"
+   ],
+   "jp": "エ3むネエ3む育3めげエ3めソエ3め育3もげざエ",
+   "en": "",
+   "notes": "SKIP: not text (code/data bytes)"
+  }
+ ]
+}

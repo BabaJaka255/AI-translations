@@ -1,0 +1,554 @@
+@rods_0000
+Carbon Main River Rod 8m
+
+@rods_0001
+Carbon Headwater Rod 6m
+
+@rods_0002
+Carbon Stream Rod 5m
+
+@rods_0003
+Stream Rod 6-pc 5m
+
+@rods_0004
+Creek Rod
+
+@rods_0005
+Long Dace Rod 5m
+
+@rods_0006
+All-Round Rod
+
+@rods_0007
+All-Round Reel Rod
+
+@rods_0008
+Bamboo Pole
+
+@rods_0009
+Masu Rod 8-pc 4.5m
+
+@rods_0010
+Chub Rod 6-pc 3.9m
+
+@rods_0011
+Herabuna Rod 3-pc 3m
+
+@rods_0012
+Carbon Herabuna Rod 2.5m
+
+@rods_0013
+Carbon Herabuna Rod 7m
+
+@rods_0014
+Carp Rod 8-pc 5m
+
+@rods_0015
+Crucian Rod 9-pc 3.3m
+
+@rods_0016
+Bitterling Rod 10-pc 2m
+
+@rods_0017
+Ice-Hole Rod
+
+@rods_0018
+Carbon Sweetfish Rod 10m
+
+@rods_0019
+Sweetfish Rod 6-pc 7m
+
+@rods_0020
+Surf Rod 2.7m
+
+@rods_0021
+Surf Rod 3.5m
+
+@rods_0022
+Two-Hand Surf Rod 4.5m
+
+@rods_0023
+Surf Rod Master
+
+@rods_0024
+Bamboo Tenkara Rod 3.5m
+
+@rods_0035
+Big-Game Lure Rod 12ft
+
+@rods_0036
+Small-Fish Rod 5m
+
+@rods_0037
+Shore Float Rod #1 5.3m
+
+@rods_0038
+Shore Float Rod #3 5.3m
+
+@rods_0039
+Shore Float Rod #5 5.3m
+
+@rods_0040
+Shore Bottom Rod #1 5.3m
+
+@rods_0041
+Shore Bottom Rod #3 5.3m
+
+@rods_0042
+Shore Bottom Rod #5 5.3m
+
+@rods_0043
+Beakfish Rod 5.2m
+
+@rods_0044
+Kelp Grouper Rod 5m
+
+@rods_0045
+Black Porgy Rod
+
+@rods_0046
+Wall-Drop Rod 3m
+
+@rods_0047
+Front-Cast Rod 5m
+
+@rods_0048
+Light Boat Rod Fast 2.5m
+
+@rods_0049
+Light Boat Rod Slow 2.5m
+
+@rods_0050
+Medium Boat Rod 3.2m
+
+@rods_0051
+Electric-Reel Boat Rod 2.5m
+
+@rods_0052
+Big Electric-Reel Rod 3.2m
+
+@rods_0053
+Boat Rod + E-Reel 3m
+
+@rods_0054
+Big-Game Boat Rod 2.7m
+
+@rods_0055
+Deep-Sea Boat Rod 2.3m
+
+@rods_0056
+Live-Bait Boat Rod 2.4m
+
+@rods_0057
+Komase Boat Rod 3.6m
+
+@rods_0058
+Squid Boat Rod 2.4m
+
+@rods_0059
+Trolling Rod Light 30 lb
+
+@rods_0060
+Trolling Rod Medium 50 lb
+
+@rods_0061
+Trolling Rod Heavy 80 lb
+
+@rods_0062
+Trolling Rod X-Heavy 130 lb
+
+@rods_0063
+Spear: Basic
+
+@rods_0064
+Spear: Two-Prong
+
+@rods_0065
+Spear: Trident
+
+@floats_0000
+Ball Float
+
+@floats_0001
+Stemmed Ball Float
+
+@floats_0002
+Acorn Float
+
+@floats_0003
+Chili Float
+
+@floats_0004
+Stick Float
+
+@floats_0005
+Jujube Float
+
+@floats_0006
+Current Float
+
+@floats_0007
+Yarn Float
+
+@floats_0008
+Shimori Float
+
+@floats_0009
+Long-Cast Float
+
+@floats_0010
+Herabuna Float
+
+@floats_0011
+Through Shimori Float
+
+@floats_0012
+Round Shimori
+
+@floats_0013
+Teardrop Shimori
+
+@floats_0014
+Plastic Marker
+
+@floats_0015
+Yarn Marker
+
+@floats_0016
+Ringed Stand Float
+
+@floats_0017
+Parrotfish Float
+
+@floats_0018
+Cone Float
+
+@floats_0019
+Foam Cone Float
+
+@floats_0020
+Sinking Cone Float
+
+@floats_0021
+Casting Float
+
+@floats_0022
+Electric Float
+
+@floats_0023
+Glow Stick
+
+@floats_0024
+Foam Glow Float
+
+@floats_0025
+Sheet Sinker
+
+@floats_0026
+Strip Sinker
+
+@floats_0027
+Burakuri Sinker
+
+@floats_0028
+Bell Sinker S
+
+@floats_0029
+Bell Sinker L
+
+@floats_0030
+Ball Sinker
+
+@floats_0031
+Mid Sinker
+
+@floats_0032
+Odawara Sinker
+
+@floats_0033
+Dropper Sinker
+
+@floats_0034
+Running Sinker
+
+@floats_0035
+Temple-Bell Sinker
+
+@floats_0036
+Split Lead
+
+@floats_0037
+Split Shot
+
+@floats_0038
+Oval Sinker
+
+@floats_0039
+Olive Sinker
+
+@floats_0040
+Mesh Basket
+
+@floats_0041
+Wire Basket
+
+@floats_0042
+Plastic Basket
+
+@floats_0043
+Wire Feeder
+
+@floats_0044
+Plastic Feeder
+
+@floats_0045
+Steel Can Feeder
+
+@floats_0046
+Flip Basket
+
+@floats_0047
+Jet Boom
+
+@floats_0048
+Spike Boom
+
+@floats_0049
+Dropper Boom
+
+@floats_0050
+Single Boom
+
+@floats_0051
+Weed Boom
+
+@floats_0052
+Pine-Needle Boom
+
+@floats_0053
+Cast Lead Boom
+
+@floats_0054
+3-Way Boom
+
+@floats_0055
+Float Boom
+
+@hooks_0000
+Kitsune Double
+
+@hooks_0001
+3-Point Anchor
+
+@hooks_0002
+4-Point Anchor
+
+@hooks_0003
+Akita Sode
+
+@hooks_0004
+Dace / Chub
+
+@hooks_0005
+Dough-Bait Hook
+
+@hooks_0006
+Crucian Hook
+
+@hooks_0007
+Bitterling Hook
+
+@hooks_0008
+Prawn Hook
+
+@hooks_0009
+Eel Hook
+
+@hooks_0010
+Masu Hook
+
+@hooks_0011
+Redspot Hook
+
+@hooks_0012
+Stream Hook
+
+@hooks_0013
+Char Hook
+
+@hooks_0014
+Trout Hook
+
+@hooks_0015
+Rainbow Hook
+
+@hooks_0016
+Herabuna Barbless
+
+@hooks_0017
+Kattsuke
+
+@hooks_0018
+Carp Hook
+
+@hooks_0019
+Carp Barbless
+
+@hooks_0020
+Surfperch
+
+@hooks_0022
+Rockfish
+
+@hooks_0023
+Halfbeak
+
+@hooks_0024
+Flatfish
+
+@hooks_0025
+Extra Small
+
+@hooks_0028
+Seigo Hook
+
+@hooks_0030
+Iseama
+
+@hooks_0031
+Kaizu
+
+@hooks_0032
+Shore Hook
+
+@hooks_0033
+Greenling Hook
+
+@hooks_0034
+Kingfish
+
+@hooks_0035
+Red Sea Bream
+
+@hooks_0036
+Round Kaizu
+
+@hooks_0038
+Deep-Sea Hook
+
+@hooks_0039
+Dropper Streamline
+
+@hooks_0040
+Filefish Hook
+
+@hooks_0041
+Sea Bass Hook
+
+@hooks_0042
+Mullet Snag
+
+@hooks_0043
+Beakfish
+
+@hooks_0044
+Striped Jack
+
+@hooks_0045
+Round Scad
+
+@hooks_0046
+Seerfish
+
+@hooks_0047
+Muro Circle
+
+@hooks_0049
+Big Mutsu
+
+@hooks_0052
+Burakuri
+
+@hooks_0053
+Jig: Pike Conger
+
+@hooks_0054
+Jig: Puffer
+
+@hooks_0055
+Jig: Catfish
+
+@hooks_0056
+Sabiki: Worm
+
+@hooks_0057
+Sabiki: Glow Worm
+
+@hooks_0058
+Sabiki: Mackerel Skin
+
+@hooks_0059
+Sabiki: Boat Dropper
+
+@hooks_0060
+Sabiki: Iseama Dropper
+
+@hooks_0061
+Sabiki: Whiting Surf
+
+@hooks_0062
+Sabiki: Flatfish Surf
+
+@hooks_0063
+Sabiki: Greenling Surf
+
+@hooks_0064
+Seigo 2-Hook Rig
+
+@hooks_0065
+Surf Dropper Rig
+
+@hooks_0066
+Whiting Boat Rig
+
+@hooks_0067
+Flatfish Boat Rig
+
+@hooks_0068
+2-Hook Rig
+
+@hooks_0069
+Squid Rig: Kushizuno
+
+@hooks_0070
+Squid Rig: Sutte
+
+@hooks_0071
+Octopus Rig + Soft Crab
+
+@hooks_0072
+Octopus Rig
+
+@hooks_0073
+Drift Rig, 2 Hooks
+
+@hooks_0074
+Drift Rig, 1 Hook
+
+@hooks_0075
+Nose Ring
+
+@hooks_0076
+Pond Smelt Rig
+
+@hooks_0077
+Suikomi Rig
+
+@hooks_0078
+Decoy Sweetfish
+
+@hooks_0079
+Decoy Sweetfish Lure
+
+@hooks_0080
+!SKIP not text (code/data bytes)

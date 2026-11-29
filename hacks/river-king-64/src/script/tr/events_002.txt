@@ -1,0 +1,341 @@
+@events_0052
+!SKIP not text (manual)
+
+@events_0157
+You placed number {num}. Congratulations!
+
+@events_0158
+You win! You receive 1000 yen as your prize!
+
+@events_0159
+You're currently in a fishing tournament. Withdraw?
+
+@events_0160
+The sun has set!
+
+@events_0161
+You withdrew from the tournament.
+
+@events_0164
+You haven't caught a single species!
+
+@events_0165
+The sun has already set, so please come back tomorrow.
+
+@events_0166
+Too bad! You didn't place. Please try again!
+
+@events_0167
+Amazing, {name}-san. You're a fishing genius.
+
+@events_0168
+{name}:
+Hm? Something just fell.
+
+@events_0169
+{name}:
+What's this black stuff?
+
+@events_0170
+{name}:
+I'd say the ones who fell for it are pretty sloppy too...
+
+@events_0171
+Asahi:
+Ha-ha-ha! Too bad! Mine's on the small side, but a win's a win.
+
+@events_0172
+Asahi:
+Whoops, busted. Run for it!
+
+@events_0173
+Lil Bro:
+Hey, it's a fake!
+
+@events_0174
+Mayor:
+This is a Blackmouth, all right! And I've never seen one this big! But I'm sorry, you're the runner-up. Asahi-san reeled his in first.
+
+@events_0175
+Mayor:
+What's that?
+
+@events_0176
+Mayor:
+He stuck a black beak on a Whitemouth to pass it off as a Blackmouth! What a silly swindle.
+
+@events_0177
+Mayor:
+Well, be that as it may, {name}-san wins, no question about it.
+
+@events_0178
+Mayor:
+Hooray! Hooray! Hooray!
+
+@events_0179
+If you're looking for Asian lady beetles, you'd better wait until spring.
+
+@events_0180
+I was walking through the big field and nearly stepped on an Asian lady beetle.
+
+@events_0181
+I was sowing seeds over in the big field and nearly stepped on an Asian lady beetle.
+
+@events_0182
+I was playing at the lighthouse, and my soccer ball got washed out to sea. Dad's gonna yell at me.
+
+@events_0183
+I've seen a big fish with red eyes. Really!
+
+@events_0184
+I was pulling weeds over in the big field and nearly stepped on an Asian lady beetle.
+
+@events_0185
+I've never seen a fish that big.
+
+@events_0186
+Man, I want a sweet potato. *pfft* Even if I've got a lottery ticket, it's not like I'll win a roasted sweet potato. *pfft* Somebody gimme a potato, a potato.
+
+@events_0187
+A roasted sweet potato!!! Roasted sweet potato! Gimme, gimme! Gimme that!!! I'll give you this lottery ticket for it! *pfft pfft pfft*!!!
+
+@events_0188
+I still haven't had enough potatoes. *pfft* My dream is to eat potatoes till I'm stuffed and let loose a fart so big it bends the trees.
+
+@events_0189
+{name}-san, you're amazing. I really look up to you!
+
+@events_0190
+I'm the Mayor of this village! When you catch the River King, bring it to me first. Eh? You want to know what a grown-up Beakfish is called? That's part of the tournament challenge. I can't tell you that.
+
+@events_0191
+How have you been lately?
+
+@events_0192
+Over at the Coast, a Japanese Lates is running wild and everyone's in trouble. What do you say? I'm asking because I believe in your skills. Could you catch that Japanese Lates for us?
+
+@events_0193
+You will?!!! You'll take it on! Then I'll give you a super-rare item handed down in this village for generations: the Gaff!!!!
+
+@events_0194
+I see. Even you can't land that one...
+
+@events_0195
+Got the Gaff!!!
+
+@events_0196
+Just don't make a gaffe with that Gaff!
+
+@events_0197
+Now then, what kind of fishing should the next tournament be?
+
+@events_0198
+I've got all my gear, so now I'll buy food at the grocer's. Otherwise I won't have the stamina to make it to the Stream.
+
+@events_0199
+I hear a huge Japanese Lates has been showing up at the Coast!!
+
+@events_0200
+{name}-san, congratulations on achieving your dream.
+
+@events_0201
+I'm waiting for customers to take out on my boat. I'll show 'em what a real man of the sea can do.
+
+@events_0202
+Even Asahi-san must've learned his lesson this time.
+
+@events_0203
+The sea's calm again today.
+
+@events_0204
+The sea's been acting strange lately. They say a Japanese Lates is running wild at the Coast. You be careful too!
+
+@events_0205
+Hey there, master angler!!
+
+@events_0206
+You cook conger eel the same way as eel. Conger sushi, grilled plain, kabayaki... no, tempura's good too... Argh, I wanna catch one already!
+
+@events_0207
+Black porgy bite fairly well at this breakwater. They like quiet inner bays.
+
+@events_0208
+I'm keeping watch, 'cause that Japanese Lates might come all the way over to these rocks.
+
+@events_0209
+Hey, I was just lookin' for a fishin' buddy. What, ya wanna hear how to fish off the breakwater?
+
+@events_0210
+Surf castin' off the breakwater, ya don't need to cast far. There's black porgy and conger eel right close by, and when the current's runnin' good, schools of jack mackerel, sardines, and mackerel come in.
+
+@events_0211
+You're a cruel one.
+
+@events_0212
+Sea fishing is easy. When you catch too many, it stops feeling special.
+
+@events_0213
+Hmph... You've come to fish, I see. This whole area is my territory. Go do it over there.
+
+@events_0214
+I heard the Japanese Lates at the Coast is twice the normal size.
+
+@events_0215
+There are often jack mackerel under a school of mackerel. Try a heavier sinker and go for the jack mackerel.
+
+@events_0216
+Do you know where the filefish got its Japanese name, kawahagi, "skin-peeler"? If you make a cut at the corner of its lips and pull the skin toward the tail in one go, it peels right off. That's how it got the name.
+
+@events_0226
+Rockfish live in deep water, 50 meters down, so this should be a good spot.
+
+@events_0229
+I meant to go to the town in the Plains, but we ended up somewhere weird.
+
+@events_0230
+I hate how small the grocer is around here. Well, at least you can get turnips this time of year.
+
+@events_0232
+I hate how small the grocer is around here. I want to live in a town with a big grocer.
+
+@events_0235
+We're short on materials, see. Can't make our products, see. Anything'll do, see. We want metal, see.
+
+@events_0236
+Hmm-hmm-hmm! This... looks usable, see! What! You'll give it to me for free... That wouldn't be right, see. Wait here a moment, see.
+
+@events_0237
+Here you go, it's done, see. Our company's pride and joy, a high-quality tool... ...see.
+
+@events_0238
+We look forward to your continued business... see.
+
+@events_0239
+The factory boss over there ends every sentence with "see." It's so creepy.
+
+@events_0240
+The factory boss has his good points too... ...see.
+
+@events_0241
+So if you want a mountain bike, you have to win the fishing tournament at the Lake. This book is so educational. *scribble scribble scribble*
+
+@events_0242
+So if you keep attacking animals, they get vicious. This book is so educational. *scribble scribble scribble*
+
+@events_0244
+So there's an ice-fishing pond smelt tournament at the Lake. This book is so educational. *scribble scribble*
+
+@events_0245
+Don't tell me you're going to cross the river dressed like that? You're so wild.
+
+@events_0246
+Asian lady beetles have lots of different wing patterns, so if you want to collect them, you'll have to search all over.
+
+@events_0247
+Wow, you really collected them all. That must've been hard.
+
+@events_0248
+My big brothers play nothing but soccer. They never play with me.
+
+@events_0249
+Here it comes!!
+
+@events_0250
+Nice one!
+
+@events_0251
+There are big carp over a meter long around here.
+
+@events_0252
+There aren't many bighead carp, but they taste better than silver carp.
+
+@events_0255
+There aren't many fish in winter, and it's cold. Maybe I'll go home.
+
+@events_0256
+Black carp look like grass carp, but their backs and sides are a purplish blue-black. That's why they're called black carp.
+
+@events_0257
+Itomoroko school over sandy, muddy bottoms where the current is gentle.
+
+@events_0258
+This season, carp eat several times more than usual.
+
+@events_0259
+Carp love sweet potatoes.
+
+@events_0262
+You could catch goby in your sleep.
+
+@events_0266
+Three-lips are in the carp family, but they eat meat, so you can catch them with lures.
+
+@events_0267
+I hear young mullet roe is what they use to make karasumi.
+
+@events_0268
+I hear carp swim the same route every day. I had a bite a minute ago, so I'm not budging from this spot.
+
+@events_0269
+I promised my family I'd catch eel. A giant eel would be great, but I'd like about three, anyway.
+
+@events_0270
+Catfish have bad eyes and move slowly, so use a flashy lure and reel it in slowly.
+
+@events_0271
+I can tell. There's some big, unknown thing living in this marsh. I can feel it, like... a shiver down my spine.
+
+@events_0272
+Crucian carp live near the bottom, and in winter they go even deeper and burrow into the mud, so they get even harder to catch.
+
+@events_0273
+Shhh. Don't bother me. There's a snakehead close by.
+
+@events_0274
+Stay back.
+
+@events_0275
+Haaah! Standing under a waterfall purifies the spirit. Why don't you try it too? Come on, strip off.
+
+@events_0276
+Someday I'm going to cover this whole area with flowers.
+
+@events_0277
+With lots of flowers blooming, the crested ibis would look even more beautiful.
+
+@events_0278
+Don't put the meat in first. The vegetables won't cook, see?
+
+@events_0279
+It's shabu-shabu, so why are you putting the sauce in the pot? Fine, you guys eat the vegetables. I'll eat the meat.
+
+@events_0280
+Ooh, hic. If it's fishing you want, I hear you can catch big catfish and eel at that marsh over there. If you catch one, let's eat it shabu-shabu style here!
+
+@events_0281
+I thought something was off. This is sukiyaki meat.
+
+@events_0282
+Swish, swish, swish. It's taking forever to cook. Swish, swish.
+
+@events_0283
+I love wrestling with snakehead when I fish. I've snapped a bunch of rods thanks to that.
+
+@events_0284
+You want me to tell you a good fishing spot? Places where waterweeds grow might be a hidden gem.
+
+@events_0285
+I wanna play baseball, but nobody's here. ...So lonely.
+
+@events_0286
+Asian lady beetles? I think I saw some on the other side of the river... maybe?
+
+@events_0289
+Winter's a tough season for catching bugs.
+
+@events_0290
+This rod doesn't catch a thing. And I paid 750 yen for it... Bring me a bluegill and it's yours.
+
+@events_0291
+Whoa, you actually brought one. Greedy little thing. If you want this rod so bad, take it.
+

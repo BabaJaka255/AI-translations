@@ -1,0 +1,314 @@
+@fish_guide_0002
+Aquarium fish
+
+@fish_guide_0005
+Steamed, grilled
+
+@fish_guide_0008
+Not usually eaten
+
+@fish_guide_0010
+Grilled, stewed, fried
+
+@fish_guide_0016
+Fried, tempura
+
+@fish_guide_0019
+Grilled, meuniere
+
+@fish_guide_0022
+Fried, grilled
+
+@fish_guide_0028
+Grilled w/ smartweed vinegar
+
+@fish_guide_0031
+Grilled, sweet-simmered
+
+@fish_guide_0040
+Grilled, candied
+
+@fish_guide_0043
+Kabayaki, plain-grilled
+
+@fish_guide_0046
+Grilled; poor when spawning
+
+@fish_guide_0049
+A tonic
+
+@fish_guide_0052
+Grilled, fried
+
+@fish_guide_0061
+Tsukudani; superb in miso soup
+
+@fish_guide_0064
+Grilled w/ soy vinegar
+
+@fish_guide_0067
+Grilled, fried
+
+@fish_guide_0070
+Fried, plain-grilled
+
+@fish_guide_0076
+Stewed, tempura
+
+@fish_guide_0079
+Braised, candied
+
+@fish_guide_0082
+Carp miso soup, arai
+
+@fish_guide_0088
+Tastier than silver carp
+
+@fish_guide_0091
+Stewed and so on
+
+@fish_guide_0094
+Trout sushi, meuniere
+
+@fish_guide_0097
+Poor when spawning
+
+@fish_guide_0100
+Sashimi; tasty tempura
+
+@fish_guide_0103
+Bait for greenling, croaker
+
+@fish_guide_0106
+For aquariums; poor eating
+
+@fish_guide_0109
+Meat by the fins is tasty
+
+@fish_guide_0115
+Stands in for suzume-yaki
+
+@fish_guide_0118
+Stands in for Biwa gudgeon
+
+@fish_guide_0121
+Not eaten
+
+@fish_guide_0124
+Shell-grilled, fried
+
+@fish_guide_0127
+Miso soup; tasty Yanagawa
+
+@fish_guide_0133
+Fried; tasty sweet-stewed
+
+@fish_guide_0136
+Miso-stewed, kabayaki
+
+@fish_guide_0142
+Arai, tempura
+
+@fish_guide_0154
+Steamed; tasty grilled
+
+@fish_guide_0157
+Grilled, narezushi
+
+@fish_guide_0163
+Tasty plain-grilled
+
+@fish_guide_0166
+Sashimi, grilled, fried
+
+@fish_guide_0172
+Butter-fried, wine-stewed
+
+@fish_guide_0178
+Sport and food fish
+
+@fish_guide_0184
+Sport fish, meuniere
+
+@fish_guide_0187
+Pay ponds; sashimi
+
+@fish_guide_0199
+Glazed, stewed; mild
+
+@fish_guide_0202
+Science class (Himedaka)
+
+@fish_guide_0205
+Bird feed, tsukudani
+
+@fish_guide_0208
+Said to be tasty
+
+@fish_guide_0211
+Butter-fried, dengaku
+
+@fish_guide_0214
+Arai
+
+@fish_guide_0217
+Arai, fried
+
+@fish_guide_0220
+Fried; tasty tempura
+
+@fish_guide_0223
+Narezushi
+
+@fish_guide_0226
+Sashimi fresh off the hook
+
+@fish_guide_0229
+Tataki, sashimi
+
+@fish_guide_0232
+Tempura, sushi
+
+@fish_guide_0235
+Salt-grilled
+
+@fish_guide_0238
+In oden
+
+@fish_guide_0241
+Grilled, fried
+
+@fish_guide_0244
+Sashimi, grilled
+
+@fish_guide_0247
+Sashimi, stewed
+
+@fish_guide_0250
+Arai, sashimi
+
+@fish_guide_0253
+Grilled, miso-cured
+
+@fish_guide_0256
+Teriyaki
+
+@fish_guide_0259
+Sashimi, teriyaki
+
+@fish_guide_0262
+Grilled, fishballs
+
+@fish_guide_0265
+Kabayaki, tempura
+
+@fish_guide_0268
+Stewed, grilled
+
+@fish_guide_0271
+For fish cakes
+
+@fish_guide_0274
+Sashimi, grilled
+
+@fish_guide_0280
+Tataki, katsuobushi
+
+@fish_guide_0286
+Tasty liver
+
+@fish_guide_0289
+Fish cakes
+
+@fish_guide_0292
+Prized; sashimi
+
+@fish_guide_0295
+Sashimi, sushi
+
+@fish_guide_0310
+Sashimi, miso-cured
+
+@fish_guide_0319
+Sashimi, dried, grilled whole
+
+@fish_guide_0322
+Tasty miso soup, stewed
+
+@fish_guide_0325
+Grilled, pickled, sushi
+
+@fish_guide_0328
+Pickled in vinegar
+
+@fish_guide_0331
+Vinegar-cured, canned
+
+@fish_guide_0334
+Thin sashimi, dried
+
+@fish_guide_0343
+Vinegared, sushi
+
+@fish_guide_0346
+Miso- or lees-cured
+
+@fish_guide_0349
+Tempura, grilled
+
+@fish_guide_0352
+Fish cakes, cod roe
+
+@fish_guide_0358
+Grilled, stewed
+
+@fish_guide_0361
+Fish cakes, stewed
+
+@fish_guide_0364
+Grilled, teriyaki
+
+@fish_guide_0367
+Tempura
+
+@fish_guide_0376
+Tasty sashimi
+
+@fish_guide_0379
+Best in winter; sashimi
+
+@fish_guide_0382
+Best in winter; sashimi
+
+@fish_guide_0385
+Teriyaki, grilled, sashimi
+
+@fish_guide_0388
+Stewed, nanban-pickled
+
+@fish_guide_0391
+Karasumi, hot pot
+
+@fish_guide_0394
+Roe is cured into karasumi
+
+@fish_guide_0397
+Sashimi, grilled head
+
+@fish_guide_0400
+Sashimi, vinegared
+
+@fish_guide_0409
+Tasty tempura, stewed
+
+@fish_guide_0412
+Grilled, sashimi, stewed
+
+@fish_guide_0415
+Sweet-and-sour sauce
+
+@fish_guide_0418
+Sashimi, hot pot
+
+@fish_guide_0427
+Stewed, fried

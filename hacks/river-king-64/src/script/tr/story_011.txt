@@ -1,0 +1,330 @@
+@story_1144
+Too bad, meow.
+
+@story_1145
+You can't carry any more flies, meow.
+
+@story_1146
+You caught an albino rainbow trout? Amazing, meow! I totally look up to you, meow.
+
+@story_1148
+*sniff* The other day I dropped the plate off my head somewhere! I can't go outside like this. If you don't mind, could you look for it for me?
+
+@story_1149
+Ahh, you brought my plate!! Thank you so much! I was looking for it too, but I just couldn't find it. As thanks, I'll give you a tropical fish, a mandarinfish!
+
+@story_1150
+Got a mandarinfish!
+
+@story_1151
+You could sell it at the fish shop, but please, keep it in your fish tank!
+
+@story_1152
+Your creel was full, so I swapped it for a small fish.
+
+@story_1153
+My son lost the plate on his head. What a disgrace for a kappa.
+
+@story_1154
+Now I can rest easy.
+
+@story_1155
+My big brother lost the plate on his head, and his girlfriend's about to dump him! Help him out!
+
+@story_1156
+Thanks to you, he's getting along great with his girlfriend lately!
+
+@story_1157
+You don't all have to gang up on me like that!
+
+@story_1158
+Come on, let's forget what's done and over.
+
+@story_1159
+Whoa, a kappa's plate comes off?! Huh, so that's how it is...
+
+@story_1160
+I haven't seen my pals at the Stream in a while.
+
+@story_1161
+They say chickweed is good for preventing gum disease.
+
+@story_1162
+I hear the dokudami you can pick at the Marsh this time of year makes a good tea for preventing constipation and high blood pressure.
+
+@story_1163
+They say the gentian is one of the plants that sum up the autumn hills and fields.
+
+@story_1164
+The water's so cold, I hate doing laundry this time of year!
+
+@story_1165
+I was just picking shiitake mushrooms. There are still some left.
+
+@story_1166
+The other day I nearly got attacked by a vampire bat. Be careful!
+
+@story_1167
+Kokanee, which bite from early summer to early autumn, can't live without cold water of around 10 degrees.
+
+@story_1168
+The dam's run dry? I don't believe that.
+
+@story_1173
+Tch! Not enough money? Then I can't let you stay.
+
+@story_1174
+I'd rather not have someone as filthy as you staying here.
+
+@story_1175
+At the bottom of the Lake there's a cursed cave. Even if you find it, don't go inside.
+
+@story_1176
+At the bottom of the Lake, in a cursed cave, there's treasure. Even if you find it, don't take it.
+
+@story_1177
+The treasure in the Lake cave is mine!! I won't give it to anyone!
+
+@story_1184
+The couple who run the inn north of this shop are famous for their greed. Stay there by mistake and they'll charge you a fortune.
+
+@story_1185
+Nearly all the female masu trout in places like the Stream go down to the sea and become masu salmon.
+
+@story_1186
+Masu salmon are silver while they're at sea, but as spawning season nears, their bodies darken and cherry-blossom markings appear.
+
+@story_1187
+Drunk as I am, there's no way I can go fishing now.
+
+@story_1188
+Hic. Drunk as I am, I can't even walk straight! Fishing's out of the... question.
+
+@story_1193
+We all came to catch masu salmon today. The sea-run form of the masu trout is generally called masu salmon!
+
+@story_1194
+We all came to catch masu salmon today. None of us has ever caught one, but we sure know a lot about them.
+
+@story_1195
+For the big masu salmon in the dam lake, lures and flies work best.
+
+@story_1196
+I hear the big masu salmon in this Alpine Lake grow over 60 cm!
+
+@story_1197
+Who needs fishing? I'm happy just like this!!
+
+@story_1198
+I think I drank too much, I'm all wobbly. Somebody... take care of me tonight.
+
+@story_1199
+I hear masu salmon usually live three years, and most die after they spawn.
+
+@story_1200
+Masu salmon bite from spring to early autumn. I wanna catch one fast and have it as a snack with my sake...
+
+@story_1213
+A kappa's treasure isn't necessarily a treasure for humans too.
+
+@story_1214
+Meowww.
+
+@story_1216
+Got the Green Stone.
+
+@story_1218
+You can't carry any more items.
+
+@story_1220
+Got the Kappa's Plate.
+
+@story_1222
+Got 1500 yen.
+
+@story_1227
+Not enough money? That's all right. Just pay me when you have it.
+
+@story_1228
+The six Jizo statues at the Creek are getting battered by the strong wind, poor things. The souvenir shop at the Lake sells straw hats. Would you put hats on them for me?
+
+@story_1229
+We're poor, so I can't afford to buy hats. To think you'd put them on all six Jizo statues... You're a good person. Stay and rest as long as you like.
+
+@story_1230
+The six Jizo statues at the Creek are baking in the sun, poor things. The souvenir shop at the Lake sells straw hats. Would you put hats on them for me?
+
+@story_1232
+The six Jizo statues at the Creek are getting soaked by the autumn rain. The souvenir shop at the Lake sells straw hats. Would you put hats on them for me?
+
+@story_1234
+The six Jizo statues at the Creek are buried in snow, poor things. The souvenir shop at the Lake sells straw hats. Would you put hats on them for me?
+
+@story_1237
+Mew, meow, meow.
+
+@story_1238
+We were strays, and the old man here took us in.
+
+@story_1239
+The old man here just loves the Jizo statues.
+
+@story_1240
+*splish, splish*
+
+@story_1241
+*splash, splash*
+
+@story_1242
+*pat, pat*
+
+@story_1243
+*snip, snip*
+
+@story_1244
+So you found this place. I'm the Catfish Master!! Catfish only bite from early summer through autumn, so keep that in mind.
+
+@story_1245
+Ohh!! Sonny! So you found this place. I'm the Catfish Master!! I hear you're going to take care of the catfish that's been thrashing around and causing earthquakes. The truth is, long ago I caught a catfish just like that. So I want to help you out. You already know the River King you're after is in the Marsh. Catfish are nocturnal, so the time to go after it is at night. It's a greedy eater, so live bait should work well.
+
+@story_1246
+That's right... I'll tell you the secret bait I used when I caught mine. ......A bullfrog. Want it?
+
+@story_1247
+Got the Bullfrog!!
+
+@story_1248
+Do your best and reel it in!
+
+@story_1249
+You really did it. Now YOU are the Catfish Master. As a reward, here's 1000 yen. Buy whatever fishing gear you like.
+
+@story_1250
+How are you doing?
+
+@story_1251
+The bullfrog... and it's so cute...
+
+@story_1252
+So you found this place. I'm the Catfish Master!! Eh? You caught the Big Catfish too? Why! To think a little boy like you could land the Big Catfish! You're the real Catfish Master here.
+
+@story_1253
+Woof, woof!
+
+@story_1254
+Bawk, bawk.
+
+@story_1255
+Peep, peep.
+
+@story_1256
+Cheep, cheep, cheep.
+
+@story_1259
+Is there really a fish that keeps you from getting sick if you eat it?
+
+@story_1260
+When early summer comes and the bugs start flying, char and masu trout jump out of the water to catch them.
+
+@story_1261
+I hear big char can get as big as 80 cm! Maybe I'll go fishing sometime.
+
+@story_1262
+I hear the Amur adonis, a flower that blooms in winter, is often grown in pots for New Year's.
+
+@story_1263
+Hello! I'm Tsuri Tarou. This stone is gold-colored, but it's not real gold. If it were, I'd be filthy rich! Here, take one!
+
+@story_1264
+Got the Gold Stone.
+
+@story_1265
+Fishing spots at the Stream are full of dangers, so be very careful!
+
+@story_1268
+If you won't eat the fish you catch, or if they're small, let them go.
+
+@story_1271
+After you enjoy your fishing, clean up properly before you go home.
+
+@story_1274
+The Stream is especially dangerous in winter, so be careful.
+
+@story_1276
+Long ago, they called me the best angler in Japan. Impressive, huh?
+
+@story_1278
+I heard a rumor someone saw a kappa around the biggest waterfall at the Stream...
+
+@story_1279
+Chilblains come from poor circulation. Give them a good massage.
+
+@story_1280
+I'm reading a book called "The Legend of the River King." The poor princess...
+
+@story_1281
+After rain, the water gets muddy, but it makes the fish less wary, so they bite well.
+
+@story_1282
+In stream fishing, mornings and evenings are the best times.
+
+@story_1283
+My hands are so numb, I can't hold my book properly.
+
+@story_1298
+Lures are pretty expensive, huh?
+
+@story_1303
+Hello. I'm a kappa. If you bring me seven pretty stones of seven colors, I'll give you something good.
+
+@story_1304
+Oh! You collected all seven colored stones! I'll trade you either my treasure or the Rainbow Lure!!
+
+@story_1305
+You really want the lure? Here you go, then! Take care, bye-byeee.
+
+@story_1306
+You really want my treasure? Here you go, then! Take care, bye-byeee.
+
+@story_1307
+My treasure's nice, but the lure's where it's at.
+
+@story_1308
+The lure's nice, but cucumbers are where it's at.
+
+@story_1309
+I'm so happy, I've got lots of seven-colored stones.
+
+@story_1310
+Oh! You collected all seven colored stones! I'll trade you my treasure for them!!
+
+@story_1311
+Oh! You collected all seven colored stones! I'll trade you the Rainbow Lure for them!!
+
+@story_1312
+Huh?! You don't want either one? That's too bad.
+
+@story_1313
+Got the Cucumber.
+
+@story_1314
+There's nothing left inside.
+
+@story_1315
+You can't carry any more lures.
+
+@story_1316
+Got the Rainbow Lure.
+
+@story_1317
+Have I seen an Asian lady beetle? You're in luck! You came to me, a ladybug fanatic! If you need one, I could let you have a rare Asian lady beetle, just this once.
+
+@story_1318
+Got a rare Asian lady beetle!
+
+@story_1319
+I see, you'll catch it yourself. With that kind of dedication, you're turning into a real fanatic yourself.
+
+@story_1320
+Besides Asian lady beetles, there are all kinds of ladybugs, so you never get bored.
+

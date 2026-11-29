@@ -1,0 +1,2954 @@
+{
+ "block": "insects",
+ "segment": "ov10EF00",
+ "entries": [
+  {
+   "id": "insects_0000",
+   "offset": "0x10F1A0",
+   "ram": "0x8037D2A0",
+   "length": 11,
+   "refs": [
+    "word:0x110E4C"
+   ],
+   "jp": "アオスジアゲハチョウ",
+   "en": "Common Bluebottle",
+   "notes": ""
+  },
+  {
+   "id": "insects_0001",
+   "offset": "0x10F1AC",
+   "ram": "0x8037D2AC",
+   "length": 38,
+   "refs": [
+    "word:0x110E50"
+   ],
+   "jp": "やや小型だが青緑の模様が美しいチョウ。別名クロタイマイ。",
+   "en": "Small, with lovely blue-green marks. Also called the black swallowtail.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0002",
+   "offset": "0x10F1D4",
+   "ram": "0x8037D2D4",
+   "length": 6,
+   "refs": [
+    "word:0x110E5C"
+   ],
+   "jp": "アカトンボ",
+   "en": "Red Dragonfly",
+   "notes": ""
+  },
+  {
+   "id": "insects_0003",
+   "offset": "0x10F1DC",
+   "ram": "0x8037D2DC",
+   "length": 48,
+   "refs": [
+    "word:0x110E60"
+   ],
+   "jp": "池や沼に普通に見られる種。夏に見られるナツアカネと秋のアキアカネは別種。",
+   "en": "Common at ponds and marshes. The summer and autumn darters are separate species.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0004",
+   "offset": "0x10F20C",
+   "ram": "0x8037D30C",
+   "length": 7,
+   "refs": [
+    "word:0x110E6C"
+   ],
+   "jp": "アゲハチョウ",
+   "en": "Swallowtail",
+   "notes": ""
+  },
+  {
+   "id": "insects_0005",
+   "offset": "0x10F214",
+   "ram": "0x8037D314",
+   "length": 48,
+   "refs": [
+    "word:0x110E70"
+   ],
+   "jp": "アゲハ類中の普通種でキアゲハに似るが、標高の高い場所には生息しない。",
+   "en": "The common swallowtail. Like the yellow swallowtail, but not found up high.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0006",
+   "offset": "0x10F244",
+   "ram": "0x8037D344",
+   "length": 3,
+   "refs": [
+    "word:0x110E7C"
+   ],
+   "jp": "アブ",
+   "en": "Horsefly",
+   "notes": "real text (was false junk SKIP)"
+  },
+  {
+   "id": "insects_0007",
+   "offset": "0x10F248",
+   "ram": "0x8037D348",
+   "length": 45,
+   "refs": [
+    "word:0x110E80"
+   ],
+   "jp": "体長は23ー28㎜。アブ科は多種存在するが、本種の和名はウシアブ。",
+   "en": "23-28 mm long. There are many horseflies; this is the ushi-abu.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0008",
+   "offset": "0x10F278",
+   "ram": "0x8037D378",
+   "length": 7,
+   "refs": [
+    "word:0x110E8C"
+   ],
+   "jp": "アシナガバチ",
+   "en": "Paper Wasp",
+   "notes": ""
+  },
+  {
+   "id": "insects_0009",
+   "offset": "0x10F280",
+   "ram": "0x8037D380",
+   "length": 64,
+   "refs": [
+    "word:0x110E90"
+   ],
+   "jp": "灌木や軒下に巣を作り、樹液や果実に集まる。ミツバチと違い針の構造上、何度でも刺してくる。",
+   "en": "Nests in shrubs and under eaves; drawn to sap and fruit. Unlike bees, it can sting again and again.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0010",
+   "offset": "0x10F2C0",
+   "ram": "0x8037D3C0",
+   "length": 6,
+   "refs": [
+    "word:0x110E9C"
+   ],
+   "jp": "アブラゼミ",
+   "en": "Large Brown Cicada",
+   "notes": ""
+  },
+  {
+   "id": "insects_0011",
+   "offset": "0x10F2C8",
+   "ram": "0x8037D3C8",
+   "length": 37,
+   "refs": [
+    "word:0x110EA0"
+   ],
+   "jp": "ポピュラーで誰もが知っているセミ。夏、鳴かれると暑さが増す。",
+   "en": "The cicada everyone knows. Its summer buzz makes the heat feel worse.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0012",
+   "offset": "0x10F2F0",
+   "ram": "0x8037D3F0",
+   "length": 5,
+   "refs": [
+    "word:0x110EAC"
+   ],
+   "jp": "アメンボ",
+   "en": "Water Strider",
+   "notes": ""
+  },
+  {
+   "id": "insects_0013",
+   "offset": "0x10F2F8",
+   "ram": "0x8037D3F8",
+   "length": 52,
+   "refs": [
+    "word:0x110EB0"
+   ],
+   "jp": "雨上がりの水溜まりや池などでよく見られる。昆虫に取り付いて養分を吸い取る。",
+   "en": "Seen in puddles after rain and in ponds. It grabs insects and sucks them dry.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0014",
+   "offset": "0x10F32C",
+   "ram": "0x8037D42C",
+   "length": 3,
+   "refs": [
+    "word:0x110EBC"
+   ],
+   "jp": "アリ",
+   "en": "Ant",
+   "notes": "real text (was false junk SKIP)"
+  },
+  {
+   "id": "insects_0015",
+   "offset": "0x10F330",
+   "ram": "0x8037D430",
+   "length": 61,
+   "refs": [
+    "word:0x110EC0"
+   ],
+   "jp": "和名はクロオオアリ。日本全土に分布する。乾燥した土地を選んで巣を作り、集団で暮らす。",
+   "en": "Properly the Japanese carpenter ant. Found all over Japan. Lives in colonies in dry ground.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0016",
+   "offset": "0x10F370",
+   "ram": "0x8037D470",
+   "length": 5,
+   "refs": [
+    "word:0x110ECC"
+   ],
+   "jp": "イソガニ",
+   "en": "Shore Crab",
+   "notes": ""
+  },
+  {
+   "id": "insects_0017",
+   "offset": "0x10F378",
+   "ram": "0x8037D478",
+   "length": 40,
+   "refs": [
+    "word:0x110ED0"
+   ],
+   "jp": "内湾、外洋ともに普通に見られる種。魚の餌などに使われる。",
+   "en": "Common in bays and on open coasts. Used as fish bait.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0018",
+   "offset": "0x10F3A0",
+   "ram": "0x8037D4A0",
+   "length": 4,
+   "refs": [
+    "word:0x110EDC"
+   ],
+   "jp": "イナゴ",
+   "en": "Rice Grasshopper",
+   "notes": ""
+  },
+  {
+   "id": "insects_0019",
+   "offset": "0x10F3A4",
+   "ram": "0x8037D4A4",
+   "length": 47,
+   "refs": [
+    "word:0x110EE0"
+   ],
+   "jp": "本種の和名はコバネイナゴ。本州以南に生息し、佃煮など食用になる。",
+   "en": "Properly the small-winged rice grasshopper. Eaten as tsukudani.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0020",
+   "offset": "0x10F3D4",
+   "ram": "0x8037D4D4",
+   "length": 4,
+   "refs": [
+    "word:0x110EEC"
+   ],
+   "jp": "イラガ",
+   "en": "Slug Moth",
+   "notes": ""
+  },
+  {
+   "id": "insects_0021",
+   "offset": "0x10F3D8",
+   "ram": "0x8037D4D8",
+   "length": 44,
+   "refs": [
+    "word:0x110EF0"
+   ],
+   "jp": "幼虫に刺されるとかなりの激痛が走り、腫れ上がるので注意を要する。",
+   "en": "Its caterpillar's sting is very painful and swells up, so be careful.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0022",
+   "offset": "0x10F404",
+   "ram": "0x8037D504",
+   "length": 5,
+   "refs": [
+    "word:0x110EFC"
+   ],
+   "jp": "エゾゼミ",
+   "en": "Ezo Cicada",
+   "notes": ""
+  },
+  {
+   "id": "insects_0023",
+   "offset": "0x10F40C",
+   "ram": "0x8037D50C",
+   "length": 51,
+   "refs": [
+    "word:0x110F00"
+   ],
+   "jp": "北海道では平地に普通に見られるが、本州以南では山地のセミで大型種。",
+   "en": "Common on Hokkaido's plains; south of there it's a large mountain cicada.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0024",
+   "offset": "0x10F440",
+   "ram": "0x8037D540",
+   "length": 8,
+   "refs": [
+    "word:0x110F0C"
+   ],
+   "jp": "エンマコオロギ",
+   "en": "Field Cricket",
+   "notes": ""
+  },
+  {
+   "id": "insects_0025",
+   "offset": "0x10F448",
+   "ram": "0x8037D548",
+   "length": 42,
+   "refs": [
+    "word:0x110F10"
+   ],
+   "jp": "日本で最も大きいと言われるコオロギ。雑食性で鳴き声が美しい。",
+   "en": "Said to be Japan's biggest cricket. An omnivore with a lovely song.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0026",
+   "offset": "0x10F474",
+   "ram": "0x8037D574",
+   "length": 7,
+   "refs": [
+    "word:0x110F1C"
+   ],
+   "jp": "オオカマキリ",
+   "en": "Giant Mantis",
+   "notes": ""
+  },
+  {
+   "id": "insects_0027",
+   "offset": "0x10F47C",
+   "ram": "0x8037D57C",
+   "length": 56,
+   "refs": [
+    "word:0x110F20"
+   ],
+   "jp": "本州以南に多く生息する。肉食性で前脚のカマが特徴。後羽に黒い斑点がある。",
+   "en": "Common from Honshu south. Hunts with sickle forelegs. Black spots on its hind wings.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0028",
+   "offset": "0x10F4B4",
+   "ram": "0x8037D5B4",
+   "length": 7,
+   "refs": [
+    "word:0x110F2C"
+   ],
+   "jp": "オオクワガタ",
+   "en": "Giant Stag Beetle",
+   "notes": ""
+  },
+  {
+   "id": "insects_0029",
+   "offset": "0x10F4BC",
+   "ram": "0x8037D5BC",
+   "length": 57,
+   "refs": [
+    "word:0x110F30"
+   ],
+   "jp": "大型になるクワガタの代表種。個体数は減っており、採集家の間でかなり珍重されている。",
+   "en": "The classic big stag beetle. Now rare, and highly prized by collectors.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0030",
+   "offset": "0x10F4F8",
+   "ram": "0x8037D5F8",
+   "length": 8,
+   "refs": [
+    "word:0x110F3C"
+   ],
+   "jp": "オオミズスマシ",
+   "en": "Whirligig Beetle",
+   "notes": ""
+  },
+  {
+   "id": "insects_0031",
+   "offset": "0x10F500",
+   "ram": "0x8037D600",
+   "length": 69,
+   "refs": [
+    "word:0x110F40"
+   ],
+   "jp": "池や沼などに生息している肉食性の水生昆虫。特徴として水面の上下を見る為に眼を合計4つ持つ。",
+   "en": "A predatory water beetle of ponds and marshes. It has 4 eyes to see above and below water.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0032",
+   "offset": "0x10F548",
+   "ram": "0x8037D648",
+   "length": 6,
+   "refs": [
+    "word:0x110F4C"
+   ],
+   "jp": "オオミノガ",
+   "en": "Bagworm Moth",
+   "notes": ""
+  },
+  {
+   "id": "insects_0033",
+   "offset": "0x10F550",
+   "ram": "0x8037D650",
+   "length": 46,
+   "refs": [
+    "word:0x110F50"
+   ],
+   "jp": "成虫より、ミノムシと呼ばれる幼虫のほうが有名。小枝などでよく見られる。",
+   "en": "Its larva, the bagworm, is more famous than the adult. Often seen on twigs.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0034",
+   "offset": "0x10F580",
+   "ram": "0x8037D680",
+   "length": 7,
+   "refs": [
+    "word:0x110F5C"
+   ],
+   "jp": "オオムラサキ",
+   "en": "Great Purple Emperor",
+   "notes": ""
+  },
+  {
+   "id": "insects_0035",
+   "offset": "0x10F588",
+   "ram": "0x8037D688",
+   "length": 41,
+   "refs": [
+    "word:0x110F60"
+   ],
+   "jp": "日本を代表するチョウとして人気が高いが、最近激減している。",
+   "en": "A beloved national butterfly of Japan, but sharply declining lately.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0036",
+   "offset": "0x10F5B4",
+   "ram": "0x8037D6B4",
+   "length": 6,
+   "refs": [
+    "word:0x110F6C"
+   ],
+   "jp": "オニヤンマ",
+   "en": "Golden-Ringed Dragonfly",
+   "notes": ""
+  },
+  {
+   "id": "insects_0037",
+   "offset": "0x10F5BC",
+   "ram": "0x8037D6BC",
+   "length": 51,
+   "refs": [
+    "word:0x110F70"
+   ],
+   "jp": "かなり人気の高い最大種のトンボ。近年は環境の悪化などにより激減している。",
+   "en": "A favorite, and the biggest dragonfly. Declining as its habitat worsens.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0038",
+   "offset": "0x10F5F0",
+   "ram": "0x8037D6F0",
+   "length": 7,
+   "refs": [
+    "word:0x110F7C"
+   ],
+   "jp": "オンブバッタ",
+   "en": "Pointed Grasshopper",
+   "notes": ""
+  },
+  {
+   "id": "insects_0039",
+   "offset": "0x10F5F8",
+   "ram": "0x8037D6F8",
+   "length": 45,
+   "refs": [
+    "word:0x110F80"
+   ],
+   "jp": "ショウリョウバッタに似るが、やや小型。まれに雌に雄が乗ったまま行動する。",
+   "en": "Like the long-headed grasshopper but smaller. Males sometimes ride on females.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0040",
+   "offset": "0x10F628",
+   "ram": "0x8037D728",
+   "length": 6,
+   "refs": [
+    "word:0x110F8C"
+   ],
+   "jp": "カタツムリ",
+   "en": "Snail",
+   "notes": ""
+  },
+  {
+   "id": "insects_0041",
+   "offset": "0x10F630",
+   "ram": "0x8037D730",
+   "length": 37,
+   "refs": [
+    "word:0x110F90"
+   ],
+   "jp": "湿った場所に多く見られる。別名デンデンムシとも呼ばれる。",
+   "en": "Common in damp places. Also called dendenmushi.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0042",
+   "offset": "0x10F658",
+   "ram": "0x8037D758",
+   "length": 9,
+   "refs": [
+    "word:0x110F9C"
+   ],
+   "jp": "カブトムシ　オス",
+   "en": "Rhino Beetle (M)",
+   "notes": ""
+  },
+  {
+   "id": "insects_0043",
+   "offset": "0x10F664",
+   "ram": "0x8037D764",
+   "length": 53,
+   "refs": [
+    "word:0x110FA0"
+   ],
+   "jp": "成虫は夏季、クヌギなどの樹液に集まり、灯火にも集まってくる。人気者の昆虫。",
+   "en": "In summer adults gather at oak sap and lights. A hugely popular insect.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0044",
+   "offset": "0x10F69C",
+   "ram": "0x8037D79C",
+   "length": 9,
+   "refs": [
+    "word:0x110FAC"
+   ],
+   "jp": "カブトムシ　メス",
+   "en": "Rhino Beetle (F)",
+   "notes": ""
+  },
+  {
+   "id": "insects_0045",
+   "offset": "0x10F6A8",
+   "ram": "0x8037D7A8",
+   "length": 36,
+   "refs": [
+    "word:0x110FB0"
+   ],
+   "jp": "クヌギの木に多く見られる。雄のような角はなく、やや丸型。",
+   "en": "Common on sawtooth oaks. No horn like the male; a bit rounder.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0046",
+   "offset": "0x10F6CC",
+   "ram": "0x8037D7CC",
+   "length": 5,
+   "refs": [
+    "word:0x110FBC"
+   ],
+   "jp": "カマキリ",
+   "en": "Mantis",
+   "notes": ""
+  },
+  {
+   "id": "insects_0047",
+   "offset": "0x10F6D4",
+   "ram": "0x8037D7D4",
+   "length": 60,
+   "refs": [
+    "word:0x110FC0"
+   ],
+   "jp": "本種の和名は、コカマキリ。カマキリ科の中では小型の種。灰褐色や黒褐色の体色を持つ。",
+   "en": "Properly the small mantis, a small member of its family. Gray-brown or black-brown.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0048",
+   "offset": "0x10F710",
+   "ram": "0x8037D810",
+   "length": 5,
+   "refs": [
+    "word:0x110FCC"
+   ],
+   "jp": "カメムシ",
+   "en": "Stink Bug",
+   "notes": ""
+  },
+  {
+   "id": "insects_0049",
+   "offset": "0x10F718",
+   "ram": "0x8037D818",
+   "length": 51,
+   "refs": [
+    "word:0x110FD0"
+   ],
+   "jp": "臭い匂いがするものが多く、ヘッピリムシなどと呼ばれる。本種の和名はクチブトカメムシ。",
+   "en": "Most stink, hence the nickname \"fart bug.\" This one is the thick-mouthed stink bug.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0050",
+   "offset": "0x10F74C",
+   "ram": "0x8037D84C",
+   "length": 5,
+   "refs": [
+    "word:0x110FDC"
+   ],
+   "jp": "キアゲハ",
+   "en": "Yellow Swallowtail",
+   "notes": ""
+  },
+  {
+   "id": "insects_0051",
+   "offset": "0x10F754",
+   "ram": "0x8037D854",
+   "length": 44,
+   "refs": [
+    "word:0x110FE0"
+   ],
+   "jp": "アゲハ（ナミアゲハ）に似ているが、黄色が濃いチョウ。青い斑点も美しい。",
+   "en": "Like the swallowtail, but yellower. Its blue spots are lovely too.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0052",
+   "offset": "0x10F780",
+   "ram": "0x8037D880",
+   "length": 6,
+   "refs": [
+    "word:0x110FEC"
+   ],
+   "jp": "ギフチョウ",
+   "en": "Gifu Butterfly",
+   "notes": ""
+  },
+  {
+   "id": "insects_0053",
+   "offset": "0x10F788",
+   "ram": "0x8037D888",
+   "length": 47,
+   "refs": [
+    "word:0x110FF0"
+   ],
+   "jp": "春先に現われるチョウで、我国の特産種。「春の女神」などとも呼ばれる。",
+   "en": "Appears in early spring; found only in Japan. Called the \"goddess of spring.\"",
+   "notes": ""
+  },
+  {
+   "id": "insects_0054",
+   "offset": "0x10F7B8",
+   "ram": "0x8037D8B8",
+   "length": 6,
+   "refs": [
+    "word:0x110FFC"
+   ],
+   "jp": "キリギリス",
+   "en": "Katydid",
+   "notes": ""
+  },
+  {
+   "id": "insects_0055",
+   "offset": "0x10F7C0",
+   "ram": "0x8037D8C0",
+   "length": 40,
+   "refs": [
+    "word:0x111000"
+   ],
+   "jp": "体は緑色または褐色で、日当たりのよい草地に生息している。",
+   "en": "Green or brown; lives in sunny grassland.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0056",
+   "offset": "0x10F7E8",
+   "ram": "0x8037D8E8",
+   "length": 6,
+   "refs": [
+    "word:0x11100C"
+   ],
+   "jp": "ギンヤンマ",
+   "en": "Green Darner",
+   "notes": ""
+  },
+  {
+   "id": "insects_0057",
+   "offset": "0x10F7F0",
+   "ram": "0x8037D8F0",
+   "length": 40,
+   "refs": [
+    "word:0x111010"
+   ],
+   "jp": "日当たりのよい池沼に発生するトンボ。日本全土で見られる。",
+   "en": "Breeds in sunny ponds and marshes. Found all over Japan.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0058",
+   "offset": "0x10F818",
+   "ram": "0x8037D918",
+   "length": 5,
+   "refs": [
+    "word:0x11101C"
+   ],
+   "jp": "クマゼミ",
+   "en": "Bear Cicada",
+   "notes": ""
+  },
+  {
+   "id": "insects_0059",
+   "offset": "0x10F820",
+   "ram": "0x8037D920",
+   "length": 55,
+   "refs": [
+    "word:0x111020"
+   ],
+   "jp": "羽端まで60ー65㎜あり、見た目力強いセミ。シャーシャーと鳴くのでシャーシャーゼミとも呼ぶ。",
+   "en": "60-65 mm to the wingtips; looks powerful. Named shasha-zemi for its \"shaa shaa\" song.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0060",
+   "offset": "0x10F858",
+   "ram": "0x8037D958",
+   "length": 5,
+   "refs": [
+    "word:0x11102C"
+   ],
+   "jp": "クマバチ",
+   "en": "Carpenter Bee",
+   "notes": ""
+  },
+  {
+   "id": "insects_0061",
+   "offset": "0x10F860",
+   "ram": "0x8037D960",
+   "length": 39,
+   "refs": [
+    "word:0x111030"
+   ],
+   "jp": "全体に黒く、所々に黄紋のあるハチ。枯れ枝などに巣を作る。",
+   "en": "A black bee with yellow marks here and there. Nests in dead branches.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0062",
+   "offset": "0x10F888",
+   "ram": "0x8037D988",
+   "length": 9,
+   "refs": [
+    "word:0x11103C"
+   ],
+   "jp": "クロアゲハチョウ",
+   "en": "Black Swallowtail",
+   "notes": ""
+  },
+  {
+   "id": "insects_0063",
+   "offset": "0x10F894",
+   "ram": "0x8037D994",
+   "length": 43,
+   "refs": [
+    "word:0x111040"
+   ],
+   "jp": "個体の変化が多く、日のささない樹林内も飛ぶ性質のあるチョウ。",
+   "en": "Varies a lot between individuals. Flies even in shady forest.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0064",
+   "offset": "0x10F8C0",
+   "ram": "0x8037D9C0",
+   "length": 7,
+   "refs": [
+    "word:0x11104C"
+   ],
+   "jp": "オオスカシバ",
+   "en": "Hummingbird Moth",
+   "notes": ""
+  },
+  {
+   "id": "insects_0065",
+   "offset": "0x10F8C8",
+   "ram": "0x8037D9C8",
+   "length": 49,
+   "refs": [
+    "word:0x111050"
+   ],
+   "jp": "スズメガ科で本州以南に分布する。見た目からよくハチの仲間と間違われる。",
+   "en": "A hawk moth found from Honshu south. Often mistaken for a bee.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0066",
+   "offset": "0x10F8FC",
+   "ram": "0x8037D9FC",
+   "length": 8,
+   "refs": [
+    "word:0x11105C"
+   ],
+   "jp": "クワガタ　メス",
+   "en": "Stag Beetle (F)",
+   "notes": ""
+  },
+  {
+   "id": "insects_0067",
+   "offset": "0x10F904",
+   "ram": "0x8037DA04",
+   "length": 37,
+   "refs": [
+    "word:0x111060"
+   ],
+   "jp": "雄に比べてアゴの発達がなく、コガネムシに近い体型を持つ。",
+   "en": "Its jaws are small next to the male's; shaped more like a chafer.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0068",
+   "offset": "0x10F92C",
+   "ram": "0x8037DA2C",
+   "length": 4,
+   "refs": [
+    "word:0x11106C"
+   ],
+   "jp": "オケラ",
+   "en": "Mole Cricket",
+   "notes": ""
+  },
+  {
+   "id": "insects_0069",
+   "offset": "0x10F930",
+   "ram": "0x8037DA30",
+   "length": 45,
+   "refs": [
+    "word:0x111070"
+   ],
+   "jp": "雑食性で湿った土中にトンネルを掘り、「ジー」と低い声で続けて鳴く。",
+   "en": "An omnivore that tunnels in damp soil and sings a long, low \"jiii.\"",
+   "notes": ""
+  },
+  {
+   "id": "insects_0070",
+   "offset": "0x10F960",
+   "ram": "0x8037DA60",
+   "length": 6,
+   "refs": [
+    "word:0x11107C"
+   ],
+   "jp": "ゲンゴロウ",
+   "en": "Diving Beetle",
+   "notes": ""
+  },
+  {
+   "id": "insects_0071",
+   "offset": "0x10F968",
+   "ram": "0x8037DA68",
+   "length": 52,
+   "refs": [
+    "word:0x111080"
+   ],
+   "jp": "見た目はかわいいが、かなりの肉食で水辺に近づく大型のトンボなども捕食してしまう。",
+   "en": "Cute looking, but a fierce predator that even eats big dragonflies by the water.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0072",
+   "offset": "0x10F99C",
+   "ram": "0x8037DA9C",
+   "length": 7,
+   "refs": [
+    "word:0x11108C"
+   ],
+   "jp": "ゲンジボタル",
+   "en": "Genji Firefly",
+   "notes": ""
+  },
+  {
+   "id": "insects_0073",
+   "offset": "0x10F9A4",
+   "ram": "0x8037DAA4",
+   "length": 62,
+   "refs": [
+    "word:0x111090"
+   ],
+   "jp": "日本最大のホタルで清らかな水辺に生息する。成虫だけでなく、卵・幼虫・蛹までもが発光する。",
+   "en": "Japan's biggest firefly, at clean waters. Eggs, larvae and pupae glow as well as adults.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0074",
+   "offset": "0x10F9E4",
+   "ram": "0x8037DAE4",
+   "length": 6,
+   "refs": [
+    "word:0x11109C"
+   ],
+   "jp": "コガネグモ",
+   "en": "Orb Weaver",
+   "notes": ""
+  },
+  {
+   "id": "insects_0075",
+   "offset": "0x10F9EC",
+   "ram": "0x8037DAEC",
+   "length": 64,
+   "refs": [
+    "word:0x1110A0"
+   ],
+   "jp": "民家の周辺、田園の溝などに生息する。地方によっては雌を訓練してクモ合戦をさせる風習もある。",
+   "en": "Lives around houses and field ditches. Some regions train females for spider fights.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0076",
+   "offset": "0x10FA2C",
+   "ram": "0x8037DB2C",
+   "length": 6,
+   "refs": [
+    "word:0x1110AC"
+   ],
+   "jp": "コガネムシ",
+   "en": "Chafer Beetle",
+   "notes": ""
+  },
+  {
+   "id": "insects_0077",
+   "offset": "0x10FA34",
+   "ram": "0x8037DB34",
+   "length": 50,
+   "refs": [
+    "word:0x1110B0"
+   ],
+   "jp": "クヌギの木に多く見られ、光沢のある緑色が美しい。いろいろな植物を食害する。",
+   "en": "Common on oaks, a beautiful glossy green. Eats many kinds of plants.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0078",
+   "offset": "0x10FA68",
+   "ram": "0x8037DB68",
+   "length": 5,
+   "refs": [
+    "word:0x1110BC"
+   ],
+   "jp": "ゴキブリ",
+   "en": "Cockroach",
+   "notes": ""
+  },
+  {
+   "id": "insects_0079",
+   "offset": "0x10FA70",
+   "ram": "0x8037DB70",
+   "length": 44,
+   "refs": [
+    "word:0x1110C0"
+   ],
+   "jp": "光沢のある黒褐色の体を持つ嫌われ者。日本全土に生息する。",
+   "en": "A hated bug with a glossy black-brown body. Found all over Japan.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0080",
+   "offset": "0x10FA9C",
+   "ram": "0x8037DB9C",
+   "length": 9,
+   "refs": [
+    "word:0x1110CC"
+   ],
+   "jp": "ゴマダラカミキリ",
+   "en": "Citrus Longhorn",
+   "notes": ""
+  },
+  {
+   "id": "insects_0081",
+   "offset": "0x10FAA8",
+   "ram": "0x8037DBA8",
+   "length": 46,
+   "refs": [
+    "word:0x1110D0"
+   ],
+   "jp": "ミカンなどを食い荒らす害虫として嫌われている虫。日本全土に見られる。",
+   "en": "A pest that ravages citrus trees. Found all over Japan.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0082",
+   "offset": "0x10FAD8",
+   "ram": "0x8037DBD8",
+   "length": 5,
+   "refs": [
+    "word:0x1110DC"
+   ],
+   "jp": "サワガニ",
+   "en": "Freshwater Crab",
+   "notes": ""
+  },
+  {
+   "id": "insects_0083",
+   "offset": "0x10FAE0",
+   "ram": "0x8037DBE0",
+   "length": 62,
+   "refs": [
+    "word:0x1110E0"
+   ],
+   "jp": "きれいな河川に生息する。食用にもなるが、寄生虫の中間宿主なので、よく火を通さないと危険。",
+   "en": "Lives in clean rivers. Edible, but it carries parasites, so cook it well.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0084",
+   "offset": "0x10FB20",
+   "ram": "0x8037DC20",
+   "length": 8,
+   "refs": [
+    "word:0x1110EC"
+   ],
+   "jp": "シオカラトンボ",
+   "en": "Skimmer",
+   "notes": ""
+  },
+  {
+   "id": "insects_0085",
+   "offset": "0x10FB28",
+   "ram": "0x8037DC28",
+   "length": 50,
+   "refs": [
+    "word:0x1110F0"
+   ],
+   "jp": "池、沼、田園に普通に見られる種。成熟個体は黒化し、白い粉を吹く。",
+   "en": "Common at ponds and fields. Mature males turn black with white powder.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0086",
+   "offset": "0x10FB5C",
+   "ram": "0x8037DC5C",
+   "length": 10,
+   "refs": [
+    "word:0x1110FC"
+   ],
+   "jp": "ショウリョウバッタ",
+   "en": "Long-Headed Grasshopper",
+   "notes": ""
+  },
+  {
+   "id": "insects_0087",
+   "offset": "0x10FB68",
+   "ram": "0x8037DC68",
+   "length": 55,
+   "refs": [
+    "word:0x111100"
+   ],
+   "jp": "体色の変化が多く、スマートなバッタ。米をつくようなおじぎをすることから、別名コメツキバッタ。",
+   "en": "A slender grasshopper of many colors. It bobs as if pounding rice, hence \"rice-pounder.\"",
+   "notes": ""
+  },
+  {
+   "id": "insects_0088",
+   "offset": "0x10FBA0",
+   "ram": "0x8037DCA0",
+   "length": 7,
+   "refs": [
+    "word:0x11110C"
+   ],
+   "jp": "ジョロウグモ",
+   "en": "Golden Silk Spider",
+   "notes": ""
+  },
+  {
+   "id": "insects_0089",
+   "offset": "0x10FBA8",
+   "ram": "0x8037DCA8",
+   "length": 42,
+   "refs": [
+    "word:0x111110"
+   ],
+   "jp": "銀白色の体を持つクモ。日光の直射しない民家の周りに多い。",
+   "en": "A silvery spider. Common around houses, out of direct sun.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0090",
+   "offset": "0x10FBD4",
+   "ram": "0x8037DCD4",
+   "length": 5,
+   "refs": [
+    "word:0x11111C"
+   ],
+   "jp": "シロアリ",
+   "en": "Termite",
+   "notes": ""
+  },
+  {
+   "id": "insects_0091",
+   "offset": "0x10FBDC",
+   "ram": "0x8037DCDC",
+   "length": 43,
+   "refs": [
+    "word:0x111120"
+   ],
+   "jp": "本種の和名はイエシロアリ。家など木造建築物の被害が大きい。",
+   "en": "Properly the Formosan termite. Very harmful to wooden houses.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0092",
+   "offset": "0x10FC08",
+   "ram": "0x8037DD08",
+   "length": 9,
+   "refs": [
+    "word:0x11112C"
+   ],
+   "jp": "シロスジカミキリ",
+   "en": "White-Striped Longhorn",
+   "notes": ""
+  },
+  {
+   "id": "insects_0093",
+   "offset": "0x10FC14",
+   "ram": "0x8037DD14",
+   "length": 34,
+   "refs": [
+    "word:0x111130"
+   ],
+   "jp": "クヌギやクリやヤナギの木の害虫。やや大型のカミキリムシ。",
+   "en": "A pest of oak, chestnut and willow. A fairly big longhorn beetle.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0094",
+   "offset": "0x10FC38",
+   "ram": "0x8037DD38",
+   "length": 5,
+   "refs": [
+    "word:0x11113C"
+   ],
+   "jp": "スズムシ",
+   "en": "Bell Cricket",
+   "notes": ""
+  },
+  {
+   "id": "insects_0095",
+   "offset": "0x10FC40",
+   "ram": "0x8037DD40",
+   "length": 44,
+   "refs": [
+    "word:0x111140"
+   ],
+   "jp": "コオロギ科で「リーンリーン」と鳴く音は抜群に美しい。水槽で飼われる。",
+   "en": "A cricket with a beautiful \"riin riin\" song. Kept in tanks.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0096",
+   "offset": "0x10FC6C",
+   "ram": "0x8037DD6C",
+   "length": 6,
+   "refs": [
+    "word:0x11114C"
+   ],
+   "jp": "スズメバチ",
+   "en": "Hornet",
+   "notes": ""
+  },
+  {
+   "id": "insects_0097",
+   "offset": "0x10FC74",
+   "ram": "0x8037DD74",
+   "length": 66,
+   "refs": [
+    "word:0x111150"
+   ],
+   "jp": "日本最大の蜂。攻撃的で毒量も多く、毒性も強い。刺されたらすぐに医師に診てもらう必要がある。",
+   "en": "Japan's biggest wasp. Aggressive, with lots of strong venom. If stung, see a doctor at once.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0098",
+   "offset": "0x10FCB8",
+   "ram": "0x8037DDB8",
+   "length": 4,
+   "refs": [
+    "word:0x11115C"
+   ],
+   "jp": "タガメ",
+   "en": "Giant Water Bug",
+   "notes": ""
+  },
+  {
+   "id": "insects_0099",
+   "offset": "0x10FCBC",
+   "ram": "0x8037DDBC",
+   "length": 70,
+   "refs": [
+    "word:0x111160"
+   ],
+   "jp": "前脚で魚や他の昆虫を捕獲し、養分を吸い取る水生昆虫。農薬などに弱く、最近数が激減している。",
+   "en": "Grabs fish and insects with its forelegs and sucks them dry. Hit hard by pesticides.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0100",
+   "offset": "0x10FD04",
+   "ram": "0x8037DE04",
+   "length": 5,
+   "refs": [
+    "word:0x11116C"
+   ],
+   "jp": "タマムシ",
+   "en": "Jewel Beetle",
+   "notes": ""
+  },
+  {
+   "id": "insects_0101",
+   "offset": "0x10FD0C",
+   "ram": "0x8037DE0C",
+   "length": 55,
+   "refs": [
+    "word:0x111170"
+   ],
+   "jp": "サクラの木の材質などを主食する、きれいな虫。地方では縁起のよい虫として珍重される。",
+   "en": "A beautiful beetle that eats cherry wood. Treasured as lucky in some regions.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0102",
+   "offset": "0x10FD44",
+   "ram": "0x8037DE44",
+   "length": 7,
+   "refs": [
+    "word:0x11117C"
+   ],
+   "jp": "チョウトンボ",
+   "en": "Butterfly Dragonfly",
+   "notes": ""
+  },
+  {
+   "id": "insects_0103",
+   "offset": "0x10FD4C",
+   "ram": "0x8037DE4C",
+   "length": 48,
+   "refs": [
+    "word:0x111180"
+   ],
+   "jp": "北海道を除く日本全土に生息している。濃い藍色の羽が美しいトンボ。",
+   "en": "Found all over Japan except Hokkaido. Its deep indigo wings are lovely.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0104",
+   "offset": "0x10FD7C",
+   "ram": "0x8037DE7C",
+   "length": 8,
+   "refs": [
+    "word:0x11118C"
+   ],
+   "jp": "ツクツクボウシ",
+   "en": "Tsukutsuku Cicada",
+   "notes": ""
+  },
+  {
+   "id": "insects_0105",
+   "offset": "0x10FD84",
+   "ram": "0x8037DE84",
+   "length": 34,
+   "refs": [
+    "word:0x111190"
+   ],
+   "jp": "「ツクツクボーシ」と鳴く。体表には金色の微毛がある。",
+   "en": "Sings \"tsuku-tsuku-boshi.\" Its body has fine golden hairs.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0106",
+   "offset": "0x10FDA8",
+   "ram": "0x8037DEA8",
+   "length": 5,
+   "refs": [
+    "word:0x11119C"
+   ],
+   "jp": "ドクグモ",
+   "en": "Tarantula",
+   "notes": ""
+  },
+  {
+   "id": "insects_0107",
+   "offset": "0x10FDB0",
+   "ram": "0x8037DEB0",
+   "length": 66,
+   "refs": [
+    "word:0x1111A0"
+   ],
+   "jp": "英名タランチュラ。本来は亜熱帯及び熱帯に生息。外見に似合わずおとなしく、致死毒は持たない。",
+   "en": "Lives in the tropics and subtropics. Calmer than it looks, and its venom isn't deadly.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0108",
+   "offset": "0x10FDF4",
+   "ram": "0x8037DEF4",
+   "length": 8,
+   "refs": [
+    "word:0x1111AC"
+   ],
+   "jp": "トノサマバッタ",
+   "en": "Migratory Locust",
+   "notes": ""
+  },
+  {
+   "id": "insects_0109",
+   "offset": "0x10FDFC",
+   "ram": "0x8037DEFC",
+   "length": 68,
+   "refs": [
+    "word:0x1111B0"
+   ],
+   "jp": "幼生期の個体密集度が高いと群生相という長距離飛行型に成長し、農作物に打撃を与える。",
+   "en": "When young are crowded, they grow into long-range swarmers that ravage crops.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0110",
+   "offset": "0x10FE40",
+   "ram": "0x8037DF40",
+   "length": 8,
+   "refs": [
+    "word:0x1111BC"
+   ],
+   "jp": "ナガコガネグモ",
+   "en": "Wasp Spider",
+   "notes": ""
+  },
+  {
+   "id": "insects_0111",
+   "offset": "0x10FE48",
+   "ram": "0x8037DF48",
+   "length": 40,
+   "refs": [
+    "word:0x1111C0"
+   ],
+   "jp": "田園などに巣を張って生息している。雄の体色はきれいではない。",
+   "en": "Builds webs in fields and paddies. The male's colors aren't pretty.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0112",
+   "offset": "0x10FE70",
+   "ram": "0x8037DF70",
+   "length": 11,
+   "refs": [
+    "word:0x1111CC"
+   ],
+   "jp": "ナナホシテントウムシ",
+   "en": "7-Spot Ladybug",
+   "notes": ""
+  },
+  {
+   "id": "insects_0113",
+   "offset": "0x10FE7C",
+   "ram": "0x8037DF7C",
+   "length": 42,
+   "refs": [
+    "word:0x1111D0"
+   ],
+   "jp": "成虫、幼虫ともにアブラムシを捕食する。日本全土に生息する。",
+   "en": "Adults and larvae both eat aphids. Found all over Japan.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0114",
+   "offset": "0x10FEA8",
+   "ram": "0x8037DFA8",
+   "length": 9,
+   "refs": [
+    "word:0x1111DC"
+   ],
+   "jp": "ナミテントウムシ",
+   "en": "Asian Ladybug",
+   "notes": ""
+  },
+  {
+   "id": "insects_0115",
+   "offset": "0x10FEB4",
+   "ram": "0x8037DFB4",
+   "length": 63,
+   "refs": [
+    "word:0x1111E0"
+   ],
+   "jp": "個体の紋様に変化が多い。成虫と幼虫がともにアブラムシを捕食する。集団で冬眠し越冬する。",
+   "en": "Its spots vary a lot. Adults and larvae eat aphids. Winters in groups.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0116",
+   "offset": "0x10FEF4",
+   "ram": "0x8037DFF4",
+   "length": 9,
+   "refs": [
+    "word:0x1111EC"
+   ],
+   "jp": "ニホンアカガエル",
+   "en": "Japanese Brown Frog",
+   "notes": ""
+  },
+  {
+   "id": "insects_0117",
+   "offset": "0x10FF00",
+   "ram": "0x8037E000",
+   "length": 61,
+   "refs": [
+    "word:0x1111F0"
+   ],
+   "jp": "体色は鮮やかな朱色で、草地・湿地・田などに多く見られる。陸生小型昆虫などを捕食。",
+   "en": "Bright orange-red; common in grass, wetlands and paddies. Eats small land insects.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0118",
+   "offset": "0x10FF40",
+   "ram": "0x8037E040",
+   "length": 7,
+   "refs": [
+    "word:0x1111FC"
+   ],
+   "jp": "ニイニイゼミ",
+   "en": "Kaempfer Cicada",
+   "notes": ""
+  },
+  {
+   "id": "insects_0119",
+   "offset": "0x10FF48",
+   "ram": "0x8037E048",
+   "length": 50,
+   "refs": [
+    "word:0x111200"
+   ],
+   "jp": "やや小型のセミで、日本全土に生息。成虫は梅雨あけ時期に姿を現わす。",
+   "en": "A smallish cicada found all over Japan. Adults appear as the rainy season ends.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0120",
+   "offset": "0x10FF7C",
+   "ram": "0x8037E07C",
+   "length": 9,
+   "refs": [
+    "word:0x11120C"
+   ],
+   "jp": "ノコギリクワガタ",
+   "en": "Saw Stag Beetle",
+   "notes": ""
+  },
+  {
+   "id": "insects_0121",
+   "offset": "0x10FF88",
+   "ram": "0x8037E088",
+   "length": 44,
+   "refs": [
+    "word:0x111210"
+   ],
+   "jp": "クワガタムシ科の中で最も人気がある種。赤褐色の体色がカッコイイ。",
+   "en": "The most popular stag beetle. Its red-brown body is so cool.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0122",
+   "offset": "0x10FFB4",
+   "ram": "0x8037E0B4",
+   "length": 3,
+   "refs": [
+    "word:0x11121C"
+   ],
+   "jp": "ハエ",
+   "en": "Fly",
+   "notes": "real text (was false junk SKIP)"
+  },
+  {
+   "id": "insects_0123",
+   "offset": "0x10FFB8",
+   "ram": "0x8037E0B8",
+   "length": 44,
+   "refs": [
+    "word:0x111220"
+   ],
+   "jp": "本種の和名はキンバエである。青緑色や黄緑色の強い光沢がある。",
+   "en": "Properly the green bottle fly. Shiny blue-green or yellow-green.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0124",
+   "offset": "0x10FFE4",
+   "ram": "0x8037E0E4",
+   "length": 6,
+   "refs": [
+    "word:0x11122C"
+   ],
+   "jp": "ハサミムシ",
+   "en": "Earwig",
+   "notes": ""
+  },
+  {
+   "id": "insects_0125",
+   "offset": "0x10FFEC",
+   "ram": "0x8037E0EC",
+   "length": 60,
+   "refs": [
+    "word:0x111230"
+   ],
+   "jp": "母虫は冬に産卵し卵の世話をする。卵からかえった幼虫は、しばらくの後、母虫を食べてしまう。",
+   "en": "The mother lays eggs in winter and guards them. The hatchlings later eat their mother.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0126",
+   "offset": "0x110028",
+   "ram": "0x8037E128",
+   "length": 6,
+   "refs": [
+    "word:0x11123C"
+   ],
+   "jp": "ハンミョウ",
+   "en": "Tiger Beetle",
+   "notes": ""
+  },
+  {
+   "id": "insects_0127",
+   "offset": "0x110030",
+   "ram": "0x8037E130",
+   "length": 60,
+   "refs": [
+    "word:0x111240"
+   ],
+   "jp": "美しき肉食虫。山道などで人が歩く前方に飛んでは、とまる姿からミチオシエという別名を持つ。",
+   "en": "A beautiful predator. It flies just ahead of hikers and lands, so it's called \"guide.\"",
+   "notes": ""
+  },
+  {
+   "id": "insects_0128",
+   "offset": "0x11006C",
+   "ram": "0x8037E16C",
+   "length": 5,
+   "refs": [
+    "word:0x11124C"
+   ],
+   "jp": "ヒグラシ",
+   "en": "Evening Cicada",
+   "notes": ""
+  },
+  {
+   "id": "insects_0129",
+   "offset": "0x110074",
+   "ram": "0x8037E174",
+   "length": 69,
+   "refs": [
+    "word:0x111250"
+   ],
+   "jp": "日本全土に生息する。他のセミよりも羽と比べて腹部が長い。朝と夕方に鳴くので情緒的で印象深い。",
+   "en": "Long-bodied for its wings. Sings at dawn and dusk; deeply evocative.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0130",
+   "offset": "0x1100BC",
+   "ram": "0x8037E1BC",
+   "length": 6,
+   "refs": [
+    "word:0x11125C"
+   ],
+   "jp": "ヒシバッタ",
+   "en": "Pygmy Grasshopper",
+   "notes": ""
+  },
+  {
+   "id": "insects_0131",
+   "offset": "0x1100C4",
+   "ram": "0x8037E1C4",
+   "length": 53,
+   "refs": [
+    "word:0x111260"
+   ],
+   "jp": "日本全土に生息する小型のバッタ。体色は個体変化があり、多種多様ある。",
+   "en": "A small grasshopper found all over Japan. Colors vary a great deal.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0132",
+   "offset": "0x1100FC",
+   "ram": "0x8037E1FC",
+   "length": 5,
+   "refs": [
+    "word:0x11126C"
+   ],
+   "jp": "スッポン",
+   "en": "Softshell Turtle",
+   "notes": ""
+  },
+  {
+   "id": "insects_0133",
+   "offset": "0x110104",
+   "ram": "0x8037E204",
+   "length": 60,
+   "refs": [
+    "word:0x111270"
+   ],
+   "jp": "食用・薬用として、日本各地で盛んに養殖されている。食性は動物質を好む、肉食性。",
+   "en": "Widely farmed for food and medicine. A meat eater.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0134",
+   "offset": "0x110140",
+   "ram": "0x8037E240",
+   "length": 5,
+   "refs": [
+    "word:0x11127C"
+   ],
+   "jp": "フナムシ",
+   "en": "Sea Slater",
+   "notes": ""
+  },
+  {
+   "id": "insects_0135",
+   "offset": "0x110148",
+   "ram": "0x8037E248",
+   "length": 66,
+   "refs": [
+    "word:0x111280"
+   ],
+   "jp": "防波堤や磯の岩場などにすむ陸上生活者で、群れで徘徊し、餌をあさる。卵胎生。魚の餌にもなる。",
+   "en": "Roams breakwaters and rocks in groups, scavenging. Bears live young. Also fish bait.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0136",
+   "offset": "0x11018C",
+   "ram": "0x8037E28C",
+   "length": 7,
+   "refs": [
+    "word:0x11128C"
+   ],
+   "jp": "フンコロガシ",
+   "en": "Dung Beetle",
+   "notes": ""
+  },
+  {
+   "id": "insects_0137",
+   "offset": "0x110194",
+   "ram": "0x8037E294",
+   "length": 49,
+   "refs": [
+    "word:0x111290"
+   ],
+   "jp": "正式和名ゴホンダイコクコガネと言う。牛や鹿などの糞を好んで食べるコガネムシ。",
+   "en": "Properly the five-horned dung beetle. Loves cow and deer dung.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0138",
+   "offset": "0x1101C8",
+   "ram": "0x8037E2C8",
+   "length": 7,
+   "refs": [
+    "word:0x11129C"
+   ],
+   "jp": "ヘイケボタル",
+   "en": "Heike Firefly",
+   "notes": ""
+  },
+  {
+   "id": "insects_0139",
+   "offset": "0x1101D0",
+   "ram": "0x8037E2D0",
+   "length": 62,
+   "refs": [
+    "word:0x1112A0"
+   ],
+   "jp": "サイズこそゲンジボタルに劣るが代表的なホタル。卵・幼虫・蛹も発光する。最近数が激減している。",
+   "en": "Smaller than the Genji firefly; all stages glow. Its numbers are falling fast.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0140",
+   "offset": "0x110210",
+   "ram": "0x8037E310",
+   "length": 6,
+   "refs": [
+    "word:0x1112AC"
+   ],
+   "jp": "ヘビトンボ",
+   "en": "Dobsonfly",
+   "notes": ""
+  },
+  {
+   "id": "insects_0141",
+   "offset": "0x110218",
+   "ram": "0x8037E318",
+   "length": 45,
+   "refs": [
+    "word:0x1112B0"
+   ],
+   "jp": "ムカデに似る幼虫のマゴタロウムシは、子供のカンの虫に効く薬とされている。",
+   "en": "Its centipede-like larva is a folk cure for children's tantrums.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0142",
+   "offset": "0x110248",
+   "ram": "0x8037E348",
+   "length": 8,
+   "refs": [
+    "word:0x1112BC"
+   ],
+   "jp": "マイマイカブリ",
+   "en": "Snail-Eater Beetle",
+   "notes": ""
+  },
+  {
+   "id": "insects_0143",
+   "offset": "0x110250",
+   "ram": "0x8037E350",
+   "length": 37,
+   "refs": [
+    "word:0x1112C0"
+   ],
+   "jp": "和名のマイマイはカタツムリの事で、主にカタツムリを捕食する。",
+   "en": "Maimai means snail, and snails are mainly what it eats.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0144",
+   "offset": "0x110278",
+   "ram": "0x8037E378",
+   "length": 5,
+   "refs": [
+    "word:0x1112CC"
+   ],
+   "jp": "マツムシ",
+   "en": "Pine Cricket",
+   "notes": ""
+  },
+  {
+   "id": "insects_0145",
+   "offset": "0x110280",
+   "ram": "0x8037E380",
+   "length": 43,
+   "refs": [
+    "word:0x1112D0"
+   ],
+   "jp": "乾いた草地に生息し、「チンチロリン」と美しく鋭く鳴く。コオロギ科。",
+   "en": "Lives in dry grass and sings a sharp, lovely \"chin-chirorin.\" A cricket.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0146",
+   "offset": "0x1102AC",
+   "ram": "0x8037E3AC",
+   "length": 10,
+   "refs": [
+    "word:0x1112DC"
+   ],
+   "jp": "アメリカシロヒトリ",
+   "en": "Fall Webworm Moth",
+   "notes": ""
+  },
+  {
+   "id": "insects_0147",
+   "offset": "0x1102B8",
+   "ram": "0x8037E3B8",
+   "length": 45,
+   "refs": [
+    "word:0x1112E0"
+   ],
+   "jp": "サクラやカキなどの樹木に見られるガ。成虫は白く美しいが、触るとかぶれる。",
+   "en": "A moth found on cherry and persimmon trees. White and pretty, but it gives a rash.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0148",
+   "offset": "0x1102E8",
+   "ram": "0x8037E3E8",
+   "length": 7,
+   "refs": [
+    "word:0x1112EC"
+   ],
+   "jp": "ミズカマキリ",
+   "en": "Water Stick Insect",
+   "notes": ""
+  },
+  {
+   "id": "insects_0149",
+   "offset": "0x1102F0",
+   "ram": "0x8037E3F0",
+   "length": 47,
+   "refs": [
+    "word:0x1112F0"
+   ],
+   "jp": "尻から長い呼吸官を出し、息をする水生昆虫。九州以北に生息。",
+   "en": "A water bug that breathes through a long tail tube. Kyushu and north.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0150",
+   "offset": "0x110320",
+   "ram": "0x8037E420",
+   "length": 5,
+   "refs": [
+    "word:0x1112FC"
+   ],
+   "jp": "ミツバチ",
+   "en": "Honeybee",
+   "notes": ""
+  },
+  {
+   "id": "insects_0151",
+   "offset": "0x110328",
+   "ram": "0x8037E428",
+   "length": 59,
+   "refs": [
+    "word:0x111300"
+   ],
+   "jp": "木の洞や土中の隙間に巣をつくって、集団行動する。一回刺すと針が抜けて死んでしまう。",
+   "en": "Nests in hollows and gaps in the ground, in colonies. It dies after stinging once.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0152",
+   "offset": "0x110364",
+   "ram": "0x8037E464",
+   "length": 10,
+   "refs": [
+    "word:0x11130C"
+   ],
+   "jp": "ミヤマカラスアゲハ",
+   "en": "Alpine Swallowtail",
+   "notes": ""
+  },
+  {
+   "id": "insects_0153",
+   "offset": "0x110370",
+   "ram": "0x8037E470",
+   "length": 40,
+   "refs": [
+    "word:0x111310"
+   ],
+   "jp": "グリーンの光沢が美しいチョウで、カラスアゲハと混同される事がある。",
+   "en": "A lovely green-sheened butterfly, often mixed up with its cousin.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0154",
+   "offset": "0x110398",
+   "ram": "0x8037E498",
+   "length": 8,
+   "refs": [
+    "word:0x11131C"
+   ],
+   "jp": "ミヤマクワガタ",
+   "en": "Miyama Stag Beetle",
+   "notes": ""
+  },
+  {
+   "id": "insects_0155",
+   "offset": "0x1103A0",
+   "ram": "0x8037E4A0",
+   "length": 47,
+   "refs": [
+    "word:0x111320"
+   ],
+   "jp": "ノコギリクワガタと同様、人気の高いクワガタムシである。クヌギの木によく集まる。",
+   "en": "A popular stag beetle like the saw stag. Gathers on oak trees.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0156",
+   "offset": "0x1103D0",
+   "ram": "0x8037E4D0",
+   "length": 7,
+   "refs": [
+    "word:0x11132C"
+   ],
+   "jp": "ミンミンゼミ",
+   "en": "Robust Cicada",
+   "notes": ""
+  },
+  {
+   "id": "insects_0157",
+   "offset": "0x1103D8",
+   "ram": "0x8037E4D8",
+   "length": 48,
+   "refs": [
+    "word:0x111330"
+   ],
+   "jp": "「ミーン　ミンミン」と鳴く。体型は太く短く、鮮緑色の地に黒色斑がある。",
+   "en": "Sings \"miin min-min.\" Short and stout, bright green with black spots.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0158",
+   "offset": "0x110408",
+   "ram": "0x8037E508",
+   "length": 7,
+   "refs": [
+    "word:0x11133C"
+   ],
+   "jp": "ムカシトンボ",
+   "en": "Relict Dragonfly",
+   "notes": ""
+  },
+  {
+   "id": "insects_0159",
+   "offset": "0x110410",
+   "ram": "0x8037E510",
+   "length": 40,
+   "refs": [
+    "word:0x111340"
+   ],
+   "jp": "「生きている化石」とも呼ばれる。食物の中に卵を産み付ける。",
+   "en": "Called a \"living fossil.\" Lays its eggs inside plants.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0160",
+   "offset": "0x110438",
+   "ram": "0x8037E538",
+   "length": 4,
+   "refs": [
+    "word:0x11134C"
+   ],
+   "jp": "ムカデ",
+   "en": "Centipede",
+   "notes": ""
+  },
+  {
+   "id": "insects_0161",
+   "offset": "0x11043C",
+   "ram": "0x8037E53C",
+   "length": 54,
+   "refs": [
+    "word:0x111350"
+   ],
+   "jp": "湿った土中や枯れ草の下に生息している。刺されると激痛が走るので注意を要する。",
+   "en": "Lives in damp soil and under dead grass. Its bite is very painful; be careful.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0162",
+   "offset": "0x110474",
+   "ram": "0x8037E574",
+   "length": 7,
+   "refs": [
+    "word:0x11135C"
+   ],
+   "jp": "モンカゲロウ",
+   "en": "Mayfly",
+   "notes": ""
+  },
+  {
+   "id": "insects_0163",
+   "offset": "0x11047C",
+   "ram": "0x8037E57C",
+   "length": 49,
+   "refs": [
+    "word:0x111360"
+   ],
+   "jp": "幼虫は、川底の砂の中で育つ。羽化し生殖活動が終わると死んでしまう。",
+   "en": "Larvae grow in riverbed sand. Adults die once they have bred.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0164",
+   "offset": "0x1104B0",
+   "ram": "0x8037E5B0",
+   "length": 7,
+   "refs": [
+    "word:0x11136C"
+   ],
+   "jp": "モンキチョウ",
+   "en": "Clouded Yellow",
+   "notes": ""
+  },
+  {
+   "id": "insects_0165",
+   "offset": "0x1104B8",
+   "ram": "0x8037E5B8",
+   "length": 43,
+   "refs": [
+    "word:0x111370"
+   ],
+   "jp": "シロツメクサなどマメ科の植物周りに多く見られる。別名オツネンチョウ。",
+   "en": "Common around clover and other legumes. Also called otsunen-cho.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0166",
+   "offset": "0x1104E4",
+   "ram": "0x8037E5E4",
+   "length": 8,
+   "refs": [
+    "word:0x11137C"
+   ],
+   "jp": "モンシロチョウ",
+   "en": "Cabbage White",
+   "notes": ""
+  },
+  {
+   "id": "insects_0167",
+   "offset": "0x1104EC",
+   "ram": "0x8037E5EC",
+   "length": 48,
+   "refs": [
+    "word:0x111380"
+   ],
+   "jp": "幼虫はキャベツの害虫として嫌われている。日当たりのよい場所を好み生息。",
+   "en": "Its caterpillar is a hated cabbage pest. Likes sunny places.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0168",
+   "offset": "0x11051C",
+   "ram": "0x8037E61C",
+   "length": 3,
+   "refs": [
+    "word:0x11138C"
+   ],
+   "jp": "ヤゴ",
+   "en": "Dragonfly Nymph",
+   "notes": "real text (was false junk SKIP)"
+  },
+  {
+   "id": "insects_0169",
+   "offset": "0x110520",
+   "ram": "0x8037E620",
+   "length": 42,
+   "refs": [
+    "word:0x111390"
+   ],
+   "jp": "水生昆虫でトンボの幼虫。鋭いアゴで獲物を捕らえる肉食性。",
+   "en": "A dragonfly larva living in water. Grabs prey with sharp jaws.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0170",
+   "offset": "0x11054C",
+   "ram": "0x8037E64C",
+   "length": 4,
+   "refs": [
+    "word:0x11139C"
+   ],
+   "jp": "ヤブカ",
+   "en": "Mosquito",
+   "notes": ""
+  },
+  {
+   "id": "insects_0171",
+   "offset": "0x110550",
+   "ram": "0x8037E650",
+   "length": 48,
+   "refs": [
+    "word:0x1113A0"
+   ],
+   "jp": "日本全土に生息し、本種の和名をヒトスジシマカと呼ぶ。刺されるとかゆい。",
+   "en": "Properly the Asian tiger mosquito. Found all over Japan. Its bite itches.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0172",
+   "offset": "0x110580",
+   "ram": "0x8037E680",
+   "length": 12,
+   "refs": [
+    "word:0x1113AC"
+   ],
+   "jp": "カブトムシ　ヨウチュウ",
+   "en": "Rhino Beetle Larva",
+   "notes": ""
+  },
+  {
+   "id": "insects_0173",
+   "offset": "0x11058C",
+   "ram": "0x8037E68C",
+   "length": 48,
+   "refs": [
+    "word:0x1113B0"
+   ],
+   "jp": "幼虫にも成虫のような大きなアゴがあり、たい肥や腐植土をかみくだいて食べる。",
+   "en": "Even the larva has big jaws; it munches compost and leaf mold.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0174",
+   "offset": "0x1105BC",
+   "ram": "0x8037E6BC",
+   "length": 10,
+   "refs": [
+    "word:0x1113BC"
+   ],
+   "jp": "カブトムシ　サナギ",
+   "en": "Rhino Beetle Pupa",
+   "notes": ""
+  },
+  {
+   "id": "insects_0175",
+   "offset": "0x1105C8",
+   "ram": "0x8037E6C8",
+   "length": 40,
+   "refs": [
+    "word:0x1113C0"
+   ],
+   "jp": "雄のサナギにはすでにツノがある。土の中で頭を上にしてじっとしている。",
+   "en": "Male pupae already have horns. It rests head-up in the soil.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0176",
+   "offset": "0x1105F0",
+   "ram": "0x8037E6F0",
+   "length": 10,
+   "refs": [
+    "word:0x1113CC"
+   ],
+   "jp": "カブトムシ　タマゴ",
+   "en": "Rhino Beetle Egg",
+   "notes": ""
+  },
+  {
+   "id": "insects_0177",
+   "offset": "0x1105FC",
+   "ram": "0x8037E6FC",
+   "length": 3,
+   "refs": [
+    "word:0x1113D0"
+   ],
+   "jp": "なし",
+   "en": "None",
+   "notes": "real text (was false junk SKIP)"
+  },
+  {
+   "id": "insects_0178",
+   "offset": "0x110600",
+   "ram": "0x8037E700",
+   "length": 7,
+   "refs": [
+    "word:0x1113DC"
+   ],
+   "jp": "ミヤマシジミ",
+   "en": "Silver-Studded Blue",
+   "notes": ""
+  },
+  {
+   "id": "insects_0179",
+   "offset": "0x110608",
+   "ram": "0x8037E708",
+   "length": 56,
+   "refs": [
+    "word:0x1113E0"
+   ],
+   "jp": "平地から山地にかけて比較的広い範囲に生息していたが、現在絶滅の危機にある。",
+   "en": "Once widespread from plains to mountains, now endangered.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0180",
+   "offset": "0x110640",
+   "ram": "0x8037E740",
+   "length": 9,
+   "refs": [
+    "word:0x1113EC"
+   ],
+   "jp": "ウスバシロチョウ",
+   "en": "Clouded Apollo",
+   "notes": ""
+  },
+  {
+   "id": "insects_0181",
+   "offset": "0x11064C",
+   "ram": "0x8037E74C",
+   "length": 43,
+   "refs": [
+    "word:0x1113F0"
+   ],
+   "jp": "日本全土に生息し、樹林周辺の開けた草地を緩やかに飛ぶ。",
+   "en": "Found all over Japan; drifts slowly over grassy clearings by woods.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0182",
+   "offset": "0x110678",
+   "ram": "0x8037E778",
+   "length": 7,
+   "refs": [
+    "word:0x1113FC"
+   ],
+   "jp": "ミドリシジミ",
+   "en": "Green Hairstreak",
+   "notes": ""
+  },
+  {
+   "id": "insects_0183",
+   "offset": "0x110680",
+   "ram": "0x8037E780",
+   "length": 52,
+   "refs": [
+    "word:0x111400"
+   ],
+   "jp": "日本産チョウの中で、最も注目を浴びている群の一つ。通称ゼフィルスと呼ばれる。",
+   "en": "One of Japan's most admired butterflies, known as the Zephyrus.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0184",
+   "offset": "0x1106B4",
+   "ram": "0x8037E7B4",
+   "length": 10,
+   "refs": [
+    "word:0x11140C"
+   ],
+   "jp": "ウラギンヒョウモン",
+   "en": "Silver Fritillary",
+   "notes": ""
+  },
+  {
+   "id": "insects_0185",
+   "offset": "0x1106C0",
+   "ram": "0x8037E7C0",
+   "length": 41,
+   "refs": [
+    "word:0x111410"
+   ],
+   "jp": "幼虫はスミレ科のスミレ属各種を食べる。日本全土に生息。",
+   "en": "Its caterpillars eat violets. Found all over Japan.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0186",
+   "offset": "0x1106EC",
+   "ram": "0x8037E7EC",
+   "length": 6,
+   "refs": [
+    "word:0x11141C"
+   ],
+   "jp": "カワトンボ",
+   "en": "Damselfly",
+   "notes": ""
+  },
+  {
+   "id": "insects_0187",
+   "offset": "0x1106F4",
+   "ram": "0x8037E7F4",
+   "length": 53,
+   "refs": [
+    "word:0x111420"
+   ],
+   "jp": "生息域は広く、幼虫は水生昆虫などを捕食する。やや上流域に多く見られる。",
+   "en": "Widespread; the larvae eat water insects. Common in upper streams.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0188",
+   "offset": "0x11072C",
+   "ram": "0x8037E82C",
+   "length": 9,
+   "refs": [
+    "word:0x11142C"
+   ],
+   "jp": "イチモンジセセリ",
+   "en": "Rice Skipper",
+   "notes": ""
+  },
+  {
+   "id": "insects_0189",
+   "offset": "0x110738",
+   "ram": "0x8037E838",
+   "length": 57,
+   "refs": [
+    "word:0x111430"
+   ],
+   "jp": "日本全土によく見られ、セセリチョウの代表格。幼虫はイネ科植物各種を主食とする。",
+   "en": "Common all over Japan; the classic skipper. Larvae eat grasses.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0190",
+   "offset": "0x110774",
+   "ram": "0x8037E874",
+   "length": 8,
+   "refs": [
+    "word:0x11143C"
+   ],
+   "jp": "ゴマダラチョウ",
+   "en": "Hamadryad",
+   "notes": ""
+  },
+  {
+   "id": "insects_0191",
+   "offset": "0x11077C",
+   "ram": "0x8037E87C",
+   "length": 47,
+   "refs": [
+    "word:0x111440"
+   ],
+   "jp": "成虫は年2回発生し、5月から8月頃見られる。日本全土に生息。",
+   "en": "Adults appear twice a year, seen May to August. Found all over Japan.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0192",
+   "offset": "0x1107AC",
+   "ram": "0x8037E8AC",
+   "length": 9,
+   "refs": [
+    "word:0x11144C"
+   ],
+   "jp": "ベニホンヤドカリ",
+   "en": "Red Hermit Crab",
+   "notes": ""
+  },
+  {
+   "id": "insects_0193",
+   "offset": "0x1107B8",
+   "ram": "0x8037E8B8",
+   "length": 54,
+   "refs": [
+    "word:0x111450"
+   ],
+   "jp": "水深10ー100ｍに生息する甲長2㎝ほどのヤドカリ。ホンヤドカリ科で体色は赤褐色。",
+   "en": "A hermit crab about 2 cm long, living 10-100 m deep. Red-brown.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0194",
+   "offset": "0x1107F0",
+   "ram": "0x8037E8F0",
+   "length": 9,
+   "refs": [
+    "word:0x11145C"
+   ],
+   "jp": "ナミテントウムシ",
+   "en": "Asian Ladybug",
+   "notes": ""
+  },
+  {
+   "id": "insects_0195",
+   "offset": "0x1107FC",
+   "ram": "0x8037E8FC",
+   "length": 63,
+   "refs": [
+    "word:0x111460"
+   ],
+   "jp": "個体の紋様に変化が多い。成虫と幼虫がともにアブラムシを捕食する。集団で冬眠し越冬する。",
+   "en": "Its spots vary a lot. Adults and larvae eat aphids. Winters in groups.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0196",
+   "offset": "0x11083C",
+   "ram": "0x8037E93C",
+   "length": 9,
+   "refs": [
+    "word:0x11146C"
+   ],
+   "jp": "ナミテントウムシ",
+   "en": "Asian Ladybug",
+   "notes": ""
+  },
+  {
+   "id": "insects_0197",
+   "offset": "0x110848",
+   "ram": "0x8037E948",
+   "length": 63,
+   "refs": [
+    "word:0x111470"
+   ],
+   "jp": "個体の紋様に変化が多い。成虫と幼虫がともにアブラムシを捕食する。集団で冬眠し越冬する。",
+   "en": "Its spots vary a lot. Adults and larvae eat aphids. Winters in groups.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0198",
+   "offset": "0x110888",
+   "ram": "0x8037E988",
+   "length": 9,
+   "refs": [
+    "word:0x11147C"
+   ],
+   "jp": "ナミテントウムシ",
+   "en": "Asian Ladybug",
+   "notes": ""
+  },
+  {
+   "id": "insects_0199",
+   "offset": "0x110894",
+   "ram": "0x8037E994",
+   "length": 63,
+   "refs": [
+    "word:0x111480"
+   ],
+   "jp": "個体の紋様に変化が多い。成虫と幼虫がともにアブラムシを捕食する。集団で冬眠し越冬する。",
+   "en": "Its spots vary a lot. Adults and larvae eat aphids. Winters in groups.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0200",
+   "offset": "0x1108D4",
+   "ram": "0x8037E9D4",
+   "length": 9,
+   "refs": [
+    "word:0x11148C"
+   ],
+   "jp": "ナミテントウムシ",
+   "en": "Asian Ladybug",
+   "notes": ""
+  },
+  {
+   "id": "insects_0201",
+   "offset": "0x1108E0",
+   "ram": "0x8037E9E0",
+   "length": 63,
+   "refs": [
+    "word:0x111490"
+   ],
+   "jp": "個体の紋様に変化が多い。成虫と幼虫がともにアブラムシを捕食する。集団で冬眠し越冬する。",
+   "en": "Its spots vary a lot. Adults and larvae eat aphids. Winters in groups.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0202",
+   "offset": "0x110920",
+   "ram": "0x8037EA20",
+   "length": 9,
+   "refs": [
+    "word:0x11149C"
+   ],
+   "jp": "ナミテントウムシ",
+   "en": "Asian Ladybug",
+   "notes": ""
+  },
+  {
+   "id": "insects_0203",
+   "offset": "0x11092C",
+   "ram": "0x8037EA2C",
+   "length": 63,
+   "refs": [
+    "word:0x1114A0"
+   ],
+   "jp": "個体の紋様に変化が多い。成虫と幼虫がともにアブラムシを捕食する。集団で冬眠し越冬する。",
+   "en": "Its spots vary a lot. Adults and larvae eat aphids. Winters in groups.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0204",
+   "offset": "0x11096C",
+   "ram": "0x8037EA6C",
+   "length": 9,
+   "refs": [
+    "word:0x1114AC"
+   ],
+   "jp": "カメノコテントウ",
+   "en": "Tortoise Ladybug",
+   "notes": ""
+  },
+  {
+   "id": "insects_0205",
+   "offset": "0x110978",
+   "ram": "0x8037EA78",
+   "length": 49,
+   "refs": [
+    "word:0x1114B0"
+   ],
+   "jp": "5月ー10月によく見られる。肉食獰猛でクルミハムシの幼虫を主食としている。",
+   "en": "Seen May to October. A fierce predator that eats walnut leaf beetle larvae.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0206",
+   "offset": "0x1109AC",
+   "ram": "0x8037EAAC",
+   "length": 7,
+   "refs": [
+    "word:0x1114BC"
+   ],
+   "jp": "クワカミキリ",
+   "en": "Mulberry Longhorn",
+   "notes": ""
+  },
+  {
+   "id": "insects_0207",
+   "offset": "0x1109B4",
+   "ram": "0x8037EAB4",
+   "length": 50,
+   "refs": [
+    "word:0x1114C0"
+   ],
+   "jp": "本州から九州にかけて分布している。幼虫はクルミ類やイチジクなどを食い荒らす。",
+   "en": "Found from Honshu to Kyushu. Its larvae ravage walnut and fig trees.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0208",
+   "offset": "0x1109E8",
+   "ram": "0x8037EAE8",
+   "length": 7,
+   "refs": [
+    "word:0x1114CC"
+   ],
+   "jp": "アサギマダラ",
+   "en": "Chestnut Tiger",
+   "notes": ""
+  },
+  {
+   "id": "insects_0209",
+   "offset": "0x1109F0",
+   "ram": "0x8037EAF0",
+   "length": 53,
+   "refs": [
+    "word:0x1114D0"
+   ],
+   "jp": "気温の上昇とともに長距離移動をする種。気温の低下に伴い南方に移動。",
+   "en": "Migrates long distances as it warms, then moves south as it cools.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0210",
+   "offset": "0x110A28",
+   "ram": "0x8037EB28",
+   "length": 8,
+   "refs": [
+    "word:0x1114DC"
+   ],
+   "jp": "チョウ　タマゴ",
+   "en": "Butterfly Egg",
+   "notes": ""
+  },
+  {
+   "id": "insects_0211",
+   "offset": "0x110A30",
+   "ram": "0x8037EB30",
+   "length": 3,
+   "refs": [
+    "word:0x1114E0"
+   ],
+   "jp": "なし",
+   "en": "None",
+   "notes": "real text (was false junk SKIP)"
+  },
+  {
+   "id": "insects_0212",
+   "offset": "0x110A34",
+   "ram": "0x8037EB34",
+   "length": 8,
+   "refs": [
+    "word:0x1114EC"
+   ],
+   "jp": "オオイチモンジ",
+   "en": "Poplar Admiral",
+   "notes": ""
+  },
+  {
+   "id": "insects_0213",
+   "offset": "0x110A3C",
+   "ram": "0x8037EB3C",
+   "length": 56,
+   "refs": [
+    "word:0x1114F0"
+   ],
+   "jp": "本州では渓谷域などに生息している。現在、絶滅の危機にあり、保護が必要な種。",
+   "en": "Lives in valleys on Honshu. Endangered and in need of protection.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0214",
+   "offset": "0x110A74",
+   "ram": "0x8037EB74",
+   "length": 8,
+   "refs": [
+    "word:0x1114FC"
+   ],
+   "jp": "トノサマガエル",
+   "en": "Pond Frog",
+   "notes": ""
+  },
+  {
+   "id": "insects_0215",
+   "offset": "0x110A7C",
+   "ram": "0x8037EB7C",
+   "length": 46,
+   "refs": [
+    "word:0x111500"
+   ],
+   "jp": "池や田によく見られる。小型昆虫などを捕食している。ダルマガエルに似る。",
+   "en": "Common in ponds and paddies. Eats small insects. Looks like the Daruma frog.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0216",
+   "offset": "0x110AAC",
+   "ram": "0x8037EBAC",
+   "length": 6,
+   "refs": [
+    "word:0x11150C"
+   ],
+   "jp": "アマガエル",
+   "en": "Tree Frog",
+   "notes": ""
+  },
+  {
+   "id": "insects_0217",
+   "offset": "0x110AB4",
+   "ram": "0x8037EBB4",
+   "length": 62,
+   "refs": [
+    "word:0x111510"
+   ],
+   "jp": "小型昆虫などを捕食し、水田や湿地などに多く見られる。環境に応じて体色変化が著しい。",
+   "en": "Eats small insects; common in paddies and wetlands. Changes color to match its surroundings.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0218",
+   "offset": "0x110AF4",
+   "ram": "0x8037EBF4",
+   "length": 5,
+   "refs": [
+    "word:0x11151C"
+   ],
+   "jp": "クサガメ",
+   "en": "Reeves' Turtle",
+   "notes": ""
+  },
+  {
+   "id": "insects_0219",
+   "offset": "0x110AFC",
+   "ram": "0x8037EBFC",
+   "length": 55,
+   "refs": [
+    "word:0x111520"
+   ],
+   "jp": "池や沼などの土中に生息している。エビや小魚などを捕食している肉食性。イシガメ科。",
+   "en": "Lives in the mud of ponds and marshes. A predator of shrimp and small fish.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0220",
+   "offset": "0x110B34",
+   "ram": "0x8037EC34",
+   "length": 6,
+   "refs": [
+    "word:0x11152C"
+   ],
+   "jp": "カエルトビ",
+   "en": "Frog Jumping",
+   "notes": ""
+  },
+  {
+   "id": "insects_0221",
+   "offset": "0x110B3C",
+   "ram": "0x8037EC3C",
+   "length": 3,
+   "refs": [
+    "word:0x111530"
+   ],
+   "jp": "なし",
+   "en": "None",
+   "notes": "real text (was false junk SKIP)"
+  },
+  {
+   "id": "insects_0222",
+   "offset": "0x110B40",
+   "ram": "0x8037EC40",
+   "length": 10,
+   "refs": [
+    "word:0x11153C"
+   ],
+   "jp": "アゲハ　ヨウチュウ",
+   "en": "Swallowtail Larva",
+   "notes": ""
+  },
+  {
+   "id": "insects_0223",
+   "offset": "0x110B4C",
+   "ram": "0x8037EC4C",
+   "length": 52,
+   "refs": [
+    "word:0x111540"
+   ],
+   "jp": "幼虫はすばやく動けないので、他のムシに襲われると頭の後ろから強い匂いのツノを出す。",
+   "en": "It can't move fast, so if attacked it shows smelly horns from behind its head.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0224",
+   "offset": "0x110B80",
+   "ram": "0x8037EC80",
+   "length": 11,
+   "refs": [
+    "word:0x11154C"
+   ],
+   "jp": "キアゲハ　ヨウチュウ",
+   "en": "Yellow Swallowtail Larva",
+   "notes": ""
+  },
+  {
+   "id": "insects_0225",
+   "offset": "0x110B8C",
+   "ram": "0x8037EC8C",
+   "length": 34,
+   "refs": [
+    "word:0x111550"
+   ],
+   "jp": "幼虫は大きくなると緑色になり横に縞模様ができる。",
+   "en": "Grown larvae turn green with stripes across them.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0226",
+   "offset": "0x110BB0",
+   "ram": "0x8037ECB0",
+   "length": 14,
+   "refs": [
+    "word:0x11155C"
+   ],
+   "jp": "モンシロチョウ　ヨウチュウ",
+   "en": "Cabbage White Larva",
+   "notes": ""
+  },
+  {
+   "id": "insects_0227",
+   "offset": "0x110BC0",
+   "ram": "0x8037ECC0",
+   "length": 46,
+   "refs": [
+    "word:0x111560"
+   ],
+   "jp": "日当たりのよい、キャベツ畑などを好む。脱皮するにつれて、緑色がましてくる。",
+   "en": "Likes sunny cabbage fields. It gets greener with each molt.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0228",
+   "offset": "0x110BF0",
+   "ram": "0x8037ECF0",
+   "length": 8,
+   "refs": [
+    "word:0x11156C"
+   ],
+   "jp": "アゲハ　サナギ",
+   "en": "Swallowtail Pupa",
+   "notes": ""
+  },
+  {
+   "id": "insects_0229",
+   "offset": "0x110BF8",
+   "ram": "0x8037ECF8",
+   "length": 33,
+   "refs": [
+    "word:0x111570"
+   ],
+   "jp": "幼虫は糸を張って体を止め、脱皮してサナギになる。",
+   "en": "The larva holds itself with silk and molts into a pupa.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0230",
+   "offset": "0x110C1C",
+   "ram": "0x8037ED1C",
+   "length": 9,
+   "refs": [
+    "word:0x11157C"
+   ],
+   "jp": "キアゲハ　サナギ",
+   "en": "Yellow Swallowtail Pupa",
+   "notes": ""
+  },
+  {
+   "id": "insects_0231",
+   "offset": "0x110C28",
+   "ram": "0x8037ED28",
+   "length": 47,
+   "refs": [
+    "word:0x111580"
+   ],
+   "jp": "夏は2週間くらいで成虫になるが、秋にサナギになったものは冬を越すものもある。",
+   "en": "In summer it becomes an adult in about 2 weeks; fall pupae may overwinter.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0232",
+   "offset": "0x110C58",
+   "ram": "0x8037ED58",
+   "length": 7,
+   "refs": [
+    "word:0x11158C"
+   ],
+   "jp": "ニホントカゲ",
+   "en": "Japanese Skink",
+   "notes": ""
+  },
+  {
+   "id": "insects_0233",
+   "offset": "0x110C60",
+   "ram": "0x8037ED60",
+   "length": 58,
+   "refs": [
+    "word:0x111590"
+   ],
+   "jp": "小型昆虫を捕食しているトカゲ科の仲間。石の下や斜面などに巣穴を掘って繁殖する。",
+   "en": "A skink that eats small insects. Breeds in burrows under rocks and on slopes.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0234",
+   "offset": "0x110C9C",
+   "ram": "0x8037ED9C",
+   "length": 8,
+   "refs": [
+    "word:0x11159C"
+   ],
+   "jp": "サンショウウオ",
+   "en": "Salamander",
+   "notes": ""
+  },
+  {
+   "id": "insects_0235",
+   "offset": "0x110CA4",
+   "ram": "0x8037EDA4",
+   "length": 40,
+   "refs": [
+    "word:0x1115A0"
+   ],
+   "jp": "かつて絶滅の危機に瀕したが、河川上流部にまれに見られる。",
+   "en": "Once nearly extinct; seen rarely in upper rivers.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0236",
+   "offset": "0x110CCC",
+   "ram": "0x8037EDCC",
+   "length": 6,
+   "refs": [
+    "word:0x1115AC"
+   ],
+   "jp": "ミドリガメ",
+   "en": "Red-Eared Slider",
+   "notes": ""
+  },
+  {
+   "id": "insects_0237",
+   "offset": "0x110CD4",
+   "ram": "0x8037EDD4",
+   "length": 60,
+   "refs": [
+    "word:0x1115B0"
+   ],
+   "jp": "池や沼などの土中に生息している。一般にペットとして飼われる。日本各地で野性化している。",
+   "en": "Lives in the mud of ponds and marshes. Kept as pets; now wild all over Japan.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0238",
+   "offset": "0x110D10",
+   "ram": "0x8037EE10",
+   "length": 6,
+   "refs": [
+    "word:0x1115BC"
+   ],
+   "jp": "ヒキガエル",
+   "en": "Toad",
+   "notes": ""
+  },
+  {
+   "id": "insects_0239",
+   "offset": "0x110D18",
+   "ram": "0x8037EE18",
+   "length": 53,
+   "refs": [
+    "word:0x1115C0"
+   ],
+   "jp": "海岸近くの低地から高山まで幅広く生息している。小型昆虫などを捕食する。",
+   "en": "Found from coastal lowlands to high mountains. Eats small insects.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0240",
+   "offset": "0x110D50",
+   "ram": "0x8037EE50",
+   "length": 9,
+   "refs": [
+    "word:0x1115CC"
+   ],
+   "jp": "ナミテントウムシ",
+   "en": "Asian Ladybug",
+   "notes": ""
+  },
+  {
+   "id": "insects_0241",
+   "offset": "0x110D5C",
+   "ram": "0x8037EE5C",
+   "length": 63,
+   "refs": [
+    "word:0x1115D0"
+   ],
+   "jp": "個体の紋様に変化が多い。成虫と幼虫がともにアブラムシを捕食する。集団で冬眠し越冬する。",
+   "en": "Its spots vary a lot. Adults and larvae eat aphids. Winters in groups.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0242",
+   "offset": "0x110D9C",
+   "ram": "0x8037EE9C",
+   "length": 9,
+   "refs": [
+    "word:0x1115DC"
+   ],
+   "jp": "ナミテントウムシ",
+   "en": "Asian Ladybug",
+   "notes": ""
+  },
+  {
+   "id": "insects_0243",
+   "offset": "0x110DA8",
+   "ram": "0x8037EEA8",
+   "length": 63,
+   "refs": [
+    "word:0x1115E0"
+   ],
+   "jp": "個体の紋様に変化が多い。成虫と幼虫がともにアブラムシを捕食する。集団で冬眠し越冬する。",
+   "en": "Its spots vary a lot. Adults and larvae eat aphids. Winters in groups.",
+   "notes": ""
+  },
+  {
+   "id": "insects_0243a",
+   "offset": "0x110DE8",
+   "ram": "",
+   "length": 41,
+   "refs": [],
+   "jp": "0123456789採取体長春夏匹㎜生活％成功率秋冬",
+   "en": "{@0,1}0{@1,1}1{@2,1}2{@3,1}3{@4,1}4{@5,1}5{@6,1}6{@7,1}7{@8,1}8{@9,1}9{@10,2}Caught{@12,2}Length{@14,1}{spring}{@15,1}{summer}{@16,1} {@17,1}mm{@18,2}Habitat{@20,1}%{@21,3}Success{@24,1}{autumn}{@25,1}{winter}",
+   "notes": "packed table (layout: {@cell,count} segments); seasons are symbols (tools/icons.py)"
+  },
+  {
+   "id": "insects_0244",
+   "offset": "0x110E14",
+   "ram": "0x8037EF14",
+   "length": 55,
+   "refs": [],
+   "jp": "河口下流沼防波堤池中流湖清流渓流山上湖昆虫ノートその他／合計",
+   "en": "{@0,2}Coast{@2,2}Plains{@4,1}Marsh{@5,3}Breakwater{@8,1}Pond{@9,2}Midstream{@11,1}Lake{@12,2}Creek{@14,2}Stream{@16,3}Alpine Lake{@19,5}Bug Note{@24,3}Others{@27,1}/{@28,2}Total",
+   "notes": "packed table (layout: {@cell,count} segments)"
+  }
+ ]
+}

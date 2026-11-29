@@ -1,0 +1,207 @@
+@story_0040
+Take good care of yourself, okay?
+
+@story_0041
+If you catch a big one, show me too, okay?
+
+@story_0042
+Zappa says she can't wait, too.
+
+@story_0043
+When do redspot trout spawn again? Hmm...
+
+@story_0044
+Mew, mew.
+
+@story_0045
+A white fish? Never seen one, never even heard of one.
+
+@story_0046
+Once she's made up her mind, there's no stopping her. Who does she take after, I wonder?
+
+@story_0047
+{name}, you're such good friends with the cats. If you ever get in trouble, I bet they'll help you out.
+
+@story_0048
+I don't think eating a white fish is gonna turn Zappa white, though...
+
+@story_0049
+I'll take care of Zappa!! {name}, you just think about the River King.
+
+@story_0050
+One day, Zappa the cat came to her good friend {name}-chan with a problem.
+
+@story_0052
+Zappa:
+Mew... mew...
+
+@story_0053
+Zappa:
+All the cats around here have white fur, right? I'm the only black one, so it's kind of hard to fit in...
+
+@story_0054
+Zappa:
+But I want to be a white cat like everyone else. I've heard there's a white-bodied fish called the River King living in the lake past the mountains. If I ate it... do you think I'd turn white too?
+
+@story_0055
+Thank you, {name}-chan. But come home soon, okay?
+
+@story_0056
+{name}:
+What's wrong, Zappa? You look so down.
+
+@story_0057
+{name}:
+But I like your black fur, you know.
+
+@story_0058
+{name}:
+Zappa... Okay, I get it. I'll go catch that fish for you!
+
+@story_0059
+One day, the mail carrier came by with a letter...
+
+@story_0060
+{name} set out to catch the River King.
+
+@story_0061
+Mail Carrier:
+Hiya, mail's here!
+
+@story_0062
+{name}:
+Thank you!
+
+@story_0063
+{name}:
+Wait for me, Taku-san. I'll catch that fish and bring it right to you!
+
+@story_0064
+{name}:
+Oh! It's from Taku-san!!
+
+@story_0065
+Taku-san this, Taku-san that. If you like him that much, just marry him already!
+
+@story_0066
+You two are so sweet.
+
+@story_0067
+Forget the fishing. Why not just go see him at the Alpine Lake dam?
+
+@story_0068
+Not many fish build nests to raise their young, huh?
+
+@story_0069
+Maybe past Midstream you'll find some really clean water.
+
+@story_0070
+Mrrow.
+
+@story_0071
+One day, Yoshie-san from next door dropped by.
+
+@story_0073
+Yoshie:
+Hello there! I've brought the neighborhood circular. {name}-san! You're entering the fishing tournament again this year, aren't you?
+
+@story_0074
+Yoshie:
+I hear Asahi-san from the Breakwater has been saying, "No need to worry about losing to {name}." This time you go and take that man down a peg! I'm counting on you! Bye now!
+
+@story_0075
+{name}:
+I'm not sure I'm entering yet.
+
+@story_0076
+{name}:
+.........
+
+@story_0077
+{name}:
+......I'm gonna catch it!!
+
+@story_0078
+Don't rush it, dear! Go to Midstream or somewhere and get in some practice first.
+
+@story_0079
+Asahi-san beats you every year, so win it this time, okay?
+
+@story_0080
+Go get 'em, Dad!!
+
+@story_0081
+What do they call a grown-up Beakfish, anyway? Maybe ask the Mayor?
+
+@story_0082
+I wonder if Asahi-san already knows what kind of fish the River King is.
+
+@story_0083
+One day, Yoshie-san from next door came to visit...
+
+@story_0084
+Yoshie:
+{name}-san, did you hear? The cooking club is holding its usual cooking contest. The theme is "a festive dish." You're a wonderful cook, so why not enter?
+
+@story_0085
+Yoshie:
+Oh, honestly, you're so slow! Festive means you-know-what! It has to be the Sea King!!
+
+@story_0086
+{name}:
+Hmm... But "a festive dish"? What on earth should I make?
+
+@story_0087
+{name}:
+...Oh, that! Yes... I see. ............ ......I'll catch it. I'll catch the River King, just watch me!!
+
+@story_0088
+Hey, {name}. Do you really know what fish the Sea King is?
+
+@story_0089
+I'll look after everyone while you're gone! Don't worry, just go!
+
+@story_0090
+Come home soon, Mom.
+
+@story_0091
+I hear Naomi-san, who won the last contest, is entering too. Winning's partly luck, I guess.
+
+@story_0092
+Mom, you hardly ever fish. Why not practice a bit at the fishing pond by the Coast?
+
+@story_0094
+{name}:
+Look at this! I finally caught it. This is a Redspot Salmon!
+
+@story_0095
+*thud*
+
+@story_0096
+{name}:
+I'm starving... I'm totally wiped out...
+
+@story_0097
+{name}:
+Thanks, ma'am! Let's eat!
+
+@story_0098
+{name}:
+Whaaat?! That was MY Redspot Salmon I just ate?!
+
+@story_0099
+{name}:
+Munch munch, munch munch, munch munch, munch munch, munch munch, munch munch... That hit the spot. Delicious!
+
+@story_0100
+{name}:
+Huh? Where's the Redspot Salmon I caught?
+
+@story_0101
+{name}:
+Hey there! Shigesato-kuuun!
+
+@story_0102
+Shigesato:
+Whoa, that's sick! So cool! I was gonna catch that! Man, I'm jealous...
+

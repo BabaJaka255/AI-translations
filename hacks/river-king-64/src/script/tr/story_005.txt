@@ -1,0 +1,267 @@
+@story_0286
+In a way, a Whitemouth should be even harder to catch than a Blackmouth, right? Asahi-san does weird stuff.
+
+@story_0288
+You even beat the Japanese Lates! Dad, you're amazing. I really look up to you!
+
+@story_0289
+So a Blackmouth really does have a black mouth.
+
+@story_0291
+Letting Lates-chan go... You really are kind, Dad.
+
+@story_0292
+Dad, you're actually pretty good at fishing. I've got a new respect for you.
+
+@story_0295
+That's my husband. When it counts, you deliver.
+
+@story_0296
+Dear, I hear that Japanese Lates in the sea is a real brute. You might set out to beat it and end up being its dinner instead. The sea is a scary place.
+
+@story_0298
+It's so nice and calm with Mom at home.
+
+@story_0299
+Mom, are you after the Japanese Lates too? Then we're rivals!
+
+@story_0300
+Aww, you beat me to it. Mom, you're the best!
+
+@story_0301
+I wish I could've tried that festive dish too.
+
+@story_0303
+You even beat the Japanese Lates! Mom, you're amazing. I really look up to you!
+
+@story_0304
+Teach me to fish sometime.
+
+@story_0306
+Letting Lates-chan go... You really are kind, Mom.
+
+@story_0307
+We're hopeless without Mom around.
+
+@story_0310
+Mom's cooking is the best in the world.
+
+@story_0312
+Falling behind Mom at fishing... I must be getting old.
+
+@story_0313
+That catfish hot pot was pretty tasty. Catch us another one sometime.
+
+@story_0315
+You even beat the Japanese Lates! You're amazing, {name}. I really look up to you!
+
+@story_0316
+No earthquakes lately. I guess it's because you beat the catfish.
+
+@story_0319
+{name}, the way you get things done, I can't believe you're still in grade school.
+
+@story_0320
+Don't tell me you're going to say you'll take on the Japanese Lates too.
+
+@story_0322
+You made it home safe this time, but it won't always go that way, you hear?
+
+@story_0325
+Our {name} beat a River King? I still can't believe it!
+
+@story_0329
+Wait, can you understand what I'm saying? Wow, I'm so touched!!
+
+@story_0330
+You haven't paid, so you can't fish.
+
+@story_0331
+Start fishing?
+
+@story_0332
+{name} started fishing.
+
+@story_0333
+First time here? If you want, I can give you a little lesson on how to fish...
+
+@story_0334
+Don't tell anyone I'm fishing instead of cleaning, okay?
+
+@story_0335
+First, casting. Press the A Button to cast your rig, and let go to drop it on the water. Hold the button longer to cast farther, but if you're low on stamina, it'll land close.
+
+@story_0336
+Next, setting the hook. When float fishing, press the A Button when the float sinks deep.
+
+@story_0337
+Once the hook is set, it's time to fight. Press the A Button or push the Control Stick in any direction to pull the fish. Watch the line tension and bring it up to the surface.
+
+@story_0338
+When you land a fish, press Up on the Control Stick or the B Button to release it. Well, that's about it. Go on, give it a try.
+
+@story_0339
+If you don't release now and then, the fish will keep getting fewer. But if you do release them, they'll grow, and you'll start catching big ones.
+
+@story_0340
+They may be pond fish, but they fight just like the ones outside, and you catch them the same way. Practicing here, you don't need gear, and you can sell what you catch. It's a pretty good deal.
+
+@story_0342
+They may be pond fish, but they fight just like the ones outside, and you catch them the same way. Practicing here, you don't need gear, and you can sell what you catch. It's a pretty good deal. I built this pond with the prize money from all kinds of tournaments.
+
+@story_0343
+At the fishing pond, you can't fish unless you pay. Well, if you're totally broke, it can't be helped.
+
+@story_0345
+I hear if you load the Fishing Memo from Legend of the Sea King GB, you can catch all kinds of sea fish here!
+
+@story_0346
+Welcome. For 50 yen, you can try catching popular fish like jack mackerel and sardines. Beginners welcome! Would you like to try?
+
+@story_0347
+Oh, that's a shame.
+
+@story_0348
+Thank you very much. Just so you know, fish caught here won't be recorded in your Fishing Note.
+
+@story_0349
+You don't have any money? ...Oh, all right. Just this once.
+
+@story_0351
+I hear if you load the Fishing Memo from Legend of the Sea King GB, you can catch all kinds of sea fish here!
+
+@story_0352
+If you go to the Marsh, you can eat tasty catfish, meow.
+
+@story_0353
+Eh? What's that? My hearing's been going lately. Can't hear a thing. By the way, I don't know why, but I've got a terrible craving for nanakusa porridge!
+
+@story_0354
+Say, you there. Would you gather the seven spring herbs for me?
+
+@story_0355
+Young people these days don't take care of their elders, do they?
+
+@story_0356
+Aren't you a dear, listening to an old woman like me. Eh, you wanted to go in here? Well, why didn't you say so?
+
+@story_0357
+Aren't you a dear, listening to an old woman like me. Then put them in this basket and bring them to me.
+
+@story_0358
+Got the Herb Basket.
+
+@story_0359
+Haven't you gathered the seven spring herbs yet?
+
+@story_0360
+Mrrow, mrrow.
+
+@story_0361
+Open the treasure chest?
+
+@story_0362
+Got the Black Stone.
+
+@story_0363
+It's empty. There's nothing inside.
+
+@story_0364
+You can't carry any more items.
+
+@story_0366
+Got the Travel Pass.
+
+@story_0367
+Got the Clock.
+
+@story_0370
+I caught a black porgy at the Breakwater. You can catch all kinds of fish at the Breakwater, so it's fun.
+
+@story_0371
+The anglers are so scared of the Japanese Lates, they won't come near here.
+
+@story_0372
+A starfish washed up on the Breakwater.
+
+@story_0374
+I hear flathead look grotesque, but they're super tasty.
+
+@story_0376
+Black-tailed gulls sound just like cats, don't they?
+
+@story_0378
+If you put your fishing gear down on the sand, it gets buried and you can't find it.
+
+@story_0379
+My wife doesn't know how scary the sea can be.
+
+@story_0380
+Whiting live on the sandy beach at the Coast, but will I catch any?
+
+@story_0381
+A dragonet, huh... I'd at least like to catch a greenling.
+
+@story_0382
+Greenling are easy to go after, and you can catch them almost all year round.
+
+@story_0383
+Hello. Want this soap? I've got plenty, so you can have it!
+
+@story_0384
+Got the Soap.
+
+@story_0385
+You wouldn't want soap anyway, would you?
+
+@story_0386
+Nazuna, one of the seven spring herbs, was blooming by the Pond.
+
+@story_0387
+You can't carry any more items.
+
+@story_0391
+Sunflower seeds are surprisingly good, you know. Did you know?
+
+@story_0396
+I heard gentians were blooming at Alpine Lake, so I went, but I couldn't find any.
+
+@story_0401
+Teriyaki greenling is my absolute favorite!
+
+@story_0403
+For dinner tonight, I'm making a hot pot with some white fish.
+
+@story_0404
+My husband's too scared of the Japanese Lates to go out to sea. How pathetic.
+
+@story_0405
+For dinner tonight, I'm making tempura with the whiting my husband's about to catch.
+
+@story_0407
+For dinner tonight, I'm simmering the flathead my husband's about to catch.
+
+@story_0409
+Greenling is delicious! If it's fresh, I recommend it as sashimi or chilled slices.
+
+@story_0411
+I won a fishing tournament the other day, and they ran an article about me in the Fishing News!! Now I'm famous!
+
+@story_0412
+I wonder what kind of rig you'd need to catch the Japanese Lates...
+
+@story_0413
+The articles in the Fishing News are quite accurate. If you see an article like "Opaleye biting," you'd best head out fishing without a second thought.
+
+@story_0415
+I won a fishing tournament the other day, and they ran an article about me in the Fishing News!! Now I'm one of the famous folks!
+
+@story_0419
+Hic. No, fishing isn't about the gear! If you can't outwit the fish, all the good gear in the world won't... catch you... anything!!
+
+@story_0420
+Hic. How can I drink with that Japanese Lates out there?!
+
+@story_0421
+Hic. No-no-no! Fishing IS about the gear!! If your rod snaps when you hook one, you're not fishing at all!!
+

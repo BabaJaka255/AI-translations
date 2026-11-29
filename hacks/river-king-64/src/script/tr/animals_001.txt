@@ -1,0 +1,769 @@
+@animals_0000
+Japanese Serow
+
+@animals_0001
+Lives in deep mountains and on cliffs. It once lived alongside the Japanese wolf and deer.
+
+@animals_0002
+Conifer Buds
+
+@animals_0003
+Greens
+
+@animals_0004
+Asian Black Bear
+
+@animals_0005
+Eats anything: honey, fruit, nuts, even insects. Active hours vary from bear to bear.
+
+@animals_0006
+Omnivore, Shoots
+
+@animals_0007
+Jar of Honey
+
+@animals_0008
+Golden Eagle
+
+@animals_0009
+Lives in the mountains and breeds on cliffs. Dives down to seize prey once it spots it.
+
+@animals_0010
+Carnivore
+
+@animals_0011
+Jerky
+
+@animals_0012
+Crested Kingfisher
+
+@animals_0013
+Flies lightly with slow wingbeats. Dives down to snatch the fish it targets.
+
+@animals_0014
+Small Fish
+
+@animals_0016
+Found all over Japan except Hokkaido. Grows long winter fur and long ear tufts.
+
+@animals_0017
+Omnivore, Seeds
+
+@animals_0018
+Baseball
+
+@animals_0019
+Nuts
+
+@animals_0020
+Japanese Wolf
+
+@animals_0021
+Lived in small packs, even near villages, denning in caves. Went extinct in 1905 as prey vanished.
+
+@animals_0024
+Stoat
+
+@animals_0025
+Lives on Hokkaido and Honshu. Brown in summer, pure white in winter, when its fur is prized.
+
+@animals_0027
+Snowball
+
+@animals_0028
+Walnut
+
+@animals_0029
+Noctule Bat
+
+@animals_0030
+A small winged mammal. It senses what's ahead with ultrasound from its mouth and nose.
+
+@animals_0031
+Insects
+
+@animals_0032
+Flying Squirrel
+
+@animals_0033
+Lives mostly in trees, gliding 10-15 m between them. Nocturnal; doesn't hibernate.
+
+@animals_0034
+Fruit Eater
+
+@animals_0035
+Block
+
+@animals_0037
+Scops Owl
+
+@animals_0038
+Summer bird. Its call sounds like "buppo-so." Japan's smallest owl.
+
+@animals_0040
+Hammer
+
+@animals_0041
+Earthworm
+
+@animals_0042
+Wild Boar
+
+@animals_0043
+An omnivore, mostly active at night. Sometimes builds a nest of grass and twigs to give birth.
+
+@animals_0044
+Omnivore, Plants
+
+@animals_0045
+Sweet Potato
+
+@animals_0046
+Japanese Macaque
+
+@animals_0047
+An omnivore that eats nuts and insects. Lives on Honshu, from forests to riverbanks.
+
+@animals_0048
+Omnivore
+
+@animals_0049
+Banana
+
+@animals_0051
+Often dens in rock holes, hollow trees or houses. Has about 2 young in April or May.
+
+@animals_0053
+Boomerang
+
+@animals_0055
+Japanese Rat Snake
+
+@animals_0056
+Found all over Japan. A good swimmer that can even cross a thin rope. Eats sparrows and mice.
+
+@animals_0058
+Frog
+
+@animals_0059
+Grosbeak
+
+@animals_0060
+Eats nuts and buds, and bugs in summer. Flocks in fall and winter.
+
+@animals_0062
+Torch
+
+@animals_0064
+Giant Flying Squirrel
+
+@animals_0065
+Glides between trees at night, eating buds, leaves, flowers and fruit.
+
+@animals_0068
+Acorn
+
+@animals_0069
+Japanese Hare
+
+@animals_0070
+All Japan but Hokkaido. Brown in summer; in snow country it turns white in winter.
+
+@animals_0071
+Herbivore
+
+@animals_0072
+Carrot
+
+@animals_0073
+Steller's Sea Eagle
+
+@animals_0074
+Arrives around November and winters until March on coasts, lakes and marshes.
+
+@animals_0077
+Kingfisher
+
+@animals_0078
+A summer bird in the north, resident elsewhere. Perches on rocks and posts, then dives for fish.
+
+@animals_0079
+Fish, Insects
+
+@animals_0081
+Mandarin Duck
+
+@animals_0082
+In breeding season the male's plumage turns beautiful. Eats acorns and such.
+
+@animals_0084
+Bread Crumbs
+
+@animals_0085
+Tanuki
+
+@animals_0086
+Surprisingly nervous and timid. Lives near people but avoids them.
+
+@animals_0088
+Grasshopper
+
+@animals_0089
+Tiger Keelback
+
+@animals_0090
+Found all over Japan. Venomous. Several hibernate together inside stone walls.
+
+@animals_0094
+Eats mice, snakes and frogs. Flies in wide circles.
+
+@animals_0098
+Bush Warbler
+
+@animals_0099
+A resident bird; in winter it moves south of central Honshu. Hard to spot hiding in thickets.
+
+@animals_0101
+Mandarin
+
+@animals_0103
+Swallow
+
+@animals_0104
+Summer bird that eats crop pests. Lands only to gather nest material.
+
+@animals_0108
+Stray Dog
+
+@animals_0109
+Doesn't run from people. Shapes, colors and markings vary, just like pet dogs.
+
+@animals_0112
+Mamushi Viper
+
+@animals_0113
+Its venom is strong, but it's fairly docile and rarely bites.
+
+@animals_0117
+Maybe one or none left in Japan. Nests in tall trees; eats pond snails and loaches in paddies.
+
+@animals_0118
+Small Animals
+
+@animals_0121
+Oriental Stork
+
+@animals_0122
+Breeds in northern Eurasia and winters in Japan to escape the cold.
+
+@animals_0125
+Fox
+
+@animals_0126
+An omnivore leaning to meat, but its diet changes a lot by season and place.
+
+@animals_0128
+Badger
+
+@animals_0129
+Also called mujina. Tanuki sometimes live in badger holes, hence "birds of a feather."
+
+@animals_0131
+House Bat
+
+@animals_0132
+Senses what's ahead with ultrasound from its mouth and nose. Can live in houses.
+
+@animals_0134
+Paper Airplane
+
+@animals_0135
+Mallard
+
+@animals_0136
+Nests in thickets by the water. Eats mainly leaves, roots and seeds.
+
+@animals_0137
+Plants
+
+@animals_0139
+Little Egret
+
+@animals_0140
+Flies to Japan from the south in summer to breed, and goes back south in fall.
+
+@animals_0141
+Fish, Frogs
+
+@animals_0144
+Lives year-round on plains and grassland, eating seeds, nuts, insects and spiders.
+
+@animals_0146
+Soccer Ball
+
+@animals_0148
+Mole
+
+@animals_0149
+Its hands are big like shovels and its nose big and sensitive. Lives underground.
+
+@animals_0150
+Worms, Insects
+
+@animals_0151
+Squeaky Hammer
+
+@animals_0153
+Weasel
+
+@animals_0154
+Males are bigger and fiercer than females, and eat rats and chickens. Nocturnal.
+
+@animals_0156
+Brick
+
+@animals_0158
+Softshell Turtle
+
+@animals_0159
+Found everywhere but Hokkaido. Lurks on river bottoms. Active by day; loves to sunbathe.
+
+@animals_0161
+Bucket
+
+@animals_0162
+Dried Sardines
+
+@animals_0163
+Sparrow
+
+@animals_0164
+A resident bird living near houses, eating seeds and bugs. Roosts in big trees and woods.
+
+@animals_0166
+Bouncy Ball
+
+@animals_0168
+Crow
+
+@animals_0169
+Nests in woods near houses. Common across the north. Disliked for its ominous cry.
+
+@animals_0173
+Black-Tailed Gull
+
+@animals_0174
+Winter bird that moves north in summer. Eats anything, so it's called the beach cleaner.
+
+@animals_0177
+Bread Crusts
+
+@animals_0178
+Peregrine Falcon
+
+@animals_0179
+Eats small and medium birds. Breeds on sea cliffs; lives on coasts and river mouths.
+
+@animals_0182
+Sea Cat Gull
+
+@animals_0183
+Breeds in colonies on rocky islands. A black tail band sets it apart from other gulls.
+
+@animals_0186
+Striped Snake
+
+@animals_0187
+Has black stripes and loves frogs. Fairly docile and not venomous.
+
+@animals_0191
+Mouse
+
+@animals_0192
+Burrows in fields to eat grain and beans. Multiplies at an astonishing rate.
+
+@animals_0194
+Cheese
+
+@animals_0195
+Dunlin
+
+@animals_0196
+Long legs and bill. Lives in coastal grass and wetlands; eats crabs and worms on the beach.
+
+@animals_0199
+Birdseed
+
+@animals_0200
+Osprey
+
+@animals_0201
+Skims low over the water and snatches fish in an instant. Lives on coasts and lakes.
+
+@animals_0207
+Starfish
+
+@animals_0208
+Breathes through its top; its underside is all suckers. Eats small fish, crabs and urchins.
+
+@animals_0211
+Starfish Food
+
+@animals_0212
+Calico Cat
+
+@animals_0213
+Great balance, sharp eyes and better hearing than people. Loves fish.
+
+@animals_0217
+Amur Adonis
+
+@animals_0218
+Its name means "luck and long life," so it celebrates the New Year and longevity.
+
+@animals_0219
+Medicinal
+
+@animals_0220
+Matsutake
+
+@animals_0221
+Grows mostly in red pine woods. A luxury mushroom whose aroma Japanese people adore.
+
+@animals_0222
+Edible
+
+@animals_0223
+Golden-Rayed Lily
+
+@animals_0224
+Common in mountain meadows and woods. The largest lily, with a strong scent.
+
+@animals_0226
+Bracken
+
+@animals_0227
+A fern of sunny mountains. Its young shoots are eaten as a wild vegetable.
+
+@animals_0229
+Tiger Lily
+
+@animals_0230
+A perennial of the mountains, now also grown for its looks.
+
+@animals_0231
+Ornamental
+
+@animals_0232
+Shiitake
+
+@animals_0233
+Affordable, and Japan's best-loved edible mushroom.
+
+@animals_0235
+Royal Fern
+
+@animals_0236
+A fern whose young fronds are eaten as a wild vegetable. Common in damp places.
+
+@animals_0238
+Gentian
+
+@animals_0239
+Common on sunny mountains; a classic autumn flower. Its root is used as medicine.
+
+@animals_0241
+Gogyo
+
+@animals_0242
+One of the seven spring herbs, a cudweed in the aster family. Grows even in wasteland.
+
+@animals_0244
+Violet
+
+@animals_0245
+Named for its likeness to a carpenter's ink pot. A classic flower of spring.
+
+@animals_0248
+A perennial of wetlands and paddies. One of the seven spring herbs; edible.
+
+@animals_0250
+Angelica Tree
+
+@animals_0251
+Its buds are the king of wild vegetables; its root bark is said to help diabetes.
+
+@animals_0253
+Iris
+
+@animals_0254
+Common in dry mountain meadows. Also grown as an ornamental.
+
+@animals_0256
+Destroying Angel
+
+@animals_0257
+Deadly: eating even one can kill. Grows scattered on forest floors.
+
+@animals_0258
+Deadly
+
+@animals_0259
+Sunflower
+
+@animals_0260
+The big flower of summer; its seeds are often eaten. Common in sunny spots.
+
+@animals_0262
+Hotokenoza
+
+@animals_0263
+Properly the nipplewort. One of the seven spring herbs; common in paddies.
+
+@animals_0265
+Lobelia
+
+@animals_0266
+Named for spreading over paddy ridges like a mat. A bellflower.
+
+@animals_0267
+None
+
+@animals_0268
+Suzushiro
+
+@animals_0269
+One of the seven herbs, eaten as food. Not the mustard of the same name: it's daikon.
+
+@animals_0271
+Swertia
+
+@animals_0272
+Long used for stomach trouble; also said to calm the nerves.
+
+@animals_0273
+Stomach Remedy
+
+@animals_0274
+Horsetail
+
+@animals_0275
+A perennial known for its shoots, tsukushi. Grows in clumps in sunny spots.
+
+@animals_0277
+Wild Lettuce
+
+@animals_0278
+Blooms in mid-autumn, drawing many insects to its pollen and nectar.
+
+@animals_0280
+Dokudami
+
+@animals_0281
+A folk medicine since olden days, called "ten cures" for its many uses.
+
+@animals_0283
+Hakobe
+
+@animals_0284
+One of the seven herbs, also often fed to small birds.
+
+@animals_0287
+Its flower buds, fuki-no-to, are popular as food.
+
+@animals_0289
+Dogtooth Violet
+
+@animals_0290
+Its root makes katakuri starch, good for recovering from colds and upset stomachs.
+
+@animals_0292
+Nazuna
+
+@animals_0293
+Also called penpengusa; a beloved one of the seven spring herbs.
+
+@animals_0295
+Mock Strawberry
+
+@animals_0296
+A perennial of damp places like paddies. Not poisonous, but not tasty.
+
+@animals_0297
+Fever Remedy
+
+@animals_0298
+Chinese Milk Vetch
+
+@animals_0299
+A biennial blooming in rice country. Very familiar, though not native.
+
+@animals_0301
+Plantain
+
+@animals_0302
+Named for its big leaves. Also medicinal; good for coughs.
+
+@animals_0304
+White Clover
+
+@animals_0305
+Found everywhere and loved as clover. Four-leaf clovers are rare.
+
+@animals_0306
+Wishes
+
+@animals_0307
+Suzuna
+
+@animals_0308
+One of the seven spring herbs: the turnip, used in many dishes.
+
+@animals_0310
+Red Spider Lily
+
+@animals_0311
+Common near villages, but not native. Also called manjushage.
+
+@animals_0313
+Dandelion
+
+@animals_0314
+Its root is used as medicine, said to help swelling and the stomach.
+
+@animals_0316
+Fringed Pink
+
+@animals_0317
+Properly the kawara-nadeshiko, common on riverbanks. One of the seven autumn flowers.
+
+@animals_0319
+Rapeseed Flower
+
+@animals_0320
+A classic Japanese flower, though it came from China. Also called aburana.
+
+@animals_0321
+Rapeseed Oil
+
+@animals_0322
+Scarlet Pimpernel
+
+@animals_0323
+Named for looking like chickweed (hakobe). An annual of the coast.
+
+@animals_0325
+Sonare-mugura
+
+@animals_0326
+Sonare means growing by the shore. A perennial common on rocks.
+
+@animals_0328
+Wild Radish
+
+@animals_0329
+Daikon gone wild; the root is too hard to eat.
+
+@animals_0331
+Beach Rose
+
+@animals_0332
+A rose whose name comes from hamanashi, "beach pear." Its fruit is sweet-sour and edible.
+
+@animals_0334
+Beach Morning Glory
+
+@animals_0335
+Blooms in May-June. Its vine winds around other plants.
+
+@animals_0338
+!SKIP not text (code/data bytes)
+
+@animals_0001
+Lives in deep mountains and cliffs, once alongside Japan's wolves and deer.
+
+@animals_0030
+A small winged mammal. Senses what's ahead with ultrasound.
+
+@animals_0043
+Omnivore, mostly active at night. May build a nest of grass and twigs to give birth.
+
+@animals_0056
+Found all over Japan. Swims well and can cross a thin rope. Eats sparrows and mice.
+
+@animals_0065
+Glides between trees at night to eat buds, leaves, flowers and fruit.
+
+@animals_0074
+Arrives about November and winters until March on coasts and lakes.
+
+@animals_0078
+Summer bird in the north, resident elsewhere. Dives for fish from rocks and posts.
+
+@animals_0082
+The male's plumage turns beautiful in breeding season. Eats acorns.
+
+@animals_0099
+Resident; winters south of central Honshu. Hard to spot in thickets.
+
+@animals_0109
+Doesn't run from people. Shapes, colors and marks vary, like pet dogs.
+
+@animals_0117
+Maybe one or none left in Japan. Nests in tall trees; eats snails and loaches.
+
+@animals_0144
+Lives on plains and grassland, eating seeds, nuts, bugs and spiders.
+
+@animals_0149
+Shovel-like hands and a big, keen nose. Lives underground.
+
+@animals_0154
+Males are bigger and fiercer; eats rats and chickens. Nocturnal.
+
+@animals_0159
+All Japan but Hokkaido. Lurks on riverbeds; loves to sunbathe by day.
+
+@animals_0164
+Resident near houses, eating seeds and bugs. Roosts in big trees.
+
+@animals_0174
+Winter bird. Eats anything, so it's called the beach cleaner.
+
+@animals_0179
+Eats small birds. Breeds on sea cliffs; lives on coasts and river mouths.
+
+@animals_0201
+Skims low over water and snatches fish. Lives on coasts and lakes.
+
+@animals_0208
+Breathes through its top; suckers below. Eats fish, crabs and urchins.
+
+@animals_0218
+Its name means "luck and long life," a New Year's flower.
+
+@animals_0221
+Grows in red pine woods. A luxury mushroom loved for its aroma.
+
+@animals_0242
+One of the seven spring herbs, a cudweed. Grows even in wasteland.
+
+@animals_0275
+Its shoots are called tsukushi. Grows in clumps in sunny spots.
+
+@animals_0293
+Also called penpengusa; one of the seven spring herbs.
+
+@animals_0320
+A classic flower of Japan, though it came from China. Aka aburana.
+
+@animals_0332
+Its name comes from hamanashi, "beach pear." Sweet-sour edible fruit.
+@animals_0001
+Lives in deep mountains and cliffs, once alongside wolves and deer.
+
+@animals_0065
+Glides between trees at night, eating buds, leaves and fruit.
+
+@animals_0159
+All Japan but Hokkaido. Lurks on riverbeds; loves to sunbathe.
