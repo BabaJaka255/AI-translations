@@ -85,6 +85,12 @@ def build(src_bin, out_bin, texts=None):
     import debug                       # compact secret-name gift + Select+step area warp (test helper)
     for a, b in debug.patch().items():
         exe[a - T:a - T + len(b)] = b
+    # Memory card display name. Preserve the internal BISLPS-01536 identifier.
+    old = '川のぬし釣り　秘境を求めて'.encode('cp932')
+    title = 'Ｒｉｖｅｒ　Ｋｉｎｇ　ＨＬ'.encode('cp932')
+    if len(old) != len(title) or exe[0x1394:0x13ae] != old:
+        raise ValueError('Unexpected memory card title')
+    exe[0x1394:0x13ae] = title
     write_file(img, EXE_LBA, bytes(exe))
     open('build_exe.bin', 'wb').write(exe)
     import labels, title, note

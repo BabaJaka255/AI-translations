@@ -1,6 +1,6 @@
 # Building legend-of-the-river-king-hidden-lands
 
-The build was checked on 22 Nov 2026: a fresh copy of this folder plus the original file below rebuilt every published patch **byte for byte**.
+Use the clean input listed below and compare the result with the checksums for v0.9.7.
 
 ## You need
 - The original, not included: **Kawa no Nushi-tsuri - Hikyou o Motomete (Japan).bin, renamed to orig.bin**
@@ -21,9 +21,9 @@ cd src
 ## Expected output
 | Built file | Same bytes as | SHA-1 |
 |---|---|---|
-| `src/KawaNoNushiTsuriHikyou_EN_v0.9.6.xdelta` | `patches/KawaNoNushiTsuriHikyou_EN_v0.9.6.xdelta` | `d337df419ba1e9af1444a12881466851add619d0` |
+| `src/KawaNoNushiTsuriHikyou_EN_v0.9.7.xdelta` | `patches/KawaNoNushiTsuriHikyou_EN_v0.9.7.xdelta` | `f87ed7cfb69d83a6c6a8d5af5da9344f772cc910` |
 
-Patched result: rel096.bin: 85,412,880 bytes, CRC32 `9CA3F94C`, SHA-1 `40dba261e4b54dc72f20d4ac8fef47b4f7e1510a`.
+Patched result: rel097.bin: 85,412,880 bytes, CRC32 `4A2BEC7E`, SHA-1 `34252f403da6a31a4c6df5067234fc148fa56c22`.
 
 ## What's here
 - `tools/`: the build (`build.py`, `insert.py` with the paginator and dictionary packer, `font_en.py`, `hook.py`, `names.py`, `note.py`, `labels.py`, `signs.py`, `staff.py`, `title.py`, `tim.py`), the disc reader and sector writer (`iso.py`, `cdsector.py`), the MIPS disassembler (`mdis.py`), the Beetle PSX driver (`emu.py`, `play.py`), the layout audits (`audit_*.py`) and the dumpers.
@@ -33,8 +33,16 @@ Patched result: rel096.bin: 85,412,880 bytes, CRC32 `9CA3F94C`, SHA-1 `40dba261e
 - `script/script.tsv`: Japanese next to English (exported, see below).
 
 ## Changing the text
-Edit `text/en_*.txt` (`id|English`) and run `./build.sh`. The build checks that each string fits its slot or box and stops if one doesn't.
+Edit `text/en_*.txt` (`id|English`) and run `./build.sh`. The build stops on overlapping slots, unplaced text or overwritten entries. Review width warnings separately in the emulator.
 
 `src/script/` is an export for reading, diffing or translating into another language: one row per string with an id, its location, the Japanese, the English, its limit and notes. Regenerate it with `python3 tools/export_script.py` (from `src/`, after a build). The build does not read it, so changes there need to be copied back into the files above.
 
 See [../docs/ENGINE_NOTES.md](../docs/ENGINE_NOTES.md) for how the game works and [../DEVLOG.md](../DEVLOG.md) for how this was made.
+
+## Audit check
+
+Run from `src/` after building, with Python assertions enabled. Use Linux Pillow with RAQM enabled to match the Fishing Note and credits graphics. The audit used Pillow 13 and FreeType 2.14.3. Width warnings compare against the Japanese strings and require on-screen checks.
+
+```sh
+python3 tools/verify_release.py rel097.bin
+```

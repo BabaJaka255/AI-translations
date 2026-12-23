@@ -3,7 +3,7 @@
   "name": "Legend of the River King ~ In Search of Hidden Lands ~",
   "platform": "PlayStation",
   "type": "translation",
-  "version": "0.9.6",
+  "version": "0.9.7",
   "summary": "English translation of Kawa no Nushi Tsuri: Hikyou o Motomete (PS1), with a new variable-width font, redrawn graphics and test helpers.",
   "base": {
     "name": "Kawa no Nushi-tsuri - Hikyou o Motomete (Japan).bin",
@@ -14,15 +14,15 @@
   },
   "patches": [
     {
-      "file": "patches/KawaNoNushiTsuriHikyou_EN_v0.9.6.xdelta",
+      "file": "patches/KawaNoNushiTsuriHikyou_EN_v0.9.7.xdelta",
       "format": "xdelta",
-      "result_crc32": "9CA3F94C",
-      "result_sha1": "40dba261e4b54dc72f20d4ac8fef47b4f7e1510a"
+      "result_crc32": "4A2BEC7E",
+      "result_sha1": "34252f403da6a31a4c6df5067234fc148fa56c22"
     }
   ],
   "tested_on": "emulator",
   "source": "verified",
   "devlog": true,
   "ai_assisted": true,
-  "updated": "2026-11-22"
+  "updated": "2026-12-23"
 }

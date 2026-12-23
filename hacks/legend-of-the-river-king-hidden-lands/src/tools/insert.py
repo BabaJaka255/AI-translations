@@ -419,6 +419,18 @@ def repoint(d, r, new):
 def load_script():
     S = {o['id']: o for o in json.load(open(PROJ + '/out/script_jp.json'))}
     S.update({o['id']: o for o in json.load(open(PROJ + '/out/script_extra.json'))})
+    # These unreferenced gap records start inside IDs 62 and 135.
+    # Keep the original IDs in the dump but never allocate either suffix twice.
+    for child, parent in ((2499, 62), (2501, 135)):
+        a, b = S[parent], S[child]
+        if b['refs'] or not (a['off'] < b['off'] and
+                a['off'] + 2*a['slot'] == b['off'] + 2*b['slot']):
+            raise ValueError(f"Review nested text ID {child}")
+        del S[child]
+    ordered = sorted(S.values(), key=lambda o: o['off'])
+    for a, b in zip(ordered, ordered[1:]):
+        if a['off'] + 2*a['slot'] > b['off']:
+            raise ValueError(f"Overlapping text IDs {a['id']} and {b['id']}")
     return S
 
 def load_en():
@@ -585,6 +597,16 @@ def insert(exe_in=EXE, verbose=True):
     report['mid_refs'] = mids
     report['homeless'] = homeless
     report['free_left'] = sum(n for a, n in free)
+    if stuck or homeless:
+        raise ValueError(f"Unplaced strings {stuck} {homeless}")
+    for i, w in words.items():
+        a = moved_at.get(i, S[i]['off'])
+        if list(struct.unpack_from(f'<{len(w)}H', d, a)) != w:
+            raise ValueError(f"Overwritten string {i}")
+    for k, entry in enumerate(dic):
+        a = struct.unpack_from('<I', d, ptr + 4*k)[0] - BASE
+        if d[a:a+len(entry)+1] != entry.encode('ascii') + b'\0':
+            raise ValueError(f"Overwritten dictionary entry {k}")
     report['warnings'] = warns
     return d, ptr + BASE, dic, report, words
 
