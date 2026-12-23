@@ -3,7 +3,7 @@
   "name": "The Conveni 3: Corner the Market!",
   "platform": "PlayStation 2",
   "type": "translation",
-  "version": "0.9.6-beta",
+  "version": "0.9.7-beta",
   "summary": "English translation of the convenience-store business sim The Conveni 3 (beta).",
   "base": {
     "name": "Conveni 3, The - Ano Machi o Dokusen seyo (Japan).bin",
@@ -14,21 +14,21 @@
   },
   "patches": [
     {
-      "file": "patches/Conveni3_EN_v0.9.6-beta_RedumpBin.xdelta",
+      "file": "patches/Conveni3_EN_v0.9.7-beta_RedumpBin.xdelta",
       "format": "xdelta",
-      "result_crc32": "A3BAF439",
-      "result_sha1": "cd45eacc2a16f2f502c7b19bac4e5984e41a133c"
+      "result_crc32": "FACA0293",
+      "result_sha1": "83e7a6cbe6b670cc1e06aa31a7c56391844b2a49"
     },
     {
-      "file": "patches/Conveni3_EN_v0.9.6-beta_ISO.xdelta",
+      "file": "patches/Conveni3_EN_v0.9.7-beta_ISO.xdelta",
       "format": "xdelta",
-      "result_crc32": "A3BAF439",
-      "result_sha1": "cd45eacc2a16f2f502c7b19bac4e5984e41a133c"
+      "result_crc32": "FACA0293",
+      "result_sha1": "83e7a6cbe6b670cc1e06aa31a7c56391844b2a49"
     }
   ],
   "tested_on": "emulator",
   "source": "verified",
   "devlog": true,
   "ai_assisted": true,
-  "updated": "2026-11-22"
+  "updated": "2026-12-23"
 }
