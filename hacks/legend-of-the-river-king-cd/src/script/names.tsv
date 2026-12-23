@@ -154,28 +154,28 @@ catch_name	sector 990	カメ	Turtle		plus the fish guide names
 catch_name	sector 990	テナガエビ	River Prawn		plus the fish guide names
 catch_name	sector 990	ヘビ	Snake		plus the fish guide names
 catch_name	sector 990	カワノヌシ	River King		plus the fish guide names
-animal_00	main $C89F		Mouse	9 letters	{B1} insert; Japanese in the ROM table
-animal_01	main $C89F		Hare	9 letters	{B1} insert; Japanese in the ROM table
-animal_02	main $C89F		Mole	9 letters	{B1} insert; Japanese in the ROM table
-animal_03	main $C89F		Mt. Bat	9 letters	{B1} insert; Japanese in the ROM table
-animal_04	main $C89F		Owl	9 letters	{B1} insert; Japanese in the ROM table
-animal_05	main $C89F		Marten	9 letters	{B1} insert; Japanese in the ROM table
-animal_06	main $C89F		Crow	9 letters	{B1} insert; Japanese in the ROM table
-animal_07	main $C89F		Fox	9 letters	{B1} insert; Japanese in the ROM table
-animal_08	main $C89F		Squirrel	9 letters	{B1} insert; Japanese in the ROM table
-animal_09	main $C89F		Tanuki	9 letters	{B1} insert; Japanese in the ROM table
-animal_10	main $C89F		Weasel	9 letters	{B1} insert; Japanese in the ROM table
-animal_11	main $C89F		Eagle	9 letters	{B1} insert; Japanese in the ROM table
-animal_12	main $C89F		Rat Snake	9 letters	{B1} insert; Japanese in the ROM table
-animal_13	main $C89F		Snake	9 letters	{B1} insert; Japanese in the ROM table
-animal_14	main $C89F		Serow	9 letters	{B1} insert; Japanese in the ROM table
-animal_15	main $C89F		Viper	9 letters	{B1} insert; Japanese in the ROM table
-animal_16	main $C89F		Deer	9 letters	{B1} insert; Japanese in the ROM table
-animal_17	main $C89F		Macaque	9 letters	{B1} insert; Japanese in the ROM table
-animal_18	main $C89F		Wildcat	9 letters	{B1} insert; Japanese in the ROM table
-animal_19	main $C89F		Badger	9 letters	{B1} insert; Japanese in the ROM table
-animal_20	main $C89F		Boar	9 letters	{B1} insert; Japanese in the ROM table
-animal_21	main $C89F		Grizzly	9 letters	{B1} insert; Japanese in the ROM table
-animal_22	main $C89F		Scorpion	9 letters	{B1} insert; Japanese in the ROM table
-animal_23	main $C89F		Moon Bear	9 letters	{B1} insert; Japanese in the ROM table
-animal_24	main $C89F		Spider	9 letters	{B1} insert; Japanese in the ROM table
+animal_00	main $C89F		Mouse	5 cells (10 letters)	{B1} insert; Japanese in the ROM table
+animal_01	main $C89F		Hare	5 cells (10 letters)	{B1} insert; Japanese in the ROM table
+animal_02	main $C89F		Mole	5 cells (10 letters)	{B1} insert; Japanese in the ROM table
+animal_03	main $C89F		Mt. Bat	5 cells (10 letters)	{B1} insert; Japanese in the ROM table
+animal_04	main $C89F		Owl	5 cells (10 letters)	{B1} insert; Japanese in the ROM table
+animal_05	main $C89F		Marten	5 cells (10 letters)	{B1} insert; Japanese in the ROM table
+animal_06	main $C89F		Crow	5 cells (10 letters)	{B1} insert; Japanese in the ROM table
+animal_07	main $C89F		Fox	5 cells (10 letters)	{B1} insert; Japanese in the ROM table
+animal_08	main $C89F		Squirrel	5 cells (10 letters)	{B1} insert; Japanese in the ROM table
+animal_09	main $C89F		Tanuki	5 cells (10 letters)	{B1} insert; Japanese in the ROM table
+animal_10	main $C89F		Weasel	5 cells (10 letters)	{B1} insert; Japanese in the ROM table
+animal_11	main $C89F		Eagle	5 cells (10 letters)	{B1} insert; Japanese in the ROM table
+animal_12	main $C89F		Rat Snake	5 cells (10 letters)	{B1} insert; Japanese in the ROM table
+animal_13	main $C89F		Snake	5 cells (10 letters)	{B1} insert; Japanese in the ROM table
+animal_14	main $C89F		Serow	5 cells (10 letters)	{B1} insert; Japanese in the ROM table
+animal_15	main $C89F		Viper	5 cells (10 letters)	{B1} insert; Japanese in the ROM table
+animal_16	main $C89F		Deer	5 cells (10 letters)	{B1} insert; Japanese in the ROM table
+animal_17	main $C89F		Macaque	5 cells (10 letters)	{B1} insert; Japanese in the ROM table
+animal_18	main $C89F		Wildcat	5 cells (10 letters)	{B1} insert; Japanese in the ROM table
+animal_19	main $C89F		Badger	5 cells (10 letters)	{B1} insert; Japanese in the ROM table
+animal_20	main $C89F		Boar	5 cells (10 letters)	{B1} insert; Japanese in the ROM table
+animal_21	main $C89F		Brown Bear	5 cells (10 letters)	{B1} insert; Japanese in the ROM table
+animal_22	main $C89F		Scorpion	5 cells (10 letters)	{B1} insert; Japanese in the ROM table
+animal_23	main $C89F		Moon Bear	5 cells (10 letters)	{B1} insert; Japanese in the ROM table
+animal_24	main $C89F		Spider	5 cells (10 letters)	{B1} insert; Japanese in the ROM table

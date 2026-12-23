@@ -3,7 +3,7 @@
   "name": "Legend of the River King 3 ~ From the Mysterious Forest ~",
   "platform": "Game Boy Advance",
   "type": "translation",
-  "version": "0.9.2",
+  "version": "0.9.3",
   "summary": "English translation of Kawa no Nushi Tsuri 5: Fushigi no Mori kara (GBA), with a new English title logo.",
   "base": {
     "name": "Kawa no Nushi Tsuri 5 - Fushigi no Mori kara (Japan).gba",
@@ -14,21 +14,21 @@
   },
   "patches": [
     {
-      "file": "patches/KawaNoNushiTsuri5_EN_v0.9.2.xdelta",
+      "file": "patches/KawaNoNushiTsuri5_EN_v0.9.3.xdelta",
       "format": "xdelta",
-      "result_crc32": "D0293080",
-      "result_sha1": "7759e2811f34b9640e14fb93509313aa3be54311"
+      "result_crc32": "DC706809",
+      "result_sha1": "71af6a63ad43fe2ccda799412cc1e29903c62559"
     },
     {
-      "file": "patches/KawaNoNushiTsuri5_EN_v0.9.2.ips",
+      "file": "patches/KawaNoNushiTsuri5_EN_v0.9.3.ips",
       "format": "ips",
-      "result_crc32": "D0293080",
-      "result_sha1": "7759e2811f34b9640e14fb93509313aa3be54311"
+      "result_crc32": "DC706809",
+      "result_sha1": "71af6a63ad43fe2ccda799412cc1e29903c62559"
     }
   ],
   "tested_on": "emulator",
   "source": "verified",
   "devlog": true,
   "ai_assisted": true,
-  "updated": "2026-11-22"
+  "updated": "2026-12-23"
 }

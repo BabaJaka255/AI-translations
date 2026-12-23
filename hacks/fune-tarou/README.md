@@ -21,10 +21,10 @@ The Japanese title logo stays, with a hand-drawn English subtitle under it in th
 - Required file: `Fune Tarou (Japan).sfc`
 - Size / header: 2,097,152 bytes (16 Mbit), no copier header
 - CRC32: `5D6BA598` / SHA-1: `2c26f7432fe35c58545063ae44ea7daacbd50de3`
-- Patched result CRC32: `B440B1B2` / SHA-1: `b4485371a627a90c7bc7500b12d4c8c394c29c1c` (4,194,304 bytes)
+- Patched result CRC32: `1725DA2E` / SHA-1: `8f7c41f3b66800690857606933d91d7b7856813c` (4,194,304 bytes)
 
 ## How to apply
-Apply `patches/FuneTarou_SFC_EN_v1.0.bps` with Floating IPS (Flips), beat or Rom Patcher JS. If your file is
+Apply `patches/FuneTarou_SFC_EN_v1.0.1.bps` with Floating IPS (Flips), beat or Rom Patcher JS. If your file is
 2,097,664 bytes, it has a 512-byte copier header: remove it first. BPS checks the input and refuses a wrong
 file. The patched ROM is 32 Mbit HiROM. The new upper half is used for the English text, code and fonts, and
 any current SNES emulator or flash cart runs it.
@@ -33,7 +33,10 @@ Saves from the Japanese game load, but angler names typed in kana show as odd sy
 English names.
 
 ## Status and testing
-Version 1.0, tested only in an emulator (snes9x through stable-retro, driven by scripts), not on hardware.
+
+**Audit update, 2026-12-23.** The record screen was checked with fresh data. Existing Japanese names can still display incorrectly.
+
+Version 1.0.1, tested only in an emulator (snes9x through stable-retro, driven by scripts), not on hardware.
 
 Seen on screen:
 - the title, title menu and name entry;
@@ -93,4 +96,5 @@ The romhack toolkit in `src/toolkit/` is MIT.
 - Original game © 1997 Pack-In-Video. Unofficial fan translation.
 
 ## Changelog
+- **1.0.1** (2026-12-23) — Use Fune as the default record holder for all 52 catches on fresh saves. Stop the build if text insertion fails. Existing record names stay unchanged.
 - 1.0 (2026-11-22): first release.

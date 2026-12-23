@@ -9,12 +9,12 @@
 11AEC	fell ill, and it was a great worry.
 11B01	Everyone knew deep down
 11B14	that the River King was to blame.
-11B28	But no one had ever reeled it in,
-11B3C	and could only grind their teeth.
-11B50	But now, you have done it.
+11B28	No one could reel it in.
+11B3C	All they could do was fret.
+11B50	But you finally did it!
 11B60	The hated River King is beaten!
-11B74	The village will brighten up again,
-11B87	and everyone will smile once again.
+11B74	The village will be cheerful again,
+11B87	and people will smile once more.
 11B9F	Congratulations!
 11BA7	Congratulations, truly!
 11BB5	Now hurry home to your little sister
@@ -25,7 +25,7 @@
 11E26	Your sister ate the River King.
 11E3A	In no time she was well again,
 11E4A	and back up on her feet.
-11E5D	Banzai!
+11E5D	Hooray!
 11E66	Cheers of joy rose up from
 11E7B	everyone in the village.
 11E8D	 

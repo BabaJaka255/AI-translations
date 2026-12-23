@@ -3,7 +3,7 @@
   "name": "Hamster Club",
   "platform": "Game Boy Color",
   "type": "translation",
-  "version": "0.12",
+  "version": "0.13",
   "summary": "English translation of the hamster-raising sim Hamster Club, with English name entry, contests and redrawn artwork lettering (test build).",
   "base": {
     "name": "Hamster Club (Japan).gbc",
@@ -14,15 +14,15 @@
   },
   "patches": [
     {
-      "file": "patches/HamsterClub_EN_v0.12.bps",
+      "file": "patches/HamsterClub_EN_v0.13.bps",
       "format": "bps",
-      "result_crc32": "A1F37DD7",
-      "result_sha1": "f9b36061ab4e1a1f3f0d173cae2bcc8267a59335"
+      "result_crc32": "AAF0B9A1",
+      "result_sha1": "66cfecc5bd4b62947e089a513466574aec134012"
     }
   ],
   "tested_on": "emulator",
   "source": "verified",
   "devlog": true,
   "ai_assisted": true,
-  "updated": "2026-11-22"
+  "updated": "2026-12-23"
 }

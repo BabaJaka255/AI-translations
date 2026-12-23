@@ -108,21 +108,21 @@
  },
  {
   "jp": "大きさは[06]cmだ。\n[04]の\n最大サイズだぞ！[02]",
-  "en": "It's [06]cm long.\nThat's the biggest [04] there\nis![02]",
+  "en": "It's [06]cm long.\nThat's the maximum size for\n[04]![02]",
   "where": [
    "000:2568:16"
   ]
  },
  {
   "jp": "大きさは[05]ｍ[06]cmだ。\n[04]の\n最大サイズだぞ！[02]",
-  "en": "It's [05]m [06]cm long.\nThat's the biggest [04] there\nis![02]",
+  "en": "It's [05]m [06]cm long.\nThat's the maximum size for\n[04]![02]",
   "where": [
    "000:25D8:16"
   ]
  },
  {
   "jp": "大きさは[05]ｍだ。\n[04]の\n最大サイズだぞ！[02]",
-  "en": "It's [05]m long.\nThat's the biggest [04] there\nis![02]",
+  "en": "It's [05]m long.\nThat's the maximum size for\n[04]![02]",
   "where": [
    "000:262C:16"
   ]
@@ -3000,7 +3000,7 @@
  },
  {
   "jp": "【[0F]キック[0E]】\nさすが[0F][03][0E]！\n頼りにしてるぜ！[02]",
-  "en": "【[0F]Kick[0E]】\nThat's my [0F][03][0E]! I'm counting on\nyou![02]",
+  "en": "【[0F]Kick[0E]】\nThat's my [0F][03][0E]! I'm counting\non you![02]",
   "where": [
    "123:0550:16"
   ]
@@ -3176,7 +3176,7 @@
  },
  {
   "jp": "【[0F]キック[0E]】\n心配すんなって。\n　[02][0F][03][0E]は\n[10]ぬしきり村[0E]を救ったんだ。\nこの調子なら楽勝さ！[02]それに、オレもついてる事だしな。\nへへへ。[02]",
-  "en": "【[0F]Kick[0E]】\nDon't worry about it.[02][0F][03][0E], you saved [10]Nushikiri Village[0E].\nKeep this up and it's a cinch![02]Besides, you've got me. Heh heh.[02]",
+  "en": "【[0F]Kick[0E]】\nDon't worry about it.[02][0F][03][0E], you saved [10]Nushikiri\nVillage[0E]. Keep this up and it's a\ncinch![02]Besides, you've got me. Heh heh.[02]",
   "where": [
    "123:11D8:16"
   ]
@@ -3204,7 +3204,7 @@
  },
  {
   "jp": "【[0F]キック[0E]】\nさすが[0F][03][0E]！\nとにかくおつかれ。[02]早速このことを[0F]冬真[0E]に\n知らせてやろうぜ。[02]",
-  "en": "【[0F]Kick[0E]】\nThat's my [0F][03][0E]! Good job, anyway.[02]Let's go tell [0F]Toma[0E] right away.[02]",
+  "en": "【[0F]Kick[0E]】\nThat's my [0F][03][0E]! Good job,\nanyway.[02]Let's go tell [0F]Toma[0E] right away.[02]",
   "where": [
    "124:016C:16"
   ]
@@ -3225,7 +3225,7 @@
  },
  {
   "jp": "【[0F]キック[0E]】\nこれでようやく魚になった人達を\n釣れるな、[0F][03][0E]![02]",
-  "en": "【[0F]Kick[0E]】\nNow we can finally catch the people\nwho were turned into fish, [0F][03][0E]![02]",
+  "en": "【[0F]Kick[0E]】\nAt last, we can catch the people\nturned into fish, [0F][03][0E]![02]",
   "where": [
    "124:02BC:16"
   ]
@@ -3380,7 +3380,7 @@
  },
  {
   "jp": "【[0F]キック[0E]】\nへぇ、じゃあ氷を温めると\n水になるのか。[02][0F][03][0E]は[0F]話したがりの鳥[0E]みたいに\nもの知りなんだなぁ。[02]",
-  "en": "【[0F]Kick[0E]】\nWow, so if you warm ice up, it turns\ninto water.[02]You know so much, [0F][03][0E], just like\nthe [0F]Chatty Bird[0E].[02]",
+  "en": "【[0F]Kick[0E]】\nWow, so if you warm ice up, it turns\ninto water.[02]You know so much, [0F][03][0E], just\nlike the [0F]Chatty Bird[0E].[02]",
   "where": [
    "124:0BE0:16"
   ]
@@ -3612,7 +3612,7 @@
  },
  {
   "jp": "【[0F]キック[0E]】\nったく、[0F][03][0E]は\n分かってないんだから。[02]",
-  "en": "【[0F]Kick[0E]】\nGeez, [0F][03][0E], you just don't get it.[02]",
+  "en": "【[0F]Kick[0E]】\nGeez, [0F][03][0E], you just don't get\nit.[02]",
   "where": [
    "125:06CC:16"
   ]
@@ -3696,21 +3696,21 @@
  },
  {
   "jp": "【[0F]キック[0E]】\nさすが[0F][03][0E]。\nあっという間に釣り上げちまったな。[02]",
-  "en": "【[0F]Kick[0E]】\nThat's my [0F][03][0E]. You reeled that in\nin no time.[02]",
+  "en": "【[0F]Kick[0E]】\nThat's my [0F][03][0E]. You reeled\nthat in in no time.[02]",
   "where": [
    "125:0B80:16"
   ]
  },
  {
   "jp": "【[0F]キック[0E]】\n今の[0F][03][0E]にとっちゃ\nなんてことのない注文だよな！[02]",
-  "en": "【[0F]Kick[0E]】\nFor you now, [0F][03][0E], an order like\nthat is nothing![02]",
+  "en": "【[0F]Kick[0E]】\nFor you now, [0F][03][0E], an order\nlike that is nothing![02]",
   "where": [
    "125:0BE4:16"
   ]
  },
  {
   "jp": "[0F][03][0E]、\nなんとかこのおっさんを\n説得しないとな。[02]",
-  "en": "[0F][03][0E], we've got to talk this old\nguy around somehow.[02]",
+  "en": "[0F][03][0E], we've got to talk this\nold guy around somehow.[02]",
   "where": [
    "125:0C58:16"
   ]
@@ -3830,7 +3830,7 @@
  },
  {
   "jp": "【[0F]キック[0E]】\n[0F][03][0E]、\nいよいよ[10]ぬし[0E]を釣る時が来たんだな。[02]",
-  "en": "【[0F]Kick[0E]】\n[0F][03][0E], the time has finally come to\ncatch the [10]River King[0E].[02]",
+  "en": "【[0F]Kick[0E]】\n[0F][03][0E], the time has finally\ncome to catch the [10]River King[0E].[02]",
   "where": [
    "126:02DC:16"
   ]
@@ -3914,14 +3914,14 @@
  },
  {
   "jp": "【[0F]キック[0E]】\nそういや[0F][03][0E]はこの世界の\n人間じゃなかったんだよな。[02]",
-  "en": "【[0F]Kick[0E]】\nCome to think of it, [0F][03][0E], you're\nnot from this world.[02]",
+  "en": "【[0F]Kick[0E]】\nCome to think of it, [0F][03][0E],\nyou're not from this world.[02]",
   "where": [
    "126:0928:16"
   ]
  },
  {
   "jp": "別れるのは寂しいけど、\n[0F][03][0E]が帰る方法を\n見つけなくちゃな！[02]",
-  "en": "It'll be lonely saying goodbye, but\nwe have to find a way for [0F][03][0E] to\nget home![02]",
+  "en": "It'll be lonely saying goodbye, but\nwe have to find a way for [0F][03][0E]\nto get home![02]",
   "where": [
    "126:097C:16"
   ]
@@ -3970,7 +3970,7 @@
  },
  {
   "jp": "【[0F][03]の父[0E]】\n[0F][03][0E]。父さん、お盆に\nいなかへ帰ろうと思ってるんだ。[02]",
-  "en": "【[0F][03]'s Dad[0E]】\n[0F][03][0E], I'm thinking of going back\nto the countryside for Obon.[02]",
+  "en": "【[0F][03]'s Dad[0E]】\n[0F][03][0E], I'm thinking of going\nback to the countryside for Obon.[02]",
   "where": [
    "127:020C:16"
   ]
@@ -3991,7 +3991,7 @@
  },
  {
   "jp": "【[0F]キック[0E]】\n[0F][03][0E]、大丈夫か？\n顔色が悪いぞ。[02]",
-  "en": "【[0F]Kick[0E]】\n[0F][03][0E], are you okay? You look pale.[02]",
+  "en": "【[0F]Kick[0E]】\n[0F][03][0E], are you okay? You look\npale.[02]",
   "where": [
    "128:006C:16"
   ]
@@ -4702,7 +4702,7 @@
  },
  {
   "jp": "【[0F]静季[0E]】\n[0F][03][0E]！次の町でも、\n僕の兄弟を助けてあげてね！[02]",
-  "en": "【[0F]Shizuki[0E]】\n[0F][03][0E]! Please help my brothers in\nthe next town too![02]",
+  "en": "【[0F]Shizuki[0E]】\n[0F][03][0E]! Please help my brothers\nin the next town too![02]",
   "where": [
    "139:06C0:16"
   ]
@@ -4719,14 +4719,14 @@
  },
  {
   "jp": "【[0F]静季[0E]】\n魚に変えられた人たちは、\nここ[10]ぬしきり村[0E]に住む村人9人だ。[02]村人はそれぞれ、[10]アマゴ[0E]、[10]イワナ[0E]、\n[10]ワカサギ[0E]、[10]ハクレン[0E]、[10]イトウ[0E]、[10]ヤマメ[0E]、\n[10]サクラマス[0E]に姿を変えられている。[02]なんとか彼らを助けてあげてほしい。\n但し、元々この村に生息していた魚も\nたくさんいるから、[02][0F][03][0E]が釣りあげた全ての魚が\n人間に戻る訳じゃないからね。[02]",
-  "en": "【[0F]Shizuki[0E]】\nThe people turned into fish are 9\nvillagers who live here in [10]Nushikiri[02]Village[0E].[02]They've been turned into [10]Redspot\nTrout[0E], [10]Char[0E], [10]Pond Smelt[0E], [10]Silver\nCarp[0E], [10]Taimen[0E], [10]Masu Trout[0E] and [10]Masu[02]Salmon[0E].[02]Please, help them somehow. But lots\nof fish already lived in this\nvillage,[02]so not every fish you catch, [0F][03][0E],\nwill turn back into a person.[02]",
+  "en": "【[0F]Shizuki[0E]】\nThe people turned into fish are 9\nvillagers who live here in [10]Nushikiri[02]Village[0E].[02]They've been turned into [10]Redspot\nTrout[0E], [10]Char[0E], [10]Pond Smelt[0E], [10]Silver\nCarp[0E], [10]Taimen[0E], [10]Masu Trout[0E] and [10]Masu[02]Salmon[0E].[02]Please, help them somehow. But lots\nof fish already lived in this\nvillage,[02]so not every fish you catch,\n[0F][03][0E], will turn back into a\nperson.[02]",
   "where": [
    "139:07D4:16"
   ]
  },
  {
   "jp": "【[0F]静季[0E]】\n村人を全員助けるまでは、\n勝手に魚を釣って食べないように、[02]僕から村人に言っておくよ。\nだから[0F][03][0E]は、釣りだけに\n集中すればいいよ。[02]",
-  "en": "【[0F]Shizuki[0E]】\nUntil all the villagers are saved,\nI'll tell them not to go catching[02]and eating fish on their own.[02]So, [0F][03][0E], you can just focus on\nfishing.[02]",
+  "en": "【[0F]Shizuki[0E]】\nUntil all the villagers are saved,\nI'll tell them not to go catching[02]and eating fish on their own.[02]So, [0F][03][0E], you can just focus\non fishing.[02]",
   "where": [
    "139:0940:16"
   ]
@@ -4940,7 +4940,7 @@
  },
  {
   "jp": "【[0F]秋羅[0E]】\n外では釣り大会が始まってるわ。\nだけど、私は心配じゃない。[02]だって、きっと[0F][03][0E]が\n釣り上げてくれるに違いないものね。\n　[02]それに、[0F]住人[0E]が持ってるような\n細い釣り竿じゃ、[0F]王様[0E]の化身は\nどうせ釣れっこないわ！[02]",
-  "en": "【[0F]Akira[0E]】\nThe fishing contest has started\noutside. But I'm not worried.[02]I'm sure [0F][03][0E] will be the one to\nreel him in.[02]Besides, with skinny rods like the\n[0F]townsfolk[0E] have, they'll never catch\nthe [0F]King[0E]'s fish form![02]",
+  "en": "【[0F]Akira[0E]】\nThe fishing contest has started\noutside. But I'm not worried.[02]I'm sure [0F][03][0E] will be the one\nto reel him in.[02]Besides, with skinny rods like the\n[0F]townsfolk[0E] have, they'll never catch\nthe [0F]King[0E]'s fish form![02]",
   "where": [
    "140:08E4:16"
   ]
@@ -5329,7 +5329,7 @@
  },
  {
   "jp": "【[0F]王子ジモット[0E]】\n[0F][03][0E]！\n助けにきてくれたのか？[02]早くここを開けてくれないか？\n[10]鍵[0E]は[10]お父様の部屋[0E]にあるから！\n[10]お父様の部屋[0E]は、二階だよ！[02]",
-  "en": "【[0F]Prince Jimott[0E]】\n[0F][03][0E]! Did you come to rescue me?[02]Can you open this, quick? The [10]key[0E] is\nin [10]Father's room[0E]! [10]Father's room[0E] is\nupstairs![02]",
+  "en": "【[0F]Prince Jimott[0E]】\n[0F][03][0E]! Did you come to rescue\nme?[02]Can you open this, quick? The [10]key[0E] is\nin [10]Father's room[0E]! [10]Father's room[0E] is\nupstairs![02]",
   "where": [
    "144:0428:16",
    "144:04EC:16"
@@ -5381,7 +5381,7 @@
  },
  {
   "jp": "【[0F]王様[0E]】\n[10]太陽の石[0E]は役に立ったか？\nそれはよかった。[02]それでは、返してもらうとするか。\n[0F][03][0E]よ！相談があるときは、\nまたいつでも訪ねてくるといい。[02]",
-  "en": "【[0F]King[0E]】\nWas the [10]Sun Stone[0E] useful? I'm glad.[02]Then I'll take it back now. [0F][03][0E],\nif you ever need advice, come visit\nanytime.[02]",
+  "en": "【[0F]King[0E]】\nWas the [10]Sun Stone[0E] useful? I'm glad.[02]Then I'll take it back now.\n[0F][03][0E], if you ever need advice,\ncome visit anytime.[02]",
   "where": [
    "145:068C:16"
   ]
@@ -5402,14 +5402,14 @@
  },
  {
   "jp": "【[0F]王様[0E]】\n[0F][03][0E]よ、またいつでも\nここを訪ねてきてくれ。[02]",
-  "en": "【[0F]King[0E]】\n[0F][03][0E], come visit us again anytime.[02]",
+  "en": "【[0F]King[0E]】\n[0F][03][0E], come visit us again\nanytime.[02]",
   "where": [
    "145:087C:16"
   ]
  },
  {
   "jp": "【[0F]王様[0E]】\nおお、[0F][03][0E]、よく来てくれた！\n元気にしていたか？[02]実は、[0F][03][0E]に\n相談したい事があってな。\n　[02]わたしはもうあれ以来、\n魚を釣ることを止めたのだが、\n　[02]世の中に私の知らない魚が\nどれほどいるのか\n気になっていたところなのだ。[02]そこで、うわさに聞いたのだが、\n[0F][03][0E]は、色々な魚が記録された\n[10]釣りノート[0E]を持っているそうだな。[02]もし良ければ、それが完成したら\nわたしに見せてはくれないだろうか？[02]",
-  "en": "【[0F]King[0E]】\nOh, [0F][03][0E], welcome! Have you been\nwell?[02]Actually, there's something I wanted\nto ask you.[02]I gave up fishing after what\nhappened,[02]but I've been wondering how many\nfish there are in the world that I\ndon't know.[02]And I've heard that you have a\n[10]Fishing Note[0E] that records all kinds\nof fish.[02]If you don't mind, when it's\ncomplete, would you show it to me?[02]",
+  "en": "【[0F]King[0E]】\nOh, [0F][03][0E], welcome! Have you\nbeen well?[02]Actually, there's something I wanted\nto ask you.[02]I gave up fishing after what\nhappened,[02]but I've been wondering how many\nfish there are in the world that I\ndon't know.[02]And I've heard that you have a\n[10]Fishing Note[0E] that records all kinds\nof fish.[02]If you don't mind, when it's\ncomplete, would you show it to me?[02]",
   "where": [
    "145:09DC:16"
   ]
@@ -5437,7 +5437,7 @@
  },
  {
   "jp": "【[0F]王様[0E]】\nおおおおお！！！！！\nつ、ついに完成したのか！？[02]ご苦労であった！[0F][03][0E]よ。\n我が願いをよくぞ叶えてくれた！！\n　[02]これを完成させるのに、\nきっとわたしが想像もできない程の\n苦労があったに違いない！[02][0F][03][0E]には、約束通り、\nわたしのコレクションにしておいた、\n[10]王家の釣具[0E]を与えよう！！[02]えんりょなく持っていくがよい！[02]",
-  "en": "【[0F]King[0E]】\nOhhhhh!!!!! Y-you've finally\ncompleted it!?[02]Well done, [0F][03][0E]! You've granted my\nwish!![02]Completing this must have been\nharder than I can even imagine![02]As promised, [0F][03][0E], I give you my\ncollection, the [10]Royal Tackle[0E]!![02]Take it, don't be shy![02]",
+  "en": "【[0F]King[0E]】\nOhhhhh!!!!! Y-you've finally\ncompleted it!?[02]Well done, [0F][03][0E]! You've\ngranted my wish!![02]Completing this must have been\nharder than I can even imagine![02]As promised, [0F][03][0E], I give you\nmy collection, the [10]Royal Tackle[0E]!![02]Take it, don't be shy![02]",
   "where": [
    "145:0EEC:16"
   ]
@@ -6255,14 +6255,14 @@
  },
  {
   "jp": "【[0F]冬真[0E]】\n魚になっていた子供たちは、\n今では元気に[10]学校[0E]へ行っているよ。[02][0F][03][0E]が、この町の日常を\n取り戻してくれたんだ。ありがとね！\n本当に感謝してるよ！[02]",
-  "en": "【[0F]Toma[0E]】\nThe kids who were fish are back at\n[10]school[0E] and doing fine.[02][0F][03][0E], you brought everyday life\nback to this town. Thanks! I'm\nreally grateful![02]",
+  "en": "【[0F]Toma[0E]】\nThe kids who were fish are back at\n[10]school[0E] and doing fine.[02][0F][03][0E], you brought everyday\nlife back to this town. Thanks! I'm\nreally grateful![02]",
   "where": [
    "169:042C:16"
   ]
  },
  {
   "jp": "【[0F]冬真[0E]】\n次の町でもボクの兄弟がいるはずだよ。\n[0F][03][0E]、力になってあげてね！[02]",
-  "en": "【[0F]Toma[0E]】\nOne of my siblings should be in the\nnext town too. [0F][03][0E], please help[02]them![02]",
+  "en": "【[0F]Toma[0E]】\nOne of my siblings should be in the\nnext town too. [0F][03][0E], please[02]help them![02]",
   "where": [
    "169:0568:16"
   ]
@@ -6814,7 +6814,7 @@
  },
  {
   "jp": "【[0F]老婆[0E]】\nああ、[0F][03][0E]か。\nゆっくりしておいき。[02]",
-  "en": "【[0F]Old Woman[0E]】\nAh, [0F][03][0E]. Make yourself at home.[02]",
+  "en": "【[0F]Old Woman[0E]】\nAh, [0F][03][0E]. Make yourself at\nhome.[02]",
   "where": [
    "181:0030:16",
    "182:0030:16"
@@ -7033,7 +7033,7 @@
  },
  {
   "jp": "【[0F]剛夏[0E]】\n[0F][03][0E]のおかげで、\n村は平和を取り戻しつつある。[02]あと一歩のとこまできてるんだ。\nだから、気を抜かないで\nがんばってくれよ！[02]",
-  "en": "【[0F]Goka[0E]】\nThanks to you, [0F][03][0E], the village\nis getting its peace back.[02]We're just one step away. So don't\nlet your guard down![02]",
+  "en": "【[0F]Goka[0E]】\nThanks to you, [0F][03][0E], the\nvillage is getting its peace back.[02]We're just one step away. So don't\nlet your guard down![02]",
   "where": [
    "183:09E4:16"
   ]
@@ -7075,7 +7075,7 @@
  },
  {
   "jp": "【[0F]ケト[0E]】\nやぁ、[0F][03]くん[0E]。\n釣りの方はどうだい？[02]今度、漁についてくるかい？[02]",
-  "en": "【[0F]Keto[0E]】\nHi, [0F][03][0E]. How's the fishing going?[02]Want to come out fishing with me\nsometime?[02]",
+  "en": "【[0F]Keto[0E]】\nHi, [0F][03][0E]. How's the fishing\ngoing?[02]Want to come out fishing with me\nsometime?[02]",
   "where": [
    "184:004C:16"
   ]
@@ -7201,14 +7201,14 @@
  },
  {
   "jp": "【[0F]エメット[0E]】\nありがとう、[0F][03]さん[0E]！\nなんてお礼を言ったらいいのか…[02]こうして[0F]お父様[0E]にも認められて、\n[0F]ヨカナン[0E]と結婚できたのも\n[0F][03]さん[0E]のおかげです！[02]",
-  "en": "【[0F]Emmett[0E]】\nThank you, [0F][03][0E]! I don't know how\nto thank you...[02]It's thanks to you, [0F][03][0E], that\n[0F]Father[0E] gave his blessing and I could\nmarry [0F]Yokanan[0E]![02]",
+  "en": "【[0F]Emmett[0E]】\nThank you, [0F][03][0E]! I don't know\nhow to thank you...[02]It's thanks to you, [0F][03][0E], that\n[0F]Father[0E] gave his blessing and I could\nmarry [0F]Yokanan[0E]![02]",
   "where": [
    "188:00D4:16"
   ]
  },
  {
   "jp": "【[0F]エメット[0E]】\nごめんなさい、迷惑をかけて…\n[0F]春樹[0E]がね、私を励ましてくれたの。[02]心配しなくても、\n[0F]ヨカナン[0E]は必ず[0F][03][0E]が\n助けてくれるよって。[02]",
-  "en": "【[0F]Emmett[0E]】\nI'm sorry for all the trouble...\n[0F]Haruki[0E] cheered me up.[02]He said not to worry, [0F][03][0E] would\nbe sure to save [0F]Yokanan[0E].[02]",
+  "en": "【[0F]Emmett[0E]】\nI'm sorry for all the trouble...\n[0F]Haruki[0E] cheered me up.[02]He said not to worry, [0F][03][0E]\nwould be sure to save [0F]Yokanan[0E].[02]",
   "where": [
    "188:01A4:16"
   ]
@@ -7405,7 +7405,7 @@
  },
  {
   "jp": "【[0F]春樹[0E]】\n[0F][03][0E]！占いをしてみて\nようやく分かったんだ！[02]",
-  "en": "【[0F]Haruki[0E]】\n[0F][03][0E]! I did a reading and finally\nfigured it out![02]",
+  "en": "【[0F]Haruki[0E]】\n[0F][03][0E]! I did a reading and\nfinally figured it out![02]",
   "where": [
    "190:0DA4:16",
    "190:121C:16"
@@ -8192,7 +8192,7 @@
  },
  {
   "jp": "【[0F][03]の父[0E]】\n[0F][03][0E]。父さん、お盆に\nいなかへ帰ろうと思ってるんだ。[02][0F][03][0E]もいっしょに行くかい？[02]",
-  "en": "【[0F][03]'s Dad[0E]】\n[0F][03][0E], I'm thinking of going back\nto the countryside for Obon.[02]Want to come along, [0F][03][0E]?[02]",
+  "en": "【[0F][03]'s Dad[0E]】\n[0F][03][0E], I'm thinking of going\nback to the countryside for Obon.[02]Want to come along, [0F][03][0E]?[02]",
   "where": [
    "218:0FA4:16"
   ]
@@ -8213,7 +8213,7 @@
  },
  {
   "jp": "【[0F][03]の父[0E]】\nとなりの[0F]タダオくん[0E]だよ。\n　[02][0F][03][0E]を、村にある林へ\n連れていってくれるって。\n　[02]いいなぁ、父さんも小さいころに\nよく行ったなぁ。\n　[02]さぁさぁえんりょしないで\n気をつけて行ってきなさい。[02]",
-  "en": "【[0F][03]'s Dad[0E]】\nIt's [0F]Tadao[0E] from next door.[02]He says he'll take you, [0F][03][0E], to\nthe woods by the village.[02]Lucky you. I used to go there a lot\nwhen I was little.[02]Come on, don't be shy. Off you go,\nand be careful.[02]",
+  "en": "【[0F][03]'s Dad[0E]】\nIt's [0F]Tadao[0E] from next door.[02]He says he'll take you, [0F][03][0E],\nto the woods by the village.[02]Lucky you. I used to go there a lot\nwhen I was little.[02]Come on, don't be shy. Off you go,\nand be careful.[02]",
   "where": [
    "218:11D4:16"
   ]
@@ -8290,7 +8290,7 @@
  },
  {
   "jp": "………[0F][03][0E]って言うんだね。\n………ところで、どこから来たの？[02]",
-  "en": "...[0F][03][0E], huh. ...So, where did you\ncome from?[02]",
+  "en": "...[0F][03][0E], huh. ...So, where did\nyou come from?[02]",
   "where": [
    "219:01FC:16"
   ]
@@ -8757,7 +8757,7 @@
  },
  {
   "jp": "【[0F]キック[0E]】\nおっ！\nここなら、手ごろな値段だろ！[02]もう、のどが乾いて倒れそうだよぉ。\n早く、何か注文してくれよ、\n[0F][03][0E]！[02]",
-  "en": "【[0F]Kick[0E]】\nOh! This place should be reasonably\npriced![02]I'm so thirsty I could keel over.\nHurry and order something, [0F][03][0E]![02]",
+  "en": "【[0F]Kick[0E]】\nOh! This place should be reasonably\npriced![02]I'm so thirsty I could keel over.\nHurry and order something,\n[0F][03][0E]![02]",
   "where": [
    "230:00E8:16"
   ]
@@ -8863,7 +8863,7 @@
  },
  {
   "jp": "【[0F]キック[0E]】\nじょ、\n冗談じゃない！[02]おい、[0F][03][0E]！\nこの店は、いくら何でも高すぎるよ！\n他の店に行ってみよう！[02]",
-  "en": "【[0F]Kick[0E]】\nY-you've got to be kidding![02]Hey, [0F][03][0E]! This shop is way too\nexpensive! Let's try another one![02]",
+  "en": "【[0F]Kick[0E]】\nY-you've got to be kidding![02]Hey, [0F][03][0E]! This shop is way\ntoo expensive! Let's try another\none![02]",
   "where": [
    "231:02C4:16"
   ]
@@ -9045,7 +9045,7 @@
  },
  {
   "jp": "【[0F]キック[0E]】\nひょっとすると………魚？\n[0F][03][0E]、お前の出番だな！[02]",
-  "en": "【[0F]Kick[0E]】\nMaybe... a fish? [0F][03][0E], you're up![02]",
+  "en": "【[0F]Kick[0E]】\nMaybe... a fish? [0F][03][0E], you're\nup![02]",
   "where": [
    "233:07B8:16"
   ]
@@ -9115,7 +9115,7 @@
  },
  {
   "jp": "【[0F]秋羅[0E]】\nあなたが[0F][03][0E]ね。\n私は[0F]秋羅（あきら）[0E]よ、よろしく！[02]",
-  "en": "【[0F]Akira[0E]】\nSo you're [0F][03][0E]. I'm [0F]Akira[0E]. Nice to\nmeet you![02]",
+  "en": "【[0F]Akira[0E]】\nSo you're [0F][03][0E]. I'm [0F]Akira[0E].\nNice to meet you![02]",
   "where": [
    "235:005C:16"
   ]
@@ -9241,7 +9241,7 @@
  },
  {
   "jp": "【[0F]キック[0E]】\n[0F][03][0E]！\n今のうちに、ずらかろうぜ！[02]",
-  "en": "【[0F]Kick[0E]】\n[0F][03][0E]! Let's scram while we can![02]",
+  "en": "【[0F]Kick[0E]】\n[0F][03][0E]! Let's scram while we\ncan![02]",
   "where": [
    "235:0A30:16"
   ]
@@ -9285,7 +9285,7 @@
  },
  {
   "jp": "【[0F]キック[0E]】\nモタモタするな、[0F][03][0E]！\nとにかく、ここは逃げるんだ！[02]おっと！忘れるとこだった！\nその前に[0F]王様[0E]が魚になってる事を\n[0F]ジモット[0E]に教えておかなくちゃな！[02]",
-  "en": "【[0F]Kick[0E]】\nDon't dawdle, [0F][03][0E]! We have to get\nout of here![02]Whoa! I almost forgot! First we have\nto tell [0F]Jimott[0E] the [0F]King[0E] is a fish![02]",
+  "en": "【[0F]Kick[0E]】\nDon't dawdle, [0F][03][0E]! We have to\nget out of here![02]Whoa! I almost forgot! First we have\nto tell [0F]Jimott[0E] the [0F]King[0E] is a fish![02]",
   "where": [
    "235:0CAC:16"
   ]
@@ -9369,7 +9369,7 @@
  },
  {
   "jp": "【[0F]キック[0E]】\n[0F][03][0E]、ちかいぞ！\nこのあたりに[0F]王子[0E]がいるはずだ！[02]",
-  "en": "【[0F]Kick[0E]】\n[0F][03][0E], we're close! The [0F]Prince[0E] must\nbe around here![02]",
+  "en": "【[0F]Kick[0E]】\n[0F][03][0E], we're close! The [0F]Prince[0E]\nmust be around here![02]",
   "where": [
    "239:0090:16"
   ]
@@ -9397,7 +9397,7 @@
  },
  {
   "jp": "【[0F]キック[0E]】\n早く[0F][03][0E]が釣り上げないと…[02]",
-  "en": "【[0F]Kick[0E]】\n[0F][03][0E] has to reel him in fast...[02]",
+  "en": "【[0F]Kick[0E]】\n[0F][03][0E] has to reel him in\nfast...[02]",
   "where": [
    "240:02FC:16"
   ]
@@ -9544,7 +9544,7 @@
  },
  {
   "jp": "【[0F]王様[0E]】\nそれでいいんだな？わかった。\n　[02][10]釣具部屋の鍵[0E]と[10]王家の釣具[0E]は\n先程返してもらったからな。\n　[02]それから、[0F]秋羅[0E]が部屋に来てくれと\n言っておった。\n帰る前に一度訪ねてやってくれ。[02][0F][03][0E]よ、またいつでも\nここを訪ねてきてくれ。[02]",
-  "en": "【[0F]King[0E]】\nThat's what you want? Very well.[02]I've taken back the [10]Tackle Room Key[0E]\nand the [10]Royal Tackle[0E].[02]Also, [0F]Akira[0E] asked you to come to her\nroom. Please visit her before you\nleave.[02][0F][03][0E], come visit us again anytime.[02]",
+  "en": "【[0F]King[0E]】\nThat's what you want? Very well.[02]I've taken back the [10]Tackle Room Key[0E]\nand the [10]Royal Tackle[0E].[02]Also, [0F]Akira[0E] asked you to come to her\nroom. Please visit her before you\nleave.[02][0F][03][0E], come visit us again\nanytime.[02]",
   "where": [
    "242:099C:16",
    "242:0B78:16"
@@ -9573,7 +9573,7 @@
  },
  {
   "jp": "【[0F]秋羅[0E]】\n[0F][03][0E]、[0F]王様[0E]を救ってくれて本当に\nありがとう！[02]実はね、[10]お城[0E]を出るときにこれだけは\n持っていかなきゃと思って持っていった\nものがあるの。[02]お礼に[0F][03][0E]にあげるわ。\n大切なものだから、大事にしてね！[02]",
-  "en": "【[0F]Akira[0E]】\n[0F][03][0E], thank you so much for saving\nthe [0F]King[0E]![02]You know, when I left the [10]castle[0E],\nthere was one thing I just had to\ntake with me.[02]I'll give it to you as thanks. It's\nprecious, so take good care of it![02]",
+  "en": "【[0F]Akira[0E]】\n[0F][03][0E], thank you so much for\nsaving the [0F]King[0E]![02]You know, when I left the [10]castle[0E],\nthere was one thing I just had to\ntake with me.[02]I'll give it to you as thanks. It's\nprecious, so take good care of it![02]",
   "where": [
    "243:0020:16"
   ]
@@ -9999,7 +9999,7 @@
  },
  {
   "jp": "【[0F]王様[0E]】\n…では、こういうのはどうだろうか？\n[02][0F][03][0E]はいろんな国を\n旅しているのであったな。\n[02]この国の魚は、暑い気候のせい\nなのかもしれんが、\n脂がのっておらずおいしくないのだ。[02]そこで、脂ののったおいしい魚をお前が\n釣ってきてくれたら、代わりに\n[10]太陽の石[0E]を貸そうではないか。[02]おいしい魚を期待して待っておるぞ！[02]",
-  "en": "【[0F]King[0E]】\n...Then how about this?[02][0F][03][0E], you travel to all sorts of\ncountries, don't you?[02]Perhaps it's the hot climate, but\nthe fish in this country have no fat\non them and don't taste good.[02]So if you catch me a tasty, fatty\nfish, I'll lend you the [10]Sun Stone[0E] in\nreturn.[02]I'll be waiting for a tasty fish![02]",
+  "en": "【[0F]King[0E]】\n...Then how about this?[02][0F][03][0E], you travel to all sorts\nof countries, don't you?[02]Perhaps it's the hot climate, but\nthe fish in this country have no fat\non them and don't taste good.[02]So if you catch me a tasty, fatty\nfish, I'll lend you the [10]Sun Stone[0E] in\nreturn.[02]I'll be waiting for a tasty fish![02]",
   "where": [
    "250:0334:16"
   ]
@@ -10041,14 +10041,14 @@
  },
  {
   "jp": "【[0F]王様[0E]】\nこれこれ、\nわたしはこれを待ってたんだ！[02][0F][03][0E]よ、わたしの願いを\n聞いてくれてありがとう。\nでは約束の[10]太陽の石[0E]を渡すとするか。[02]と思ったが、\n持ち物がいっぱいのようだな…\n　[02][10]太陽の石[0E]を持てるように持ち物を\n調整してきてくれ。[02]",
-  "en": "【[0F]King[0E]】\nThis is it, this is what I was\nwaiting for![02][0F][03][0E], thank you for granting my\nwish. Now I'll give you the [10]Sun\nStone[0E] as promised.[02]Or so I thought, but your bag seems\nto be full...[02]Make room so you can carry the [10]Sun\nStone[0E].[02]",
+  "en": "【[0F]King[0E]】\nThis is it, this is what I was\nwaiting for![02][0F][03][0E], thank you for granting\nmy wish. Now I'll give you the [10]Sun\nStone[0E] as promised.[02]Or so I thought, but your bag seems\nto be full...[02]Make room so you can carry the [10]Sun\nStone[0E].[02]",
   "where": [
    "251:0398:16"
   ]
  },
  {
   "jp": "【[0F]王様[0E]】\nこれこれ、\nわたしはこれを待ってたんだ！[02][0F][03][0E]よ、わたしの願いを\n聞いてくれてありがとう。\nでは約束の[10]太陽の石[0E]を渡すとするか。[02]約束の[10]太陽の石[0E]だが、実は、\nいつもこの[10]城[0E]の屋上に飾ってある。\n　[02]そこで[10]屋上の鍵[0E]をお前に渡そう。\nこれを持って屋上にあがり、\n[10]太陽の石[0E]を持っていくが良い。[02]但し、\n今度来る時は[10]太陽の石[0E]を忘れずにな。\n旅の健闘を祈ってるぞ！[02]",
-  "en": "【[0F]King[0E]】\nThis is it, this is what I was\nwaiting for![02][0F][03][0E], thank you for granting my\nwish. Now I'll give you the [10]Sun\nStone[0E] as promised.[02]As for the [10]Sun Stone[0E], it's actually\nkept on display on the roof of this\n[10]castle[0E].[02]So I'll give you the [10]Roof Key[0E]. Take\nit, go up to the roof, and take the\n[10]Sun Stone[0E].[02]But don't forget to bring the [10]Sun\nStone[0E] next time you come. Good luck\non your journey![02]",
+  "en": "【[0F]King[0E]】\nThis is it, this is what I was\nwaiting for![02][0F][03][0E], thank you for granting\nmy wish. Now I'll give you the [10]Sun\nStone[0E] as promised.[02]As for the [10]Sun Stone[0E], it's actually\nkept on display on the roof of this\n[10]castle[0E].[02]So I'll give you the [10]Roof Key[0E]. Take\nit, go up to the roof, and take the\n[10]Sun Stone[0E].[02]But don't forget to bring the [10]Sun\nStone[0E] next time you come. Good luck\non your journey![02]",
   "where": [
    "251:04B0:16"
   ]
@@ -10105,7 +10105,7 @@
  },
  {
   "jp": "【[0F]キック[0E]】\nやったな[0F][03][0E]、\nあんな分厚い氷だったのに、[02]もう水面が見えてるぜ。[02]",
-  "en": "【[0F]Kick[0E]】\nYou did it, [0F][03][0E]! That ice was so\nthick,[02]and you can already see the water.[02]",
+  "en": "【[0F]Kick[0E]】\nYou did it, [0F][03][0E]! That ice was\nso thick,[02]and you can already see the water.[02]",
   "where": [
    "252:01D4:16"
   ]
@@ -10436,7 +10436,7 @@
  },
  {
   "jp": "【[0F]キック[0E]】\nやっぱり、そう思うだろ？\n　[02]あの[0F]婆さん[0E]は村の存続の事しか\n考えていないんだな…\n　[02]でも、[0F][03][0E]が魚になった男たちを\n助けるんだ。\n　[02]そうすれば、[0F]ラオの姉さん[0E]たちも\n村のしきたりで無理やり再婚しないでも\nすむんだからな！[02]頼むぞ！[0F][03][0E]！[02]",
-  "en": "【[0F]Kick[0E]】\nYou think so too, right?[02]That [0F]old lady[0E] only cares about the\nvillage surviving...[02]But [0F][03][0E] is going to save the men\nwho were turned into fish.[02]Then [0F]Lao's sister[0E] and the others\nwon't be forced to remarry by\nvillage custom![02]I'm counting on you, [0F][03][0E]![02]",
+  "en": "【[0F]Kick[0E]】\nYou think so too, right?[02]That [0F]old lady[0E] only cares about the\nvillage surviving...[02]But [0F][03][0E] is going to save the\nmen who were turned into fish.[02]Then [0F]Lao's sister[0E] and the others\nwon't be forced to remarry by\nvillage custom![02]I'm counting on you, [0F][03][0E]![02]",
   "where": [
    "258:0358:16"
   ]
@@ -10458,7 +10458,7 @@
  },
  {
   "jp": "【[0F]キック[0E]】\n責任重大だな、[0F][03][0E]！\nさあ、[10]アンガスの家[0E]に行こうぜ！[02]",
-  "en": "【[0F]Kick[0E]】\nBig responsibility, [0F][03][0E]! Come on,\nlet's go to [10]Angus's house[0E]![02]",
+  "en": "【[0F]Kick[0E]】\nBig responsibility, [0F][03][0E]! Come\non, let's go to [10]Angus's house[0E]![02]",
   "where": [
    "259:0170:16",
    "259:0344:16"
@@ -10697,7 +10697,7 @@
  },
  {
   "jp": "【[0F]キック[0E]】\nおい、[0F][03][0E]！ちょっと\n彼女をなぐさめてやったらどうだ？[02]",
-  "en": "【[0F]Kick[0E]】\nHey, [0F][03][0E]! Why don't you go cheer\nher up?[02]",
+  "en": "【[0F]Kick[0E]】\nHey, [0F][03][0E]! Why don't you go\ncheer her up?[02]",
   "where": [
    "266:0344:16"
   ]
@@ -10837,7 +10837,7 @@
  },
  {
   "jp": "【[0F]エメット[0E]】\nいいのよ、今は何も考えないで。\n…ありがとう、[0F][03]さん[0E]。[02]わたし、半分信じられなくて\n隠れて見ていたの。でも、\nこんな事になるなんて素晴らしいわ！[02]",
-  "en": "【[0F]Emmett[0E]】\nIt's all right, don't think about\nanything now. ...Thank you, [0F][03][0E].[02]I only half believed it, so I\nwatched from hiding. But this is\nwonderful![02]",
+  "en": "【[0F]Emmett[0E]】\nIt's okay. Just rest for now.\n...Thank you, [0F][03][0E].[02]I only half believed it, so I\nwatched from hiding. But this is\nwonderful![02]",
   "where": [
    "270:0194:16"
   ]
@@ -10921,7 +10921,7 @@
  },
  {
   "jp": "【[0F]ヨカナン[0E]】\nついさっきまでは\n魚になってたっていうのに、[02]今は、街の人にも祝福してもらって\n[0F]ゴッツァネさん[0E]にもお許しを…\n本当に信じられない思いです。[02]こうして[0F]エメット[0E]と結婚できたのも\n[0F][03]さん[0E]のおかげです！[02]",
-  "en": "【[0F]Yokanan[0E]】\nJust a moment ago I was a fish,[02]and now the whole town is\ncelebrating us, and [0F]Mr. Gozzane[0E] gave\nhis blessing... I can hardly believe[02]it.[02]It's thanks to you, [0F][03][0E], that I\ncould marry [0F]Emmett[0E]![02]",
+  "en": "【[0F]Yokanan[0E]】\nJust a moment ago I was a fish,[02]and now the whole town is\ncelebrating us, and [0F]Mr. Gozzane[0E] gave\nhis blessing... I can hardly believe[02]it.[02]It's thanks to you, [0F][03][0E], that\nI could marry [0F]Emmett[0E]![02]",
   "where": [
    "270:0A9C:16"
   ]
@@ -11512,14 +11512,14 @@
  },
  {
   "jp": "【[0F]冬真[0E]】\n[0F][03][0E]には迷惑をかけたけど、\n本当に感謝しているよ。[02]こうして無事に、魚になった全ての人を\n救ってくれて。\n　[02]そして、神もこうやって、\n僕たちが犯したあの日の罪を\n許してくれたのだから。[02]",
-  "en": "【[0F]Toma[0E]】\nWe caused you trouble, [0F][03][0E], but\nwe're truly grateful.[02]You safely saved everyone who became\na fish.[02]And now the god has forgiven the sin\nwe committed that day.[02]",
+  "en": "【[0F]Toma[0E]】\nWe caused you trouble, [0F][03][0E],\nbut we're truly grateful.[02]You safely saved everyone who became\na fish.[02]And now the god has forgiven the sin\nwe committed that day.[02]",
   "where": [
    "281:0D80:16"
   ]
  },
  {
   "jp": "【[0F]静季[0E]】\n僕たちは[10]シャーマン[0E]として\n　[02]村の未来を占ったり、\n村人の仕事を手伝ったり、\n人々に釣りを教えたりして、[02]それぞれの村や町を守っていくことが、\nこれからの人々へのせめてもの\n償いだと思っている。[02][0F][03][0E]、あの時は\nウソをついて本当にすまない。\nそして今まで本当にありがとう！[02]",
-  "en": "【[0F]Shizuki[0E]】\nAs [10]Shamans[0E],[02]we'll read the villages' futures,\nhelp the villagers with their work,\nand teach people to fish.[02]Protecting our villages and towns is\nthe least we can do to make up for\nit.[02][0F][03][0E], I'm really sorry I lied to\nyou back then. And thank you for\neverything![02]",
+  "en": "【[0F]Shizuki[0E]】\nAs [10]Shamans[0E],[02]we'll read the villages' futures,\nhelp the villagers with their work,\nand teach people to fish.[02]Protecting our villages and towns is\nthe least we can do to make up for\nit.[02][0F][03][0E], I'm really sorry I lied\nto you back then. And thank you for\neverything![02]",
   "where": [
    "281:0E80:16"
   ]

@@ -5,9 +5,9 @@
 0001	It's [05]m [06]cm long.|Keep it up next time too!
 0002	It's [05]m long.|Keep it up next time too!
 0003	Huh...?/Something's odd about this fish!
-0004	It's [06]cm long./That's the biggest [04] there is!
-0005	It's [05]m [06]cm long./That's the biggest [04] there is!
-0006	It's [05]m long./That's the biggest [04] there is!
+0004	It's [06]cm long./That's the maximum size for/[04]!
+0005	It's [05]m [06]cm long./That's the maximum size for/[04]!
+0006	It's [05]m long./That's the maximum size for/[04]!
 0007	But it's still a young one./Want to release it?
 0008	It's [06]cm long./It's still young. Want to release it?
 0009	It's [05]m [06]cm long./It's still young. Want to release it?
@@ -377,7 +377,7 @@
 0373	【[0F]Kick[0E]】/That's my [0F][03][0E]! Good job, anyway.|Let's go tell [0F]Toma[0E] right away.
 0374	【[0F]Kick[0E]】/That's all the kids, then. Now there's just [0F]Ms. Pumpt[0E].
 0375	【[0F]Kick[0E]】/All right, let's keep this up and save everyone!
-0376	【[0F]Kick[0E]】/Now we can finally catch the people who were turned into fish, [0F][03][0E]!
+0376	【[0F]Kick[0E]】/At last, we can catch the people/turned into fish, [0F][03][0E]!
 0377	【[0F]Kick[0E]】/Let's try using the [10]Sun Stone[0E] on the ice!
 0378	【[0F]Kick[0E]】/Okay, straight to the [10]lake[0E]!
 0379	【[0F]Kick[0E]】/Phew, we finally get the [10]Sun Stone[0E].

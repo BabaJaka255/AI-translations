@@ -1,5 +1,5 @@
 # Legend of the River King ~ In Search of Hidden Lands ~
-An English translation of *Kawa no Nushi Tsuri: Hikyou o Motomete* (PlayStation, 1998, Victor Interactive Software / Pack-In-Soft), a remake of *Kawa no Nushi Tsuri 2*. The patch translates all 2,490 script lines in a new variable-width English font, all menus, every fish, item and gear name and description, the Fishing Note, name entry and postcard writing (English keyboards), and the graphics: the staff roll and "The End" card, the title logo and subtitle, the shop plaques, the Fishing Note header and the 72 fish tags on the area maps.
+An English translation of *Kawa no Nushi Tsuri: Hikyou o Motomete* (PlayStation, 1998, Victor Interactive Software / Pack-In-Soft), a remake of *Kawa no Nushi Tsuri 2*. The patch translates the main script and supplementary text in a new variable-width English font, all menus, every fish, item and gear name and description, the Fishing Note, name entry and postcard writing (English keyboards), and the graphics: the staff roll and "The End" card, the title logo and subtitle, the shop plaques, the Fishing Note header and the 72 fish tags on the area maps.
 
 Test helpers: name Bro **FishTaro** for a full tackle box (the game's own cheat), and hold SELECT while taking a step to warp to the next area (SELECT + L1 goes back). The warp was added by this patch for testing; keep a separate save for real play.
 
@@ -8,16 +8,19 @@ Test helpers: name Bro **FishTaro** for a full tackle box (the game's own cheat)
 - Required file: `Kawa no Nushi-tsuri - Hikyou o Motomete (Japan).bin`, single-track BIN/CUE
 - Size / header: 85,412,880 bytes, no header
 - CRC32: `98CED29A` / SHA-1: `915522f856709f07b3952a4588a3550729466e6b`
-- Patched result: 85,412,880 bytes. CRC32: `9CA3F94C` / SHA-1: `40dba261e4b54dc72f20d4ac8fef47b4f7e1510a`
+- Patched result: 85,412,880 bytes. CRC32: `4A2BEC7E` / SHA-1: `34252f403da6a31a4c6df5067234fc148fa56c22`
 
 ## How to apply
-1. Patch a copy of the .bin with `patches/KawaNoNushiTsuriHikyou_EN_v0.9.6.xdelta` using xdelta3, Delta Patcher or Rom Patcher JS.
+1. Patch a copy of the .bin with `patches/KawaNoNushiTsuriHikyou_EN_v0.9.7.xdelta` using xdelta3, Delta Patcher or Rom Patcher JS.
 2. Keep the original .cue. If you rename the .bin, change the FILE line in the .cue to match.
 
 The patched .bin is the same size.
 
 ## Status and testing
-Version 0.9.6 (test release).
+
+**Audit update, 2026-12-23.** The revised build loaded a v0.9.6 save in Beetle PSX, saved it and reopened it after a fresh boot. The Hermit line was checked using a temporary dialogue redirect. The seven-area menu and natural ending still need gameplay testing.
+
+Version 0.9.7 (test release).
 
 - **Emulator:** tested in Beetle PSX (Mednafen) with a SCPH-5500 BIOS. Checked on screen: title, file select, status and command menus, all item windows, the Fishing Note and maps, village dialogue and plaques, name entry and postcards, the family intros, the inn, every shop category and contest entry. Existing Japanese saves load.
 - **Not played on screen:** the end-game scenes and the ending. They were checked with a layout tool and the redrawn staff roll images only.
@@ -25,7 +28,7 @@ Version 0.9.6 (test release).
 
 Known issues:
 - Some credit names are written in kanji with no reading given; these readings are best guesses.
-- The memory card save title is still Japanese.
+- Old memory cards can show the Japanese title until the next save.
 - Digits typed on the postcard digit row use the original Japanese digit style (page 3 has English digits).
 
 ## Build on this
@@ -52,6 +55,7 @@ The English font and new images are rendered at build time from DejaVu Sans Bold
 - Tools: Beetle PSX (libretro) for testing; Keystone and Capstone; xdelta3
 
 ## Changelog
+- **0.9.7** (2026-12-23) — Fix overlapping Fishing Level text and the overwritten Hermit dialogue. Check strings and dictionary entries after insertion. Use River King HL as the memory-card title on new saves and resaves.
 - **0.9.6:** FishTaro secret name works; SELECT + step area warp; 8-letter names; gear window empty-slot labels fixed; seven lines reworded.
 - **0.9.5:** Staff roll and "The End" in English; two missed lines translated; dialogue paging rewritten; about 110 lines reworded; fish card and menu fixes.
 - **0.9.4:** Family intro postcards fixed; dialogue re-paged; menus re-aligned; last untranslated labels done.

@@ -278,6 +278,7 @@ def insert_script(t):
     from tr_main import ANIMALS
     offs = bytearray(); names = bytearray()
     for a in ANIMALS:
+        assert len(a.encode('ascii')) <= 10, a
         offs.append(len(names)); s = (' ' + a) if len(a) % 2 else a
         names += s.encode('ascii') + b'\0\0'
     assert len(ANIMALS) == 25 and len(names) <= 0xF2, len(names)

@@ -1,6 +1,6 @@
 # Building legend-of-the-river-king-cd
 
-The build was checked on 22 Nov 2026: a fresh copy of this folder plus the original file below rebuilt every published patch **byte for byte**.
+Use the clean input listed below and compare the result with the checksums for v0.9.7.
 
 ## You need
 - The original, not included: **Kawa no Nushitsuri - Shizen-ha (Japan) (Track 02).bin**
@@ -19,10 +19,10 @@ cd src
 ## Expected output
 | Built file | Same bytes as | SHA-1 |
 |---|---|---|
-| `src/out_build/KawaNoNushiTsuriShizenha_EN_v0.9.6.ips` | `patches/KawaNoNushiTsuriShizenha_EN_v0.9.6.ips` | `7a778896e17360aa42042df521e084c7299ddf7b` |
-| `src/out_build/KawaNoNushiTsuriShizenha_EN_v0.9.6.xdelta` | `patches/KawaNoNushiTsuriShizenha_EN_v0.9.6.xdelta` | `ad57cebcc1b0f75feb9017c12f856c0fe93e22b9` |
+| `src/out_build/KawaNoNushiTsuriShizenha_EN_v0.9.7.ips` | `patches/KawaNoNushiTsuriShizenha_EN_v0.9.7.ips` | `8a9d2e022f98524d3224ac93b49c3d9017a4f801` |
+| `src/out_build/KawaNoNushiTsuriShizenha_EN_v0.9.7.xdelta` | `patches/KawaNoNushiTsuriShizenha_EN_v0.9.7.xdelta` | `13d21fcabc3b1d076b26a03ed7e09a44a266640b` |
 
-Patched result: out_build/en_track02.bin: 7,832,160 bytes, CRC32 `FF28D7BD`, SHA-1 `875467e90fbc90462e483c45dd8ae49556e94b00`.
+Patched result: out_build/en_track02.bin: 7,832,160 bytes, CRC32 `8424E350`, SHA-1 `2153309718d59f085c9953adadc9e253da4e8265`.
 
 ## What's here
 - `tools/`: the build (`build_patch.py`, `encode.py`, `templates.py`, `signs.py`, `logo.py`, `title_sprites.py`, `fish_guide.py`, `catch_names.py`), the sector EDC/ECC code (`cdsector.py`), the HuC6280 disassembler, assembler and CPU model, the dumper and checker, the test-disc maker and the Beetle PCE driver. `extract_iso.py` turns the raw track into the 2048-byte data the dumper reads.
@@ -38,3 +38,11 @@ Edit `tools/tr_main.py` (dialogue, keyed by the Japanese), `tools/tr_menus.py`, 
 `src/script/` is an export for reading, diffing or translating into another language: one row per string with an id, its location, the Japanese, the English, its limit and notes. Regenerate it with `python3 tools/export_script.py` (from `src/`, after a build). The build does not read it, so changes there need to be copied back into the files above.
 
 See [../docs/ENGINE_NOTES.md](../docs/ENGINE_NOTES.md) for how the game works and [../DEVLOG.md](../DEVLOG.md) for how this was made.
+
+## Audit check
+
+Run from `src/` after building, with Python assertions enabled.
+
+```sh
+python3 tools/verify_release.py out_build/track02.bin out_build/en_track02.bin
+```

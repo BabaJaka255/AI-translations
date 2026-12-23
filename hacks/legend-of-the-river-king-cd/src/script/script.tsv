@@ -137,7 +137,7 @@ id	location	japanese	english	limit	notes
 135	sector 16 +0481 (file offset 008481)	ウーッ　ワンッ！	Grrr! Woof!	18 bytes; 24 letters x 2 lines per page	
 136	sector 16 +0493 (file offset 008493)	ごちそうさんでしたっ！	That was delicious!	24 bytes; 24 letters x 2 lines per page	
 137	sector 16 +04AB (file offset 0084AB)	ゴロ　ゴロ　ニャーン。	Purr purr... meow.	24 bytes; 24 letters x 2 lines per page	
-138	sector 16 +04C3 (file offset 0084C3)	あんたの竿じゃあ　ぬしに逃げられちゃうねぇ。　　釣り具屋さんで　売ってるよ。	The King will escape that rod. The tackle shop has better.	78 bytes; 24 letters x 2 lines per page	
+138	sector 16 +04C3 (file offset 0084C3)	あんたの竿じゃあ　ぬしに逃げられちゃうねぇ。　　釣り具屋さんで　売ってるよ。	That rod won't hold the River King. Buy a better one at the tackle shop.	78 bytes; 24 letters x 2 lines per page	
 139	sector 16 +0511 (file offset 008511)	いい竿　持ってるねぇ！	That's a nice rod!	24 bytes; 24 letters x 2 lines per page	
 140	sector 16 +0529 (file offset 008529)	頑張れよーっ！	Go for it!	16 bytes; 24 letters x 2 lines per page	
 141	sector 16 +0539 (file offset 008539)	チクショー！　１ｍもあるソウギョに逃げられたっ。	Dang! A 1m grass carp\ngot away from me!	50 bytes; 24 letters x 2 lines per page	
@@ -192,7 +192,7 @@ id	location	japanese	english	limit	notes
 190	sector 23 +0691 (file offset 00BE91)	[B1:B1]を　倒した。	{B1} is beaten.	16 bytes; 24 letters x 2 lines per page	
 191	sector 23 +06A1 (file offset 00BEA1)	体力が　全部　回復した。	HP fully restored.	26 bytes; 24 letters x 2 lines per page	
 192	sector 23 +06BB (file offset 00BEBB)	[B1:B1]に　捕まった。	{B1} has you!	18 bytes; 24 letters x 2 lines per page	
-193	sector 23 +06CD (file offset 00BECD)	[B1:B1]は　追って来なかった。	{B1} didn't follow.	26 bytes; 24 letters x 2 lines per page	
+193	sector 23 +06CD (file offset 00BECD)	[B1:B1]は　追って来なかった。	{B1} didn't chase.	26 bytes; 24 letters x 2 lines per page	
 194	sector 23 +06E7 (file offset 00BEE7)	[B1:B1]に　やられてしまった。	{B1} beat you...	26 bytes; 24 letters x 2 lines per page	
 195	sector 23 +0701 (file offset 00BF01)	ミミズは　ついている。	Worms are on already.	24 bytes; 24 letters x 2 lines per page	
 196	sector 23 +0719 (file offset 00BF19)	サシは　ついている。	Maggots are on now.	22 bytes; 24 letters x 2 lines per page	
@@ -262,7 +262,7 @@ id	location	japanese	english	limit	notes
 260	sector 31 +0678 (file offset 00FE78)	[B1:B1]を　倒した。	{B1} is beaten.	16 bytes; 24 letters x 2 lines per page	
 261	sector 31 +0688 (file offset 00FE88)	体力が　全部　回復した。	HP fully restored.	26 bytes; 24 letters x 2 lines per page	
 262	sector 31 +06A2 (file offset 00FEA2)	[B1:B1]に　捕まった。	{B1} has you!	18 bytes; 24 letters x 2 lines per page	
-263	sector 31 +06B4 (file offset 00FEB4)	[B1:B1]は　追って来なかった。	{B1} didn't follow.	26 bytes; 24 letters x 2 lines per page	
+263	sector 31 +06B4 (file offset 00FEB4)	[B1:B1]は　追って来なかった。	{B1} didn't chase.	26 bytes; 24 letters x 2 lines per page	
 264	sector 31 +06CE (file offset 00FECE)	[B1:B1]に　やられてしまった。	{B1} beat you...	26 bytes; 24 letters x 2 lines per page	
 265	sector 31 +06E8 (file offset 00FEE8)	ミミズは　ついている。	Worms are on already.	24 bytes; 24 letters x 2 lines per page	
 266	sector 31 +0700 (file offset 00FF00)	サシは　ついている。	Maggots are on now.	22 bytes; 24 letters x 2 lines per page	

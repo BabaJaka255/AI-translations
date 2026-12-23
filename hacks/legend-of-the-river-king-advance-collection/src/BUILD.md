@@ -1,6 +1,6 @@
 # Building legend-of-the-river-king-advance-collection
 
-The build was checked on 22 Nov 2026: a fresh copy of this folder plus the original file below rebuilt every published patch **byte for byte**.
+Use the clean input listed below and compare the result with the checksums for v1.0.1.
 
 ## You need
 - The original, not included: **Kawa no Nushi Tsuri 3 & 4 (Japan).gba, renamed to k34.gba**
@@ -20,10 +20,10 @@ cd src
 ## Expected output
 | Built file | Same bytes as | SHA-1 |
 |---|---|---|
-| `src/out_build/Kawa no Nushi Tsuri 3 & 4 (English) v1.0.ips` | `patches/KawaNoNushiTsuri3and4_EN_v1.0.ips` | `de84a631c5a18c8303c5b04d12ab6b2df820fdf5` |
-| `src/out_build/Kawa no Nushi Tsuri 3 & 4 (English) v1.0.xdelta` | `patches/KawaNoNushiTsuri3and4_EN_v1.0.xdelta` | `5fa2ed3539c64a6c8a8633936c78d066df4405f3` |
+| `src/out_build/Kawa no Nushi Tsuri 3 & 4 (English) v1.0.1.ips` | `patches/KawaNoNushiTsuri3and4_EN_v1.0.1.ips` | `41f494e493e95ae08bdcf389336c2c98b811dcae` |
+| `src/out_build/Kawa no Nushi Tsuri 3 & 4 (English) v1.0.1.xdelta` | `patches/KawaNoNushiTsuri3and4_EN_v1.0.1.xdelta` | `868db97846e29a441cbd44857c6f529af17f6e5b` |
 
-Patched result: 4,194,304 bytes, CRC32 `24573A7E`, SHA-1 `38aa069a368cd714b595eeef3ecaa080402a4536`.
+Patched result: 4,194,304 bytes, CRC32 `74C077D0`, SHA-1 `c399d2f5b98e59759a8c73f7f4573ed62796df74`.
 
 ## What's here
 - `tools/`: everything. The build is `make_release.py` -> `insert.py` (with `vwf.py`, `menus.py`, `gfx.py`, `namekbd.py`, the `g3*`/`g4*` window modules, `gbasigns.py`, `gbalogos.py`). Analysis: the small GBA emulator (`gba.py`), disassembler (`kdis.py`), tracers, relative search and pointer scans, OCR, tile and map viewers. `g3_jp.json`/`g4_jp.json` are the Japanese dumps, `logos/` holds the tester's logo art, and the `.pkl` files are cached pointer and kanji data used by the tools.

@@ -84,7 +84,7 @@
 1432	【[0F]Kick[0E]】/Hey, [0F][03][0E]!|...Isn't that nobleman acting kind of weird?|Why is he so angry? You'd think he'd be sadder than that.|Let's go see that nobleman later!
 1433	【[0F]Emmett[0E]】/[0F]Yokanan[0E]!!
 1434	【[0F]Yokanan[0E]】/[0F]Emmett[0E]... Why am I here?
-1435	【[0F]Emmett[0E]】/It's all right, don't think about anything now. ...Thank you, [0F][03][0E].|I only half believed it, so I watched from hiding. But this is wonderful!
+1435	【[0F]Emmett[0E]】/It's okay. Just rest for now./...Thank you, [0F][03][0E].|I only half believed it, so I watched from hiding. But this is wonderful!
 1436	【[0F]Yokanan[0E]】/[0F]Emmett[0E]?
 1437	【[0F]Emmett[0E]】/[0F]Yokanan[0E]! Let's go away somewhere together.|Somewhere [0F]Father[0E] will never find us.
 1438	【[0F]Emmett's Father[0E]】/[0F]Emmett[0E]!? It's [0F]Emmett[0E]!!

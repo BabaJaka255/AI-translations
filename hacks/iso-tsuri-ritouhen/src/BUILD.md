@@ -1,7 +1,6 @@
 # Building the Iso Tsuri: Ritou-hen English patch
 
-This folder rebuilds `patches/IsoTsuri_RitouHen_SFC_EN_v1.0.bps` from a clean ROM. The build was checked byte for
-byte on 2026-11-23: a fresh copy of this folder plus the original ROM gave the published BPS exactly.
+Use the clean input listed below and compare the result with the checksums for v1.0.1.
 
 ## Requirements
 - Python 3.10 or newer (tested with 3.13).
@@ -34,8 +33,8 @@ The build:
 
 | Output | Size | CRC32 | SHA-1 |
 |---|---|---|---|
-| `build/iso_en.sfc` | 4,194,304 | `1D167192` | `ed32c85e7af1da0dc8162d9b8a9a88816d23d696` |
-| `build/iso_en.bps` | 73,995 | | `3f73fdb1b19eeaa4ea77506bdead47cf4c88aa59`, identical to `patches/IsoTsuri_RitouHen_SFC_EN_v1.0.bps` |
+| `build/iso_en.sfc` | 4,194,304 | `7EF6DC3B` | `86741820e6a0a35d6e382a090e011ab336566099` |
+| `build/iso_en.bps` | 73,995 | | `9a2b0d4af758ad5f6b7a523549dbd20aad9d2b7d`, identical to `patches/IsoTsuri_RitouHen_SFC_EN_v1.0.1.bps` |
 
 (A BPS file ends with its own CRC32, so compare SHA-1 for the patch file.)
 

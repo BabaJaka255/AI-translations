@@ -149,6 +149,8 @@ def load_en(path):
         if ln.startswith("#") or "\t" not in ln:
             continue
         i, t = ln.rstrip("\n").split("\t", 1)
+        if i in en:
+            raise ValueError(f"duplicate translation ID {i}")
         en[i] = t
     return en
 
@@ -178,8 +180,15 @@ def main():
     enc = Encoder(); banks = TextBanks(rom)
     lines = json.load(open("script/lines.json"))
     en = load_en("script/en_lines.txt")
+    expected = {e["id"] for e in lines}
+    # 11E8D is a deliberate blank before THE END.
+    missing = sorted(i for i in expected if not en.get(i, "").strip()
+                     and not (i == "11E8D" and en.get(i) == " "))
+    extra = sorted(set(en) - expected)
+    if missing or extra:
+        raise ValueError(f"missing or blank translations {missing}, unknown IDs {extra}")
     for e in lines:
-        e["en"] = en.get(e["id"], "")
+        e["en"] = en[e["id"]]
     done = 0; errors = []
     seqs = {}
     for e in lines:

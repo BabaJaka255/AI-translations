@@ -194,7 +194,7 @@ T = {
 0x10b8b: "Spotted Knifejaw{f0}", 0x10b94: "Knifejaw{f0}", 0x10b9a: "Inada{f0}", 0x10b9f: "Scorpionfish{f0}",
 0x10ba4: "Grass Puffer{f0}", 0x10baa: "Black Porgy{f0}", 0x10bb0: "Flathead{f0}", 0x10bb3: "Sea Bass{f0}",
 0x10bb8: "Goby{f0}", 0x10bbc: "Flounder{f0}", 0x10bc0: "Parrotfish{f0}", 0x10bc6: "Wrasse{f0}",
-0x10bca: "Opaleye{f0}", 0x10bcf: "Dragonet{f0}", 0x10bd4: "Greenling{f0}", 0x10bd9: "Horse Mackerel{f0}",
+0x10bca: "Blackfish{f0}", 0x10bcf: "Dragonet{f0}", 0x10bd4: "Greenling{f0}", 0x10bd9: "Horse Mackerel{f0}",
 0x10bdd: "Conger Eel{f0}", 0x10be2: "Stone Flounder{f0}", 0x10be9: "Sardine{f0}", 0x10bed: "Trevally{f0}",
 0x10bf2: "Filefish{f0}", 0x10bf8: "Skate{f0}", 0x10c00: "Blue Marlin{f0}", 0x10c07: "Cuttlefish{f0}",
 0x10c0c: "Spanish Mackerel{f0}", 0x10c10: "Mackerel{f0}", 0x10c14: "Halfbeak{f0}", 0x10c18: "Mantis Shrimp{f0}",

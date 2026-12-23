@@ -160,7 +160,7 @@
 0183	M:Buy/Don't buy
 0184	¶It raises Jump.‖
 0185	M:Buy/Don't buy
-0186	M:¶SilkBean|CuteBean/LookBean
+0186	M:¶SilkBean|LookBean/CuteBean
 0187	¶It raises Coat.‖
 0188	M:Buy/Don't buy
 0189	¶It raises Cuteness.‖
