@@ -165,6 +165,11 @@ def catch_list_text(names, order, width=12):
 def build(out_sfc=None):
     orig = load_rom()
     rom = engine.apply(orig)
+    # Fresh saves seed all 52 longest catches from this 12-byte name.
+    # The record window shows only the first six characters.
+    if orig[0x1913A:0x19146] != 'ﾌﾈﾀﾛｳ'.encode('cp932').ljust(12):
+        raise ValueError('unexpected default record holder')
+    rom[0x1913A:0x19146] = b'Fune'.ljust(12)
     strings = json.load(open(os.path.join(GAME, 'script', 'strings.json'), encoding='utf-8'))
     lists = json.load(open(os.path.join(GAME, 'script', 'lists.json'), encoding='utf-8'))
     errors = []
@@ -182,6 +187,8 @@ def build(out_sfc=None):
     rom = snes_checksum(rom)
     for m in errors:
         print('ERROR', m)
+    if errors:
+        raise SystemExit('Build failed. No ROM or patch written.')
     out = out_sfc or os.path.join(GAME, 'build', 'fune-tarou-en.sfc')
     os.makedirs(os.path.dirname(os.path.abspath(out)), exist_ok=True)
     open(out, 'wb').write(rom)

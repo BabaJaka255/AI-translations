@@ -1,7 +1,6 @@
 # Building the Fune Tarou English patch
 
-This folder rebuilds `patches/FuneTarou_SFC_EN_v1.0.bps` from a clean ROM. The build was checked byte for byte
-on 2026-11-22. A fresh copy of this folder plus the original ROM gave the published BPS exactly.
+Use the clean input listed below and compare the result with the checksums for v1.0.1.
 
 ## Requirements
 - Python 3.10 or newer (tested with 3.13).
@@ -33,8 +32,8 @@ The build does the following:
 
 | Output | Size | CRC32 | SHA-1 |
 |---|---|---|---|
-| `build/fune-tarou-en.sfc` | 4,194,304 | `B440B1B2` | `b4485371a627a90c7bc7500b12d4c8c394c29c1c` |
-| `build/Fune Tarou (English).bps` | 15,978 | | `9b15c5e1c1e9f87c46380cf282fbe543093f7128`, identical to `patches/FuneTarou_SFC_EN_v1.0.bps` |
+| `build/fune-tarou-en.sfc` | 4,194,304 | `1725DA2E` | `8f7c41f3b66800690857606933d91d7b7856813c` |
+| `build/Fune Tarou (English).bps` | 15,983 | | `5c076b9b93f07c96871dabe1d1f032b4f74ebe9d`, identical to `patches/FuneTarou_SFC_EN_v1.0.1.bps` |
 
 (A BPS file ends with its own CRC32, so the CRC32 of any BPS file is the same constant. Compare SHA-1 instead.)
 
