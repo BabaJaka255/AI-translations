@@ -9,7 +9,7 @@ Script-specific choices made while translating the event script (2026-10-30):
 - Food menus: Pellets+ / Fruit+ / Veggies+ for the premium tier (a "+" glyph was
   added to the font), Corn; amounts Normal / A little / Plenty.
 - Bean menus: GutsBean / HopBean / DashBean (Stamina / Jump / Speed) and
-  SilkBean / CuteBean / LookBean (Coat / Cuteness / Looks). This replaces the
+  SilkBean / LookBean / CuteBean (Coat / Looks / Cuteness). This replaces the
   ShinyBn / Sparkle / Bouncy forms below.
 - Buy menus in a single column: Buy / Don't buy.
 - The player's insult option ムカツクね〜ちゃん is "You're a pest!", and the rival
@@ -152,7 +152,7 @@ invent names on screen.
 | へルシーとうふ | Healthy Tofu | Tofu | Keep tofu (Japanese staple). |
 | チーズ | Cheese | Cheese | |
 | ガッツ/ダッシュ/ぴょっこんマメ | Guts / Dash / Hop Bean | GutsBean, DashBean, HopBean | Stat beans (Stamina / Speed / Jump). |
-| つやつや/ぴかぴか/ぷりぷりマメ | Shiny / Sparkle / Bouncy Bean | ShinyBn, Sparkle, Bouncy | Coat / Cuteness / Looks. |
+| つやつや/ぴかぴか/ぷりぷりマメ | Shiny / Sparkle / Bouncy Bean | SilkBean, LookBean, CuteBean | Coat / Looks / Cuteness. |
 | カップアイス | Ice Cream Cup | Ice Cup | |
 | にぼし / ニボシ | niboshi (dried sardines) | Niboshi | Keep the Japanese snack. Shop line adds the context: "Dried sardines, full of nutrients." |
 

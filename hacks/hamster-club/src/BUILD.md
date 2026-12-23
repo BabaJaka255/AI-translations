@@ -1,7 +1,6 @@
 # Building the Hamster Club English patch
 
-This folder rebuilds `patches/HamsterClub_EN_v0.12.bps` from a clean ROM. The build was checked byte for byte
-on 2026-11-22: a fresh copy of this folder plus the original ROM gave the published BPS exactly.
+Use the clean input listed below and compare the result with the checksums for v0.13.
 
 ## Requirements
 - Python 3.10 or newer (tested with 3.13).
@@ -32,15 +31,15 @@ graphics IPS files in `patches/`, fixes the header and global checksums, and wri
 
 | Output | Size | CRC32 | SHA-1 |
 |---|---|---|---|
-| `build/hamster-club-gbc-en.gbc` | 4,194,304 | `A1F37DD7` | `f9b36061ab4e1a1f3f0d173cae2bcc8267a59335` |
-| `build/hamster-club-gbc-en.bps` | 64,047 | | identical to `patches/HamsterClub_EN_v0.12.bps` |
+| `build/hamster-club-gbc-en.gbc` | 4,194,304 | `AAF0B9A1` | `66cfecc5bd4b62947e089a513466574aec134012` |
+| `build/hamster-club-gbc-en.bps` | 64,047 | | `9e126a0686afce94f4a0385fdd0200bf1f2f8e56`, identical to `patches/HamsterClub_EN_v0.13.bps` |
 
 Run `sh toolkit/rhtk.sh qa` before a build after any script change; it must show 0 errors (one expected warning,
 entry 0178, which is `????` in the original too).
 
 ## Regenerating the inputs
 The build itself only reads committed files. These tools regenerate those files; all of them were rerun on
-2026-11-22 and gave identical output, except where noted.
+2026-12-23 and gave identical output, except where noted.
 
 | Tool | Writes | Notes |
 |---|---|---|
