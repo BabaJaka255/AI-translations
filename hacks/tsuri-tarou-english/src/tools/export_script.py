@@ -34,7 +34,8 @@ for x in S:
         en = M.FISH_ORDER[int(i[-2:]) - 1]
     elif i.startswith('fishlist_'):
         en = M.FISH_EN[x['jp']]
-    rows.append([i, loc, x['jp'], en, x['limit'], x['notes']])
+    limit = f'{insert_signs.WIDTH} cols x {insert_signs.ROWS} rows' if i.startswith('spot') else x['limit']
+    rows.append([i, loc, x['jp'], en, limit, x['notes']])
 os.makedirs('script', exist_ok=True)
 with open('script/script.tsv', 'w', encoding='utf-8', newline='') as f:
     w = csv.writer(f, delimiter='\t', lineterminator='\n')

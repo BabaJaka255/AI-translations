@@ -3,7 +3,7 @@
   "name": "Tsuri Tarou (English)",
   "platform": "Super Famicom",
   "type": "translation",
-  "version": "0.9.1",
+  "version": "0.9.2",
   "summary": "English translation of the Super Famicom fishing game Tsuri Tarou: menus, signs, story pages and fish names.",
   "base": {
     "name": "Tsuri Tarou (Japan).sfc",
@@ -14,15 +14,15 @@
   },
   "patches": [
     {
-      "file": "patches/TsuriTarou_EN_v0.9.1.ips",
+      "file": "patches/TsuriTarou_EN_v0.9.2.ips",
       "format": "ips",
-      "result_crc32": "7CF11509",
-      "result_sha1": "09d63e18d2b6d7d250769f126450b9ca9c76147b"
+      "result_crc32": "971B0456",
+      "result_sha1": "a8f1d991aabcb68ff4eb9ac4734c29118f4a785d"
     }
   ],
   "tested_on": "emulator",
   "source": "verified",
   "devlog": true,
   "ai_assisted": true,
-  "updated": "2026-11-22"
+  "updated": "2026-12-23"
 }

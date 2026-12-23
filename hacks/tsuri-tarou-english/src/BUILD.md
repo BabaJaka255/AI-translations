@@ -1,6 +1,6 @@
 # Building tsuri-tarou-english
 
-The build was checked on 22 Nov 2026: a fresh copy of this folder plus the original file below rebuilt every published patch **byte for byte**.
+Use the following input and output checksums for version 0.9.2.
 
 ## You need
 - The original, not included: **Tsuri Tarou (Japan).sfc**
@@ -18,9 +18,9 @@ cd src
 ## Expected output
 | Built file | Same bytes as | SHA-1 |
 |---|---|---|
-| `src/out_build/TsuriTarou_EN_v0.9.1.ips` | `patches/TsuriTarou_EN_v0.9.1.ips` | `838a2e24c0f8ea83b5e06349ae8f6617c51977be` |
+| `src/out_build/TsuriTarou_EN_v0.9.2.ips` | `patches/TsuriTarou_EN_v0.9.2.ips` | `7d8b6d2ac635f0f800c470565b4b5cdab670390e` |
 
-Patched result: out_build/tt_en.sfc: 2,097,152 bytes, CRC32 `7CF11509`, SHA-1 `09d63e18d2b6d7d250769f126450b9ca9c76147b`.
+Patched result: out_build/tt_en.sfc: 2,097,152 bytes, CRC32 `971B0456`, SHA-1 `a8f1d991aabcb68ff4eb9ac4734c29118f4a785d`.
 
 ## What's here
 - `tools/`: the build (`build.py`, `expand.py`, `build_font.py`, `insert_*.py`, `make_ips.py`) and the analysis tools (65816 disassembler and tracer `dis65.py`/`cpu65816.py`/`trace.py`, emulator driver `emu.py`, savestate reader `s9xstate.py`, VRAM/tilemap renderers).
@@ -36,3 +36,11 @@ Edit `text/signs_en.txt` (spot signs), `text/story_en.txt` (story pages) and the
 `src/script/` is an export for reading, diffing or translating into another language: one row per string with an id, its location, the Japanese, the English, its limit and notes. Regenerate it with `python3 tools/export_script.py` (from `src/`, after a build). The build does not read it, so changes there need to be copied back into the files above.
 
 See [../docs/ENGINE_NOTES.md](../docs/ENGINE_NOTES.md) for how the game works and [../DEVLOG.md](../DEVLOG.md) for how this was made.
+
+## Release verification
+
+From `src/` with Python assertions enabled, run the following after building.
+
+```sh
+python3 tools/verify_release.py out_build/tt_en.sfc
+```

@@ -16,7 +16,12 @@ def load(path=os.path.join(HERE, '..', 'text', 'story_en.txt')):
         elif cur:
             if l.strip(): cur[2][-1] += (' ' if cur[2][-1] else '') + l.strip()
             elif cur[2][-1]: cur[2].append('')
-    return [(m, t, [p for p in ps if p]) for m, t, ps in pages]
+    result = [(m, t, [p for p in ps if p]) for m, t, ps in pages]
+    expected = {0x40000, 0xA0800, 0x37800, 0x87800, 0x40800}
+    if (len(result) != len(expected) or {m for m, _, _ in result} != expected
+            or any(not ps for _, _, ps in result)):
+        raise ValueError('Expected all five story pages with nonempty English text')
+    return result
 def layout(paras):
     n = LAST - FIRST + 1
     wrapped = [textwrap.wrap(p, WIDTH) for p in paras]
