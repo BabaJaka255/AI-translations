@@ -1,6 +1,6 @@
 # Building Super Legend of the River King
 
-The source in this folder rebuilds the published v1.3 patch **byte for byte** from a clean ROM. This was verified on 2026-11-22 by copying the folder to an empty directory, adding the ROM, running the steps below and comparing the output with `../patches/KawaNoNushiTsuri2_EN_v1.3.ips`.
+Use the following input and output checksums for version 1.3.1.
 
 ## 1. Requirements
 
@@ -43,17 +43,19 @@ Expected results:
 
 | | |
 |---|---|
-| `out/knt2_en.ips` | 538,367 bytes, identical to `patches/KawaNoNushiTsuri2_EN_v1.3.ips` |
+| `out/knt2_en.ips` | 538,367 bytes, identical to `patches/KawaNoNushiTsuri2_EN_v1.3.1.ips` |
 | Patched ROM size | 2,097,152 bytes |
-| Patched ROM CRC32 | `8F2E0D10` |
-| Patched ROM SHA-1 | `e8c94a106e9aafb5d85cb67b2b6266a474f31c47` |
-| Patched ROM MD5 | `e3b152d65f862fcde556ae04ba5e2d47` |
+| Patched ROM CRC32 | `04B90269` |
+| Patched ROM SHA-1 | `a71b5f25132b71e32e834debe8ca7e1be39f5daa` |
+| Patched ROM MD5 | `e4752c03696a6e852c9eff8e7293479d` |
 
 The last line printed should be `ok strings 1003 ips 538367`. Every patch module checks the original bytes before it writes, so a wrong ROM or a changed address stops the build with an assertion instead of producing a broken patch.
 
 ## 4. Editing the script
 
 There are two ways to change the text.
+
+Export a fresh workbook before editing. Importing the historical workbook can revert the latest text fixes.
 
 **Using the spreadsheet** (easiest). It shows the Japanese and English side by side, with the limit for each line:
 
@@ -105,3 +107,11 @@ After changing text, refresh the plain-text copies in `script/`:
 * **`build/logo_art.py`** draws the earlier generated logo. It's only used if `gfx/logo/logo_custom.png` is missing, and it needs the Poppins font, which isn't included (SIL OFL; get it from Google Fonts into `gfx/fonts/source/`).
 * **`build/ui_hooks.py`** is an earlier approach to the window labels (v0.9) and isn't used by the build. It's kept for reference.
 * **Patch format:** the IPS includes the whole expanded 512 KB region, which is why it's large. A BPS made from `out/knt2_en.sfc` would be smaller and adds checksum validation.
+
+## Release verification
+
+From `src/` with Python assertions enabled, run the following after building.
+
+```sh
+python3 tools/verify_release.py ../patches/KawaNoNushiTsuri2_EN_v1.3.1.ips
+```
