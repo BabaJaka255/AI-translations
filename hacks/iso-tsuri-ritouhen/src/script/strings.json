@@ -14,7 +14,7 @@
  "menu_by_fish": {
   "addr": "$C1:603C",
   "jp": "]]]]　　　魚 種 別 釣 果 一 覧]]]       ^ｲｻｷ~~       ^ｼｲﾗ]]       ^ｲｼｶﾞｷﾀﾞｲ    ^ｼﾏｱｼﾞ]]       ^ｲｼﾀﾞｲ~      ^ﾂﾑﾌﾞﾘ]]       ^ｲｽｽﾞﾐ ~     ^ﾋﾗﾏｻ]]       ^ｲﾅﾀﾞ~       ^ﾌｴﾌｷﾀﾞｲ]]       ^ｶｻｺﾞ~       ^ﾌﾞﾀﾞｲ]]       ^ｶﾂｵ~~       ^ﾏﾊﾀ]]       ^ｶｯﾎﾟﾚ~      ^ﾒｼﾞﾅ]]       ^ｶﾝﾊﾟﾁ~      ^ﾒｼﾞﾏｸﾞﾛ]]       ^ｸｴ~~        ^ﾜﾗｻ",
-  "en": "]]]]        Records by Fish]]]   ^Amberjack      ^Brassy Chub]]   ^Beakfish       ^Grouper]]   ^Big Yellowtail ^Grunt]]   ^Black Trevally ^Kingfish]]   ^Bonito         ^Longtooth]]   ^Emperor Bream  ^Mahi-mahi]]   ^Jr. Yellowtail ^Opaleye]]   ^Rainbow Runner ^Parrotfish]]   ^Spot Beakfish  ^Scorpionfish]]   ^Young Bluefin  ^Striped Jack",
+  "en": "]]]]        Records by Fish]]]   ^Amberjack      ^Blackfish]]   ^Beakfish       ^Brassy Chub]]   ^Big Yellowtail ^Grouper]]   ^Black Trevally ^Grunt]]   ^Bonito         ^Kingfish]]   ^Emperor Bream  ^Longtooth]]   ^Jr. Yellowtail ^Mahi-mahi]]   ^Rainbow Runner ^Parrotfish]]   ^Spot Beakfish  ^Scorpionfish]]   ^Young Bluefin  ^Striped Jack",
   "notes": "Records menu, pick a fish. Two columns: left ^ col 3 (up to 14 letters), right ^ col 18 (up to 12). English order is alphabetical per column; tools/script_en.py maps each slot back to the fish id (FISH_MENU_ORDER)."
  },
  "record_header": {

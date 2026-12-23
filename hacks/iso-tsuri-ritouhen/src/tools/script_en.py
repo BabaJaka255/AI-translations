@@ -42,6 +42,8 @@ STORY_PX = 224      # bold proportional font, pixels 16-240 of each line
 def wrap_px(p):
     lines, cur = [], ''
     for w in p.split(' '):
+        if story_width(w) > STORY_PX:
+            raise SystemExit(f"story word exceeds {STORY_PX} px: {w!r}")
         t = (cur + ' ' + w) if cur else w
         if story_width(t) <= STORY_PX: cur = t
         else: lines.append(cur); cur = w
@@ -54,7 +56,10 @@ def story(text):
         if p in ('{FFFC}', '{FFFD}'):
             out += encode(p); continue
         if p.startswith('{center}'):
-            p = p[8:]; sp = story_width(' ')
+            p = p[8:]
+            if story_width(p) > STORY_PX:
+                raise SystemExit(f"centered story line exceeds {STORY_PX} px: {p!r}")
+            sp = story_width(' ')
             p = ' ' * ((STORY_PX - story_width(p)) // 2 // sp) + p
             out += encode(p) + b']'; continue
         if not p:

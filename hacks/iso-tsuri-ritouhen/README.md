@@ -12,15 +12,18 @@ ending story are in English. The title logo is redrawn by hand as "Rock Fishing 
 - Required file: `Isozuri - Ritou Hen (Japan).sfc` (No-Intro)
 - Size / header: 2,097,152 bytes, no copier header
 - CRC32: `3D35D085` / SHA-1: `49741c14e923bdaa0ff5776744508544921cbb2d`
-- Patched result: 4,194,304 bytes (expanded to 32 Mbit), CRC32 `1D167192` / SHA-1 `ed32c85e7af1da0dc8162d9b8a9a88816d23d696`
+- Patched result: 4,194,304 bytes (expanded to 32 Mbit), CRC32 `7EF6DC3B` / SHA-1 `86741820e6a0a35d6e382a090e011ab336566099`
 
 ## How to apply
-Apply `patches/IsoTsuri_RitouHen_SFC_EN_v1.0.bps` to the ROM above with Flips, beat or
+Apply `patches/IsoTsuri_RitouHen_SFC_EN_v1.0.1.bps` to the ROM above with Flips, beat or
 [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/). If your dump has a 512-byte copier header
 (2,097,664 bytes), remove it first. BPS checks the input, so a wrong ROM is refused rather than half-patched.
 
 ## Status and testing
-Version 1.0.
+
+**Audit update, 2026-12-23.** The updated menus and record displays were checked in an emulator.
+
+Version 1.0.1.
 - Tested in emulators only, not on real hardware.
   - Claude checked every screen in snes9x (stable-retro): title, menu, name entry, the whole opening, the sea and
     island maps with their labels, fishing view, underwater view, records by island and by fish, record lists,
@@ -74,4 +77,5 @@ and modding.
 - Original game © 1995 Pack-In-Video. This is an unofficial fan translation; share the patch, not patched ROMs.
 
 ## Changelog
+- **1.0.1** (2026-12-23) — Rename Opaleye to Blackfish in the species list and dialogue. Reject overlong words and centered lines in the story crawl.
 - 1.0 (2026-11-23): first release.
