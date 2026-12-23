@@ -30,5 +30,5 @@ for jp, en in fish_guide.USES.items(): rows.append(['guide_use', 'fish guide poo
 for jp, en in fish_guide.LABELS.items(): rows.append(['guide_label', 'fish guide pool', jp, en, '18 letters', ''])
 for jp, en in fish_guide.AREAS.items(): rows.append(['guide_area', 'fish guide pool', jp, en, '', 'used in "(Glen fish 1)"'])
 for jp, en in catch_names.EXTRA.items(): rows.append(['catch_name', 'sector %d' % catch_names.SECTOR, jp, en, '', 'plus the fish guide names'])
-for n, en in enumerate(tr_main.ANIMALS): rows.append(['animal_%02d' % n, 'main $C89F', '', en, '9 letters', '{B1} insert; Japanese in the ROM table'])
+for n, en in enumerate(tr_main.ANIMALS): rows.append(['animal_%02d' % n, 'main $C89F', '', en, '5 cells (10 letters)', '{B1} insert; Japanese in the ROM table'])
 write('names.tsv', rows)

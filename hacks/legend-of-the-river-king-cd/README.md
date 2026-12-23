@@ -6,19 +6,22 @@ An English translation of *Kawa no Nushi Tsuri: Shizen-ha* (PC Engine CD-ROM2, 1
 - Required file: `Kawa no Nushitsuri - Shizen-ha (Japan) (Track 02).bin` from the Redump-style BIN/CUE set (30 tracks; only the data track 02 is patched)
 - Size / header: 7,832,160 bytes, no header
 - CRC32: `269CFEAF` / SHA-1: `660c5950bf93a35a095b53116379b760875d07f3`
-- Patched result: 7,832,160 bytes. CRC32: `FF28D7BD` / SHA-1: `875467e90fbc90462e483c45dd8ae49556e94b00`
+- Patched result: 7,832,160 bytes. CRC32: `8424E350` / SHA-1: `2153309718d59f085c9953adadc9e253da4e8265`
 
 ## How to apply
 1. Back up the whole game folder.
 2. Patch `(Track 02).bin` with **one** of:
-   - `patches/KawaNoNushiTsuriShizenha_EN_v0.9.6.xdelta` (xdelta3, Delta Patcher or Rom Patcher JS)
-   - `patches/KawaNoNushiTsuriShizenha_EN_v0.9.6.ips` (Flips or Lunar IPS)
+   - `patches/KawaNoNushiTsuriShizenha_EN_v0.9.7.xdelta` (xdelta3, Delta Patcher or Rom Patcher JS)
+   - `patches/KawaNoNushiTsuriShizenha_EN_v0.9.7.ips` (Flips or Lunar IPS)
 3. Give the patched file the original name so the .cue still finds it. The .cue and the 29 audio tracks stay as they are.
 
 The patch also rewrites the sector EDC/ECC, so the image stays valid for burning or CHD conversion. Load from a fresh boot, not an old save state.
 
 ## Status and testing
-Version 0.9.6 (test release).
+
+**Audit update, 2026-12-23.** The escape message was checked in a temporary dialogue scene with Mouse and Brown Bear. Natural battle escapes still need testing.
+
+Version 0.9.7 (test release).
 
 - **Emulator:** tested with the Super System Card 3.0 (Beetle PCE in the build environment, and the tester's own emulator). The tester playtested earlier versions and reported fixes up to v0.9.5.
 - **v0.9.6** renames fish, animals and cooking notes to match the series glossary. It has **not been fully playtested** since that change.
@@ -51,6 +54,7 @@ Code, tools and docs made for this project: MIT. Translation text and new art: C
 - Tools: Beetle PCE (libretro) for testing; xdelta3
 
 ## Changelog
+- **0.9.7** (2026-12-23) — Keep the escape message on one line for all 25 animal names. Use Brown Bear for ひぐま, clarify the rod hint and enforce the five-cell name limit.
 - **0.9.6:** Names follow the Super Legend of the River King glossary (v1.3): Masu Trout, Redspot Trout, Stone Moroko, Itomoroko and others in Title Case; Tanuki; cooking notes Arai, Kabayaki, Bottarga; paste bait.
 - **0.9.5:** English fish names; village signs redrawn; dango banner.
 - **0.9.4:** New title logo from the tester's design.

@@ -3,7 +3,7 @@
   "name": "Legend of the River King CD",
   "platform": "PC Engine CD-ROM2",
   "type": "translation",
-  "version": "0.9.6",
+  "version": "0.9.7",
   "summary": "English translation of Kawa no Nushi Tsuri: Shizen-ha (PC Engine CD), with a new English title logo; needs the Super System Card 3.0.",
   "base": {
     "name": "Kawa no Nushitsuri - Shizen-ha (Japan) (Track 02).bin",
@@ -14,21 +14,21 @@
   },
   "patches": [
     {
-      "file": "patches/KawaNoNushiTsuriShizenha_EN_v0.9.6.xdelta",
+      "file": "patches/KawaNoNushiTsuriShizenha_EN_v0.9.7.xdelta",
       "format": "xdelta",
-      "result_crc32": "FF28D7BD",
-      "result_sha1": "875467e90fbc90462e483c45dd8ae49556e94b00"
+      "result_crc32": "8424E350",
+      "result_sha1": "2153309718d59f085c9953adadc9e253da4e8265"
     },
     {
-      "file": "patches/KawaNoNushiTsuriShizenha_EN_v0.9.6.ips",
+      "file": "patches/KawaNoNushiTsuriShizenha_EN_v0.9.7.ips",
       "format": "ips",
-      "result_crc32": "FF28D7BD",
-      "result_sha1": "875467e90fbc90462e483c45dd8ae49556e94b00"
+      "result_crc32": "8424E350",
+      "result_sha1": "2153309718d59f085c9953adadc9e253da4e8265"
     }
   ],
   "tested_on": "emulator",
   "source": "verified",
   "devlog": true,
   "ai_assisted": true,
-  "updated": "2026-11-22"
+  "updated": "2026-12-23"
 }

@@ -155,7 +155,7 @@ DIALOGUE = {
 "ごちそうさんでしたっ！": "That was delicious!",
 "ゴロ　ゴロ　ニャーン。": "Purr purr... meow.",
 "あんたの竿じゃあ　ぬしに逃げられちゃうねぇ。　　釣り具屋さんで　売ってるよ。":
-"The King will escape that rod. The tackle shop has better.",
+"That rod won't hold the River King. Buy a better one at the tackle shop.",
 "いい竿　持ってるねぇ！": "That's a nice rod!",
 "頑張れよーっ！": "Go for it!",
 "チクショー！　１ｍもあるソウギョに逃げられたっ。": "Dang! A 1m grass carp\ngot away from me!",
@@ -214,7 +214,7 @@ DIALOGUE = {
 "[B1:B1]を　倒した。": "{B1} is beaten.",
 "体力が　全部　回復した。": "HP fully restored.",
 "[B1:B1]に　捕まった。": "{B1} has you!",
-"[B1:B1]は　追って来なかった。": "{B1} didn't follow.",
+"[B1:B1]は　追って来なかった。": "{B1} didn't chase.",
 "[B1:B1]に　やられてしまった。": "{B1} beat you...",
 "ミミズは　ついている。": "Worms are on already.",
 "サシは　ついている。": "Maggots are on now.",
@@ -273,7 +273,7 @@ FIXED = {
 }
 
 # Animals for {B1} (resident table: offsets at $C886, names at $C89F). Odd-length names get a leading space
-# so the cell after the name always starts with the message's own space. Keep names <= 9 letters.
+# so the cell after the name always starts with the message's own space. Use at most 5 cells (10 letters including padding).
 ANIMALS = ["Mouse", "Hare", "Mole", "Mt. Bat", "Owl", "Marten", "Crow", "Fox", "Squirrel", "Tanuki", "Weasel",
            "Eagle", "Rat Snake", "Snake", "Serow", "Viper", "Deer", "Macaque", "Wildcat", "Badger", "Boar",
-           "Grizzly", "Scorpion", "Moon Bear", "Spider"]
+           "Brown Bear", "Scorpion", "Moon Bear", "Spider"]
