@@ -13,10 +13,10 @@ It is built on the same toolkit as [Super Legend of the River King](../super-leg
 - Required file: `Umi no Nushi Tsuri (Japan) (Rev 1).sfc` (No-Intro). Rev 0 is not supported.
 - Size / header: 2,097,152 bytes (16 Mbit), no copier header
 - CRC32: `C985F568` / SHA-1: `6f01bee87737de87e756f75b7b05e9cedb63faf6`
-- Patched result: 4,194,304 bytes. CRC32: `35B3E1F3` / SHA-1: `17475c88f6db5695e4b20e1a9ebeae6f21ccdb29`
+- Patched result: 4,194,304 bytes. CRC32: `E9C6067B` / SHA-1: `a0cf978b216e86d0a2ab3823856d0691095199a5`
 
 ## How to apply
-1. Get `patches/UmiNoNushiTsuri_EN_v1.1.ips`.
+1. Get `patches/UmiNoNushiTsuri_EN_v1.1.1.ips`.
 2. Apply it to a copy of the ROM with Flips (Floating IPS), Lunar IPS or Rom Patcher JS.
 3. If your file is 2,097,664 bytes it has a 512-byte copier header. Remove the header first.
 
@@ -25,7 +25,9 @@ The patched ROM grows to 4 MB (32 Mbit).
 Secret: name the older brother **BoatTaro** (the original ふね太郎) for 1000 yen and a fully stocked tackle box.
 
 ## Status and testing
-Version 1.1.
+Version 1.1.1.
+
+All 1,241 relocation entries passed. Snes9x showed the restored name. The changed news and fish pages still need gameplay checks.
 
 - **Emulator:** the tester playtested every work-in-progress build in their emulator and reported issues with screenshots. With a separate area-warp test build (not part of this patch) they visited every zone and then declared v1.0 done.
 - **v1.1** renames terms to match the series glossary (Title Case names, Yen, New Game, Arai/Bottarga). It was rebuilt and checked byte for byte, but has **not been playtested** as a whole.
@@ -60,5 +62,6 @@ Fonts bundled in `src/build/fonts/`: DejaVu Sans Bold (Bitstream Vera license) a
 - Tools: snes9x through stable-retro (testing); the toolkit from Super Legend of the River King
 
 ## Changelog
+- **1.1.1** (2026-12-23) — Restore the player name in the mother’s story and clarify Fish News and Fishing Notes.
 - **1.1:** Names and terms match the Super Legend of the River King glossary (v1.3): Title Case fish, bait, gear and item names, Yen, New Game / Erase Data, Arai, Bottarga and Kabayaki. Sea Louse is now Sea Slater and the Olive Sinker is the Date Sinker.
 - **1.0:** First release.

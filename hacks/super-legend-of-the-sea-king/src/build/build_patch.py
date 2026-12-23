@@ -99,6 +99,18 @@ for n,ptrs in fishdata.records(orig):
     entries[(0x87,ptrs[3])]=enc('fish %d cook'%n,cook,NAME_MAX+2,1)
     d=getattr(tr_names,'FISH_DESC',{}).get(n)
     if d: entries[(0x87,ptrs[2])]=enc('fish %d desc'%n,fishdata.wrap(d),*fishdata.DESC_LIMIT)
+# Rev 1 also has keyboard grids, default names, graphical labels,
+# insert-only records and one unused record outside the dialogue dictionary.
+special = {3,4,5,6,7,9,10,11,12,13,14,22,75,76,77,462,463,464,465,466,467,468,704}
+for sid in script.keys() - special:
+    if not EN.get(sid, '').strip():
+        raise ValueError(f'Missing dialogue {sid}')
+for n, ptrs in fishdata.records(orig):
+    for ptr in ptrs:
+        if orig[lo(0x87,ptr):lo(0x87,ptr)+2] != b'\x0c\x00' and (0x87,ptr) not in entries:
+            raise ValueError(f'Missing fish text {n} at {ptr:04X}')
+if len(entries) != 1241:
+    raise ValueError(f'Expected 1241 Rev 1 translations, got {len(entries)}')
 if ERR:
     for e in ERR: print('TOO LONG',e)
     raise SystemExit(1)

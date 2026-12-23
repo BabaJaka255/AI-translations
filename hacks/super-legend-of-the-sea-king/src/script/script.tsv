@@ -80,11 +80,11 @@ id	location	japanese	english	limit	notes
 78	86:A646 (ROM 032646)	決定	Done	22 cols, pages	
 79	86:A64B (ROM 03264B)	改行	Line	22 cols, pages	
 80	86:A650 (ROM 032650)	{D8}大会\n5尾合計{DA}cm	{D8} Cup\n5-fish total {DA}cm	22 cols, pages	
-81	86:A660 (ROM 032660)	大会本部で検査の結果、{CD}\n選手が2位に{DA}cmの差をつけ\n見事、トップにおどり出た。	After the officials' check,\n{CD} won by {DA}cm over\nsecond place and took the lead.	32 cols, 3 lines	
+81	86:A660 (ROM 032660)	大会本部で検査の結果、{CD}\n選手が2位に{DA}cmの差をつけ\n見事、トップにおどり出た。	The officials confirmed it!\n{CD} took the lead,\n{DA}cm ahead of second place.	32 cols, 3 lines	
 82	86:A6A2 (ROM 0326A2)	シロギス\n数釣り{DA}尾	Whiting\nCount: {DA} fish	22 cols, pages	
 83	86:A6B0 (ROM 0326B0)	町長杯争奪シロギス数釣り大会が\n開催され、{CD}さんが{DA}尾\n釣り上げて町長杯を手中にした。	At the Mayor's Cup whiting\ncontest, {CD} caught {DA}\nfish and took the Mayor's Cup.	32 cols, 3 lines	
 84	86:A6F4 (ROM 0326F4)	カジキ大会\n最高記録{DA}cm	Marlin Contest\nBest: {DA}cm	22 cols, pages	
-85	86:A707 (ROM 032707)	{CD}さんが、壮絶なバトルの\n結果{DA}cmのカジキを釣り上げた。\n{D3}のサオを使用。	After an epic battle, {CD}\nlanded a {DA}cm marlin\nusing the {D3} rod.	32 cols, 3 lines	
+85	86:A707 (ROM 032707)	{CD}さんが、壮絶なバトルの\n結果{DA}cmのカジキを釣り上げた。\n{D3}のサオを使用。	After an epic battle, {CD}\nlanded a {DA}cm marlin\nusing the {D3}.	32 cols, 3 lines	
 86	86:A73A (ROM 03273A)	{D8}\n新記録{DA}cm	{D8}\nNew record {DA}cm	22 cols, pages	
 87	86:A745 (ROM 032745)	{CD}氏が{DA}cmのメジナを\n上げた。ポイントは{DB}。\n大物に大喜びで ハイポーズ。	{CD} landed a {DA}cm\nopaleye at {DB}.\nA big one, and a big smile!	32 cols, 3 lines	
 88	86:A771 (ROM 032771)	{CD}氏が{DA}cmのモロコを\n上げた。ポイントは{DB}。\nガツンとヒット。大物にびっくり。	{CD} landed a {DA}cm\nkelp grouper at {DB}.\nWhat a hit! What a monster!	32 cols, 3 lines	
@@ -129,7 +129,7 @@ id	location	japanese	english	limit	notes
 166	86:B00A (ROM 03300A)	アコウダイ、良型オンパレード。\n深場の岩礁帯のカケアガリが\nポイント。起伏にあわせて底立ち。	Big rosefish galore.\nFish the deep reef drop-offs.\nKeep your rig at the bottom.	30 cols, 3 lines	
 168	86:B04B (ROM 03304B)	大型なら、深場を狙え。\n海底の起伏にあわせて、底立ちを\nする。岩礁帯の底層がポイント。	For big ones, go deep: keep\nthe rig near the bottom over\nrough ground. Reef floors pay.	30 cols, 3 lines	
 170	86:B08E (ROM 03308E)	ルアー釣り、ゲーム・フィッシュ\n人気急上昇。ルアーはナブラの\n端を狙い、ハイスピードで巻く。	Lure fishing for game fish is\nbooming. Aim lures at the edge\nof the boil and reel in fast.	30 cols, 3 lines	
-172	86:B0CD (ROM 0330CD)	スポーツフィッシング人気急上昇\n日本沿岸でも200キロ以上の\n大物が上がっている。	Sport fishing is booming.\nMonsters over 200kg are being\nlanded off Japan's coast too.	30 cols, 3 lines	
+172	86:B0CD (ROM 0330CD)	スポーツフィッシング人気急上昇\n日本沿岸でも200キロ以上の\n大物が上がっている。	Sport fishing is booming.\nAnglers off Japan are landing\nfish weighing 200kg or more.	30 cols, 3 lines	
 174	86:B10C (ROM 03310C)	コマセで群れを集めて、付けエサ\nをその中に投入する。魚を散らさ\nなければ、数釣りも楽しめる。	Gather a school with chum and\ncast your baited hook into it.\nKeep them close; catch lots!	30 cols, 3 lines	
 176	86:B14D (ROM 03314D)	ヒラマサ元気!海のスプリンター\nサオ先がググと突き刺さる。この\nアタリがたまらない。味も一級品	Amberjack on fire! The rod tip\nplunges down: what a bite! And\nit tastes first-rate.	30 cols, 3 lines	
 178	86:B18E (ROM 03318E)	高級魚、シマアジ。コマセの中に\n仕掛けを入れ、海底をはわせる\nようにする。何といっても刺し身。	Striped jack, a luxury fish.\nPut the rig in the chum, drag\nthe bottom. Sashimi is a must.	30 cols, 3 lines	
@@ -436,7 +436,7 @@ id	location	japanese	english	limit	notes
 488	86:C982 (ROM 034982)	私の願い事は {CD}が\n無事に帰って来ることよ\n気を付けて 行って\nくるのよ。	My wish is for\n{CD} to come home\nsafely. Be careful out\nthere.	22 cols, pages	
 489	86:C9B2 (ROM 0349B2)	父さんの願い事は\nこづかいが 1000円に\n上がる ことだ。\nおまえからも 母ちゃんに\n言ってくれよ。	Dad's wish is for his\nallowance to go up to\n1000 yen.\nPut in a word for me\nwith your mom, okay?	22 cols, pages	
 490	86:C9ED (ROM 0349ED)	ある日のこと\nものしり婆さんが\n突然たずねて きて・・・	One day, the wise old\ngranny suddenly came\nto visit...	22 cols, pages	
-491	86:CA0E (ROM 034A0E)	わたしが 100才でも\n元気で ものしりなのは\n頭の良くなる料理を\n食べているからなんじゃ。\n{CD}さん その料理を\n作ってもらえんじゃろか?	I'm 100, yet I'm still\nhealthy and wise. It's\nall thanks to a dish\nthat makes you smart.\nMa'am, won't you make\nthat dish for me?	22 cols, pages	
+491	86:CA0E (ROM 034A0E)	わたしが 100才でも\n元気で ものしりなのは\n頭の良くなる料理を\n食べているからなんじゃ。\n{CD}さん その料理を\n作ってもらえんじゃろか?	I'm 100, yet I'm still\nhealthy and wise. It's\nall thanks to a dish\nthat makes you smart.\n{CD}, could you\nmake it for me?	22 cols, pages	
 492	86:CA5F (ROM 034A5F)	料理なら私に まかせて\nちょうだい。\n頭の良くなる料理って\nどんな料理なの?	Leave the cooking to\nme. What sort of dish\nmakes you smart?	22 cols, pages	
 493	86:CA8F (ROM 034A8F)	海のぬし と呼ばれる\nでっかいクロマグロの\n頭を焼いた 兜焼き\nという料理なんじゃ。	It's the grilled head\nof the giant bluefin\ntuna they call the Sea\nKing: kabuto-yaki.	22 cols, pages	
 494	86:CAC2 (ROM 034AC2)	・・・・・・・・	........	22 cols, pages	

@@ -1,6 +1,6 @@
 # Building super-legend-of-the-sea-king
 
-The build was checked on 22 Nov 2026: a fresh copy of this folder plus the original file below rebuilt every published patch **byte for byte**.
+Use the following input and output checksums for version 1.1.1.
 
 ## You need
 - The original, not included: **Umi no Nushi Tsuri (Japan) (Rev 1).sfc**
@@ -18,9 +18,9 @@ cd src
 ## Expected output
 | Built file | Same bytes as | SHA-1 |
 |---|---|---|
-| `src/out/umi_en.ips` | `patches/UmiNoNushiTsuri_EN_v1.1.ips` | `0f10e7e222c15198b6babbb23590bf0a4d805cb6` |
+| `src/out/umi_en.ips` | `patches/UmiNoNushiTsuri_EN_v1.1.1.ips` | `a057b44b319ba0158cafd1254f6617e2a576ad6c` |
 
-Patched result: out/umi_en.sfc: 4,194,304 bytes, CRC32 `35B3E1F3`, SHA-1 `17475c88f6db5695e4b20e1a9ebeae6f21ccdb29`.
+Patched result: out/umi_en.sfc: 4,194,304 bytes, CRC32 `E9C6067B`, SHA-1 `a0cf978b216e86d0a2ab3823856d0691095199a5`.
 
 ## What's here
 - `build/`: the build (`build_patch.py` and one module per screen or graphic), the LZSS codec, the 65816 assembler, the kanji and single-byte tables (`umi_kanji.tbl`, `umi_single_byte.tbl`) and the English script (`tr_*.py`). `build/warp_test.py` makes the separate zone-warp test build; it is not part of the release.
@@ -36,3 +36,11 @@ Edit `build/tr_*.py` (the script by string id, names and fish records) and run `
 `src/script/` is an export for reading, diffing or translating into another language: one row per string with an id, its location, the Japanese, the English, its limit and notes. Regenerate it with `python3 analysis/export_script.py` (from `src/`, after a build). The build does not read it, so changes there need to be copied back into the files above.
 
 See [../docs/ENGINE_NOTES.md](../docs/ENGINE_NOTES.md) for how the game works and [../DEVLOG.md](../DEVLOG.md) for how this was made.
+
+## Release verification
+
+From `src/` with Python assertions enabled, run the following after building.
+
+```sh
+python3 tools/verify_release.py out/umi_en.ips
+```

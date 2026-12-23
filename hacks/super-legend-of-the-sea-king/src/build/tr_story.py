@@ -23,7 +23,7 @@ EN_STORY={
 488:"My wish is for\n{CD} to come home\nsafely. Be careful out\nthere.",
 489:"Dad's wish is for his\nallowance to go up to\n1000 yen.\nPut in a word for me\nwith your mom, okay?",
 490:"One day, the wise old\ngranny suddenly came\nto visit...",
-491:"I'm 100, yet I'm still\nhealthy and wise. It's\nall thanks to a dish\nthat makes you smart.\nMa'am, won't you make\nthat dish for me?",
+491:"I'm 100, yet I'm still\nhealthy and wise. It's\nall thanks to a dish\nthat makes you smart.\n{CD}, could you\nmake it for me?",
 492:"Leave the cooking to\nme. What sort of dish\nmakes you smart?",
 493:"It's the grilled head\nof the giant bluefin\ntuna they call the Sea\nKing: kabuto-yaki.",
 494:"........",
