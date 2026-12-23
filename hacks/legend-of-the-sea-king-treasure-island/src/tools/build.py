@@ -33,6 +33,13 @@ def build(src, out, verbose=True):
     import labels
     comm2, place, _ = labels.apply(comm2, en)          # Fishing Note map labels
     exe2 = labels.patch_exe(exe2, place)
+    # Change only the memory-card display title. Preserve the save ID.
+    old = '海のぬし釣り　宝島に向かって'.encode('cp932')
+    title = 'Ｓｅａ　Ｋｉｎｇ　ＴＩ'.encode('cp932')
+    if exe2[0x1648:0x1648 + len(old)] != old or len(title) > len(old):
+        raise ValueError("Unexpected memory-card title field")
+    exe2 = bytearray(exe2)
+    exe2[0x1648:0x1648 + len(old)] = title.ljust(len(old), b'\0')
     assert len(exe2) == len(exe)
     write_file(img, EXE_LBA, exe2)
     write_file(img, COMM_LBA, comm2)

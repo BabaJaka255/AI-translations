@@ -1,6 +1,6 @@
 # Building legend-of-the-sea-king-treasure-island
 
-The build was checked on 23 Nov 2026: a fresh copy of this folder plus the original disc below rebuilt the published patch **byte for byte**.
+Use the following input and output checksums for version 1.0.1.
 
 ## You need
 - The original, not included: **Umi no Nushi Tsuri - Takarajima ni Mukatte (Japan).bin**, copied to `src/rom/orig.bin`
@@ -21,11 +21,11 @@ It extracts the disc (`tools/iso.py`), dumps the Japanese script (`tools/dump.py
 ## Expected output
 | Built file | Same bytes as | SHA-1 |
 |---|---|---|
-| `src/UmiNoNushiTsuriTakarajima_EN_v1.0.xdelta` | `patches/UmiNoNushiTsuriTakarajima_EN_v1.0.xdelta` | `960c66e9bb59d66b4455d30f10d45502a861a7d7` |
+| `src/UmiNoNushiTsuriTakarajima_EN_v1.0.1.xdelta` | `patches/UmiNoNushiTsuriTakarajima_EN_v1.0.1.xdelta` | `7c884796fb0641dd8cd938b0b70aa434833749e1` |
 
-Patched result `src/test.bin`: 117,844,608 bytes, CRC32 `563EA50F`, SHA-1 `158cf248e71d3aec9436fddbf0da15c34bab7473`.
+Patched result `src/test.bin`: 117,844,608 bytes, CRC32 `EE7F2515`, SHA-1 `00ac3f95d70836d366daac276432ab7985addb66`.
 
-The build prints a few layout warnings and a `STUCK` list of 11 string ids. Both are expected: the STUCK strings have no reference anywhere in the game code (dead text) and their English doesn't fit in place, so they stay Japanese.
+Layout warnings require visual review. The build now stops on unplaced or overwritten English strings. Use Linux Pillow with RAQM to reproduce the graphics.
 
 ## What's here
 - `tools/`: the build and everything used to make it.
@@ -45,3 +45,11 @@ Edit `text/en_*.txt` and run `./build.sh`. Messages are wrapped automatically to
 `script/script.tsv` is an export for reading, diffing or translating into another language: one row per string with an id, its location, the Japanese, the English, its limit and notes. The build does not read it, so changes there need to be copied back into `text/`.
 
 See [../docs/ENGINE_NOTES.md](../docs/ENGINE_NOTES.md) for how the game works and [../DEVLOG.md](../DEVLOG.md) for how this was made.
+
+## Release verification
+
+From `src/` with Python assertions enabled, run the following after building.
+
+```sh
+python3 tools/verify_release.py test.bin
+```

@@ -277,6 +277,22 @@ def insert(exe, en, S, verbose=False):
     dic = pick_dictionary(runs)
     cells = pick_cells(runs + dic)
     enc = Encoder(dic, cells)
+    # Fixed-address strings cannot be relocated. Encode whole text runs
+    # as dictionary entries if the usual compression exceeds their slot.
+    for i, tk in toks.items():
+        if not S[i]['unref'] or len(enc.encode(tk)) <= S[i]['n'] + 1:
+            continue
+        merged = []
+        for kind, v in tk:
+            if kind == 't' and merged and merged[-1][0] == 't':
+                merged[-1] = ('t', merged[-1][1] + v)
+            else:
+                merged.append((kind, v))
+        toks[i] = merged
+        for kind, v in merged:
+            if kind == 't' and v and v not in dic:
+                dic.append(v)
+    enc = Encoder(dic, cells)
     widths = [advance(c) for c in cells]
     words = {}
     for o in S.values():
@@ -364,6 +380,12 @@ def insert(exe, en, S, verbose=False):
     for i in toks:
         e, j = sprites(words[i]), sprites(S[i]['words'])
         if e > max(j, 40): warns.append((i, 'sprites %d > JP %d' % (e, j)))
+    if stuck or homeless:
+        raise ValueError(f"Unplaced English text: fixed {stuck}, relocated {homeless}")
+    for i in toks:
+        a = placed.get(i, int(S[i]['addr'], 16)) - BASE
+        if list(struct.unpack_from(f'<{len(words[i])}H', d, a)) != words[i]:
+            raise ValueError(f"Overwritten English text {i}")
     rep = dict(pool=total_pool, free_left=sum(b - a for a, b in free), dict=len(dic), homeless=homeless,
                stuck=stuck, code=hex(code_at), warnings=warns, cells=len(cells))
     return bytes(d), rep, words, cells

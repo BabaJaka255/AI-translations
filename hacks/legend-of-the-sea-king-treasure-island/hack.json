@@ -3,7 +3,7 @@
   "name": "Legend of the Sea King: To Treasure Island",
   "platform": "PlayStation",
   "type": "translation",
-  "version": "1.0",
+  "version": "1.0.1",
   "summary": "Complete English translation of Umi no Nushi Tsuri: Takarajima ni Mukatte (PS1), with a variable-width font engine, English name entry and message board keyboard, and hand-redrawn title logo, staff roll and map labels.",
   "base": {
     "name": "Umi no Nushi Tsuri - Takarajima ni Mukatte (Japan).bin",
@@ -14,15 +14,15 @@
   },
   "patches": [
     {
-      "file": "patches/UmiNoNushiTsuriTakarajima_EN_v1.0.xdelta",
+      "file": "patches/UmiNoNushiTsuriTakarajima_EN_v1.0.1.xdelta",
       "format": "xdelta",
-      "result_crc32": "563EA50F",
-      "result_sha1": "158cf248e71d3aec9436fddbf0da15c34bab7473"
+      "result_crc32": "EE7F2515",
+      "result_sha1": "00ac3f95d70836d366daac276432ab7985addb66"
     }
   ],
   "tested_on": "emulator",
   "source": "verified",
   "devlog": true,
   "ai_assisted": true,
-  "updated": "2026-11-23"
+  "updated": "2026-12-23"
 }

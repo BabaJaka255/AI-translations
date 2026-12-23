@@ -11,12 +11,12 @@ python3 tools/dump.py > /dev/null                   # Japanese script dump -> ou
 python3 tools/timdump.py files/ENDING/STAF*.TIM > /dev/null   # staff roll pictures for tools/credits.py
 python3 tools/gfx_build.py > /dev/null              # English graphics -> gfx_out/
 python3 tools/build.py test.bin                     # text, font, hooks, labels and graphics -> test.bin
-xdelta3 -e -9 -f -s orig.bin test.bin UmiNoNushiTsuriTakarajima_EN_v1.0.xdelta
+xdelta3 -e -9 -f -s orig.bin test.bin UmiNoNushiTsuriTakarajima_EN_v1.0.1.xdelta
 python3 tools/export_script.py
 python3 - <<'PY'
 import zlib, hashlib
 c = 0; h = hashlib.sha1()
 with open('test.bin', 'rb') as f:
     while (b := f.read(1 << 24)): c = zlib.crc32(b, c); h.update(b)
-print('test.bin CRC32 %08X SHA-1 %s (expected 563EA50F)' % (c, h.hexdigest()))
+print('test.bin CRC32 %08X SHA-1 %s (expected EE7F2515)' % (c, h.hexdigest()))
 PY
