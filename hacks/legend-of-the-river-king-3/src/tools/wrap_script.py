@@ -6,7 +6,10 @@ Box: 36 half-width columns, 3 lines per page; a speaker line 【...】 takes the
 import glob, json, os, re, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 COLS, LINES = 36, 3
-VAR_W = {'03': 6, '04': 10, '05': 2, '06': 3, '07': 6, '0A': 3, '0B': 3}
+# Five full-width characters are allowed. Latin names may be narrower.
+# 04 also carries a fish name (up to 15) in the maximum-size messages.
+FISH_IDS = {4, 5, 6}
+VAR_W = {'03': 10, '04': 10, '05': 2, '06': 3, '07': 6, '0A': 3, '0B': 3}
 
 def width(s):
     w = 0; i = 0
@@ -69,9 +72,15 @@ def main():
         if i in tr:
             e['en'] = fmt(tr[i], e['jp'])
             for ln in re.split(r'\n|\[02\]', e['en']):
-                if width(ln) > COLS: bad.append((i, ln))
+                actual = width(ln) + (5 * ln.count('[04]') if i in FISH_IDS else 0)
+                if actual > COLS: bad.append((i, actual, ln))
+            if any(len(page.split('\n')) > LINES for page in e['en'].split('[02]')):
+                sys.exit(f'{i:04d}: too many lines on a page')
+    if set(tr) != set(range(len(jp))):
+        sys.exit('Translation IDs do not match the dialogue dump')
+    if bad:
+        sys.exit('Over-wide dialogue: ' + repr(bad))
     json.dump(jp, open(os.path.join(ROOT, 'out', 'script.json'), 'w'), ensure_ascii=False, indent=1)
-    for i, ln in bad: print('WIDE %04d %d %s' % (i, width(ln), ln))
     print(len(tr), 'translated;', len(bad), 'over-wide lines')
 
 if __name__ == '__main__':

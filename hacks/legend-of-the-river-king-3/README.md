@@ -6,17 +6,20 @@ An English translation of *Kawa no Nushi Tsuri 5: Fushigi no Mori kara* (Game Bo
 - Required file: `Kawa no Nushi Tsuri 5 - Fushigi no Mori kara (Japan).gba` (No-Intro)
 - Size / header: 4,194,304 bytes (32 Mbit), no header
 - CRC32: `4A8F2F62` / SHA-1: `418d61ddd992ceeaa10a102deaf9eb15a2fb7328`
-- Patched result: 8,388,608 bytes. CRC32: `D0293080` / SHA-1: `7759e2811f34b9640e14fb93509313aa3be54311`
+- Patched result: 8,388,608 bytes. CRC32: `DC706809` / SHA-1: `71af6a63ad43fe2ccda799412cc1e29903c62559`
 
 ## How to apply
 Patch a copy of the ROM with **one** of:
-- `patches/KawaNoNushiTsuri5_EN_v0.9.2.xdelta` (xdelta3, Delta Patcher or Rom Patcher JS)
-- `patches/KawaNoNushiTsuri5_EN_v0.9.2.ips` (Flips or Lunar IPS)
+- `patches/KawaNoNushiTsuri5_EN_v0.9.3.xdelta` (xdelta3, Delta Patcher or Rom Patcher JS)
+- `patches/KawaNoNushiTsuri5_EN_v0.9.3.ips` (Flips or Lunar IPS)
 
 The patched ROM grows to 8 MB; the English text lives in the added half. Saves from the Japanese version keep working.
 
 ## Status and testing
-Version 0.9.2 (test release).
+
+**Audit update, 2026-12-23.** The revised opening was checked in mGBA. Long-name message tests used temporary dialogue redirects.
+
+Version 0.9.3 (test release).
 
 - **Emulator:** the tester playtested v0.9.2 in their emulator and found no further issues. Claude checked screens in mGBA (libretro) with the tester's save.
 - **Not played start to finish** in one run. **Not tested on real hardware.**
@@ -49,6 +52,7 @@ The New Game / Continue letter masks in `src/art/` were rendered from Noto Sans 
 - Tools: mGBA (libretro) for testing; Unicorn, Keystone and Capstone; xdelta3
 
 ## Changelog
+- **0.9.3** (2026-12-23) — Reserve space for long player and fish names. Reflow 58 messages, including five wording changes, and reject overfull pages or mismatched dialogue IDs.
 - **0.9.2:** Wide m/M; EQUIP tag; English place names on the six Fishing Note maps.
 - **0.9.1:** English title logo and subtitle; New Game / Continue; ellipses; "Done" on the Fishing Note.
 - **0.9:** First test release.

@@ -7,4 +7,4 @@ python3 tools/dump_script.py "$ROM" out/script_jp.json      # Japanese script fr
 python3 tools/ui_strings.py "$ROM" out/ui_jp.json           # menu/UI string candidates
 python3 tools/wrap_script.py                                # text/script_en_*.txt -> out/script.json
 mkdir -p release
-python3 tools/make_release.py "$ROM" 0.9.2                  # -> release/*.ips, *.xdelta
+python3 tools/make_release.py "$ROM" 0.9.3                  # -> release/*.ips, *.xdelta

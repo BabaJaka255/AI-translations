@@ -1,6 +1,6 @@
 # Building legend-of-the-river-king-3
 
-The build was checked on 22 Nov 2026: a fresh copy of this folder plus the original file below rebuilt every published patch **byte for byte**.
+Use the clean input listed below and compare the result with the checksums for v0.9.3.
 
 ## You need
 - The original, not included: **Kawa no Nushi Tsuri 5 - Fushigi no Mori kara (Japan).gba, renamed to k5.gba**
@@ -21,10 +21,10 @@ cd src
 ## Expected output
 | Built file | Same bytes as | SHA-1 |
 |---|---|---|
-| `src/release/Kawa no Nushi Tsuri 5 (English) v0.9.2.ips` | `patches/KawaNoNushiTsuri5_EN_v0.9.2.ips` | `be35d35fb622bfa74a07badee266013c948de5f1` |
-| `src/release/Kawa no Nushi Tsuri 5 (English) v0.9.2.xdelta` | `patches/KawaNoNushiTsuri5_EN_v0.9.2.xdelta` | `390a15bfd5937b382e6a1a353c79f536171ad48f` |
+| `src/release/Kawa no Nushi Tsuri 5 (English) v0.9.3.ips` | `patches/KawaNoNushiTsuri5_EN_v0.9.3.ips` | `fa7b30756152d2aff9246406feb0f2f8a689dd58` |
+| `src/release/Kawa no Nushi Tsuri 5 (English) v0.9.3.xdelta` | `patches/KawaNoNushiTsuri5_EN_v0.9.3.xdelta` | `f19eb5288ae79b53211f16c3e01537ca8f5bddb7` |
 
-Patched result: 8,388,608 bytes, CRC32 `D0293080`, SHA-1 `7759e2811f34b9640e14fb93509313aa3be54311`.
+Patched result: 8,388,608 bytes, CRC32 `DC706809`, SHA-1 `71af6a63ad43fe2ccda799412cc1e29903c62559`.
 
 ## What's here
 - `tools/`: the build (`make_release.py`, `build_patch.py`, `wrap_script.py`, `logo.py`, `tags.py`, `maplabels.py`), the script codec (`script.py`, `textcodec.py`, `charmap.py`, `lz.py`), the unicorn ARM runner `k5lib.py` that calls the game's own decompressor, the THUMB disassembler and the mGBA libretro driver.
