@@ -1,7 +1,6 @@
 # Building the Legend of the River King (Famicom) English patch
 
-This folder rebuilds `patches/KawaNoNushiTsuri_FC_EN_v1.0.bps` from a clean ROM. The build was checked byte for
-byte on 2026-11-22: a fresh copy of this folder plus the original ROM gave the published BPS exactly.
+Use the clean input listed below and compare the result with the checksums for v1.0.1.
 
 ## Requirements
 - Python 3.10 or newer (tested with 3.13) and Pillow (tested with 12.3): `pip install pillow`.
@@ -29,8 +28,8 @@ the title logo, then writes `build/` (git-ignored):
 
 | Output | Size | CRC32 | SHA-1 |
 |---|---|---|---|
-| `build/kawa-no-nushi-tsuri-fc-en.nes` | 393,232 | `27F72AA2` | `65d1ab2ea1f6672669a566d4803e3efbedf6a95c` |
-| `build/kawa-no-nushi-tsuri-fc-en.bps` | 130,154 | `2144DF1C` | identical to `patches/KawaNoNushiTsuri_FC_EN_v1.0.bps` |
+| `build/kawa-no-nushi-tsuri-fc-en.nes` | 393,232 | `2F987893` | `e8d9d7f1e2ad2baed218ec7b4eb83bec6286d4ee` |
+| `build/kawa-no-nushi-tsuri-fc-en.bps` | 130,127 | `2144DF1C` | `fe26189336666a7edf53c8243605eba4305ada94`, identical to `patches/KawaNoNushiTsuri_FC_EN_v1.0.1.bps` |
 
 ## Where things are
 | Path | What |
@@ -57,3 +56,11 @@ the title logo, then writes `build/` (git-ignored):
   (`/usr/share/fonts/opentype/inter/`, OFL).
 - **Do not rerun `tools/knt_extract.py`** unless you mean to start over: it rewrites `script/lines.json`.
 - `KNT_TMP` sets the folder for assembler output (default `/tmp/knt_build`).
+
+## Audit check
+
+Run from `src/` after building, with Python assertions enabled. Use the same `KNT_TMP` setting for both commands. The verifier also lists candidate Japanese byte runs for manual review.
+
+```sh
+python3 tools/verify_release.py build/kawa-no-nushi-tsuri-fc-en.nes
+```

@@ -4,12 +4,12 @@ id	bank	location	japanese	english	limits	notes
 11AEC	8	seq@0x117C5#2	びょうにんがでて　こまっていたのも	fell ill, and it was a great worry.	2 rows x 18 tiles; auto-wrap at a space, | forces the break; <B1> counts 15, number codes 2-4	
 11B01	8	seq@0x117C5#3	その　しわざは　かわのぬし　だと	Everyone knew deep down	2 rows x 18 tiles; auto-wrap at a space, | forces the break; <B1> counts 15, number codes 2-4	
 11B14	8	seq@0x117C5#4	だれもが　よく　わかっては　いた。	that the River King was to blame.	2 rows x 18 tiles; auto-wrap at a space, | forces the break; <B1> counts 15, number codes 2-4	
-11B28	8	seq@0x117C5#5	しかし　だれも　つりあげられずに	But no one had ever reeled it in,	2 rows x 18 tiles; auto-wrap at a space, | forces the break; <B1> counts 15, number codes 2-4	
-11B3C	8	seq@0x117C5#6	くやしい　おもいを　していたのです。	and could only grind their teeth.	2 rows x 18 tiles; auto-wrap at a space, | forces the break; <B1> counts 15, number codes 2-4	
-11B50	8	seq@0x117C5#7	しかし　とうとう　やりました。	But now, you have done it.	2 rows x 18 tiles; auto-wrap at a space, | forces the break; <B1> counts 15, number codes 2-4	
+11B28	8	seq@0x117C5#5	しかし　だれも　つりあげられずに	No one could reel it in.	2 rows x 18 tiles; auto-wrap at a space, | forces the break; <B1> counts 15, number codes 2-4	
+11B3C	8	seq@0x117C5#6	くやしい　おもいを　していたのです。	All they could do was fret.	2 rows x 18 tiles; auto-wrap at a space, | forces the break; <B1> counts 15, number codes 2-4	
+11B50	8	seq@0x117C5#7	しかし　とうとう　やりました。	But you finally did it!	2 rows x 18 tiles; auto-wrap at a space, | forces the break; <B1> counts 15, number codes 2-4	
 11B60	8	seq@0x117C5#8	にっくき　ぬしを　たいじしたのです。	The hated River King is beaten!	2 rows x 18 tiles; auto-wrap at a space, | forces the break; <B1> counts 15, number codes 2-4	
-11B74	8	seq@0x117C5#9	これで　むらのなかも　あかるくなり	The village will brighten up again,	2 rows x 18 tiles; auto-wrap at a space, | forces the break; <B1> counts 15, number codes 2-4	
-11B87	8	seq@0x117C5#10	むらびとにえがおが　もどるでしょう。	and everyone will smile once again.	2 rows x 18 tiles; auto-wrap at a space, | forces the break; <B1> counts 15, number codes 2-4	
+11B74	8	seq@0x117C5#9	これで　むらのなかも　あかるくなり	The village will be cheerful again,	2 rows x 18 tiles; auto-wrap at a space, | forces the break; <B1> counts 15, number codes 2-4	
+11B87	8	seq@0x117C5#10	むらびとにえがおが　もどるでしょう。	and people will smile once more.	2 rows x 18 tiles; auto-wrap at a space, | forces the break; <B1> counts 15, number codes 2-4	
 11B9F	8	seq@0x117C5#11	おめでとう!	Congratulations!	2 rows x 18 tiles; auto-wrap at a space, | forces the break; <B1> counts 15, number codes 2-4	
 11BA7	8	seq@0x117C5#12	ほんとうに　おめでとう!	Congratulations, truly!	2 rows x 18 tiles; auto-wrap at a space, | forces the break; <B1> counts 15, number codes 2-4	
 11BB5	8	seq@0x117C5#13	さあ　はやく　いもうとの　ところへ	Now hurry home to your little sister	2 rows x 18 tiles; auto-wrap at a space, | forces the break; <B1> counts 15, number codes 2-4	
@@ -18,7 +18,7 @@ id	bank	location	japanese	english	limits	notes
 11E26	8	stub@0x11DD2	かわのぬしを　いもうとにたべさせた。	Your sister ate the River King.	2 rows x 18 tiles; auto-wrap at a space, | forces the break; <B1> counts 15, number codes 2-4	
 11E3A	8	stub@0x11DD9	すると　すぐ　げんきになり	In no time she was well again,	2 rows x 18 tiles; auto-wrap at a space, | forces the break; <B1> counts 15, number codes 2-4	
 11E4A	8	stub@0x11DE0	たちあがることが　できました。	and back up on her feet.	2 rows x 18 tiles; auto-wrap at a space, | forces the break; <B1> counts 15, number codes 2-4	
-11E5D	8	stub@0x11DE7	バソザーイ。	Banzai!	2 rows x 18 tiles; auto-wrap at a space, | forces the break; <B1> counts 15, number codes 2-4	
+11E5D	8	stub@0x11DE7	バソザーイ。	Hooray!	2 rows x 18 tiles; auto-wrap at a space, | forces the break; <B1> counts 15, number codes 2-4	
 11E66	8	stub@0x11DEE	むらびとの　あいだから　よろこびの	Cheers of joy rose up from	2 rows x 18 tiles; auto-wrap at a space, | forces the break; <B1> counts 15, number codes 2-4	
 11E7B	8	stub@0x11DF5	かんせいが　わきあがりました。	everyone in the village.	2 rows x 18 tiles; auto-wrap at a space, | forces the break; <B1> counts 15, number codes 2-4	
 11E8D	8	stub@0x11DFC	　	 	2 rows x 18 tiles; auto-wrap at a space, | forces the break; <B1> counts 15, number codes 2-4	
