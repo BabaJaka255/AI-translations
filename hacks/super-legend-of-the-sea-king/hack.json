@@ -3,7 +3,7 @@
   "name": "Super Legend of the Sea King",
   "platform": "Super Famicom",
   "type": "translation",
-  "version": "1.1",
+  "version": "1.1.1",
   "summary": "Complete English translation of Umi no Nushi Tsuri (Rev 1), with English keyboards, translated graphics and a new title logo.",
   "base": {
     "name": "Umi no Nushi Tsuri (Japan) (Rev 1).sfc",
@@ -14,15 +14,15 @@
   },
   "patches": [
     {
-      "file": "patches/UmiNoNushiTsuri_EN_v1.1.ips",
+      "file": "patches/UmiNoNushiTsuri_EN_v1.1.1.ips",
       "format": "ips",
-      "result_crc32": "35B3E1F3",
-      "result_sha1": "17475c88f6db5695e4b20e1a9ebeae6f21ccdb29"
+      "result_crc32": "E9C6067B",
+      "result_sha1": "a0cf978b216e86d0a2ab3823856d0691095199a5"
     }
   ],
   "tested_on": "emulator",
   "source": "verified",
   "devlog": true,
   "ai_assisted": true,
-  "updated": "2026-11-22"
+  "updated": "2026-12-23"
 }

@@ -400,6 +400,11 @@ def main():
         written_end = off + len(blob)
         rom[off:off + len(blob)] = blob
         placed += 1
+    if want_bps and (errors or placed != len(entries) or fill):
+        missing = [e['id'] for e in entries if not e.get('en')]
+        raise ValueError(f"Refusing BPS build: {placed}/{len(entries)} placed, "
+                         f"{errors} errors, fill={fill}, missing={missing}, details={report}")
+
     # strings only reached through code patches (no slot of their own): token strings go in RAM
     XSTR = {}
     for name, en in EXTRA_STRINGS:

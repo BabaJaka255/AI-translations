@@ -1711,7 +1711,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "アユの友づりでは、\nつかえません。",
-  "en": "Can't be used with\nfriend fishing.",
+  "en": "Can't be used for\ndecoy fishing.",
   "translated": "yes",
   "note": ""
  },
@@ -4506,7 +4506,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "あんた アユを釣るんなら\n友釣りが ええぞ。\n釣ったばかりの\n元気なアユを あげるから\n友釣りを やってごらん。",
-  "en": "After sweetfish? Then\nfriend fishing is the\nway. I'll give you a\nlively decoy sweetfish,\nso try it out.",
+  "en": "After sweetfish? Try\ndecoy fishing! I'll\ngive you a lively\nsweetfish to use\nas a decoy.",
   "translated": "yes",
   "note": ""
  },
@@ -5325,7 +5325,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "チクショー! 1mもある\nコイに逃げられたっ。",
-  "en": "Damn! A carp over a\nmeter long got away!",
+  "en": "Damn! A meter-long\ncarp got away!",
   "translated": "yes",
   "note": ""
  },

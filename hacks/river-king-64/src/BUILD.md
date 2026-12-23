@@ -1,7 +1,6 @@
 # Building the River King 64 English patch
 
-This folder rebuilds `patches/river-king-64-v1.0.bps` from a clean ROM. The build was checked byte for byte
-on 2026-11-29: a fresh copy of this folder plus the original ROM gave the published BPS exactly.
+Use the following input and output checksums for version 1.0.1.
 
 ## Requirements
 - Python 3.10 or newer (tested with 3.13).
@@ -41,8 +40,8 @@ It takes about 45 seconds and does the following:
 
 | Output | Size | CRC32 | SHA-1 |
 |---|---|---|---|
-| `build/nushi64_en.z64` | 16,777,216 | `D2A8B236` | `7bfe428151b49ef96d34b9b70b6e3c8e5812f859` |
-| `build/nushi64_en.bps` | 779,033 | | `16120e25de948ef9360b1a2882a0193c0c5f3606`, identical to `patches/river-king-64-v1.0.bps` |
+| `build/nushi64_en.z64` | 16,777,216 | `9A706B1A` | `805d4e5f4691c4018adaf60672c0471456060af4` |
+| `build/nushi64_en.bps` | 778,945 | | `ad87a30c367d1fa5cb63e0f76edcd98853a75ccd`, identical to `patches/river-king-64-v1.0.1.bps` |
 
 (A BPS file ends with its own CRC32, so compare SHA-1.)
 
@@ -92,3 +91,11 @@ script/<file>.json` lists labels that are wider than their cells.
 
 **Adding or removing script entries shifts token ids.** The game copies some strings into the save (the
 tournament record holders); the engine repairs those, but look for other copies before you shift ids.
+
+## Release verification
+
+From `src/` with Python assertions enabled, run the following after building.
+
+```sh
+python3 tools/verify_release.py build/nushi64_en.bps
+```

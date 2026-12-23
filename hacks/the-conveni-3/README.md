@@ -7,12 +7,12 @@ An English translation of *The Conveni 3: Ano Machi o Dokusen seyo* (ザ・コ�
 - Size / header: bin 750,753,696 bytes (MODE2/2352); ISO 653,717,504 bytes
 - Redump bin CRC32: `2143FE1F` / SHA-1: `597f58e9bef568d7ab07273210c625fd0252386d`
 - ISO CRC32: `E2F31095` / SHA-1: `4fa209d0a691238593adcd4738096c5bd7c5fdcd`
-- Patched result (both patches give the same ISO): 656,054,272 bytes. CRC32: `A3BAF439` / SHA-1: `cd45eacc2a16f2f502c7b19bac4e5984e41a133c`
+- Patched result (both patches give the same ISO): 656,054,272 bytes. CRC32: `FACA0293` / SHA-1: `83e7a6cbe6b670cc1e06aa31a7c56391844b2a49`
 
 ## How to apply
 Pick the patch that matches your image:
-- `patches/Conveni3_EN_v0.9.6-beta_RedumpBin.xdelta` for the Redump .bin
-- `patches/Conveni3_EN_v0.9.6-beta_ISO.xdelta` for an ISO made from that bin
+- `patches/Conveni3_EN_v0.9.7-beta_RedumpBin.xdelta` for the Redump .bin
+- `patches/Conveni3_EN_v0.9.7-beta_ISO.xdelta` for an ISO made from that bin
 
 Use xdelta UI, Delta Patcher, or the command line:
 ```
@@ -21,7 +21,9 @@ xdelta3 -d -B 1073741824 -s "<your image>" "<patch>.xdelta" "Conveni3-EN.iso"
 `-B` lets xdelta read the whole source image; GUI patchers handle this themselves. Play the resulting .iso in PCSX2 or with your usual loader.
 
 ## Status and testing
-Version 0.9.6 **beta**.
+Version 0.9.7-beta.
+
+Both deltas produced the same ISO. All 15,101 translated CN3 locations passed. The three revised clock routines passed all 24 hours in instruction tests. This beta still needs PCSX2 and physical memory-card tests.
 
 - **Emulator:** tested in PCSX2: boot, title, tutorial, menus, store setup, map, Store Status, tickers, clerk and fixture panels. Every text slot is checked by the build for length and missing glyphs.
 - **Playtests:** the project lead played the betas in an emulator and sent three rounds of feedback, which led to v0.9.1 to v0.9.6. **Not tested on real hardware.**
@@ -30,7 +32,6 @@ Version 0.9.6 **beta**.
 - Both patches were re-applied to clean images before publishing and give the result hashes above.
 
 Known issues:
-- The clock uses the Japanese 12-hour style (PM 0:25 = 12:25 PM).
 - Signs and posters drawn inside event pictures stay in Japanese, as does the ザ・コンビニ 3 logo.
 - Some long staff names are shortened (for example "Family G.") to fit the staff panels.
 - A few of the angel's tips that show as two short bubbles still move on by themselves.
@@ -52,6 +53,7 @@ Code, tools and docs made for this project: MIT. Translation text and new art: C
 - Original game: *The Conveni 3* © Hamster / Masterpiece. This is an unofficial fan translation. Please share the patch, not the game.
 
 ## Changelog
+- **0.9.7-beta** (2026-12-23) — Translate preset layout names, save title and fallback labels. Show 12 at noon and midnight.
 - **0.9.6 beta:** Clerk career lines read "Moved to #2" and "Moved to Main (buyout)"; the Japanese ditto mark (〃) is gone.
 - **0.9.5 beta:** Clerk Info age line is "22, M" so it fits; career line reads "Joined your Main".
 - **0.9.4 beta:** Fixture details break between words; fixture names fixed; Edit Interior prices with commas; "Can't place" stamp; event tips wait for a button; scenario goals rewritten; encyclopedia answers rewrapped.

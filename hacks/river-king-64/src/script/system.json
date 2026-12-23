@@ -2842,7 +2842,7 @@
     "pair:0x05595C"
    ],
    "jp": "40㎝以上の魚を出して下さい。<br>21インチの水槽には入りません。",
-   "en": "Take out the fish over 40 cm. They won't fit in a 21-inch tank.",
+   "en": "Remove fish 40 cm or longer. They won't fit in a 21-inch tank.",
    "notes": ""
   },
   {
@@ -2855,7 +2855,7 @@
     "pair:0x0559C0"
    ],
    "jp": "30㎝以上の魚を出して下さい。<br>14インチの水槽には入りません。",
-   "en": "Take out the fish over 30 cm. They won't fit in a 14-inch tank.",
+   "en": "Remove fish 30 cm or longer. They won't fit in a 14-inch tank.",
    "notes": ""
   },
   {

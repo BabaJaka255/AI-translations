@@ -13,18 +13,21 @@ Fish use their common English names. The title and the "River King" terminology 
 - Size / header: 1,572,864 bytes (12 Mbit), no copier header
 - CRC32: `716D3EFF` / SHA-1: `c2103dd94e2a1a65a495fc02adc2e7d040f31212`
 - Patched result: 2,097,152 bytes (expanded to 16 Mbit)
-  - CRC32: `8F2E0D10`
-  - SHA-1: `e8c94a106e9aafb5d85cb67b2b6266a474f31c47`
+  - CRC32: `04B90269`
+  - SHA-1: `a71b5f25132b71e32e834debe8ca7e1be39f5daa`
 
 ## How to apply
-1. Get `patches/KawaNoNushiTsuri2_EN_v1.3.ips`. It's also inside `patches/SuperLegendOfTheRiverKing_v1.3.zip`, along with the player README.
+1. Get `patches/KawaNoNushiTsuri2_EN_v1.3.1.ips`. It's also inside `patches/SuperLegendOfTheRiverKing_v1.3.1.zip`, along with the player README.
 2. Apply it to a **copy** of the ROM with Flips (Floating IPS), Lunar IPS or Rom Patcher JS.
 3. If your file is 1,573,376 bytes, it has a 512-byte copier header. Remove the header first.
 
 Secret: naming the older brother **FishTaro** unlocks the original game's stocked tackle box (つり太郎 in Japanese).
 
 ## Status and testing
-Version 1.3.
+Version 1.3.1.
+
+Snes9x reached Gear and showed ROD and SINKER. The dialogue simulator checked 526 pointers. The three revised messages were the only dialogue differences.
+
 
 **Tested in an emulator only.** The tester played every build in Mesen-S.
 - They checked each changed screen with screenshots and memory dumps.
@@ -33,7 +36,7 @@ Version 1.3.
 **Not tested:**
 - **Real hardware:** it has not been run on a real SNES or a flash cart.
 - **A full playthrough:** the game hasn't been played from start to finish in one run. Every text box was rendered with the game's own code in a simulator to catch overflow.
-- **The v1.3 gear-slot labels:** checked in the graphics data, not yet confirmed in the emulator.
+- Empty FLOAT, HOOK and NONE slots still need visual checks.
 
 **Known issues:**
 - Saves from the Japanese game show old names as garbled letters. Start a new game or rename the characters.
@@ -77,6 +80,7 @@ Bundled fonts keep their own licences:
 - **Original game:** *Kawa no Nushi Tsuri 2* © 1995 Pack-In-Video / Yuu Yuu. This is an unofficial fan translation. Please distribute the patch, not patched ROMs.
 
 ## Changelog
+- **1.3.1** (2026-12-23) — Fix the SNES checksum and clarify decoy fishing, carp length and three Fishing Note entries.
 - **1.3:** Empty gear slots in the tackle window read ROD, FLOAT, SINKER, HOOK and NONE.
 - **1.2:** The secret name works with the English keyboard (FishTaro). One villager line reworded.
 - **1.1:** Script revision by the tester (speaker names, a fuller opening, reworded contest and save messages). The ending letters now fit their postcard frame.

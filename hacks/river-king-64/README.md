@@ -35,12 +35,12 @@ seals and a paper fan.
 - Required file: `Nushi Zuri 64 (Japan) (Rev 1).z64` (No-Intro name; big-endian `.z64`)
 - Size / header: 16,777,216 bytes, no header
 - CRC32: `16414AE4` / SHA-1: `a33d47bf0007467c7380c9a37d9a0c30abc67df5`
-- Patched result CRC32: `D2A8B236` / SHA-1: `7bfe428151b49ef96d34b9b70b6e3c8e5812f859` (same size)
+- Patched result CRC32: `9A706B1A` / SHA-1: `805d4e5f4691c4018adaf60672c0471456060af4` (same size)
 
 Rev 0 of the game (CRC32 `A6800EC0`) is not supported.
 
 ## How to apply
-Apply `patches/river-king-64-v1.0.bps` with Floating IPS (Flips), beat or Rom Patcher JS. BPS checks the
+Apply `patches/river-king-64-v1.0.1.bps` with Floating IPS (Flips), beat or Rom Patcher JS. BPS checks the
 input and refuses a wrong file. If your dump is a `.v64` or `.n64` file, convert it to `.z64` byte order
 first (the file must start with `80 37 12 40`).
 
@@ -49,11 +49,14 @@ cart. Start a new file: saves from the Japanese game were not tested, and names 
 read correctly.
 
 ## Status and testing
-Version 1.0.
+Version 1.0.1.
+
+All 4,436 script entries passed ROM checks. This revision has no new hardware or emulator playtest. The testing below covers v1.0 and earlier builds.
+
 
 **On real hardware:** the project lead tested three builds on a Nintendo 64 with an EverDrive 64 X7 and
 reported faults after the first two rounds (listed in `DEVLOG.md`). After the third round, on the build
-before this one, the report was that every screen checked looked good. This release differs from that build
+before v1.0, the report was that every screen checked looked good. Version 1.0 differs from that build
 by one change, the population words on the Animal and Plant Note pages (Declining / Stable / Thriving /
 Outbreak), which was tested in an emulator only.
 
@@ -120,4 +123,5 @@ The romhack toolkit in `src/toolkit/` is MIT.
 - Original game © 1998 Victor Interactive Software. Unofficial fan translation.
 
 ## Changelog
+- **1.0.1** (2026-12-23) — Correct fish size limits, seven-herb quest messages and inn greetings. Stop incomplete BPS builds.
 - 1.0 (2026-11-29): first release.

@@ -1,8 +1,6 @@
 # Building The Conveni 3 English patch
 
-This folder rebuilds the English disc image, and from it the two xdelta patches in `../patches/`.
-**Verified 2026-11-22:** a fresh copy of this folder plus the Redump disc built an ISO identical to the published
-patches' output (CRC32 `A3BAF439`), and re-encoding the ISO patch as below gave the published `.xdelta` byte for byte.
+Use the following input and output checksums for version 0.9.7-beta.
 
 ## Requirements
 - Linux or WSL with Python 3.10+ (tested with 3.13), `pip install -r toolkit/requirements.txt` (Pillow).
@@ -31,17 +29,17 @@ sh toolkit/rhtk.sh ps2 to-iso "rom/Conveni 3, The - Ano Machi o Dokusen seyo (Ja
 python3 tools/c3_build.py rom/conveni3.iso build/conveni3-en.iso --report build/report.json
 ```
 About 15 to 25 minutes, mostly recompressing the PAC archives. The original ISO is never modified.
-`build/report.json` lists any string that didn't fit (it stays Japanese); the release build has none.
+`build/report.json` summarizes the build. The revised release builder stops before publishing an image when a required script entry is missing, exceeds its slot or lacks a glyph.
 
-Expected result: `build/conveni3-en.iso`, 656,054,272 bytes, CRC32 `A3BAF439`,
-SHA-1 `cd45eacc2a16f2f502c7b19bac4e5984e41a133c`.
+Patched result: `build/conveni3-en.iso`, 656,054,272 bytes, CRC32 `FACA0293`,
+SHA-1 `83e7a6cbe6b670cc1e06aa31a7c56391844b2a49`.
 
-Make the patches. xdelta stores the input file names in its header, so the published files were made from copies
+Make the patches. xdelta stores filenames in its header. These examples use copies
 named `c3.iso` (original) and `b44.iso` (build 44):
 ```sh
 cp rom/conveni3.iso c3.iso; cp build/conveni3-en.iso b44.iso
-xdelta3 -e -9 -S lzma -B 1073741824 -s c3.iso b44.iso ../patches/Conveni3_EN_v0.9.6-beta_ISO.xdelta
-xdelta3 -e -9 -S lzma -B 1073741824 -s "rom/Conveni 3, The - Ano Machi o Dokusen seyo (Japan).bin" b44.iso ../patches/Conveni3_EN_v0.9.6-beta_RedumpBin.xdelta
+xdelta3 -e -6 -S lzma -B 1073741824 -s c3.iso b44.iso ../patches/Conveni3_EN_v0.9.7-beta_ISO.xdelta
+xdelta3 -e -6 -S lzma -B 1073741824 -s "rom/Conveni 3, The - Ano Machi o Dokusen seyo (Japan).bin" b44.iso ../patches/Conveni3_EN_v0.9.7-beta_RedumpBin.xdelta
 ```
 Tested with xdelta3 3.0.11. Other versions may produce different patch bytes with the same result; the check
 that matters is the patched ISO's hash above.
@@ -85,3 +83,13 @@ that matters is the patched ISO's hash above.
 `emu*.sh` (drive PCSX2 headless with xdotool), `tools/fonts/Inter-ExtraBold.otf` (SIL OFL, used to draw the
 speech-bubble Latin letters), `tools/attic/` (an older word-wrap attempt that froze the game, kept for reference).
 `data/elf_strings_scan.json` is a raw text scan of the ELF.
+
+## Release verification
+
+From `src/` with Python assertions enabled, run the following after building.
+
+```sh
+python3 tools/verify_release.py rom/conveni3.iso build/conveni3-en.iso tools/verify_pairs.json
+```
+
+For the optional instruction tests install Unicorn and run `python3 tools/verify_clock.py build/conveni3-en.iso`. The pair map is specific to this release.

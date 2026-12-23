@@ -1,6 +1,6 @@
 """Build the English disc image of The Conveni 3.
 
-Usage: python3 c3_build.py <original.iso> <out.iso> [--report build/report.json] [--only-translated]
+Usage: python3 c3_build.py <original.iso> <out.iso> [--report build/report.json] [--script script]
 
 Reads script/elf.json and script/cn3.json (entries with a non-empty "en"), then:
   1. ELF: space advance 15 -> SPACE_PX, fonts small/large/talk rebuilt with letter-pair glyphs
@@ -8,7 +8,7 @@ Reads script/elf.json and script/cn3.json (entries with a non-empty "en"), then:
   2. ALLDATA.PAC: truefont.tex replaced (font pages), checksums fixed in the ELF.
   3. PAC/CN3.PAC: English written into every location of each entry, members recompressed.
   4. The image is copied and the three files replaced (rhtk ps2 patch).
-A string that doesn't fit is left in Japanese and listed in the report with its byte count and limit.
+Release builds stop before repacking if a required translation is absent or fails encoding.
 The original image is never modified. Make it once with `rhtk ps2 to-iso` from the .bin in rom/*.7z.
 """
 import argparse
@@ -209,6 +209,20 @@ def main():
             put(raw[m], int(o, 16), b, cap)
             changed.add(m)
         report["cn3"]["written"] += 1
+    if not a.no_yen:
+        import c3_display
+        c3_display.clocks(elf)
+        c3_display.labels(elf, G.encode, pairs)
+        # Original money templates, display overrides, digit tables and data fragments.
+        exempt = {438, 1350, 1624, 1797, *range(1282, 1288), *range(1293, 1296),
+                  *range(1761, 1768), *range(1800, 1822)}
+        missing = [e['id'] for e in elf_s if not e.get('skip') and not e.get('en')
+                   and e['id'] not in exempt]
+        missing_cn3 = [e['id'] for e in cn3_s if not e.get('skip') and not e.get('en')]
+        if (missing or missing_cn3 or report['elf']['too_long'] or report['cn3']['too_long']
+                or report['no_glyph'] or report['elf']['written'] < 1566
+                or report['cn3']['written'] < 1176):
+            raise ValueError(f'Incomplete translation: ELF {missing}, CN3 {missing_cn3}, {report}')
     if changed:
         for m in changed:
             new = lzs_compress(bytes(raw[m])) if members[m][:4] == b"LZS\0" else bytes(raw[m])
@@ -262,10 +276,13 @@ def main():
         new_onetex = bytes(buf)
     new_all = pac_build(files, first=first, header=alldata[:first])
 
+    import c3_display
+    with ps2.Iso(a.iso) as iso:
+        new_layout = c3_display.layouts(elf, iso.read_file('PAC/LAYOUT.PAC'))
     with tempfile.TemporaryDirectory() as tmp:
         rep = {}
         for name, data in (("SLPM_623.22", elf), ("ALLDATA.PAC", new_all), ("PAC/CN3.PAC", new_cn3),
-                           ("ONETEX.PAC", new_onetex)):
+                           ("ONETEX.PAC", new_onetex), ("PAC/LAYOUT.PAC", new_layout)):
             if data is None:
                 continue
             p = os.path.join(tmp, name.replace("/", "_"))

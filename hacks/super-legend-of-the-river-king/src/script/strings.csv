@@ -462,8 +462,8 @@ swimming.",yes,
 つかえません。","Can't be used when
 cast fishing.",yes,
 135,05:CC57,02CC57,,dialogue,23,,"アユの友づりでは、
-つかえません。","Can't be used with
-friend fishing.",yes,
+つかえません。","Can't be used for
+decoy fishing.",yes,
 136,05:CC6A,02CC6A,,dialogue,23,,{CE},,no,Contains only an insert code; nothing to translate.
 137,05:CC6C,02CC6C,,dialogue,23,,{CF},,no,Contains only an insert code; nothing to translate.
 138,05:CC6E,02CC6E,,dialogue,23,,{D0},,no,Contains only an insert code; nothing to translate.
@@ -1172,11 +1172,11 @@ sweat. Wanna join me?",yes,
 友釣りが ええぞ。
 釣ったばかりの
 元気なアユを あげるから
-友釣りを やってごらん。","After sweetfish? Then
-friend fishing is the
-way. I'll give you a
-lively decoy sweetfish,
-so try it out.",yes,
+友釣りを やってごらん。","After sweetfish? Try
+decoy fishing! I'll
+give you a lively
+sweetfish to use
+as a decoy.",yes,
 358,05:E005,02E005,,dialogue,23,,"オトリのアユが
 なわばりに 入り込むと
 アユは 体当たりで
@@ -1529,8 +1529,8 @@ after all.",yes,
 潮に 流されるなよ。","Don't slip and get
 swept away by the tide!",yes,
 420,05:E968,02E968,,dialogue,23,,"チクショー! 1mもある
-コイに逃げられたっ。","Damn! A carp over a
-meter long got away!",yes,
+コイに逃げられたっ。","Damn! A meter-long
+carp got away!",yes,
 421,05:E986,02E986,,dialogue,23,,"カニ釣りって
 おもしろいのよ。","Crab fishing is
 fun, you know.",yes,

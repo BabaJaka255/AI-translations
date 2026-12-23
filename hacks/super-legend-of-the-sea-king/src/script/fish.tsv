@@ -121,7 +121,7 @@ fish029_desc	record ROM 03C5D6	目の前にエサがあると見境なしに飛�
 fish029_cook	record ROM 03C5D6	煮付け・塩焼き	Simmered, grilled	20 letters	
 fish030_name	record ROM 03C5F7	カツオ	Bonito	18 letters	
 fish030_alias	record ROM 03C5F7	 		18 letters	
-fish030_desc	record ROM 03C5F7	大群で沿岸から外洋の表層を時速40キロ以上で泳ぐ。春夏に北上し、秋冬に南下して適水温を回游する。イワシ類を食べる。	Huge schools race across the open sea at over 40 km/h, north in spring, south in fall. Eats sardine.	22 letters, then 28; 4 lines (wrapped by the build)	
+fish030_desc	record ROM 03C5F7	大群で沿岸から外洋の表層を時速40キロ以上で泳ぐ。春夏に北上し、秋冬に南下して適水温を回游する。イワシ類を食べる。	Schools race at 40 km/h or more, north in spring and south in fall. They eat sardines.	22 letters, then 28; 4 lines (wrapped by the build)	
 fish030_cook	record ROM 03C5F7	たたき・かつお節	Seared, dried flakes	20 letters	
 fish031_name	record ROM 03C618	カッポレ	Black Trevally	18 letters	
 fish031_alias	record ROM 03C618	 		18 letters	
@@ -329,7 +329,7 @@ fish081_desc	record ROM 03CC8A	雄は青みが強く、雌は赤みが強い。�
 fish081_cook	record ROM 03CC8A	刺し身	Sashimi	20 letters	
 fish082_name	record ROM 03CCAB	ワカシ	Yellowtail Fry	18 letters	
 fish082_alias	record ROM 03CCAB	ブリ	Yellowtail	18 letters	
-fish082_desc	record ROM 03CCAB	出世魚で名前が変わる。ワカシ・イナダ・ワラサ・ブリとなる。ワカシ級で30cm以上。幼魚はモジャコと呼ばれる。	Its name changes as it grows: wakashi, inada, warasa, buri. Wakashi are over 30cm.	22 letters, then 28; 4 lines (wrapped by the build)	
+fish082_desc	record ROM 03CCAB	出世魚で名前が変わる。ワカシ・イナダ・ワラサ・ブリとなる。ワカシ級で30cm以上。幼魚はモジャコと呼ばれる。	Its name changes as it grows: wakashi, inada, warasa, buri. Wakashi start at 30cm.	22 letters, then 28; 4 lines (wrapped by the build)	
 fish082_cook	record ROM 03CCAB	刺し身・照り焼き	Sashimi, teriyaki	20 letters	
 fish083_name	record ROM 03CCCC	イナダ	Jr. Yellowtail	18 letters	
 fish083_alias	record ROM 03CCCC	ブリ	Yellowtail	18 letters	
@@ -341,7 +341,7 @@ fish084_desc	record ROM 03CCED	出世魚で名前が変わる。ワカシ・イ�
 fish084_cook	record ROM 03CCED	刺し身・照り焼き	Sashimi, teriyaki	20 letters	
 fish085_name	record ROM 03CD0E	ブリ	Yellowtail	18 letters	
 fish085_alias	record ROM 03CD0E	 		18 letters	
-fish085_desc	record ROM 03CD0E	出世魚で名前が変わる。10キロ以上をブリと呼ぶ。トローリングやルアーでも狙える。寒ブリが脂ものってうまい。	Its name changes as it grows. Over 10 kg it's buri. Troll or cast lures. Winter buri are richest.	22 letters, then 28; 4 lines (wrapped by the build)	
+fish085_desc	record ROM 03CD0E	出世魚で名前が変わる。10キロ以上をブリと呼ぶ。トローリングやルアーでも狙える。寒ブリが脂ものってうまい。	At 10 kg or more it's called buri. Troll or cast lures. Winter buri are rich in fat.	22 letters, then 28; 4 lines (wrapped by the build)	
 fish085_cook	record ROM 03CD0E	照り焼き・塩焼き	Teriyaki, grilled	20 letters	
 fish086_name	record ROM 03CD2F	ベラ	Wrasse	18 letters	
 fish086_alias	record ROM 03CD2F	キュウセン	Rainbow Wrasse	18 letters	

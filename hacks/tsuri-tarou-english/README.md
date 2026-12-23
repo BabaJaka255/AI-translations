@@ -6,21 +6,21 @@ An English translation of *Tsuri Tarou* (Super Famicom), a river-fishing game. T
 - Required file: `Tsuri Tarou (Japan).sfc` (No-Intro)
 - Size / header: 1,048,576 bytes (8 Mbit), no copier header
 - CRC32: `BBBFF8D8` / SHA-1: `4cb107cbef4fa5907ed0f2123de7a475bad7aa34`
-- Patched result: 2,097,152 bytes. CRC32: `7CF11509` / SHA-1: `09d63e18d2b6d7d250769f126450b9ca9c76147b`
+- Patched result: 2,097,152 bytes. CRC32: `971B0456` / SHA-1: `a8f1d991aabcb68ff4eb9ac4734c29118f4a785d`
 
 ## How to apply
-1. Get `patches/TsuriTarou_EN_v0.9.1.ips`.
+1. Get `patches/TsuriTarou_EN_v0.9.2.ips`.
 2. Apply it to a copy of the ROM with Flips (Floating IPS), Lunar IPS or Rom Patcher JS.
 3. If your file is 1,049,088 bytes it has a 512-byte copier header. Remove the header first.
 
 The patched ROM grows to 2 MB (16 Mbit).
 
 ## Status and testing
-Version 0.9.1 (test release).
+Version 0.9.2 (test release).
+
+Snes9x showed all 15 signs, all 15 records headers and all five story pages using temporary RAM changes. A v0.9.1 save loaded, the erase prompt displayed and choosing No preserved the save. The ending was selected directly.
 
 - **Emulator:** the tester played v0.9 in their emulator and reported no problems. Claude checked the signs, the opening page and the menus in snes9x (stable-retro).
-- **v0.9.1** only renames terms to match the series glossary (spot signs 2, 4 and 15, the fish list, story pages). It has **not been playtested** yet.
-- **Not seen running:** the Erase Data confirmation and the ending page were only rendered from the game's tile data, never reached live.
 - **Not tested on real hardware.**
 
 Known issues:
@@ -49,5 +49,6 @@ Code, tools and docs made for this project: MIT. Translation text and new art: C
 - Tools: snes9x through stable-retro (testing). Everything else, including the English pixel font, was written for this project.
 
 ## Changelog
+- **0.9.2** (2026-12-23) — Clarify four fishing signs and the ending. Validate the base ROM and require all five story pages.
 - **0.9.1:** Terms follow the series glossary: River King, Masu Trout, White Crucian (W.Crucian in the fish list), paste bait, "Got" on the records screen, and the hero is Taro.
 - **0.9:** First test release.

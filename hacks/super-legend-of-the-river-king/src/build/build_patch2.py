@@ -15,6 +15,11 @@ except ImportError:
     user_edits=None
 if user_edits: EN.update(user_edits.EN_USER)
 script={x['id']:x for x in json.load(open(P.b('script.json')))}
+# Exclude the relation labels, keyboard grids and insert-only strings.
+special = {3, 10, 11, 13, 14, 15, 16, 136, 137, 138, 139, 140, 141, 142, 144}
+missing = sorted(i for i in script if i not in special and not EN.get(i))
+if missing:
+    raise ValueError(f"Missing English dialogue IDs: {missing}")
 MAXCOL=23
 WID={'CD':8,'DA':6,'D4':6}
 def w(off,data): rom[off:off+len(data)]=data
@@ -307,9 +312,10 @@ import gear_placeholders
 gear_placeholders.apply(rom,orig)
 title_logo.apply(rom,orig)
 # checksum
-rom[0x7FDC:0x7FE0]=b'\0\0\0\0'
+rom[0x7FDC:0x7FE0]=b'\xff\xff\0\0'  # checksum + complement contribute 510
 s=sum(rom)&0xFFFF
 rom[0x7FDC:0x7FDE]=struct.pack('<H',s^0xFFFF); rom[0x7FDE:0x7FE0]=struct.pack('<H',s)
+assert sum(rom) & 0xFFFF == s
 OUT=P.out('knt2_en.sfc')
 open(OUT,'wb').write(rom)
 # IPS

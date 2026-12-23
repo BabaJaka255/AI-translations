@@ -81,7 +81,7 @@
     "pair:0x58CE7C"
    ],
    "jp": "[04]にいれた。<br>あと[03]種類で、七草がそろいます。",
-   "en": "Put it in the {s4}. {num} more to complete the seven flowers.",
+   "en": "Put it in the {s4}. {num} more to complete the seven herbs.",
    "notes": ""
   },
   {
@@ -93,7 +93,7 @@
     "pair:0x58CDDC"
    ],
    "jp": "[04]にいれた。<br>ついに、七草を集めました。",
-   "en": "Put it in the {s4}. You've gathered all seven flowers!",
+   "en": "Put it in the {s4}. You've gathered all seven herbs!",
    "notes": ""
   },
   {
