@@ -20,7 +20,7 @@ EB_MEMBER, EB_TEX, EB_LEN = 42, 0x1AC, 0x18   # title_eb.eb: tex offset word at 
 TILES = [(0, 0), (256, 0), (512, 0), (0, 256), (256, 256), (512, 256)]
 TEXT = "~Corner the Market!~"
 BOX = (377, 207, 536, 231)       # erased area [x0, y0, x1, y1)
-FONT = "/usr/share/fonts/opentype/inter/Inter-SemiBoldItalic.otf"
+FONT = os.path.join(os.environ.get("C3_FONT_ROOT", "/usr/share/fonts"), "opentype/inter/Inter-SemiBoldItalic.otf")
 SIZE = 15
 
 
@@ -55,8 +55,14 @@ def from_image(d, full):
 
 def redraw(full):
     from PIL import Image, ImageDraw, ImageFont
+    from c3_signs import label
     x0, y0, x1, y1 = BOX
     im = full.copy()
+    # Three yellow sale banners on the shop in the title illustration.
+    # Keep the rails, green stripes, glass and the shop's own logo intact.
+    for banner in ((267, 337, 276, 383), (359, 339, 368, 384)):
+        label(im, banner, 'SALE NOW!', '#484038', '#cbc481', inset=1, turn=1)
+    label(im, (368, 337, 409, 343), 'SALE NOW!', '#514739', '#ccc480')
     p = im.load()
     for y in range(y0, y1):  # background: the plain gradient just right of the box, row by row
         c = tuple(round(sum(p[x1 + k, y][i] for k in range(4)) / 4) for i in range(4))

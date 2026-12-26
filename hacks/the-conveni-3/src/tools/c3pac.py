@@ -139,13 +139,59 @@ def _foff(v):
 
 
 def file_sums(data):
-    n = len(data) // 4
-    words = struct.unpack_from(f"<{n}I", data)
+    from functools import reduce
+    from operator import xor
     s, x = 0, 0
-    for w in words:
-        s = (s + w) & 0xFFFFFFFF
-        x ^= w
+    # Ignore any partial final word, just as the game does. Limit temporary
+    # allocations even when verifying a whole archive.
+    for off in range(0, len(data), 262144):
+        n = min(65536, (len(data) - off) // 4)
+        words = struct.unpack_from(f"<{n}I", data, off)
+        s = (s + sum(words)) & 0xFFFFFFFF
+        x = reduce(xor, words, x)
     return len(data), s, x
+
+
+class MemberSums:
+    """Resolve each table entry by the name in its PAC directory.
+
+    Identical pictures can have separate records. Once the first picture
+    changes, looking up the second by the old checksum alone is ambiguous.
+    Ranges are virtual addresses, end exclusive, for SLPM-62322.
+    """
+    TABLES = {
+        "ALLDATA": ((0x283a30, 0x283b50), (0x283ba0, 0x283dd0), (0x284110, 0x284460)),
+        "ONETEX": ((0x2806a0, 0x2819d0),),
+        "CN3": ((0x34b030, 0x34b110), (0x34b120, 0x34b260)),
+    }
+
+    def __init__(self, elf, archive, pac):
+        self.elf = elf
+        n, first = struct.unpack_from("<II", pac, 8)
+        self.names = [s for s in pac[12 + 8*n:first].split(b"\0") if s]
+        records = {}
+        for start, end in self.TABLES[archive]:
+            for pos in range(_foff(start), _foff(end), 16):
+                p = _foff(struct.unpack_from("<I", elf, pos)[0])
+                name = bytes(elf[p:elf.index(b"\0", p)])
+                records.setdefault(name, []).append(pos + 4)
+        copies = 2 if archive == "ALLDATA" else 1
+        if (len(set(self.names)) != n or set(self.names) != records.keys()
+                or any(len(sites) != copies for sites in records.values())):
+            raise ValueError(f"Unexpected {archive} checksum table")
+        self.sites = [records[name] for name in self.names]
+
+    def verify(self, member, data):
+        expected = file_sums(data)
+        for at in self.sites[member]:
+            if struct.unpack_from("<III", self.elf, at) != expected:
+                raise ValueError(f"Unexpected checksum for {self.names[member]!r} at {at:#x}")
+
+    def update(self, member, old, new):
+        self.verify(member, old)
+        triple = file_sums(new)
+        for at in self.sites[member]:
+            struct.pack_into("<III", self.elf, at, *triple)
 
 
 def fix_sum(elf: bytearray, old, new):

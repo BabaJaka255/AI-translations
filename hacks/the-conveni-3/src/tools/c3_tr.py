@@ -8,7 +8,7 @@
 
 Width check: each English line (split on /n, /r, /N) is measured with the small font's glyph widths
 (+2 px gap, 6 px space) and compared with the widest Japanese line of the same string. Size check:
-encoded bytes (letter pairs ranked from all current English) against the slot.
+encoded bytes using the release pair map or the narrow map alphabet against the slot.
 """
 import json
 import os
@@ -48,7 +48,9 @@ def add(block, tsv):
         if i.endswith("!"):  # "123!" = plain glyphs only (name-entry font, memory card title)
             i = i[:-1]
             by[int(i)]["nopairs"] = True
-        by[int(i)]["en"] = en
+        # A few labels are concatenated directly with the next field.
+        # Protect intentional trailing spaces from editors that trim TSVs.
+        by[int(i)]["en"] = en.replace("\\x20", " ")
         n += 1
     save(block, data)
     print(f"{block}: {n} lines merged")
@@ -120,14 +122,9 @@ def check(blocks=("elf", "cn3")):
         except UnicodeEncodeError:
             return 18
 
-    allen = []
     datas = {b: load(b) for b in blocks}
-    for b in blocks:
-        allen += [e["en"] for e in datas[b]["entries"] if e.get("en")]
-    corpus = "\n".join(allen)
-    # pair set estimate: the top pairs (the real set is decided at build time)
-    pairs = {p: 0x88A0 + k for k, p in enumerate(G.pair_ranking(corpus + "\n" + corpus)[:480])}
-    pairs[" "] = 0x889F  # blank glyph: speech-box text writes unpaired spaces with it (2 bytes)
+    with open(os.path.join(HERE, "verify_pairs.json"), encoding="utf-8") as f:
+        pairs = json.load(f)
     warn = 0
     for b in blocks:
         for e in datas[b]["entries"]:
@@ -152,7 +149,10 @@ def check(blocks=("elf", "cn3")):
                 if bad:
                     break
             try:
-                n = len(G.encode(en, {} if e.get("nopairs") else pairs))
+                encoded = G.encode(en, {} if e.get("nopairs") else pairs, e.get("talk"))
+                if b == "elf" and e["id"] in G.NARROW_MAP:
+                    encoded = G.narrow_label(en)
+                n = len(encoded)
             except ValueError as x:
                 print(f"{b} #{e['id']} GLYPH {x}")
                 warn += 1
@@ -160,15 +160,15 @@ def check(blocks=("elf", "cn3")):
             cap = e.get("length", e.get("cap"))
             jb = len(e["jp"].encode("cp932"))
             std = next((f for f in FIELDS if f >= jb + 1), None)
-            if ((b == "cn3" and len(e["where"]) < 3 and not e.get("lead") and not e.get("field")) or e.get("kind") == "code") and std:
+            if e.get("kind") == "code" and std:
                 cap = min(cap, std - 1)
             if e.get("field"):
                 cap = min(e.get("length", e.get("cap")), e["field"] - 1)
-            cap = (min(cap, 258) if b == "cn3" else cap) + e.get("lead", 0)
+            cap += e.get("lead", 0)
             if n > cap and not e.get("repoint"):
                 print(f"{b} #{e['id']} LONG {n}/{cap} bytes: {en}")
                 warn += 1
-            if re.search(r"/[nrNp][0-9]", en):  # the game reads digits after a break as its parameter
+            if re.search(rb"/[nrNp][0-9]", encoded):  # literal ASCII digits would be eaten
                 print(f"{b} #{e['id']} DIGIT after a line break: {en[:60]}")
                 warn += 1
             stray = [c for c in set(re.findall(r"/(?:[A-MO-QS-Za-mo-qs-z][0-9]*)", en))

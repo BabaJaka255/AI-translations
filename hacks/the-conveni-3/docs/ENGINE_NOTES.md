@@ -1,5 +1,51 @@
 # ROM notes: The Conveni 3 (ザ・コンビニ3 ～あの町を独占せよ～), PS2
 
+## Current behavior in 0.9.8-beta
+
+Use [BUILD.md](../src/BUILD.md) for the release procedure. This section supersedes the earlier research where the two differ. Here addresses are EE virtual addresses unless marked as file offsets. Subtract `0x10f000` for the corresponding offset in `SLPM_623.22`.
+
+### Identifying text and preserving saves
+
+- `c3_records.py` walks fixed fields by record type. The former Shift-JIS scan could skip a shopper after a printable stat byte and mistake stale data beyond a NUL for a second string. Twelve additional shopper fields were found. The checked-in CN3 dump retains the old IDs and four skipped fragments to keep later TSV edits stable. The 1,190 active entries account for 15,113 occupied fields. The verifier compares *all* other bytes of the decompressed members with the Japanese disc.
+- The ELF scan lists 1,831 entries. The 217 skipped records comprise 130 keyboard rows, 47 symbol strings, 29 debug messages, six sequences of instruction bytes, three fragments and two line-break character tables. Another 42 are old number templates, digit tables, fragments or direct display overrides. The overrides include the native save title, village suffix and ¥0 fallback. All 1,572 ordinary translations fit at their original addresses, including the former button-label relocations.
+- Map records start at file offset `0x175f58`. Each of 372 records has a 64-byte name followed by 72 bytes of data. The scenario selection table and CN3 store separate copies of titles and goals. `MENU` associates the copies for 14 challenges, seven campaign scenarios and five training scenarios.
+- The 488 entries in `verify_pairs.json` retain their 0.9.7 meanings, including the blank at `0x889f`. Re-ranking pairs after editing the script can corrupt the display of saved text. The name font, card ID and character repertoire stay intact. Old saves can contain a snapshot of the old wording.
+- The name-entry table begins at file offset `0x23ebb8`. Move whole eight-byte rows together and update the shoulder-button boundaries at `0x23efe8`. The first section now starts with upper and lower case Latin and digits. The kanji pages keep their positions. The original characters remain selectable.
+
+### Reading and drawing messages
+
+- At `0x160ff4` the controller bar now requests normal character advances. Its fixed 20-pixel advance made single letters look spaced out and could suppress wide pairs, most visibly in “Don't format”.
+- The loops at `0x166d08`, `0x166f40` and `0x1697c0` used to step over two bytes per iteration. An ASCII space could put `/n` or the final NUL at an odd offset. The loops now advance a byte at a time. A valid double-byte Shift-JIS character contains neither slash nor NUL. The original command paths and line measurements still run.
+- The report routine at `0x1be3e0` flattens line breaks for single-line strings, including a break the game can insert *between* announcements. It now handles both alignments and replaces `/n` or `/N` with one two-byte blank. This works in place and when copying to a second buffer. Adding a space in the script would miss the dynamic breaks and double-space other cases. The in-game town upgrade now reads “Town Hall was built. The town has grown!”
+- Answered calls used to auto-dismiss at 300 frames. Removing the conditional overwrite at `0x19dbd0` preserves confirmation input. The ringing timeout at `0x19daa4` is separate and still allows missed calls. Do not send advisor commands through the phone's half-width converter.
+- ELF 787 and 788 use explicit tutorial page and wait commands. Prompts, delays and blank positioning steps are significant. Do not infer the number of visible instructions from the count of page markers.
+
+### Selecting a phone illustration
+
+The 26 call types use message IDs 698 down to 673. The picker at `0x18e618` chooses a candidate and calls the corresponding eligibility routine via the table at `0x35a208`. The filename uses the call index plus 50. At `0x19d8dc` the game chooses the LAWSON variant for chain 2 except for call indices 0, 7, 10 and 23, which use shared art.
+
+One of the 48 files in this range is deliberately unused. ONETEX member 219 (`event75000.ext`) contains a red numbered placeholder on the Japanese disc. Call index 25 requires LAWSON and year two or later, checked at `0x18f5a8`. Its normal route always selects member 220 (`event75200.ext`), the LAWSON Pass picture. Retain both files. The phone test in `verify_messages.py` checks the selector for all five chain IDs and executes the eligibility routine for years one through three.
+
+### Money and map labels
+
+The formatter at `0x1447f0` divides a signed 64-bit amount's magnitude by ten in 32/16/16-bit parts with EE `divu`. Generating digits from the end handles a leading minus, thousands separators, the minimum signed value and both time suffixes. The normal conversion at `0x160958` still produces full-width characters.
+
+The window at `0x112aa8` gives the amount its own space on the stack. At 13 or more display cells, `0x144990` selects narrow glyphs in the temporary string. With the two-line option and more than 16 cells, a break just after a comma leaves the final nine digits together. The funds caller at `0x113e38` allows this on negative balances too. The helper at `0x112b18` serves the building and land prices. No account values, prices, costs or scoring rules change.
+
+The 66 alternate character codes use a `+0x1000` offset separate from the saved pairs. Nine long map names also use these codes. The original name-entry font stays unchanged.
+
+### Graphics and disc integrity
+
+`gfx/edits.json` tracks the texture edits. `c3_signs.py` paints English into selected areas of the player's images using their existing palettes. The set includes 140 of 201 event pictures, including both guest-manager and building-site variants. Event numbers are embedded in the filenames and can have several variants. Archive member indices 176–177 and 182–183 are useful spot checks. Look at the poster and airship in Advertising, both rows of the Store Hours editor, the Trophy Room header, the ending panels and the sale banners as well. The series logo, some brand marks and decorative packaging remain Japanese.
+
+`c3pac.MemberSums` associates the original size, sum and XOR triples with filenames. Identical images can have equal retail checksums and distinct records that must be updated separately. ALLDATA has two copies per member, ONETEX and CN3 one each. Preserve the unused retail `cn3.tmp` entry as it is. Check the full CN3 archive at `0x2839a4`, `0x34b114` and `0x34b264` and LAYOUT at `0x2839d4`.
+
+The image contains 80 files. The changes are confined to the ELF, 12 members in ALLDATA, 160 in ONETEX, the CN3 archive and the labels of 20 preset layouts. Only the CN3 file moves on disc. The verification script checks the other 75 files byte for byte.
+
+## Earlier research through 0.9.6
+
+These notes record how the game was originally investigated. They include historical counts, paths, constraints and workarounds.
+
 ## Disc
 - Serial SLPM-62322, VER 1.30, NTSC-J. Hamster / Masterpiece, 2002-2003. PS2 **CD** (MODE2/2352, 1 track).
 - the project lead's image: `rom/Conveni 3, The - Ano Machi o Dokusen seyo (Japan).7z` → .bin CRC32 2143FE1F,

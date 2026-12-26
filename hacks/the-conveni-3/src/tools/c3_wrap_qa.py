@@ -5,7 +5,7 @@
 The answer box is tall (7 lines, ~390 px of the talk font) and has NO mid-text wait: tested 2026-11-03,
 "/kB" mid-text freezes the answer and "/s00" prints the owner's name. Each answer is rewrapped to --width;
 the tool reports nothing over --lines because every answer fits.
-A line never starts with a digit ("/n1" would be read as a code), so the word before it moves down too. Output: script/tr/elf_024_qa_pages.tsv (merged after the answers).
+Carry a word down before a number to preserve the original manual line breaks. Output: script/tr/elf_024_qa_pages.tsv (merged after the answers).
 Reads the unpaged English from script/tr/elf_006.tsv & co. through script/elf.json minus this file's own output,
 so delete elf_024 and re-merge before running it again.
 """
@@ -46,7 +46,7 @@ for e in T.load("elf")["entries"]:
     for wd in text.split(" "):
         trial = f"{cur} {wd}" if cur else wd
         if cur and T._width(trial, w) > a.width:
-            if wd[:1].isdigit() and " " in cur:  # "/n" + digit misparses: carry the previous word down
+            if wd[:1].isdigit() and " " in cur:
                 cur, prev = cur.rsplit(" ", 1)
                 wd = f"{prev} {wd}"
             lines.append(cur)

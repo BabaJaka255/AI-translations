@@ -23,7 +23,7 @@ import c3_glyphs as G
 from c3_yen import Asm, DELTA
 
 BASE = 0x112C50             # after the /Gn stubs (tools/c3_gcode.py)
-LIMIT = 0x112C98            # the old funds function's epilogue starts here (c3_yen.money_window)
+LIMIT = 0x112C94            # c3_yen.DRAW_AMOUNT starts here
 CALL = 0x1667EC
 KINSOKU = 0x1696B8
 TS_PAGE, LS_PAGE = 0x88, 0x89

@@ -120,9 +120,43 @@ dialogue boxes, and description fields without needing to see them in-game would
   `c3_tr.py`, the preview tool, and decoding every patch back to the tested image.
 - It made mistakes the lead caught: the shipped unwrapped tutorial (v0.9) and "Books" for 本.
 
-## Known gaps and ideas
+## Remaining work at 0.9.6
 - Signs and posters inside event pictures and the ザ・コンビニ3 logo are still Japanese.
 - The clock uses Japanese 12-hour style (PM 0:25).
 - Two-bubble angel tips with per-tip bubble sizes still move on by themselves.
 - The bottom button bar is monospaced ("B a c k"); it could use letter pairs.
 - Real-hardware test.
+
+## First follow-up audit · 0.9.7-beta · 2026-12-23
+
+The first audit covered the Japanese save title, layout names in the preset archive, fallback labels and the three clock routines. Noon and midnight now read 12. The disc builder gained checks for untranslated entries, fields that are too long and unavailable glyphs. The resulting ISO had CRC32 `FACA0293`.
+
+## Second follow-up audit · 0.9.8-beta · 2026-12-26
+
+### What players could actually see
+
+- An unformatted test card exposed a broken “Don't format” prompt. The controller bar forced a fixed advance even when a letter pair needed more room. Restoring proportional spacing also fixed the gaps in Back and other prompts. The first name-entry page now offers Latin letters and digits.
+- Some dialog boxes lost their second line. The missing-license message in the store editor reproduced this reliably. Three game routines assumed two-byte text, but English spaces can occupy a single byte. Fixing the instruction loops restored the explanation that fixtures had been removed. The Daily Report had a related fault, including a missing space when the town advanced a level.
+- The tutorial could leave just “OK.” on screen after the instruction was gone. Both guided lessons were reflowed to keep the prompt with the action. Answered calls now wait for a button. Unanswered calls still time out.
+- The second pass found shopper names outside the original scan, inconsistent copies of scenario goals, and clipped text in employee histories and map panels. Shortened labels, dated staff histories and separate widths for long map names keep these within the panels. The price and funds code now handles very large balances and debt without losing digits.
+- The Trophy Room carried a Japanese scenario heading even when the scenario menu was in English. Signs and slogans were also baked into event illustrations. The patch updates 140 event pictures, the trophy heading, store and advertising graphics, title banners, ending panels and the 12-hour labels in the store-hours editor.
+
+### Checks performed
+
+The tests used PCSX2 2.8.2 with a disposable virtual memory card. A fresh campaign went through owner and chain selection, store construction, missing licenses, hiring, pay, business hours, advertising, the guest manager's call and a town upgrade. The answered call was still visible past 600 frames. A 0.9.7 campaign and a new campaign both loaded after a restart.
+
+For screens that depend on chance or progression, targeted tests used save states and temporary changes to emulator memory. These included the Trophy Room, long map labels, extreme balances, help and advice, and event pictures. A pass through 40 help entries, 44 pieces of advice and six short conversations checked that each waited and advanced on input. The guided lessons were also stepped through. Event pictures were tested by selecting a filename before the disc request and comparing the archive member with the bytes loaded into emulated memory. This tests the loader and artwork independently of the conditions that trigger each event.
+
+On the final image, the two tutorial command tables matched all 65 and 80 expected boundaries, including six positioning steps across the two lessons. Both directions of the name keyboard's category selector worked. The old and new campaigns both reached the map. The older save still showed “CampaignNew Capital!” where the new save showed “Campaign New Capital!”
+
+All 201 event files matched the bytes loaded in PCSX2. Some files are duplicates, leaving 159 distinct images. One numbered placeholder on the Japanese disc turned out to be the generic version of the LAWSON Pass picture. With this event selected as the random candidate, the normal eligibility check rejected a first-year LAWSON store and another chain in year two. A second-year LAWSON store received the correct illustrated call. No change to event eligibility was needed.
+
+A second test selected the call type in emulator memory and relaxed eligibility checks for out-of-season calls. The game then chose its own text and artwork. All 26 messages, plus 21 additional artwork variants, matched the expected script and picture and closed on confirmation. Each of the 26 messages was still open after 300 frames. Letting a separate call ring without answering reached the normal missed-call state.
+
+The source was rebuilt independently from the Japanese BIN after re-extracting the text and merging the TSV files. Both builds and both decoded xdelta patches produced identical ISO bytes, CRC32 `2077C5C6`. Regenerating the xdelta files reproduced the same patch bytes. The disc verifier checked 75 untouched files and the five changed files. The layout preview flagged none of 2,078 boxes in 22 groups. Instruction tests covered 72 clock cases, 43 map prices, 117 boundary balances, 100 additional amounts, four cursor cases, 339 mixed-width message samples, 130 phone illustration selections and 15 cases for LAWSON Pass eligibility.
+
+### Limits
+
+These checks cover specific paths and records. A full playthrough of every scenario and a physical PS2 test are still outstanding. The series logo, some trademarks, decorative packaging and Japanese keyboard characters remain by design. A loaded campaign can keep its old saved names, reports and objective text. Keep a backup of any real memory card.
+
+See [engine notes](docs/ENGINE_NOTES.md) for the revised text and graphics paths and [build instructions](src/BUILD.md) to reproduce the image.

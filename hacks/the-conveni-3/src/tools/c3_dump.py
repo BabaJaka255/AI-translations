@@ -13,8 +13,12 @@ import re
 import struct
 import sys
 
+from c3_records import MAP_LABELS
+
 ELF_VADDR, ELF_FOFF = 0x205700, 0xF6700
-STR = re.compile(rb"(?<=[\x00-\x0F])(?:[\x81-\x9F\xE0-\xEF][\x40-\x7E\x80-\xFC]|[\x20-\x7E\x0A])+\x00")
+# The Campaign header follows 1.0f. The owner banner follows a colour table.
+STR = re.compile(rb"(?:(?<=[\x00-\x0F])|(?<=\x00\x00\x80\x3F)|(?<=\x00\xB4\xE6\x80))"
+                 rb"(?:[\x81-\x9F\xE0-\xEF][\x40-\x7E\x80-\xFC]|[\x20-\x7E\x0A])+\x00")
 KANA = re.compile(rb"\x82[\x9F-\xF1]|\x83[\x40-\x96]|\x81[\x40-\x9F]")
 # Not text to translate: (start, end, reason). Kept in the dump so offsets stay visible, marked "skip".
 SKIP = [(0x149900, 0x149A00, "code bytes"), (0x171560, 0x171570, "code bytes"),
@@ -23,7 +27,7 @@ SKIP = [(0x149900, 0x149A00, "code bytes"), (0x171560, 0x171570, "code bytes"),
         (0x422200, 0x4235A0, "name-entry keyboard rows (input characters, not text)")]
 CTRL_ONLY = re.compile(rb"/(?:[A-Za-z][0-9]*|[0-9])|%0?[0-9]*[sd]| ")
 NOISE = [(0x23C000, 0x240000, "code/data bytes that decode as kanji")]
-KEEP = ("field", "nopairs", "repoint")  # hand-set keys carried over from the previous dump
+KEEP = ("field", "nopairs", "repoint", "talk")  # hand-set keys carried over from the previous dump
 MB = re.compile(rb"[\x81-\x9F\xE0-\xEF][\x40-\x7E\x80-\xFC]")
 
 
@@ -33,9 +37,10 @@ def main(elf_path, out):
     for o in range(ELF_FOFF, len(d) - 3, 4):
         words[struct.unpack_from("<I", d, o)[0]].append(o)
     old = {}
-    if os.path.exists(out):
-        for e in json.load(open(out, encoding="utf-8"))["entries"]:
-            old[e["offset"]] = e
+    fresh = not os.path.exists(out)
+    ref = os.path.join(os.path.dirname(__file__), "..", "script", "elf.json") if fresh else out
+    for e in json.load(open(ref, encoding="utf-8"))["entries"]:
+        old[e["offset"]] = e
     entries = []
     for m in STR.finditer(d, ELF_FOFF):
         s = m.group()[:-1]
@@ -61,12 +66,24 @@ def main(elf_path, out):
         ptrs = words.get(off - ELF_FOFF + ELF_VADDR, [])
         o = f"0x{off:06X}"
         prev = old.get(o, {})
+        if prev and prev["jp"] != jp:
+            raise ValueError(f"Source mismatch at {o}")
+        if off == 0x423668:
+            end = off + 33  # preserve the owner's original 32-byte text limit
+        if off in MAP_LABELS:
+            if len(s) >= 64 or any(d[off + len(s):off + 64]):
+                raise ValueError(f"Unexpected map label at {o}")
+            end = off + 64
+            prev = dict(prev, field=64)
         skip = next((r for a, b, r in SKIP if a <= off < b), "") or prev.get("skip", "")
         entries.append({"id": prev.get("id"), "offset": o, "length": end - off - 1, **({"skip": skip} if skip else {}),
-                        "kind": "ptr" if ptrs else "code",
+                        "kind": "data" if off == 0x423668 else ("ptr" if ptrs else "code"),
                         "pointers": [f"0x{p:06X}" for p in ptrs],
-                        "jp": jp, "en": prev.get("en", ""), "notes": prev.get("notes", ""),
+                        "jp": jp, "en": "" if fresh else prev.get("en", ""), "notes": prev.get("notes", ""),
                         **{k: v for k, v in prev.items() if k in KEEP}})
+    missing = set(old) - {e["offset"] for e in entries}
+    if missing:
+        raise ValueError(f"Missing source locations: {sorted(missing)[:10]}")
     nxt = max([e["id"] for e in entries if e["id"] is not None] + [-1]) + 1
     for e in entries:  # strings new to this dump get ids after the old ones, so TSV ids stay valid
         if e["id"] is None:

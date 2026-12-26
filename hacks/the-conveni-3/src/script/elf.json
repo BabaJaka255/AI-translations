@@ -76,8 +76,9 @@
    "kind": "code",
    "pointers": [],
    "jp": "樹（広葉樹）",
-   "en": "Leafy tree",
-   "notes": ""
+   "en": "Leafy Tree",
+   "notes": "",
+   "field": 64
   },
   {
    "id": 7,
@@ -86,8 +87,9 @@
    "kind": "code",
    "pointers": [],
    "jp": "樹（広葉樹）",
-   "en": "Leafy tree",
-   "notes": ""
+   "en": "Leafy Tree",
+   "notes": "",
+   "field": 64
   },
   {
    "id": 8,
@@ -96,7 +98,7 @@
    "kind": "code",
    "pointers": [],
    "jp": "樹（広葉樹）",
-   "en": "Leafy tree",
+   "en": "Leafy Tree",
    "notes": "",
    "field": 64
   },
@@ -140,7 +142,7 @@
    "kind": "code",
    "pointers": [],
    "jp": "樹（南国の樹）",
-   "en": "Palm tree",
+   "en": "Palm Tree",
    "notes": "",
    "field": 64
   },
@@ -151,7 +153,7 @@
    "kind": "code",
    "pointers": [],
    "jp": "樹（南国の樹）",
-   "en": "Palm tree",
+   "en": "Palm Tree",
    "notes": "",
    "field": 64
   },
@@ -162,7 +164,7 @@
    "kind": "code",
    "pointers": [],
    "jp": "樹（南国の樹）",
-   "en": "Palm tree",
+   "en": "Palm Tree",
    "notes": "",
    "field": 64
   },
@@ -195,7 +197,7 @@
    "kind": "code",
    "pointers": [],
    "jp": "枯れた草地",
-   "en": "Dry grass",
+   "en": "Dry Grass",
    "notes": "",
    "field": 64
   },
@@ -206,7 +208,7 @@
    "kind": "code",
    "pointers": [],
    "jp": "枯れた草地",
-   "en": "Dry grass",
+   "en": "Dry Grass",
    "notes": "",
    "field": 64
   },
@@ -217,7 +219,7 @@
    "kind": "code",
    "pointers": [],
    "jp": "埋め立て地",
-   "en": "Reclaimed land",
+   "en": "Reclaimed Land",
    "notes": "",
    "field": 64
   },
@@ -239,7 +241,7 @@
    "kind": "code",
    "pointers": [],
    "jp": "田んぼ",
-   "en": "Rice paddy",
+   "en": "Rice Paddy",
    "notes": "",
    "field": 64
   },
@@ -250,7 +252,7 @@
    "kind": "code",
    "pointers": [],
    "jp": "湿った土",
-   "en": "Wet soil",
+   "en": "Wet Soil",
    "notes": "",
    "field": 64
   },
@@ -261,7 +263,7 @@
    "kind": "code",
    "pointers": [],
    "jp": "湿った土",
-   "en": "Wet soil",
+   "en": "Wet Soil",
    "notes": "",
    "field": 64
   },
@@ -272,7 +274,7 @@
    "kind": "code",
    "pointers": [],
    "jp": "空き地",
-   "en": "Vacant lot",
+   "en": "Vacant Lot",
    "notes": "",
    "field": 64
   },
@@ -283,7 +285,7 @@
    "kind": "code",
    "pointers": [],
    "jp": "乾燥した土",
-   "en": "Dry soil",
+   "en": "Dry Soil",
    "notes": "",
    "field": 64
   },
@@ -294,7 +296,7 @@
    "kind": "code",
    "pointers": [],
    "jp": "乾燥した土",
-   "en": "Dry soil",
+   "en": "Dry Soil",
    "notes": "",
    "field": 64
   },
@@ -323,7 +325,7 @@
   {
    "id": 29,
    "offset": "0x17A248",
-   "length": 67,
+   "length": 63,
    "kind": "code",
    "pointers": [],
    "jp": "コンビニ店舗",
@@ -334,7 +336,7 @@
   {
    "id": 30,
    "offset": "0x17A2D0",
-   "length": 67,
+   "length": 63,
    "kind": "code",
    "pointers": [],
    "jp": "コンビニ店舗",
@@ -345,7 +347,7 @@
   {
    "id": 31,
    "offset": "0x17A358",
-   "length": 67,
+   "length": 63,
    "kind": "code",
    "pointers": [],
    "jp": "コンビニ店舗",
@@ -356,7 +358,7 @@
   {
    "id": 32,
    "offset": "0x17A3E0",
-   "length": 67,
+   "length": 63,
    "kind": "code",
    "pointers": [],
    "jp": "コンビニ店舗",
@@ -367,7 +369,7 @@
   {
    "id": 33,
    "offset": "0x17A468",
-   "length": 67,
+   "length": 63,
    "kind": "code",
    "pointers": [],
    "jp": "コンビニ店舗",
@@ -378,7 +380,7 @@
   {
    "id": 34,
    "offset": "0x17A4F0",
-   "length": 67,
+   "length": 63,
    "kind": "code",
    "pointers": [],
    "jp": "コンビニ店舗",
@@ -389,7 +391,7 @@
   {
    "id": 35,
    "offset": "0x17A578",
-   "length": 67,
+   "length": 63,
    "kind": "code",
    "pointers": [],
    "jp": "コンビニ店舗",
@@ -400,7 +402,7 @@
   {
    "id": 36,
    "offset": "0x17A600",
-   "length": 67,
+   "length": 63,
    "kind": "code",
    "pointers": [],
    "jp": "コンビニ店舗",
@@ -411,7 +413,7 @@
   {
    "id": 37,
    "offset": "0x17A688",
-   "length": 67,
+   "length": 63,
    "kind": "code",
    "pointers": [],
    "jp": "コンビニ店舗",
@@ -422,7 +424,7 @@
   {
    "id": 38,
    "offset": "0x17A710",
-   "length": 67,
+   "length": 63,
    "kind": "code",
    "pointers": [],
    "jp": "コンビニ店舗",
@@ -448,7 +450,7 @@
    "kind": "code",
    "pointers": [],
    "jp": "イベント会場",
-   "en": "Event hall",
+   "en": "Event Hall",
    "notes": "",
    "field": 64
   },
@@ -470,7 +472,7 @@
    "kind": "code",
    "pointers": [],
    "jp": "公園（小）",
-   "en": "Park (small)",
+   "en": "Park (Small)",
    "notes": "",
    "field": 64
   },
@@ -481,7 +483,7 @@
    "kind": "code",
    "pointers": [],
    "jp": "公園（大）",
-   "en": "Park (large)",
+   "en": "Park (Large)",
    "notes": "",
    "field": 64
   },
@@ -503,7 +505,7 @@
    "kind": "code",
    "pointers": [],
    "jp": "パチンコ屋",
-   "en": "Pachinko hall",
+   "en": "Pachinko Hall",
    "notes": "",
    "field": 64
   },
@@ -536,7 +538,7 @@
    "kind": "code",
    "pointers": [],
    "jp": "ファーストフード",
-   "en": "Fast food",
+   "en": "Fast Food",
    "notes": "",
    "field": 64
   },
@@ -547,7 +549,7 @@
    "kind": "code",
    "pointers": [],
    "jp": "ファーストフード",
-   "en": "Fast food",
+   "en": "Fast Food",
    "notes": "",
    "field": 64
   },
@@ -580,7 +582,7 @@
    "kind": "code",
    "pointers": [],
    "jp": "おもちゃ屋",
-   "en": "Toy store",
+   "en": "Toy Store",
    "notes": "",
    "field": 64
   },
@@ -624,7 +626,7 @@
    "kind": "code",
    "pointers": [],
    "jp": "そば屋",
-   "en": "Soba shop",
+   "en": "Soba Shop",
    "notes": "",
    "field": 64
   },
@@ -635,7 +637,7 @@
    "kind": "code",
    "pointers": [],
    "jp": "ラーメン屋",
-   "en": "Ramen shop",
+   "en": "Ramen Shop",
    "notes": "",
    "field": 64
   },
@@ -668,7 +670,7 @@
    "kind": "code",
    "pointers": [],
    "jp": "ファミレス",
-   "en": "Family diner",
+   "en": "Family Diner",
    "notes": "",
    "field": 64
   },
@@ -679,7 +681,7 @@
    "kind": "code",
    "pointers": [],
    "jp": "ファミレス",
-   "en": "Family diner",
+   "en": "Family Diner",
    "notes": "",
    "field": 64
   },
@@ -690,7 +692,7 @@
    "kind": "code",
    "pointers": [],
    "jp": "カーディーラー",
-   "en": "Car dealer",
+   "en": "Car Dealer",
    "notes": "",
    "field": 64
   },
@@ -701,7 +703,7 @@
    "kind": "code",
    "pointers": [],
    "jp": "ホームセンター",
-   "en": "Hardware store",
+   "en": "Hardware Store",
    "notes": "",
    "field": 64
   },
@@ -712,7 +714,7 @@
    "kind": "code",
    "pointers": [],
    "jp": "デパート",
-   "en": "Dept. store",
+   "en": "Dept. Store",
    "notes": "",
    "field": 64
   },
@@ -745,7 +747,7 @@
    "kind": "code",
    "pointers": [],
    "jp": "桜の木",
-   "en": "Cherry tree",
+   "en": "Cherry Tree",
    "notes": "",
    "field": 64
   },
@@ -756,7 +758,7 @@
    "kind": "code",
    "pointers": [],
    "jp": "すすき原",
-   "en": "Pampas grass",
+   "en": "Pampas Grass",
    "notes": "",
    "field": 64
   },
@@ -885,7 +887,7 @@
    "kind": "code",
    "pointers": [],
    "jp": "（/b平/b）",
-   "en": "(/bWkd/b)",
+   "en": " Wkdy",
    "notes": ""
   },
   {
@@ -895,7 +897,7 @@
    "kind": "code",
    "pointers": [],
    "jp": "（/b休/b）",
-   "en": "(/bHol/b)",
+   "en": " Hol.",
    "notes": ""
   },
   {
@@ -3822,7 +3824,7 @@
     "0x23DF28"
    ],
    "jp": "売上を伸ばして町を活性化/nし、人口を２５０００人にし、/n首都を移転してください。",
-   "en": "Boost sales, revive/nthe town, grow it/nto 25,000 people,/nand win the capital!",
+   "en": "Boost sales to draw/n25,000 residents/nand make this town/nthe new capital!",
    "notes": ""
   },
   {
@@ -3834,7 +3836,7 @@
     "0x23DF24"
    ],
    "jp": "過疎の町を活性化して/n人口２５０００人にせよ",
-   "en": "Revive the fading/ntown: 25,000 pop.",
+   "en": "Grow the town to/n25,000 residents",
    "notes": ""
   },
   {
@@ -3894,7 +3896,7 @@
     "0x23DED4"
    ],
    "jp": "チェーン店を１２店舗に/nして町を独占せよ",
-   "en": "Grow to 12 stores,/ncorner the town",
+   "en": "Take over town/nwith 12 stores",
    "notes": ""
   },
   {
@@ -3906,7 +3908,7 @@
     "0x23DEB0"
    ],
    "jp": "店舗評価５つ星の店を/n５店舗作ってください。/nお店の大きさはどの大きさ/nのお店でもかまいません。",
-   "en": "Build 5 stores with/na 5-star rating./nAny store size/nis fine.",
+   "en": "Run five stores/nwith 5-star ratings./nAny size will do.",
    "notes": ""
   },
   {
@@ -3930,7 +3932,7 @@
     "0x23DE88"
    ],
    "jp": "ドーム、動物園、遊園地の/n３つを誘致し、町をレジャー/nタウンにしてください。",
-   "en": "Bring a dome, a zoo/nand an amusement/npark to town: make/nit a Leisure Town!",
+   "en": "Build a Leisure Town/nwith a dome, a zoo/nand an amusement/npark.",
    "notes": ""
   },
   {
@@ -3966,7 +3968,7 @@
     "0x23DE60"
    ],
    "jp": "チェーン全体で来客者数/n５０万人を達成してください。",
-   "en": "Reach 500,000 total/ncustomers chain-wide.",
+   "en": "Attract 500,000/ncustomers across/nall your stores.",
    "notes": ""
   },
   {
@@ -3978,7 +3980,7 @@
     "0x23DE5C"
    ],
    "jp": "チェーン全体で来客者数/n５０万人を達成せよ",
-   "en": "Hit 500,000/nshoppers chain-wide",
+   "en": "Draw 500,000/nshoppers chain-wide",
    "notes": ""
   },
   {
@@ -3990,7 +3992,7 @@
     "0x23DE38"
    ],
    "jp": "売上を伸ばして町を活性化/nし、人口を２５０００人にして/n首都を移転してください。",
-   "en": "Boost sales, revive/nthe town, grow it/nto 25,000 people,/nand win the capital!",
+   "en": "Boost sales to draw/n25,000 residents/nand make this town/nthe new capital!",
    "notes": ""
   },
   {
@@ -4014,7 +4016,7 @@
     "0x23E1D0"
    ],
    "jp": "１０年以内でチェーン店/n５店舗達成までの時間を/n競うシナリオです。",
-   "en": "A race to open/nfive stores within/nten years.",
+   "en": "Race to open five/nstores within/nten years.",
    "notes": ""
   },
   {
@@ -4026,7 +4028,7 @@
     "0x23E1CC"
    ],
    "jp": "チェーン店数５店舗達成/nまでの時間を競え",
-   "en": "Race to 5 stores",
+   "en": "Race to open/nfive stores",
    "notes": ""
   },
   {
@@ -4038,7 +4040,7 @@
     "0x23E1A8"
    ],
    "jp": "５年以内でチェーン全体で/n「からあげクン」１０００食/n販売達成までの時間を競う/nシナリオです。/nなお、このシナリオは/nローソン専用です。",
-   "en": "Race to sell 1,000/nKaraage-kun/nchain-wide within/nfive years. This/nscenario is for/nLAWSON only.",
+   "en": "Race to sell 1,000/nservings of/nKaraage-kun across/nall your stores/nwithin 5 years./nLAWSON only.",
    "notes": ""
   },
   {
@@ -4074,7 +4076,7 @@
     "0x23E180"
    ],
    "jp": "５年以内でチェーン全体で/n「おでん」１０００食の/n販売達成までの時間を競う/nシナリオです。/nなお、このシナリオは/nハムケット専用です。",
-   "en": "Race to sell 1,000/noden chain-wide/nwithin 5 years./nThis scenario is/nfor Hamket only.",
+   "en": "Race to sell 1,000/nservings of oden/nacross your chain/nwithin 5 years./nHamket only.",
    "notes": ""
   },
   {
@@ -4110,7 +4112,7 @@
     "0x23E158"
    ],
    "jp": "チェーン全体での１年間の/n「お弁当」の販売個数を競う/nシナリオです。/nなお、このシナリオは/nハムケット専用です。",
-   "en": "How many bento can/nyour chain sell in/none year? This/nscenario is for/nHamket only.",
+   "en": "How many bento can/nyour chain sell in/none year?/nHamket only.",
    "notes": ""
   },
   {
@@ -4122,7 +4124,7 @@
     "0x23E154"
    ],
    "jp": "チェーン全体の１年間の/n「お弁当」の販売個数を/n競え",
-   "en": "Sell the most bento/nyou can in a year",
+   "en": "Sell the most bento/nin a year",
    "notes": ""
   },
   {
@@ -4146,7 +4148,7 @@
     "0x23E130"
    ],
    "jp": "７年以内で町に遊園地を/n誘致するまでの時間を競う/nシナリオです。遊園地の/n誘致には少なくとも毎月/n５０００万円×４ヶ月かか/nります。",
-   "en": "Race to bring an/namusement park/nto town within/nseven years. It costs/n¥50 million a month/nfor at least 4 months.",
+   "en": "Race to bring an/namusement park/nto town within/n7 years. It costs/nat least ¥50 million/nper month for/n4 months.",
    "notes": ""
   },
   {
@@ -4158,7 +4160,7 @@
     "0x23E12C"
    ],
    "jp": "町に遊園地を誘致する/nまでの時間を競え",
-   "en": "Race to land an/namusement park",
+   "en": "Race to open an/namusement park",
    "notes": ""
   },
   {
@@ -4170,7 +4172,7 @@
     "0x23E108"
    ],
    "jp": "７年以内でチェーン全体で/n来客者数１０万人達成まで/nの時間を競うシナリオ/nです。",
-   "en": "Race to 100,000 total/ncustomers chain-wide/nwithin 7 years.",
+   "en": "Race to welcome/n100,000 customers/nacross your chain/nwithin 7 years.",
    "notes": ""
   },
   {
@@ -4242,7 +4244,7 @@
     "0x23E0AC"
    ],
    "jp": "１ヶ月の来客",
-   "en": "Month Crowd",
+   "en": "Monthly Visits",
    "notes": ""
   },
   {
@@ -4326,7 +4328,7 @@
     "0x23E040"
    ],
    "jp": "５年以内でチェーン全体で/n来客者数１万人達成までの/n時間を競うシナリオです。",
-   "en": "Race to 10,000 total/ncustomers chain-wide/nwithin 5 years.",
+   "en": "Race to welcome/n10,000 customers/nacross your chain/nwithin 5 years.",
    "notes": ""
   },
   {
@@ -4398,7 +4400,7 @@
     "0x23DFC8"
    ],
    "jp": "チェーン全体での６ヶ月間の/n売上総額を競うシナリオ/nです。",
-   "en": "Make as much in sales/nas your chain can/nin 6 months.",
+   "en": "How much can your/nchain sell in/nsix months?",
    "notes": ""
   },
   {
@@ -4410,7 +4412,7 @@
     "0x23DFC4"
    ],
    "jp": "チェーン全体の６ヶ月間の/n売上を競え",
-   "en": "Most sales in/nsix months",
+   "en": "Most sales in/n6 months",
    "notes": ""
   },
   {
@@ -4486,7 +4488,7 @@
     "0x23E360"
    ],
    "jp": "新商品を開発しよう/n（何か１つ新商品を/n開発する）",
-   "en": "Let's develop a/nnew product!/n(Any one/nwill do.)",
+   "en": "Develop any/nnew product!",
    "notes": ""
   },
   {
@@ -4499,7 +4501,7 @@
     "0x23E338"
    ],
    "jp": "お店を大きくしよう/n（店舗規模２以上の/n店を作る）",
-   "en": "Make a store/nbigger! (Size 2/nor more.)",
+   "en": "Expand a store/nto size 2/nor bigger!",
    "notes": ""
   },
   {
@@ -4611,7 +4613,7 @@
    "kind": "code",
    "pointers": [],
    "jp": "ライバル店舗/w/1店",
-   "en": "Rivals:/w/1",
+   "en": "Rival stores /w/1",
    "notes": ""
   },
   {
@@ -5363,8 +5365,7 @@
    "pointers": [],
    "jp": "戻る",
    "en": "Back",
-   "notes": "",
-   "nopairs": true
+   "notes": "Button bar. Uses proportional spacing and fits in the original slot."
   },
   {
    "id": 430,
@@ -5551,23 +5552,21 @@
    "id": 448,
    "offset": "0x423C78",
    "length": 39,
-   "skip": "debug text, never shown",
    "kind": "code",
    "pointers": [],
    "jp": "デバッグ用　メモカをこわしますか？",
-   "en": "",
-   "notes": ""
+   "en": "Debug - corrupt the card?",
+   "notes": "Debug-only memory card dialog. Translated for the common message renderer."
   },
   {
    "id": 449,
    "offset": "0x423CA0",
    "length": 47,
-   "skip": "debug text, never shown",
    "kind": "code",
    "pointers": [],
    "jp": "デバッグ用　メモカをいっぱいにしますか？",
-   "en": "",
-   "notes": ""
+   "en": "Debug - fill the card?",
+   "notes": "Debug-only memory card dialog. Translated for the common message renderer."
   },
   {
    "id": 450,
@@ -5646,7 +5645,7 @@
    "kind": "code",
    "pointers": [],
    "jp": "/I101に差されている/I100が/nフォーマットされていませんのでセーブできませんでした。/n/nこのままゲームを続けますか？",
-   "en": "The /I100 in /I101 isn't/nformatted, so it couldn't be saved./n/nKeep playing anyway?",
+   "en": "The /I100 in /I101/nis not formatted./nYour data was not saved./n/nKeep playing anyway?",
    "notes": ""
   },
   {
@@ -5703,23 +5702,21 @@
    "id": 463,
    "offset": "0x4240A8",
    "length": 47,
-   "skip": "debug text, never shown",
    "kind": "code",
    "pointers": [],
    "jp": "デバッグ用　アンフォーマット中にメモカ抜かれた",
-   "en": "",
-   "notes": ""
+   "en": "Debug - card removed/nwhile unformatting.",
+   "notes": "Debug-only memory card dialog. Translated for the common message renderer."
   },
   {
    "id": 464,
    "offset": "0x4240D8",
    "length": 39,
-   "skip": "debug text, never shown",
    "kind": "code",
    "pointers": [],
    "jp": "デバッグ用　メモカをいっぱいにしたよ",
-   "en": "",
-   "notes": ""
+   "en": "Debug - card filled.",
+   "notes": "Debug-only memory card dialog. Translated for the common message renderer."
   },
   {
    "id": 465,
@@ -5938,7 +5935,7 @@
    "kind": "code",
    "pointers": [],
    "jp": "キャンペーン　",
-   "en": "Campaign",
+   "en": "Campaign ",
    "notes": ""
   },
   {
@@ -5948,7 +5945,7 @@
    "kind": "code",
    "pointers": [],
    "jp": "チャレンジ　",
-   "en": "Challenge",
+   "en": "Challenge ",
    "notes": ""
   },
   {
@@ -5958,7 +5955,7 @@
    "kind": "code",
    "pointers": [],
    "jp": "チュートリアル　",
-   "en": "Tutorial",
+   "en": "Tutorial ",
    "notes": ""
   },
   {
@@ -6636,7 +6633,7 @@
     "0x249DF8"
    ],
    "jp": "/0／/1個",
-   "en": "/0／/1 items",
+   "en": "/0 of /1",
    "notes": ""
   },
   {
@@ -6826,9 +6823,7 @@
    ],
    "jp": "元に戻す",
    "en": "Undo",
-   "notes": " button bar: no letter pairs there, so plain letters moved into free space (c3_build FREE)",
-   "nopairs": true,
-   "repoint": true
+   "notes": "Button bar. Uses proportional spacing and fits in the original slot."
   },
   {
    "id": 559,
@@ -6840,9 +6835,7 @@
    ],
    "jp": "メニュー",
    "en": "Menu",
-   "notes": " button bar: no letter pairs there, so plain letters moved into free space (c3_build FREE)",
-   "nopairs": true,
-   "repoint": true
+   "notes": "Button bar. Uses proportional spacing and fits in the original slot."
   },
   {
    "id": 560,
@@ -6854,9 +6847,7 @@
    ],
    "jp": "ページ切り替え",
    "en": "Page",
-   "notes": " button bar: no letter pairs there, so plain letters moved into free space (c3_build FREE)",
-   "nopairs": true,
-   "repoint": true
+   "notes": "Button bar. Uses proportional spacing and fits in the original slot."
   },
   {
    "id": 561,
@@ -6868,9 +6859,7 @@
    ],
    "jp": "店舗切り替え",
    "en": "Store",
-   "notes": " button bar: no letter pairs there, so plain letters moved into free space (c3_build FREE)",
-   "nopairs": true,
-   "repoint": true
+   "notes": "Button bar. Uses proportional spacing and fits in the original slot."
   },
   {
    "id": 562,
@@ -6882,9 +6871,7 @@
    ],
    "jp": "アンケート結果をリセット",
    "en": "Reset Survey",
-   "notes": " button bar: no letter pairs there, so plain letters moved into free space (c3_build FREE)",
-   "nopairs": true,
-   "repoint": true
+   "notes": "Button bar. Uses proportional spacing and fits in the original slot."
   },
   {
    "id": 563,
@@ -6896,9 +6883,7 @@
    ],
    "jp": "アンケートを見る",
    "en": "Survey",
-   "notes": " button bar: no letter pairs there, so plain letters moved into free space (c3_build FREE)",
-   "nopairs": true,
-   "repoint": true
+   "notes": "Button bar. Uses proportional spacing and fits in the original slot."
   },
   {
    "id": 564,
@@ -6910,9 +6895,7 @@
    ],
    "jp": "ヘルプ",
    "en": "Help",
-   "notes": " button bar: no letter pairs there, so plain letters moved into free space (c3_build FREE)",
-   "nopairs": true,
-   "repoint": true
+   "notes": "Button bar. Uses proportional spacing and fits in the original slot."
   },
   {
    "id": 565,
@@ -6924,9 +6907,7 @@
    ],
    "jp": "次へ",
    "en": "Next",
-   "notes": " button bar: no letter pairs there, so plain letters moved into free space (c3_build FREE)",
-   "nopairs": true,
-   "repoint": true
+   "notes": "Button bar. Uses proportional spacing and fits in the original slot."
   },
   {
    "id": 566,
@@ -6938,9 +6919,7 @@
    ],
    "jp": "戻る",
    "en": "Back",
-   "notes": " button bar: no letter pairs there, so plain letters moved into free space (c3_build FREE)",
-   "nopairs": true,
-   "repoint": true
+   "notes": "Button bar. Uses proportional spacing and fits in the original slot."
   },
   {
    "id": 567,
@@ -7352,7 +7331,7 @@
     "0x249F04"
    ],
    "jp": "販売権利がない商品が/nあります。",
-   "en": "Some products/nhave no sales/nlicense.",
+   "en": "You need a license/nto sell some items.",
    "notes": ""
   },
   {
@@ -7376,7 +7355,7 @@
     "0x249EF8"
    ],
    "jp": "商品の置ける内装品が/nありません",
-   "en": "No fixtures can/nhold products.",
+   "en": "You have nowhere/nto put products.",
    "notes": ""
   },
   {
@@ -7427,7 +7406,7 @@
     "0x249F14"
    ],
    "jp": "権利を持っていない商品があったため、/nその内装品をとりのぞきました。",
-   "en": "Some products had no license,/nso those fixtures were removed.",
+   "en": "Missing sales licenses./nSome fixtures were removed.",
    "notes": ""
   },
   {
@@ -7665,7 +7644,7 @@
     "0x24B020"
    ],
    "jp": "%sさんが/N月給ＵＰを要求してきました/N　　要求金額%s",
-   "en": "%s is asking for/Na raise./N  Wants: %s",
+   "en": "%s wants a raise/Nto %s a month.",
    "notes": ""
   },
   {
@@ -7689,7 +7668,7 @@
     "0x24B010"
    ],
    "jp": "全店舗で%s以上売上げました。",
-   "en": "All stores sold over %s.",
+   "en": "Chain sales reached %s.",
    "notes": ""
   },
   {
@@ -7701,7 +7680,7 @@
     "0x24B008"
    ],
    "jp": "全店舗の前月成績です。",
-   "en": "Last month, all:",
+   "en": "Last month's totals",
    "notes": ""
   },
   {
@@ -7773,7 +7752,7 @@
     "0x24AFD8"
    ],
    "jp": "感じの良いお店",
-   "en": "Nice Stores",
+   "en": "Great Service",
    "notes": ""
   },
   {
@@ -7821,7 +7800,7 @@
     "0x24AFA0"
    ],
    "jp": "%s 同 店舗評価で★★★★★を達成",
-   "en": "%s Got a ★★★★★ rating",
+   "en": "%s/w/wEarned five stars",
    "notes": ""
   },
   {
@@ -8062,7 +8041,7 @@
     "0x24AD80"
    ],
    "jp": "店舗評価が★になりました",
-   "en": "Your store got a ★ rating.",
+   "en": "Your store earned a star!",
    "notes": ""
   },
   {
@@ -8086,7 +8065,7 @@
     "0x24AD70"
    ],
    "jp": "からあげクン１０００食販売達成しました",
-   "en": "You sold 1,000 Karaage-kun!",
+   "en": "Sold 1,000 servings of Karaage-kun!",
    "notes": ""
   },
   {
@@ -8098,7 +8077,7 @@
     "0x24AD68"
    ],
    "jp": "おでんを１０００個販売達成しました",
-   "en": "You sold 1,000 oden!",
+   "en": "Sold 1,000 servings of oden!",
    "notes": ""
   },
   {
@@ -8196,7 +8175,7 @@
     "0x24ACF0"
    ],
    "jp": "%sは店舗評価５つ星の店舗を５店舗建てました",
-   "en": "%s built 5 stores with 5-star ratings.",
+   "en": "%s now runs five 5-star stores.",
    "notes": ""
   },
   {
@@ -8245,8 +8224,9 @@
     "0x24ACD0"
    ],
    "jp": "ローソンパスが大流行！/n会員がどんどん増えて、売上が増えています！",
-   "en": "LAWSON Pass is a craze!/nMembers keep joining, sales are up!",
-   "notes": ""
+   "en": "LAWSON Pass is a hit!/nNew members are/ndriving up sales.",
+   "notes": "Phone report. Three lines, use speech font spaces.",
+   "talk": true
   },
   {
    "id": 674,
@@ -8257,8 +8237,9 @@
     "0x24ACC8"
    ],
    "jp": "グループ会社からの援助が入り、/nアンケートが１年無料で取れます",
-   "en": "Parent company help:/nfree surveys for a year!",
-   "notes": ""
+   "en": "Your parent company/noffers free surveys/nfor a year.",
+   "notes": "Phone report. Three lines, use speech font spaces.",
+   "talk": true
   },
   {
    "id": 675,
@@ -8269,8 +8250,9 @@
     "0x24ACC0"
    ],
    "jp": "銀行がキャンペーンを始めました。/n銀行の融資限度額が増えました",
-   "en": "The bank started a campaign./nYour loan limit went up.",
-   "notes": ""
+   "en": "A bank promotion/nraised your loan limit.",
+   "notes": "Phone report. Three lines, use speech font spaces.",
+   "talk": true
   },
   {
    "id": 676,
@@ -8281,8 +8263,9 @@
     "0x24ACB8"
    ],
    "jp": "大雨で店に浸水し、商品がダメになりました",
-   "en": "Heavy rain flooded the store and ruined stock.",
-   "notes": ""
+   "en": "Heavy rain flooded/nthe shop, ruining stock.",
+   "notes": "Phone report. Three lines, use speech font spaces.",
+   "talk": true
   },
   {
    "id": 677,
@@ -8293,8 +8276,9 @@
     "0x24ACB0"
    ],
    "jp": "タバコの害がＴＶで特集され、売上が落ちています…",
-   "en": "A TV special on smoking's harms hurt sales...",
-   "notes": ""
+   "en": "A TV report on smoking/nrisks hurt sales.",
+   "notes": "Phone report. Three lines, use speech font spaces.",
+   "talk": true
   },
   {
    "id": 678,
@@ -8305,8 +8289,9 @@
     "0x24ACA8"
    ],
    "jp": "ダイエットブームが起きているようです。/n弁当類の売上が下がっています",
-   "en": "There's a diet craze going on./nBento sales are down.",
-   "notes": ""
+   "en": "Diets are all the rage./nBento sales are down.",
+   "notes": "Phone report. Three lines, use speech font spaces.",
+   "talk": true
   },
   {
    "id": 679,
@@ -8317,8 +8302,9 @@
     "0x24ACA0"
    ],
    "jp": "近所のあちこちでお花見が開かれ、/nお弁当やお酒が売れています",
-   "en": "Cherry blossom parties!/nBento and drinks are selling.",
-   "notes": ""
+   "en": "Cherry blossom parties/nboost bento and/nalcohol sales.",
+   "notes": "Phone report. Three lines, use speech font spaces.",
+   "talk": true
   },
   {
    "id": 680,
@@ -8329,8 +8315,9 @@
     "0x24AC98"
    ],
    "jp": "進学シーズンで、文房具がとてもよく売れています",
-   "en": "School's starting: stationery sells!",
-   "notes": ""
+   "en": "Back to school!/nStationery is selling fast.",
+   "notes": "Phone report. Three lines, use speech font spaces.",
+   "talk": true
   },
   {
    "id": 681,
@@ -8341,8 +8328,9 @@
     "0x24AC90"
    ],
    "jp": "町で花火大会が開かれています。屋台やビールなどが売れています",
-   "en": "It's a fireworks festival! Stall food and beer sell.",
-   "notes": ""
+   "en": "The fireworks show/nboosted sales of beer/nand street food.",
+   "notes": "Phone report. Three lines, use speech font spaces.",
+   "talk": true
   },
   {
    "id": 682,
@@ -8353,8 +8341,9 @@
     "0x24AC88"
    ],
    "jp": "バレンタインデーのチョコのため、お菓子類が売れています",
-   "en": "Valentine's Day chocolate has snacks selling well.",
-   "notes": ""
+   "en": "Valentine's chocolates/nare selling fast!",
+   "notes": "Phone report. Three lines, use speech font spaces.",
+   "talk": true
   },
   {
    "id": 683,
@@ -8365,8 +8354,9 @@
     "0x24AC80"
    ],
    "jp": "クリスマスが近いので、おもちゃがよく売れています",
-   "en": "Christmas is coming, so toys are selling well.",
-   "notes": ""
+   "en": "Christmas is coming./nToy sales are up!",
+   "notes": "Phone report. Three lines, use speech font spaces.",
+   "talk": true
   },
   {
    "id": 684,
@@ -8377,8 +8367,9 @@
     "0x24AC78"
    ],
    "jp": "カードゲームのブームが去り、売上が落ちています…",
-   "en": "The card game craze is over, and sales fell...",
-   "notes": ""
+   "en": "The card game craze/nis over. Sales fell.",
+   "notes": "Phone report. Three lines, use speech font spaces.",
+   "talk": true
   },
   {
    "id": 685,
@@ -8389,8 +8380,9 @@
     "0x24AC70"
    ],
    "jp": "新しいカードゲームが発売され、子供たちがたくさん買っています",
-   "en": "A new card game is out, and kids are buying lots.",
-   "notes": ""
+   "en": "Kids are snapping up/nthe new card game!",
+   "notes": "Phone report. Three lines, use speech font spaces.",
+   "talk": true
   },
   {
    "id": 686,
@@ -8401,8 +8393,9 @@
     "0x24AC68"
    ],
    "jp": "大地震の噂のため、保存食を買うお客さんが増えています",
-   "en": "Quake rumors: people stock up on food.",
-   "notes": ""
+   "en": "A quake scare boosted/nemergency food sales.",
+   "notes": "Phone report. Three lines, use speech font spaces.",
+   "talk": true
   },
   {
    "id": 687,
@@ -8413,8 +8406,9 @@
     "0x24AC60"
    ],
    "jp": "大ヒットゲームの予約のため、/nお客さんがたくさん来ています",
-   "en": "A hit game's preorders/nare bringing in crowds.",
-   "notes": ""
+   "en": "Crowds are here to/npreorder a hit game.",
+   "notes": "Phone report. Three lines, use speech font spaces.",
+   "talk": true
   },
   {
    "id": 688,
@@ -8425,8 +8419,9 @@
     "0x24AC58"
    ],
    "jp": "地元の運動会が運動場で開かれました。/n弁当類などが売れています",
-   "en": "It's the local sports day!/nBento and more are selling.",
-   "notes": ""
+   "en": "Sports day is here!/nBento sales are up.",
+   "notes": "Phone report. Three lines, use speech font spaces.",
+   "talk": true
   },
   {
    "id": 689,
@@ -8437,8 +8432,9 @@
     "0x24AC50"
    ],
    "jp": "建設中の誘致物件が、地盤沈下で建設にストップをかけられました…",
-   "en": "Subsidence stopped work on a building you were bringing in...",
-   "notes": ""
+   "en": "Sinking ground halted/nwork on your project.",
+   "notes": "Phone report. Three lines, use speech font spaces.",
+   "talk": true
   },
   {
    "id": 690,
@@ -8449,8 +8445,9 @@
     "0x24AC48"
    ],
    "jp": "プロ野球チームが優勝！/n優勝パレードでお店の売上が上がっています",
-   "en": "The pro baseball team won the title!/nThe victory parade boosted sales.",
-   "notes": ""
+   "en": "Our baseball team won!/nThe victory parade/nboosted sales.",
+   "notes": "Phone report. Three lines, use speech font spaces.",
+   "talk": true
   },
   {
    "id": 691,
@@ -8461,8 +8458,9 @@
     "0x24AC40"
    ],
    "jp": "サッカーチーム優勝でフーリガンが大暴れ。/n装飾品が壊されました…",
-   "en": "Hooligans rioted after a soccer win./nThey broke some decorations...",
-   "notes": ""
+   "en": "Fans rioted after a/nsoccer win and broke/nstore decorations.",
+   "notes": "Phone report. Three lines, use speech font spaces.",
+   "talk": true
   },
   {
    "id": 692,
@@ -8473,8 +8471,9 @@
     "0x24AC38"
    ],
    "jp": "警察のパトロール強化地域に指定されました。/nお店の警備が上がりました",
-   "en": "Your area is now on police patrol./nYour store's security went up.",
-   "notes": ""
+   "en": "Extra police patrols/nhave improved security/nat the store.",
+   "notes": "Phone report. Three lines, use speech font spaces.",
+   "talk": true
   },
   {
    "id": 693,
@@ -8485,8 +8484,9 @@
     "0x24AC30"
    ],
    "jp": "役所から新店出店の依頼が来ました！/n安く出店できるようです。",
-   "en": "The town wants a new store!/nYou can open one cheaply.",
-   "notes": ""
+   "en": "The city wants a new/nstore! You can open/none for less.",
+   "notes": "Phone report. Three lines, use speech font spaces.",
+   "talk": true
   },
   {
    "id": 694,
@@ -8497,8 +8497,9 @@
     "0x24AC28"
    ],
    "jp": "人気アーティストがライブを行ないました。/nお店の売上が上がりました",
-   "en": "A popular artist held a concert./nYour store's sales went up.",
-   "notes": ""
+   "en": "A star performer gave/na concert. Sales rose!",
+   "notes": "Phone report. Three lines, use speech font spaces.",
+   "talk": true
   },
   {
    "id": 695,
@@ -8509,8 +8510,9 @@
     "0x24AC20"
    ],
    "jp": "ＴＶ取材が来て、その様子が放映されました。/nお店の人気が上がりました",
-   "en": "A TV crew aired a piece on the store./nYour store got more popular.",
-   "notes": ""
+   "en": "A TV feature made your/nstore more popular.",
+   "notes": "Phone report. Three lines, use speech font spaces.",
+   "talk": true
   },
   {
    "id": 696,
@@ -8521,8 +8523,9 @@
     "0x24AC18"
    ],
    "jp": "アイドルが一日店長としてやってきました。/nお店の人気が上がりました",
-   "en": "An idol was manager for a day./nYour store got more popular.",
-   "notes": ""
+   "en": "A pop idol ran the/nstore for a day./nPopularity rose!",
+   "notes": "Phone report. Three lines, use speech font spaces.",
+   "talk": true
   },
   {
    "id": 697,
@@ -8533,8 +8536,9 @@
     "0x24AC10"
    ],
    "jp": "レジが故障して、お客さんから苦情がたくさん来ています。/nお店の人気が下がりました",
-   "en": "The register broke and customers are complaining./nYour store's popularity went down.",
-   "notes": ""
+   "en": "The register broke./nCustomers complained./nStore popularity fell.",
+   "notes": "Phone report. Three lines, use speech font spaces.",
+   "talk": true
   },
   {
    "id": 698,
@@ -8545,8 +8549,9 @@
     "0x24AC08"
    ],
    "jp": "チェーンの全店員が給料アップを求めてきました。/n店員全員の給料１％アップ",
-   "en": "Every clerk in the chain wants a raise./nAll clerks' pay is up 1％.",
-   "notes": ""
+   "en": "Clerks across the chain/ndemanded a raise./nEveryone got 1％ more.",
+   "notes": "Phone report. Three lines, use speech font spaces.",
+   "talk": true
   },
   {
    "id": 699,
@@ -9141,7 +9146,7 @@
     "0x24B3BC"
    ],
    "jp": "履歴書を見て職歴や趣味・特技を確認できます。/kB",
-   "en": "See resumes: jobs,/rhobbies, skills./kB",
+   "en": "Check job history,/rhobbies and skills./kB",
    "notes": ""
   },
   {
@@ -9165,7 +9170,7 @@
     "0x24B3B4"
    ],
    "jp": "内装品の細かな情報を確認できます。/kB",
-   "en": "See detailed info on/rfixtures./kB",
+   "en": "Inspect a fixture/rin detail./kB",
    "notes": ""
   },
   {
@@ -9177,7 +9182,7 @@
     "0x24B3B0"
    ],
    "jp": "店員のステータス状態を確認できます。/kB",
-   "en": "See your clerks'/rstatus./kB",
+   "en": "Check clerk stats./kB",
    "notes": ""
   },
   {
@@ -9345,7 +9350,7 @@
     "0x24B378"
    ],
    "jp": "銀行から貸してもらう金額と期間を選びます。/r期間が長いほど利率が高くなります。/kB",
-   "en": "Choose an amount and/ra term./rLonger loans cost/rmore interest./kB",
+   "en": "Set the loan amount/rand term. Longer/rterms mean higher/rinterest rates./kB",
    "notes": ""
   },
   {
@@ -9369,7 +9374,7 @@
     "0x24B370"
    ],
    "jp": "誘致する場所を選びます。/r建物のサイズが確保できる場所がないと誘致はできません。/kB",
-   "en": "Choose where to/rbring it in./rThere must be room/rfor the building./kB",
+   "en": "Choose a site with/renough room for/rthe building./kB",
    "notes": ""
   },
   {
@@ -9381,7 +9386,7 @@
     "0x24B36C"
    ],
    "jp": "誘致をする期間を選びます。/r期間によって成功する確率が変わります。/kB",
-   "en": "Choose how long to/rtry./rThe odds of success/rdepend on it./kB",
+   "en": "Set the duration of/ryour bid. It affects/ryour odds of success./kB",
    "notes": ""
   },
   {
@@ -9393,7 +9398,7 @@
     "0x24B368"
    ],
    "jp": "誘致する建物を選びます。/r建物ごとにかかる期間や費用は変わります。/kB",
-   "en": "Pick a building to/rbring in. Each one/rtakes time and/rmoney./kB",
+   "en": "Pick a building./rThe time and cost/rvary by type./kB",
    "notes": ""
   },
   {
@@ -9429,7 +9434,7 @@
     "0x24B35C"
    ],
    "jp": "店員の給料のアップ率や交渉のやり方を変更します。/kB",
-   "en": "Change clerks' raise/rrate and pay talks./kB",
+   "en": "Set the raise rate/rand how to handle/rpay talks./kB",
    "notes": ""
   },
   {
@@ -9453,7 +9458,7 @@
     "0x24B354"
    ],
    "jp": "商品の価格率を変更します。/r価格率は原価率以下には設定できません。/kB",
-   "en": "Change your price/rrate./rIt can't go below the/rcost rate./kB",
+   "en": "Set the price rate./rKeep it above the/rcost rate./kB",
    "notes": ""
   },
   {
@@ -9489,7 +9494,7 @@
     "0x24B348"
    ],
    "jp": "権利が必要な商品の販売権利を選びます。/kB",
-   "en": "Pick licenses for/rgoods./kB",
+   "en": "Choose which sales/rlicenses to buy./kB",
    "notes": ""
   },
   {
@@ -9501,7 +9506,7 @@
     "0x24B344"
    ],
    "jp": "お店の大きさを選びます。/r数字が大きいほど大きなお店になります。/kB",
-   "en": "Choose your store/rsize./rBigger number, bigger/rstore./kB",
+   "en": "Choose a store size./rHigher numbers mean/rbigger stores./kB",
    "notes": ""
   },
   {
@@ -9525,7 +9530,7 @@
     "0x4288D0"
    ],
    "jp": "お店の評価を★１つ以上にしましょう。/r売上を上げれば、評価は上がっていきますよ♪/kB",
-   "en": "Get a ★ rating or/rbetter./rRaise sales and it'll go/rup!♪/kB",
+   "en": "Aim for at least one/rstar! Higher sales/rraise your rating.♪/kB",
    "notes": ""
   },
   {
@@ -9629,7 +9634,7 @@
     "0x24CEB4"
    ],
    "jp": "/s00ここでは、お店を建てる手順を説明します。/r大変だけど、順番にやっていきましょう！/w045/kB/s00/pまずは、お店を建てる場所を選びます。/w045/kB/s00/p建物が多く建っているところが良い場所ですが、土地の値段も高くなってしまいます。/w045/kB/s00/p/c2資金/c0と相談して、建てる場所を選ぶようにしましょう。/w045/kB/s00/p建てたい場所を/c1方向キー/c0で選んで、/c1○ボタン/c0を押してみましょう。/w045/s00/s10/i10/s00/m(4,250,22)(9,5,255,460,4)建てる場所が決まったら、次にお店の/c4店舗規模選択/c0をしましょう。/w045/kB/s00/p店舗規模は大きいほどお客さんがたくさん来ますが、最初のうちは小さいお店しか建てられません。/w045/kB/s00/pまた、大きくすると/c3店員/c0さんの仕事も増えるので、バランスを考えて選びましょう。/w045/kB/s00/p建てたい店舗規模のレベルを選んで、/c1○ボタン/c0で決定です。/w045/kB/s00/p今回は、一番低いレベルの店舗規模しか選べませんので、そのまま/r/c1○ボタン/c0で決定しましょう。/w045/s80/kB/s00/p/m(4,420,50)(3,5,15,600,2)お店の規模を決めたら、/c4販売権利/c0を取ります。/w045/kB/s00/p酒類・タバコ・薬類を販売するには/c4販売権利/c0が必要です。/w045/kB/s00/pお店を出す場所によっては取れない/c4販売権利/c0もあるので注意してください。/w045/kB/s00/p今回は/c4販売権利/c0は取らずに進みましょう。/w045/kB/s00/pそれでは/c1方向キー/c0で/c2カーソル/c0を/c3決定/c0に移動しましょう。/w045/s00/s12/i12/s00/w045/s98/kV/s00/p/c1○ボタン/c0で決定できます。/w045/s80/kB/s00/pここまで決められたら、次はお店の/c4内装編集/c0をします。/w045/kB/s00/p/c2ザ・コンビニ/c0の中で、一番重要なポイントです。/w045/kB/s00/pしっかり覚えてくださいね！/w045/kB/s00/p左下に現在選んでいる/c2内装品/c0のカテゴリが表示されています。/w045/kB/s00/pそしてその右側には/c2内装品/c0の種類が表示されています。/w045/kB/s00/p/c1方向キー/c0を使って置きたい/c2内装品/c0を選び、/r/c1○ボタン/c0で置くことができます。/w045/kB/s00/p/c2レジ/c0と/c2休憩室/c0と/c2商品の棚/c0は必ず１つは置いてくださいね。/w045/kB/s00/pその３つがないと営業できません。/w045/kB/s00/p本店には、はじめから必要な/c2内装品/c0がいくつか置かれています。/w045/kB/s00/p最初は、この配置を参考にしてみましょう。/w045/kB/s00/pそれではメニューを開きましょう。/r/c1□ボタン/c0を押してください。/w045/s82/kE/s00/p/m(4,225,180)(2,155,50,460,3)ここでは/c4内装編集/c0のメニューが選べます。/w045/kB/s00/p/c3ロード/c0は、/c2メモリーカード（ＰＳ２）/c0に入っているレイアウトを読み込むことができ、/w045/kB/s00/p/c3セーブ/c0では、自分で編集したレイアウトを保存することができます。/w045/kB/s00/pまた、/c3ロード/c0を使うと、最初から３種類のレイアウトを選ぶことができるので、/w045/kB/s00/p慣れるまではそのレイアウトを使って、ちょっとずつ自分のレイアウトに変えていくといいですね。/w045/kB/s00/p/c3編集終了/c0を選ぶと次に進みます。/c1○ボタン/c0を押してください。/w045/s80/kB/s00/p/m(4,395,15)(9,155,210,460,4)次は/c3店員/c0さんを雇います。/w045/kB/s00/p一番上のワクが/c3店長/c0。/r下二つは/c3店員/c0です。/w045/kB/s00/p/c3店長/c0がいないと、お店がオープンできないので注意してくださいね。/w045/kB/s00/pそれでは、さっそく/c3店長/c0を雇ってみましょう。/c1方向キー/c0で/c2カーソル/c0を移動し/c3店長/c0の欄で/c1○ボタン/c0を押しま/rす。/w045/s00/s99/i30/s00/pすると、現在の/c3店長/c0の情報が詳しく見られます。今は雇ってないので何も表示されませんね。/w045/kB/s00/p/c3雇用/c0に/c2カーソル/c0を合わせて/r/c1○ボタン/c0を押します。/w045/s80/kB/s00/p/m(4,395,15)(9,155,242,460,3)/c2履歴書/c0が出てきました。/w045/kB/s00/p/c2履歴書/c0では、その人の名前や顔写真、特技や職歴などが確認できます。/w045/kB/s00/p/c2履歴書/c0のスクロールは/c1方向キー/c0上下ででき、選択は/c1方向キー/c0左右でできます。/w045/kB/s00/pそれでは誰かを雇ってみましょう。/c1方向キー/c0左右で選んで、/c1○ボタン/c0を押してください。/w045/s15/kB/s00/pこれで/c3店長/c0が雇えました。/w045/kB/s00/p他の/c3店員/c0を雇うときも、雇い方は同じです。/w045/kB/s00/pとりあえず/c3店長/c0がいれば営業はできるので、今は/c3決定/c0を押して次に進みましょう。/w045/kB/s00/p/c1方向キー/c0で/c3決定/c0に/c2カーソル/c0を移動して、/c1○ボタン/c0を押してください。/w045/s00/s16/i16/s00/m(4,424,189)(6,5,319,490,3)/p次は/c3店員/c0さんのお給料を設定します。/w045/kB/s00/p上の項目は毎年１回お給料が増える割合を決める/c3ベースアップ率/c0です。/w045/kB/s00/p普通は１～３％くらいに設定しておけば大丈夫です。ここでは/c3ベースアップ率/c0はそのままにしましょう。/w045/kB/s00/p/c1方向キー/c0上で/c3賃上交渉/c0に/c2カーソル/c0を移動させましょう。/w045/s93/kP/s00/pこの項目では「給料を上げて欲しい」と言ってくる/c3店員/c0さんへの対応をどうするかを決めます。/w045/kB/s00/p/c1○ボタン/c0を押すと、選択できるようになります。/w045/s80/kB/s00/pここでは、上げるかどうかを個別に決めるか、自動的に上げてしまうか、のどちらかを選びます。/w045/kB/s00/pここでは/c3自動受入/c0にしましょう。/r/c1方向キー/c0下を押してください。/w045/s97/kU/s00/pこれで/c3自動受入/c0にすることができました。/c1○ボタン/c0で決定します。/w045/s80/kB/s00/p慣れてきたら、個別に対応してみましょう。ただし、あまり給料アップを断りつづけると、/w045/kB/s00/p/c3店員/c0さんはイヤになって辞めていってしまうかもしれません！/w045/kB/s00/p大切な/c3店員/c0さんに辞められてしまわないよう、適度に給料を上げましょうね。/w045/kB/s00/pそれでは、/c1方向キー/c0で/c2カーソル/c0を/c3決定/c0まで移動し/c1○ボタン/c0を押して次に移りましょう。/w045/s00/s17/i17/s00/m(4,419,189)(6,15,279,448,4)次はお店を開く時間を決めます。/w045/kB/s00/p下の枠内では、/c1○ボタン/c0を押して、１時間毎に開く・閉めるを決めることが出来ます。/w045/kB/s00/p/m(4,397,113)(6,15,146,448,4)上の/c4営業時間クイック設定/c0では、簡単に時間の設定ができます。/w045/kB/s00/p最初は、午前７時から午後１１時までに設定されています。/r普通はこのまま行きましょう。/w045/kB/s00/p夜中は危ないお客さんなどが来るかもしれませんからね。/w045/kB/s00/p/c2警備力/c0が上がるまでは、２４時間営業はやめておいた方がいいでしょう。/w045/kB/s00/p後で、お店の/c2警備力/c0が上がってきたら、２４時間営業にしたりしてみてくださいね。/w045/kB/s00/pそれでは、/c1方向キー/c0で/c2カーソル/c0を/c3決定/c0まで移動し/c1○ボタン/c0を押して次に移りましょう。/w045/s00/s19/i19/s00/p/m(4,419,189)(6,15,279,448,4)次に、商品を売る時の/c4販売価格率/c0を設定します。/w045/kB/s00/p/c4販売価格率/c0は１００％が定価で、それより低ければ値下げ、高ければ値上げになります。/w045/kB/s00/p安いほうがお客さんはたくさん来ますが、安すぎると利益が出なくなるから気をつけてくださいね。/w045/kB/s00/p上は全体を一斉に変更でき、下は商品ごとに変更できます。/rここではこのままで行きましょう/w045/kB/s00/p/m(4,397,113)(6,15,146,448,4)それでは、/c1方向キー/c0で/c2カーソル/c0を/c3決定/c0まで移動し/c1○ボタン/c0を押して次に移りましょう。/w045/s00/s18/i18/s00/m(4,128,128)(2,52,27,420,4)これであなたの作ったお店が建ちました！/w045/kB/s00/pお店を建て直したり新しく建てる場合も、同じような操作になりますのでよく覚えてくださいね！/w045/kB/s00/pそれでは、またお会いしましょう！ゲームを楽しんでくださいね！/w045/kB/s00/p",
-   "en": "/s00Here I'll show you how/rto build a store./rIt's a lot, but let's take/rit one step at a time!/w045/kB/s00/pFirst, choose where to/rbuild your store./w045/kB/s00/pBusy spots are good,/rbut the land costs/rmore there./w045/kB/s00/pCheck your /c2funds/c0 and/rpick a spot you can/rafford./w045/kB/s00/pChoose a spot with/rthe /c1D-pad/c0, then press/rthe /c1○ button/c0./w045/s00/s10/i10/s00/m(4,250,22)(9,5,255,460,4)Once you've picked a/rspot, choose your /c4Store/rSize/c0./w045/kB/s00/pBigger stores draw more/rcustomers, but at first/ryou can only build small/rones./w045/kB/s00/pBigger stores also mean/rmore work for your/r/c3clerks/c0, so think about/rbalance./w045/kB/s00/pPick a store size level and/rconfirm with the /c1○/rbutton/c0./w045/kB/s00/pOnly the smallest size is/ravailable this time, so/rjust press the /c1○ button/c0./w045/s80/kB/s00/p/m(4,420,50)(3,5,15,600,2)After the size, you get your /c4Sales/rLicenses/c0./w045/kB/s00/pSelling alcohol, tobacco or/rmedicine takes a /c4Sales License/c0./w045/kB/s00/pSome /c4Sales Licenses/c0 can't be had in/rcertain spots, so be careful./w045/kB/s00/pThis time, let's skip the /c4Sales/rLicenses/c0./w045/kB/s00/pUse the /c1D-pad/c0 to move the /c2cursor/c0 to/r/c3OK/c0./w045/s00/s12/i12/s00/w045/s98/kV/s00/pPress the /c1○ button/c0 to confirm./w045/s80/kB/s00/pNext up is /c4Edit Interior/c0./w045/kB/s00/pThis is the most important part of/r/c2The Conveni/c0./w045/kB/s00/pSo learn it well!/w045/kB/s00/pThe bottom left shows the /c2fixture/c0/rcategory you've picked./w045/kB/s00/pAnd to its right are the kinds of/r/c2fixtures/c0./w045/kB/s00/pPick a /c2fixture/c0 with the /c1D-pad/c0 and/rplace it with the /c1○ button/c0./w045/kB/s00/pBe sure to place at least one/r/c2register/c0, /c2break room/c0 and /c2shelf/c0./w045/kB/s00/pWithout those three, you can't/ropen./w045/kB/s00/pYour main store already has some/rof the /c2fixtures/c0 it needs./w045/kB/s00/pAt first, use that layout as a guide./w045/kB/s00/pNow let's open the menu./rPress the /c1□ button/c0./w045/s82/kE/s00/p/m(4,225,180)(2,155,50,460,3)This is the /c4Edit Interior/c0/rmenu./w045/kB/s00/p/c3Load/c0 reads a layout from/ryour /c2memory card (PS2)/c0,/w045/kB/s00/pand /c3Save/c0 stores a layout/ryou've made./w045/kB/s00/p/c3Load/c0 also offers 3/rready-made layouts from/rthe start,/w045/kB/s00/pso use those until you get/rthe hang of it, then make/rthem your own bit by bit./w045/kB/s00/pPick /c3Done Editing/c0 to move/ron. Press the /c1○ button/c0./w045/s80/kB/s00/p/m(4,395,15)(9,155,210,460,4)Next, let's hire some/r/c3clerks/c0./w045/kB/s00/pThe top box is the/r/c3manager/c0./rThe two below are /c3clerks/c0./w045/kB/s00/pWithout a /c3manager/c0 the/rstore can't open, so/rremember that!/w045/kB/s00/pLet's hire a /c3manager/c0 right/rnow. Move the /c2cursor/c0 to/rthe /c3manager/c0 slot and/rpress the /c1○ button/c0./w045/s00/s99/i30/s00/pThis shows details on/ryour current /c3manager/c0./rYou haven't hired one/ryet, so it's empty./w045/kB/s00/pPut the /c2cursor/c0 on /c3Hire/c0 and/rpress the /c1○ button/c0./w045/s80/kB/s00/p/m(4,395,15)(9,155,242,460,3)Here come the /c2resumes/c0./w045/kB/s00/pA /c2resume/c0 shows a name,/rphoto, skills, past jobs/rand more./w045/kB/s00/p/c1D-pad/c0 up and down scrolls/ra /c2resume/c0. Left and right/rpicks a person./w045/kB/s00/pNow let's hire someone./w045/kB/s00/pPick with /c1D-pad/c0 left and/rright, then press the /c1○/rbutton/c0./w045/s15/kB/s00/pYou've hired a /c3manager/c0!/w045/kB/s00/pHiring other /c3clerks/c0 works/rthe same way./w045/kB/s00/pA /c3manager/c0 is all you need/rto open, so press /c3OK/c0 for/rnow and move on./w045/kB/s00/pMove the /c2cursor/c0 to /c3OK/c0/rwith the /c1D-pad/c0 and press/rthe /c1○ button/c0./w045/s00/s16/i16/s00/m(4,424,189)(6,5,319,490,3)/pNext, let's set your /c3clerks'/c0/rpay./w045/kB/s00/pThe top item is the /c3Raise/rRate/c0: how much pay goes up/ronce a year./w045/kB/s00/pAround 1～3％ is usually/rfine. Let's leave the /c3Raise/rRate/c0 as it is./w045/kB/s00/pPress /c1D-pad/c0 up to move the/r/c2cursor/c0 to /c3Pay Talks/c0./w045/s93/kP/s00/pThis decides what to do/rwhen /c3clerks/c0 ask, \"Can I get/ra raise?\"/w045/kB/s00/pPress the /c1○ button/c0 to make/ra choice./w045/s80/kB/s00/pYou can decide each raise/ryourself, or give them/rautomatically./w045/kB/s00/pLet's go with /c3Auto-Accept/c0./rPress /c1D-pad/c0 down./w045/s97/kU/s00/pNow it's set to/r/c3Auto-Accept/c0. Confirm with/rthe /c1○ button/c0./w045/s80/kB/s00/pOnce you're used to it, try/rhandling them one by one./w045/kB/s00/pBut if you keep saying no to/rraises,/w045/kB/s00/pyour /c3clerks/c0 may get fed up/rand quit!/w045/kB/s00/pDon't lose your precious/r/c3clerks/c0. Give them fair/rraises!/w045/kB/s00/pNow move the /c2cursor/c0 to /c3OK/c0/rwith the /c1D-pad/c0 and press/rthe /c1○ button/c0 to go on./w045/s00/s17/i17/s00/m(4,419,189)(6,15,279,448,4)Next, let's set your store/rhours./w045/kB/s00/pIn the box below, press/rthe /c1○ button/c0 to open or/rclose each hour./w045/kB/s00/p/m(4,397,113)(6,15,146,448,4)The /c4Quick Hours Setup/c0/rabove sets the hours in/rone go./w045/kB/s00/pIt's set to 7 AM to 11 PM./rThat's usually fine./w045/kB/s00/pShady customers might/rshow up late at night,/rafter all./w045/kB/s00/pUntil your /c2Security/c0 goes/rup, better not open 24/rhours./w045/kB/s00/pLater, when your store's/r/c2Security/c0 is higher, try/rgoing 24 hours!/w045/kB/s00/pNow move the /c2cursor/c0 to/r/c3OK/c0 with the /c1D-pad/c0 and/rpress the /c1○ button/c0 to go/ron./w045/s00/s19/i19/s00/p/m(4,419,189)(6,15,279,448,4)Next, let's set the /c4Price/rRate/c0 for your goods./w045/kB/s00/pA /c4Price Rate/c0 of 100％ is/rlist price. Lower is a/rdiscount, higher is a/rmarkup./w045/kB/s00/pCheaper draws more/rcustomers, but too/rcheap and you won't/rmake a profit. Careful!/w045/kB/s00/pThe top changes/reverything at once; the/rbottom changes each/rproduct./w045/kB/s00/pLet's leave it as is./w045/kB/s00/p/m(4,397,113)(6,15,146,448,4)Now move the /c2cursor/c0 to/r/c3OK/c0 with the /c1D-pad/c0 and/rpress the /c1○ button/c0 to go/ron./w045/s00/s18/i18/s00/m(4,128,128)(2,52,27,420,4)And your very own/rstore is built!/w045/kB/s00/pBuilding more stores/rworks the same way,/rso remember it!/w045/kB/s00/pSee you again! Have/rfun with the game!/w045/kB/s00/p",
+   "en": "/s00Let's build a store!/rI'll walk you through/rit one step at a time./w045/kB/s00/pFirst, choose where to/rbuild your store./w045/kB/s00/pBusy spots are good,/rbut the land costs/rmore there./w045/kB/s00/pCheck your /c2funds/c0 and/rpick a spot you can/rafford./w045/kB/s00/pChoose a spot with/rthe /c1D-pad/c0, then press/rthe /c1○ button/c0./w045/s00/s10/i10/s00/m(4,250,22)(9,5,255,460,4)Once you've picked a/rspot, choose your /c4Store/rSize/c0./w045/kB/s00/pBigger stores draw more/rcustomers. For now,/ryou'll have to start/rsmall./w045/kB/s00/pA bigger store also/rmeans more work for/ryour /c3clerks/c0. Keep that/rin mind!/w045/kB/s00/pPick a store size and/rpress the /c1○ button/c0/rto confirm./w045/kB/s00/pOnly the smallest size is/ravailable this time, so/rjust press the /c1○ button/c0./w045/s80/kB/s00/p/m(4,420,50)(3,5,15,600,2)Next, choose which /c4Sales/rLicenses/c0 to buy./w045/kB/s00/pYou need a /c4Sales License/c0 for/ralcohol, tobacco or medicine./w045/kB/s00/pYour location affects which/r/c4Sales Licenses/c0 you can get./w045/kB/s00/pLet's skip the /c4Sales Licenses/c0/rthis time./w045/kB/s00/pUse the /c1D-pad/c0 to move/rthe /c2cursor/c0 to /c3OK/c0./w045/s00/s12/i12/s00/w045/s98/kV/s00/pPress the /c1○ button/c0 to confirm./w045/s80/kB/s00/pNext up is /c4Edit Interior/c0./w045/kB/s00/pThis is the most important/rpart of /c2The Conveni/c0./w045/kB/s00/pSo learn it well!/w045/kB/s00/pYour selected /c2fixture/c0 category/ris at the bottom left./w045/kB/s00/pThe /c2fixtures/c0 in that category/rare to the right./w045/kB/s00/pPick a /c2fixture/c0 with the /c1D-pad/c0 and/rplace it with the /c1○ button/c0./w045/kB/s00/pBe sure to place at least one/r/c2register/c0, /c2break room/c0 and /c2shelf/c0./w045/kB/s00/pYou'll need all three to open./w045/kB/s00/pYour main store already has/rsome of these /c2fixtures/c0./w045/kB/s00/pUse that layout as a guide./w045/kB/s00/pNow let's open the menu./rPress the /c1□ button/c0./w045/s82/kE/s00/p/m(4,225,180)(2,155,50,460,3)This is the /c4Edit Interior/c0/rmenu./w045/kB/s00/p/c3Load/c0 opens a layout from/ryour /c2memory card (PS2)/c0./w045/kB/s00/p/c3Save/c0 lets you keep your/rown layouts./w045/kB/s00/p/c3Load/c0 also gives you/rthree layouts to try/right away./w045/kB/s00/pTry those first. As you/rget the hang of it, make/rthem your own!/w045/kB/s00/pPick /c3Done Editing/c0 to move/ron. Press the /c1○ button/c0./w045/s80/kB/s00/p/m(4,395,15)(9,155,210,460,4)Next, let's hire some/r/c3clerks/c0./w045/kB/s00/pThe top slot is for your/r/c3manager/c0. The other two/rare for /c3clerks/c0./w045/kB/s00/pWithout a /c3manager/c0 the/rstore can't open, so/rremember that!/w045/kB/s00/pLet's hire a /c3manager/c0 right/rnow. Move the /c2cursor/c0 to/rthe /c3manager/c0 slot and/rpress the /c1○ button/c0./w045/s00/s99/i30/s00/pThis shows details on/ryour current /c3manager/c0./rYou haven't hired one/ryet, so it's empty./w045/kB/s00/pPut the /c2cursor/c0 on /c3Hire/c0 and/rpress the /c1○ button/c0./w045/s80/kB/s00/p/m(4,395,15)(9,155,242,460,3)Here are the /c2resumes/c0./w045/kB/s00/pA /c2resume/c0 shows a name,/rphoto, skills, past jobs/rand more./w045/kB/s00/pPress /c1up or down/c0 to read/ra /c2resume/c0. Use /c1left and/rright/c0 to switch people./w045/kB/s00/pNow let's hire someone./w045/kB/s00/pPick someone with left/ror right on the /c1D-pad/c0,/rthen press /c1○/c0./w045/s15/kB/s00/pYou've hired a /c3manager/c0!/w045/kB/s00/pHiring other /c3clerks/c0 works/rthe same way./w045/kB/s00/pA /c3manager/c0 is all you need/rto open, so press /c3OK/c0 for/rnow and move on./w045/kB/s00/pMove the /c2cursor/c0 to /c3OK/c0/rwith the /c1D-pad/c0 and press/rthe /c1○ button/c0./w045/s00/s16/i16/s00/m(4,424,189)(6,5,319,490,3)/pNext, let's set pay for/ryour /c3clerks/c0./w045/kB/s00/pThe /c3Raise Rate/c0 at the top/rsets the annual pay raise./w045/kB/s00/pTry a raise of 1 to 3％./rLet's leave the /c3Raise Rate/c0/ras it is./w045/kB/s00/pPress /c1D-pad/c0 up to move the/r/c2cursor/c0 to /c3Pay Talks/c0./w045/s93/kP/s00/pThis decides what to do/rwhen /c3clerks/c0 ask, \"Can I get/ra raise?\"/w045/kB/s00/pPress the /c1○ button/c0 to make/ra choice./w045/s80/kB/s00/pYou can approve raises/rautomatically or decide/rcase by case./w045/kB/s00/pLet's go with /c3Auto-OK/c0./rPress /c1D-pad/c0 down./w045/s97/kU/s00/pNow it's set to/r/c3Auto-OK/c0. Confirm with/rthe /c1○ button/c0./w045/s80/kB/s00/pOnce you're used to it, try/rhandling them one by one./w045/kB/s00/pBut if you keep saying no to/rraises,/w045/kB/s00/pyour /c3clerks/c0 may get fed up/rand quit!/w045/kB/s00/pGive your /c3clerks/c0 fair/rraises so they'll stay!/w045/kB/s00/pUse the /c1D-pad/c0 to move the/r/c2cursor/c0 to /c3OK/c0 and press /c1○/c0./w045/s00/s17/i17/s00/m(4,419,189)(6,15,279,448,4)Now let's set your/rstore hours./w045/kB/s00/pIn the box below, press/rthe /c1○ button/c0 to open or/rclose each hour./w045/kB/s00/p/m(4,397,113)(6,15,146,448,4)The /c4Quick Hours Setup/c0/rabove sets the hours in/rone go./w045/kB/s00/pIt's set to 7 AM through/r11 PM. That works for/rmost stores./w045/kB/s00/pShady customers might/rshow up late at night,/rafter all./w045/kB/s00/pWait until your/r/c2Security/c0 improves/rbefore you stay open/rall night./w045/kB/s00/pLater, when your store's/r/c2Security/c0 is higher, try/rgoing 24 hours!/w045/kB/s00/pMove the /c2cursor/c0 to /c3OK/c0/rwith the /c1D-pad/c0 and/rpress /c1○/c0 to continue./w045/s00/s19/i19/s00/p/m(4,419,189)(6,15,279,448,4)Next, let's set the /c4Price/rRate/c0 for your goods./w045/kB/s00/pA /c4Price Rate/c0 of 100％ is/rlist price. Lower is a/rdiscount, higher is a/rmarkup./w045/kB/s00/pLow prices attract/rcustomers. Set them/rtoo low and you/rwon't turn a profit!/w045/kB/s00/pUse the top setting for/rall goods or the ones/rbelow for individual/rproducts./w045/kB/s00/pLet's leave it as is./w045/kB/s00/p/m(4,397,113)(6,15,146,448,4)Move the /c2cursor/c0 to /c3OK/c0/rwith the /c1D-pad/c0 and/rpress /c1○/c0 to continue./w045/s00/s18/i18/s00/m(4,128,128)(2,52,27,420,4)And your very own/rstore is built!/w045/kB/s00/pBuilding more stores/rworks the same way,/rso remember it!/w045/kB/s00/pSee you again! Have/rfun with the game!/w045/kB/s00/p",
    "notes": ""
   },
   {
@@ -9641,7 +9646,7 @@
     "0x24CEB0"
    ],
    "jp": "/s00ここでは操作の説明をします！/rよく読んで、操作を覚えてくださいね。/w045/kB/s00/p/m(4,260,-25)(9,15,205,430,4)/f05ここのウインドウには、日付と時間とお天気が表示されます。/w045/kB/s00/pこのゲームは/c2４日で１ヶ月/c0が過ぎますが、驚かないでくださいね。/w045/kB/s00/p/m(4,290,21)(9,15,243,460,3)/f05ここのウインドウには、今持っている/c2資金/c0が表示されます。/w045/kB/s00/pこの/c2資金/c0がなくなってしまうと、/c2ゲームオーバー/c0になってしまいます！！/w045/kB/s00/p/f00/m(4,282,151)(3,46,52,420,4)/f05ここのウインドウは/c2インフォメーションウインドウ/c0といいます。/w045/kB/s00/pいろいろためになる情報がたくさん出るので、見逃さないでくださいね！/w045/kB/s00/p/f00/m(4,150,200)(2,20,113,450,3)/f08ここには、いろんなメッセージが流れてきます。/w045/kB/s00/p重要なものには/g1マークが付いているので、そのときは忘れずに見ましょう！/w045/kB/s00/pメニューを開いたりしたときは、ボタンの機能が出ますよ。/w045/kB/s00/p/f00/m(4,-15,160)(1,45,31,380,4)ここは、マップを移動する画面です。/w045/kB/s00/p/c1方向キー/c0で/c2カーソル/c0を動かすことができます。/w045/kB/s00/p/c2カーソル/c0が当たっている/c3建物情報/c0は、右の/c2インフォメーションウインドウ/c0に出るので、/rチェックしてくださいね。/w045/kB/s00/pそれではさっそく動かしてみましょう。/r自分のお店の/c2本店/c0に/c2カーソル/c0を当ててみてください。/w045/kB/s00/p/m(4,-64,220)(4,120,290,360,3)/c2本店/c0は/c2「本」と書かれた○の下/c0にありますよ。/w045/kB/s00/p/c1方向キー/c0を操作して/c2カーソル/c0を/c2本店/c0に合わせてください。/w045/s00/s09/i00/s00/p/c2本店/c0が見つかりました。/w045/kB/s00/p次に/c2２号店/c0を探してみましょう。でも画面の中にはありませんね。/w045/kB/s00/pこういうときは、マップ全体を見るとカンタンに探せます。/w045/kB/s00/p/c1左スティック/c0か/c1右スティック/c0を押しこんでみましょう。/w045/s92/kT/s00/p/m(4,300,60)(9,165,289,306,4)これでマップ全体を見ることができました！/w045/kB/s00/pここでは、ゲームの進み具合や目的なども一度に見ることができますよ。/w045/kB/s00/pもう一度/c1左スティック/c0か/c1右スティック/c0を押しこむとマップに戻ります。/w045/s92/kT/s00/p/m(4,-35,64)(7,25,289,450,4)さて、/c2２号店/c0は/c2本店/c0からずいぶん遠いですね。こういうときは、お店サーチをしてみましょう。/w045/kB/s00/p/c1Ｒ１ボタン/c0を押すと、自分の持っているお店を、順番に選ぶことができます。/w045/kB/s00/p実際に/c1Ｒ１ボタン/c0を押してみましょう。/w045/s84/kF/s00/p/s00/i01/s00/c2２号店/c0に移りましたね？/rお店の場所が分からなくなったら、押してみるようにしましょう。/w045/kB/s00/pさて、次はお店の中を見てみましょう。/w045/kB/s00/p/c1×ボタン/c0でお店の一覧に移ることができます。/r/c1×ボタン/c0を押してください。/w045/s81/kC/s00/p/f00/m(4,291,182)(6,10,238,330,4)ここでは、お店を一度に４つまで見られます。/w045/kB/s00/p左にはお店を上から見たものが、右にはお店の売上と評価が表示されてますね。/w045/kB/s00/pそれぞれのお店の下には、そのお店の中であったことがメッセージで流れていきます。/w045/kB/s00/pここもチェックしてくださいね。/w045/kB/s00/p/c2カーソル/c0を動かして/rお店を選んで/c1○ボタン/c0を押すと、そのお店を拡大することができます。/w045/kB/s00/p今は/c2２号店/c0に/c2カーソル/c0が当たっています。/c1○ボタン/c0を押してみてください。/w045/s80/kB/s00/p/m(4,284,129)(2,190,10,415,4)この画面ではお店の中をいろいろ見回すことができます。/w045/kB/s00/p/c1左スティック/c0はお店の回転、/c1右スティック/c0はお店の表示を動かせます。/w045/s08動かし終わったら/c1○ボタン/c0で終了です/w045/kB/s00/p今度は、/c1Ｒ１ボタン/c0・/c1Ｒ２ボタン/c0を押してみましょう。/w045/s07動かし終わったら/c1○ボタン/c0で終了です/w045/kB/s00/pこのように表示を大きくしたり小さくしたりもできます。/w045/kB/s00/p/c1左スティック/c0か/c1右スティック/c0を押しこむと、お店を真上から見ることができます。/w045/kB/s00/p/c1左スティック/c0か/c1右スティック/c0を押しこんでください。/w045/s92/kT/s00/pもう一度押しこむと、元に戻ります。/c1左スティック/c0か/c1右スティック/c0を押しこんでください。/w045/s92/kT/s00/pこんな風に、お店をいろんな方向から見ることができます。好きな方向から見てくださいね♪/w045/kB/s00/pまた、この画面で/c1○ボタン/c0を押すと、お店の中のものをチェックできます。/w045/s80/kB/s00/p/m(4,276,108)(2,210,5,405,4)この/c2フリーカーソルモード/c0では時間が進みませんので、ゆっくりお店をチェックしてください。/w045/kB/s00/p/f01右の/c2インフォメーションウインドウ/c0には/c2カーソル/c0の場所の棚や店員さんやお客さんなどを見ることが出来ます。/w045/kB/s00/pここで/c1○ボタン/c0を押すと、/rメニューが開きます。/w045/s80/kB/s00/p商品の棚では、商品の詳細を見たり、商品の入れ替えをする事ができます。/w045/kB/s00/p同じように、お客さんや店員さんに/c2カーソル/c0を当てる事で、お客さんをつまみ出したり/w045/kB/s00/p疲れてる店員さんを休ませる事ができます。/w045/kB/s00/pもしマナーなどが悪そうなお客さんを見つけたら、つまみ出しちゃいましょうね。/w045/kB/s00/p/c1×ボタン/c0を押すと、メニューを閉じることができます。/w045/s81/kC/s00/p/f01/m(4,128,128)(2,52,27,420,4)操作のやり方は、これでおしまいです。/w045/kB/s00/p/c1ＳＴＡＲＴボタン/c0を押すと、/r操作のやり方が出てくるので、分からなくなったときは押してみましょう。/w045/kB/s00/pまた画面右上に/g2のマークが出ているときは、/c1△ボタン/c0を押すと私たちがやってきます♪/w045/kB/s00/p経営が大変になったり、/rメニューの説明がわからなくなったら、呼んでくださいね♪/w045/kB/s00/pそれでは、ゆっくりゲームを楽しんでくださいね！/rまたお会いしましょう！！/w045/kB/s00/p",
-   "en": "/s00Now I'll explain the/rcontrols!/rRead carefully and/rlearn them well./w045/kB/s00/p/m(4,260,-25)(9,15,205,430,4)/f05This window shows the/rdate, the time and the/rweather./w045/kB/s00/pIn this game, /c2a month/rpasses in 4 days/c0, so/rdon't be surprised!/w045/kB/s00/p/m(4,290,21)(9,15,243,460,3)/f05This window shows how/rmuch /c2money/c0 you have./w045/kB/s00/pIf your /c2money/c0 runs out,/rit's /c2game over/c0!!/w045/kB/s00/p/f00/m(4,282,151)(3,46,52,420,4)/f05This is the /c2Info/rWindow/c0./w045/kB/s00/pIt shows lots of handy/rinfo, so don't miss it!/w045/kB/s00/p/f00/m(4,150,200)(2,20,113,450,3)/f08All kinds of messages/rscroll by here./w045/kB/s00/pImportant ones have a /g1/rmark, so be sure to read/rthose!/w045/kB/s00/pWhen you open a menu, it/rshows what the buttons/rdo./w045/kB/s00/p/f00/m(4,-15,160)(1,45,31,380,4)This is the screen/rfor moving around/rthe map./w045/kB/s00/pYou can move the/r/c2cursor/c0 with the/r/c1D-pad/c0./w045/kB/s00/pThe /c2Info Window/c0 on/rthe right shows info/ron whatever the/r/c2cursor/c0 is on./w045/kB/s00/pLet's try moving it/rnow./rPut the /c2cursor/c0 on/ryour /c2main store/c0./w045/kB/s00/p/m(4,-64,220)(4,120,290,360,3)Your /c2main store/c0 is/r/c2under its circle/rmark/c0./w045/kB/s00/pUse the /c1D-pad/c0 to/rput the /c2cursor/c0 on/ryour /c2main store/c0./w045/s00/s09/i00/s00/pYou found your/r/c2main store/c0!/w045/kB/s00/pNext, let's look for/r/c2Store #2/c0. But it's/rnot on the screen./w045/kB/s00/pThen the full map/rmakes it easy to/rfind./w045/kB/s00/pPress in the /c1left/rstick/c0 or the /c1right/rstick/c0./w045/s92/kT/s00/p/m(4,300,60)(9,165,289,306,4)Now you can/rsee the whole/rmap!/w045/kB/s00/pYou can also/rcheck your/rprogress and/rgoals here./w045/kB/s00/pPress in either/rstick again to/rgo back to the/rmap./w045/s92/kT/s00/p/m(4,-35,64)(7,25,289,450,4)Hmm, /c2Store #2/c0 is pretty/rfar from your /c2main store/c0./rLet's try a store search./w045/kB/s00/pPress the /c1R1 button/c0 to/rjump through your stores/rone by one./w045/kB/s00/pGo ahead, press the /c1R1/rbutton/c0./w045/s84/kF/s00/p/s00/i01/s00You jumped to /c2Store #2/c0,/rright?/rIf you lose track of a/rstore, give it a press./w045/kB/s00/pNow let's look inside a/rstore./w045/kB/s00/pThe /c1× button/c0 takes you/rto the store list./rPress the /c1× button/c0./w045/s81/kC/s00/p/f00/m(4,291,182)(6,10,238,330,4)Here you can see/rup to four stores/rat once./w045/kB/s00/pThe left shows/reach store from/rabove./w045/kB/s00/pThe right shows/rits sales and/rrating./w045/kB/s00/pUnder each/rstore, messages/rscroll by./w045/kB/s00/pThey tell you/rwhat happened/rinside./w045/kB/s00/pKeep an eye on/rthose too./w045/kB/s00/pMove the /c2cursor/c0/rto pick a store./w045/kB/s00/pPress the /c1○/rbutton/c0 to zoom/rin on it./w045/kB/s00/pThe /c2cursor/c0 is on/r/c2Store #2/c0 now./rPress the /c1○/rbutton/c0./w045/s80/kB/s00/p/m(4,284,129)(2,190,10,415,4)On this screen you can/rlook all around the/rstore./w045/kB/s00/pThe /c1left stick/c0 turns/rthe store; the /c1right/rstick/c0 moves the view./w045/s08/rPress /c1○/c0 when done./w045/kB/s00/pNow try the /c1R1 button/c0/rand /c1R2 button/c0./w045/s07/rPress /c1○/c0 when done./w045/kB/s00/pLike that, you can/rzoom the view in and/rout./w045/kB/s00/pPress in the /c1left stick/c0/ror /c1right stick/c0 to see/rthe store from/rstraight above./w045/kB/s00/pPress in the /c1left stick/c0/ror the /c1right stick/c0./w045/s92/kT/s00/pPress it in again to go/rback. Press in the /c1left/rstick/c0 or /c1right stick/c0./w045/s92/kT/s00/pSee? You can look at/rthe store from any/rangle. View it however/ryou like!♪/w045/kB/s00/pAlso, press the /c1○/rbutton/c0 on this screen/rto check things in the/rstore./w045/s80/kB/s00/p/m(4,276,108)(2,210,5,405,4)Time stops in this/r/c2Free Cursor Mode/c0, so/rtake your time/rlooking around./w045/kB/s00/p/f01The /c2Info Window/c0/rshows the shelf, clerk/ror customer under the/r/c2cursor/c0./w045/kB/s00/pPress the /c1○ button/c0/rhere to open a menu./w045/s80/kB/s00/pOn a shelf, you can/rsee product details or/rswap the products./w045/kB/s00/pThe same way, put/rthe /c2cursor/c0 on a/rcustomer to kick them/rout./w045/kB/s00/pPut it on a tired clerk/rto give them a break./w045/kB/s00/pIf you spot a customer/rwith bad manners,/rkick them out!/w045/kB/s00/pPress the /c1× button/c0 to/rclose the menu./w045/s81/kC/s00/p/f01/m(4,128,128)(2,52,27,420,4)And that's it for the/rcontrols./w045/kB/s00/pPress the /c1START/rbutton/c0 to see the/rcontrols again/rwhenever you forget./w045/kB/s00/pAnd when the /g2 mark/rshows at the top right,/rpress the /c1△ button/c0 and/rwe'll come!♪/w045/kB/s00/pIf running things gets/rtough, or a menu has/ryou stumped, just call/rus!♪/w045/kB/s00/pNow take your time and/renjoy the game!/rSee you again!!/w045/kB/s00/p",
+   "en": "/s00Let's learn the/rcontrols! Follow along/rand try them out./w045/kB/s00/p/m(4,260,-25)(9,15,205,430,4)/f05This window shows the/rdate, the time and the/rweather./w045/kB/s00/pIn this game, /c2a month/rpasses in 4 days/c0, so/rdon't be surprised!/w045/kB/s00/p/m(4,290,21)(9,15,243,460,3)/f05This window shows how/rmuch /c2money/c0 you have./w045/kB/s00/pIf your /c2money/c0 runs out,/rit's /c2game over/c0!!/w045/kB/s00/p/f00/m(4,282,151)(3,46,52,420,4)/f05This is the /c2Info/rWindow/c0./w045/kB/s00/pIt shows lots of handy/rinfo, so don't miss it!/w045/kB/s00/p/f00/m(4,150,200)(2,20,113,450,3)/f08All kinds of messages/rscroll by here./w045/kB/s00/pImportant ones have a /g1/rmark, so be sure to read/rthose!/w045/kB/s00/pWhen you open a menu, it/rshows what the buttons/rdo./w045/kB/s00/p/f00/m(4,-15,160)(1,45,31,380,4)This is the screen/rfor moving around/rthe map./w045/kB/s00/pYou can move the/r/c2cursor/c0 with the/r/c1D-pad/c0./w045/kB/s00/pThe /c2Info Window/c0 on/rthe right describes/rwhat's under the/r/c2cursor/c0./w045/kB/s00/pLet's try moving it/rnow./rPut the /c2cursor/c0 on/ryour /c2main store/c0./w045/kB/s00/p/m(4,-64,220)(4,120,290,360,3)Look for the /c2circle/c0/rabove your/r/c2main store/c0./w045/kB/s00/pUse the /c1D-pad/c0 to/rput the /c2cursor/c0 on/ryour /c2main store/c0./w045/s00/s09/i00/s00/pYou found your/r/c2main store/c0!/w045/kB/s00/pNext, let's find/r/c2Store #2/c0. It's off/rthe screen./w045/kB/s00/pThe full map will/rhelp us find it./w045/kB/s00/pPress in the /c1left/rstick/c0 or the /c1right/rstick/c0./w045/s92/kT/s00/p/m(4,300,60)(9,165,289,306,4)Now you can/rsee the whole/rmap!/w045/kB/s00/pYou can also/rcheck your/rprogress and/rgoals here./w045/kB/s00/pPress in either/rstick again to/rgo back to the/rmap./w045/s92/kT/s00/p/m(4,-35,64)(7,25,289,450,4)Hmm, /c2Store #2/c0 is pretty/rfar from your /c2main store/c0./rLet's try a store search./w045/kB/s00/pPress /c1R1/c0 to jump to the/rnext store in your chain./w045/kB/s00/pGo ahead, press the /c1R1/rbutton/c0./w045/s84/kF/s00/p/s00/i01/s00See? You're at /c2Store #2/c0!/rIf you lose track of a/rstore, try /c1R1/c0./w045/kB/s00/pNow let's look inside a/rstore./w045/kB/s00/pThe /c1× button/c0 takes you/rto the store list./rPress the /c1× button/c0./w045/s81/kC/s00/p/f00/m(4,291,182)(6,10,238,330,4)Here you can see/rup to four stores/rat once./w045/kB/s00/pThe left shows/reach store from/rabove./w045/kB/s00/pThe right shows/rits sales and/rrating./w045/kB/s00/pUnder each/rstore, messages/rscroll by./w045/kB/s00/pThey tell you/rwhat happened/rinside./w045/kB/s00/pKeep an eye on/rthose too./w045/kB/s00/pMove the /c2cursor/c0/rto pick a store./w045/kB/s00/pPress the /c1○/rbutton/c0 to zoom/rin on it./w045/kB/s00/pThe /c2cursor/c0 is on/r/c2Store #2/c0 now./rPress the /c1○/rbutton/c0./w045/s80/kB/s00/p/m(4,284,129)(2,190,10,415,4)On this screen you can/rlook all around the/rstore./w045/kB/s00/pThe /c1left stick/c0 turns/rthe store. The /c1right/rstick/c0 moves the view./w045/s08/rPress /c1○/c0 when done./w045/kB/s00/pNow try the /c1R1 button/c0/rand /c1R2 button/c0./w045/s07/rPress /c1○/c0 when done./w045/kB/s00/pThat's how you zoom/rin and out./w045/kB/s00/pPress in the /c1left stick/c0/ror /c1right stick/c0 to see/rthe store from/rstraight above./w045/kB/s00/pPress in the /c1left stick/c0/ror the /c1right stick/c0./w045/s92/kT/s00/pPress in the /c1left/rstick/c0 or /c1right stick/c0/ragain to go back./w045/s92/kT/s00/pSee? You can look at/rthe store from any/rangle. View it however/ryou like!♪/w045/kB/s00/pAlso, press the /c1○/rbutton/c0 on this screen/rto check things in the/rstore./w045/s80/kB/s00/p/m(4,276,108)(2,210,5,405,4)Time stops in this/r/c2Free Cursor Mode/c0, so/rtake your time/rlooking around./w045/kB/s00/p/f01The /c2Info Window/c0/rshows the shelf, clerk/ror customer under the/r/c2cursor/c0./w045/kB/s00/pPress the /c1○ button/c0/rhere to open a menu./w045/s80/kB/s00/pOn a shelf, you can/rsee product details or/rswap the products./w045/kB/s00/pPlace the /c2cursor/c0 on a/rcustomer instead and/ryou can kick them out./w045/kB/s00/pPut it on a tired clerk/rto give them a break./w045/kB/s00/pIf you spot a customer/rwith bad manners,/rkick them out!/w045/kB/s00/pPress the /c1× button/c0 to/rclose the menu./w045/s81/kC/s00/p/f01/m(4,128,128)(2,52,27,420,4)And that's it for the/rcontrols./w045/kB/s00/pPress the /c1START/rbutton/c0 to see the/rcontrols again/rwhenever you forget./w045/kB/s00/pAnd when the /g2 mark/rshows at the top right,/rpress the /c1△ button/c0 and/rwe'll come!♪/w045/kB/s00/pIf running things gets/rtough, or a menu has/ryou stumped, just call/rus!♪/w045/kB/s00/pNow take your time and/renjoy the game!/rSee you again!!/w045/kB/s00/p",
    "notes": ""
   },
   {
@@ -11706,7 +11711,7 @@
     "0x42CEE0"
    ],
    "jp": "お店に来るお客さんは、まわりの/n建物によって変わるんです！/n近くに学校があれば学生さんが/n多く来ますし、会社があると会社/n員やＯＬさんがたくさん来ます。",
-   "en": "Your customers depend/non the buildings around/nyou! Near a school you/nget students; near/noffices, lots of office/nworkers.",
+   "en": "It depends on nearby/nbuildings! Schools draw/nstudents. Offices bring/nin office workers.",
    "notes": ""
   },
   {
@@ -15310,7 +15315,7 @@
    "kind": "code",
    "pointers": [],
    "jp": "/0年目/w/1月/w/2日",
-   "en": "Y/0 M/1 D/2",
+   "en": "Y/0-/Q1-/Q2",
    "notes": ""
   },
   {
@@ -15438,7 +15443,7 @@
     "0x171624"
    ],
    "jp": "買物人口/w/w/0人",
-   "en": "Shoppers/w/w/0",
+   "en": "Shoppers /0",
    "notes": ""
   },
   {
@@ -15510,7 +15515,7 @@
     "0x17160C"
    ],
    "jp": "店員/1　規模/2",
-   "en": "Staff/1 Size/2",
+   "en": "Staff /1 Lv. /2",
    "notes": ""
   },
   {
@@ -15630,7 +15635,7 @@
     "0x1715E0"
    ],
    "jp": "収/b納",
-   "en": "Cap",
+   "en": "Max",
    "notes": ""
   },
   {
@@ -15834,7 +15839,7 @@
     "0x17157C"
    ],
    "jp": "自店/5 敵店/6",
-   "en": "You/5 Rival/6",
+   "en": "You /5 Rival /6",
    "notes": ""
   },
   {
@@ -16091,7 +16096,7 @@
     "0x23DEF4"
    ],
    "jp": "１００億円売上指令",
-   "en": "¥10B Sales Order",
+   "en": "¥10B in Sales",
    "notes": ""
   },
   {
@@ -16115,7 +16120,7 @@
     "0x23DECC"
    ],
    "jp": "１２店舗独占計画",
-   "en": "12-Store Takeover",
+   "en": "12-Store Empire",
    "notes": ""
   },
   {
@@ -16187,7 +16192,7 @@
     "0x23DE34"
    ],
    "jp": "売上を伸ばして人口/n２５０００人を目指せ",
-   "en": "Sell more; grow/ntown to 25,000",
+   "en": "Raise sales. Reach/n25,000 residents",
    "notes": ""
   },
   {
@@ -18336,7 +18341,7 @@
     "0x249E28"
    ],
    "jp": "%s%s 前年収支%s 税金%s 残資金%s",
-   "en": "%s%s Last yr%s Tax%s Left%s",
+   "en": "%s%s Last yr %s Tax %s Left %s",
    "notes": ""
   },
   {
@@ -18348,7 +18353,7 @@
     "0x249E24"
    ],
    "jp": "%s%s 売上%s 経費%s 収支%s",
-   "en": "%s%s Sales%s Costs%s Net%s",
+   "en": "%s%s Sales %s Costs %s Net %s",
    "notes": ""
   },
   {
@@ -18674,7 +18679,7 @@
     "0x249D04"
    ],
    "jp": "入替商品数",
-   "en": "Swapped",
+   "en": "Product",
    "notes": ""
   },
   {
@@ -18735,7 +18740,7 @@
     "0x249CEC"
    ],
    "jp": "販売価格",
-   "en": "Sale Price",
+   "en": "Price",
    "notes": ""
   },
   {
@@ -18747,7 +18752,7 @@
     "0x249CE4"
    ],
    "jp": "利益",
-   "en": "Profit",
+   "en": "Gain",
    "notes": ""
   },
   {
@@ -18944,7 +18949,7 @@
     "0x249C64"
    ],
    "jp": "徒歩",
-   "en": "Walk",
+   "en": "On foot",
    "notes": ""
   },
   {
@@ -18956,7 +18961,7 @@
     "0x249C60"
    ],
    "jp": "来店手段",
-   "en": "Came By",
+   "en": "Travel",
    "notes": ""
   },
   {
@@ -19546,7 +19551,7 @@
     "0x249DCC"
    ],
    "jp": "店員/0　規模/1",
-   "en": "Staff/0 Size/1",
+   "en": "Staff /0 Lv. /1",
    "notes": ""
   },
   {
@@ -20077,7 +20082,7 @@
     "0x249960"
    ],
    "jp": "%s/w/w/w貴社%s/w/w/w入社",
-   "en": "%s/w/wJoined your %s",
+   "en": "%s/w/wHired at %s",
    "notes": ""
   },
   {
@@ -20317,7 +20322,7 @@
     "0x24991C"
    ],
    "jp": "建設費",
-   "en": "Cost/w",
+   "en": "Cost ",
    "notes": ""
   },
   {
@@ -20418,9 +20423,7 @@
    ],
    "jp": "回転",
    "en": "Rotate",
-   "notes": " button bar: no letter pairs there, so plain letters moved into free space (c3_build FREE)",
-   "nopairs": true,
-   "repoint": true
+   "notes": "Button bar. Uses proportional spacing and fits in the original slot."
   },
   {
    "id": 1703,
@@ -20432,9 +20435,7 @@
    ],
    "jp": "設置",
    "en": "Place",
-   "notes": " button bar: no letter pairs there, so plain letters moved into free space (c3_build FREE)",
-   "nopairs": true,
-   "repoint": true
+   "notes": "Button bar. Uses proportional spacing and fits in the original slot."
   },
   {
    "id": 1704,
@@ -20446,9 +20447,7 @@
    ],
    "jp": "選択",
    "en": "Select",
-   "notes": " button bar: no letter pairs there, so plain letters moved into free space (c3_build FREE)",
-   "nopairs": true,
-   "repoint": true
+   "notes": "Button bar. Uses proportional spacing and fits in the original slot."
   },
   {
    "id": 1705,
@@ -20460,9 +20459,7 @@
    ],
    "jp": "変更",
    "en": "Change",
-   "notes": " button bar: no letter pairs there, so plain letters moved into free space (c3_build FREE)",
-   "nopairs": true,
-   "repoint": true
+   "notes": "Button bar. Uses proportional spacing and fits in the original slot."
   },
   {
    "id": 1706,
@@ -21829,7 +21826,7 @@
    "kind": "code",
    "pointers": [],
    "jp": "順調にお店が発展してるようですの～。/rのんびり待つといいですの～。/kB",
-   "en": "Your stores~/rgrow nicely~./rRelax~ and wait~./kB",
+   "en": "Your stores~ are/rdoing well~. You can/rrelax for now~./kB",
    "notes": "",
    "field": 128
   },
@@ -21840,7 +21837,7 @@
    "kind": "code",
    "pointers": [],
    "jp": "/f04呼び出しが多いのも考え/rものね・・・疲れてきちゃった・・・/kB",
-   "en": "/f04Calling me this/rmuch is a bit... I'm/rgetting worn out.../kB",
+   "en": "/f04You keep calling/rme... I'm getting/rtired.../kB",
    "notes": "",
    "field": 128
   },
@@ -21851,7 +21848,7 @@
    "kind": "code",
    "pointers": [],
    "jp": "/f03んもー！！！！/r何にもないときに呼び出さないでほしいですのー！/kB",
-   "en": "/f03Hmph!!!! Don't call/rme~ when nothing's/rgoing on~!/kB",
+   "en": "/f03Oh, come on~!/rDon't call me for/rno reason~!/kB",
    "notes": "",
    "field": 128
   },
@@ -21859,12 +21856,12 @@
    "id": 1828,
    "offset": "0x4358D0",
    "length": 2,
+   "skip": "fragment",
    "kind": "code",
    "pointers": [],
    "jp": "孛",
    "en": "",
-   "notes": "",
-   "skip": "fragment"
+   "notes": ""
   },
   {
    "id": 1829,
@@ -21875,6 +21872,16 @@
    "jp": "オーナーの名前を入力してください",
    "en": "Enter the owner's name",
    "notes": "owner name-entry banner; missed by the dump (preceded by non-NUL data). Added by hand 2026-11-02."
+  },
+  {
+   "id": 1830,
+   "offset": "0x422150",
+   "length": 31,
+   "kind": "code",
+   "pointers": [],
+   "jp": "キャンペーン　シナリオ/w/0",
+   "en": "Campaign Scenario/w/0",
+   "notes": "Campaign header after a float. Drawn at 0x1560e0."
   }
  ]
 }

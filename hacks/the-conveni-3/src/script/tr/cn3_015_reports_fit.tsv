@@ -1,0 +1,266 @@
+0	%s wants a raise/nto %s
+2	%s quit
+5	Low funds. Advertising/nstopped (%s)
+6	%s is advertising/n(%s)
+7	Borrowed %s/nfrom the bank
+8	Repaid %s/nto the bank
+9	The bank lost faith in you./nYou had to repay %s
+10	A loan payment is due/nin one month
+11	The bank gave you another/nmonth to repay the loan
+12	Shoplifting cost you/n%s this month
+13	The store rating rose/nto %s
+14	The store rating fell/nto %s
+15	Lower prices to raise/nyour rating
+16	Add %s for better/nservice and a higher rating
+17	Add %s for tighter/nsecurity and a higher rating
+18	Keep the store cleaner/nto raise your rating
+19	Increase sales to raise/nyour rating
+20	Your bid succeeded!/n%s was built
+21	Your bid failed./n%s wasn't built
+22	Low funds. You missed this/nmonth's bid for %s
+26	All %s stores left town
+28	The town has grown!/nWelcome to %s!
+29	Cold items are in season
+30	Hot items are in season
+31	Customer No. %s/nhas arrived!
+32	Long lines at checkout/nupset %s customers
+33	Sold out! %s customers/ncouldn't buy what they wanted
+34	No parking! %s customers/ncould not get in
+35	The store needs cleaning
+36	%s has been/nselling very well
+37	%s has not been/nselling well
+38	%s caught/na shoplifter
+39	%s caught/na would-be robber
+40	%s caught/na would-be arsonist
+41	A robber got away/nwith %s
+42	A fire caused %s/nin damage to the store
+43	%s won the contest/nand a prize of %s!
+44	"Popular Stores" featured/n%s! Staff skills rose
+45	"Clean Stores" featured/n%s! Staff skills rose
+46	"Great Service" featured/n%s! Staff skills rose
+47	"Cheap Stores" featured/n%s! Staff skills rose
+49	You can now build/na larger store
+51	How much can your/nchain sell in/nsix months?
+52	6-Mo. Sales
+58	Most sales in/n6 months
+292	Draw as many/ncustomers as your/nchain can in/nsix months.
+293	6-Mo. Visits
+297	Race to ¥100 million/nin total chain sales/nwithin 5 years.
+302	Race to welcome/n10,000 customers/nacross your chain/nwithin 5 years.
+303	10K Visitors
+306	Race to 10,000/nshoppers chain-wide
+307	Race to build a/nsize-3 store/nwithin 5 years.
+308	Size-3 Store
+312	How much can your/nchain sell in a/nmonth? Use your/nlineup and ads to/naim for a high score.
+314	Monthly Sales
+317	Most sales in/none month
+318	How many customers/ncan your chain draw/nin a month? Use your/nlineup and ads to/naim for a high score.
+319	Monthly Visits
+322	Most customers/nin one month
+323	Race to ¥1 billion/nin total chain sales/nwithin 7 years.
+327	Race to ¥1 billion in/ntotal chain sales
+328	Race to welcome/n100,000 customers/nacross your chain/nwithin 7 years.
+330	100K Visitors
+333	Race to 100,000/nshoppers chain-wide
+334	Race to bring an/namusement park/nto town within/n7 years. It costs/nat least ¥50 million/nper month for/n4 months.
+338	Race to open an/namusement park
+339	How many bento can/nyour chain sell in/none year?/nHamket only.
+340	Sell bento!
+343	Sell the most bento/nin a year
+344	Race to sell 1,000/nservings of oden/nacross your chain/nwithin 5 years./nHamket only.
+345	Sell that oden!
+348	Race to sell 1,000/nservings of/nKaraage-kun across/nall your stores/nwithin 5 years./nLAWSON only.
+353	Race to open five/nstores within/nten years.
+357	Race to open/nfive stores
+359	Boost sales to draw/n25,000 residents/nand make this town/nthe new capital!
+360	New Capital!
+363	Raise sales. Reach/n25,000 residents
+364	Attract 500,000/ncustomers across/nall your stores.
+365	500K Visits!
+368	Draw 500,000/nshoppers chain-wide
+369	Build a Leisure Town/nwith a dome, a zoo/nand an amusement/npark.
+373	Bring in a dome,/na zoo and an/namusement park
+374	Run five stores/nwith 5-star ratings./nAny size will do.
+375	5★ × 5 = ?
+380	Bankrupt or buy out/nyour rivals, grow/nto 12 stores, and/ncorner the town!
+381	12-Store Empire
+384	Take over town/nwith 12 stores
+386	¥10B in Sales
+389	Hit ¥10 billion in/ntotal chain sales
+390	Boost sales to draw/n25,000 residents/nand make this town/nthe new capital!
+393	Grow the town to/n25,000 residents
+394	%s wants a raise/nto %s
+395	%s got a raise/nto %s
+398	Low funds. Advertising/nstopped (%s)
+399	%s is advertising/n(%s)
+400	Borrowed %s/nfrom the bank
+401	Lower prices to raise/nyour rating
+402	Add %s for better/nservice and a higher rating
+403	Add %s for tighter/nsecurity and a higher rating
+404	Keep the store cleaner/nto raise your rating
+405	Increase sales to raise/nyour rating
+406	Your support paid off!/n%s was built
+407	Despite your support,/n%s wasn't built
+408	Low funds. No support for/n%s this month
+409	The town has grown!/nWelcome to %s!
+410	Customer No. %s/nhas arrived!
+411	%s won the contest/nand a prize of %s!
+412	"Popular Stores" featured/n%s! Staff skills rose
+413	"Clean Stores" featured/n%s! Staff skills rose
+414	"Great Service" featured/n%s! Staff skills rose
+415	"Cheap Stores" featured/n%s! Staff skills rose
+416	You can now build/na larger store
+417	Campaign Scenario 1/n/nBoost sales to draw/n25,000 residents/nand make this town/nthe new capital!
+418	Raise sales. Reach/n25,000 residents
+468	Add plants and decor/rto boost service/rand your rating!/kB
+469	Cameras and fire/rextinguishers boost/rsecurity and ratings./kB
+470	Cameras~ and fire/rextinguishers~ raise/ryour rating~./kB
+471	Try renovating/rto make your/rstore bigger./kB
+473	/f01Cold treats are/rin season. Stock/rup on ice cream!/kB
+474	/f02Cold drinks~ are in/rseason~. Soft drinks/rshould sell well~./kB
+475	Hot food is in/rseason. Try steamed/rbuns and oden./kB
+476	/f02It's hot food/rseason~. Buns and/roden~ should sell~./kB
+477	Long checkout lines?/rTry a register for/rtwo clerks./kB
+478	Long lines~ at/rcheckout~. Try a/rbigger register~./kB
+479	Empty shelves upset/rcustomers! Make/rtime to restock./kB
+482	/f04No room to park?/rTry expanding your/rparking lot./kB
+483	The store is dirty./rShorten your hours/rto allow for cleaning./kB
+485	/f04Shoplifting is up.../rAdd cameras and/rfire extinguishers./kB
+486	/f03Stop shoplifting!/rGet cameras and/rfire extinguishers!/kB
+487	You've got cash to/rspare. Why not open/ranother branch?/kB
+489	Short on cash?/rTake out a loan/rfrom the bank./kB
+493	Try bringing an/rapartment building/rto the area./kB
+494	/f02Apartments~ near/rthe store~ bring/rmore customers~./kB
+495	Try bringing a fire/ror police station/rto the area./kB
+497	Try staying open/r24 hours! You'll get/rmore customers!/kB
+498	/f02How about~ staying/ropen 24 hours~?/kB
+499	/f02Grow your chain/rby buying out a/rrival's branches!/kB
+501	Consider buying/rout a rival's/rmain store./kB
+503	/f01Give clerks time to/rlearn. Tracking their/rprogress is your job!/kB
+504	/f02Take it easy~. Give/ryour clerks time~/rto learn~./kB
+507	/f03Cut your ad budget./rExtra ads won't/rhelp much!/kB
+517	Street punk
+525	Man in a wheelchair
+545	Woman in a wheelchair
+564	. I'm here for cash!
+570	: I'd like to book one.
+571	: I'd like to withdraw cash.
+573	Punk
+576	On crutches
+577	Gangster
+579	Tracksuit
+586	. Came for cash, okay?!
+599	. Came for cash, I did!
+600	With a cane
+607	! I need cash, pwease!
+609	. Like, I wanna buy it!
+610	. Like, I need copies!
+611	. Like, I gotta send it!
+612	. Like, I gotta drop it off!
+613	. Like, I wanna book it!
+614	. Like, I need cash!
+621	: I'd like to book one.
+622	: I'd like to withdraw cash.
+627	On crutches
+628	Mom & baby
+631	Mom & kids
+637	. I came to book one.
+638	. I came to withdraw cash.
+639	With a cart
+640	Plump lady
+642	Smock lady
+649	. I need some cash, dearie!
+650	Kimono lady
+655	Rural outpost
+675	Break Rm. 1
+678	Break Rm. 2
+681	Break Rm. 3
+685	Parcel Reg.
+686	A register for parcel deliveries
+687	Photo Register
+688	Photo Reg.
+690	A register two clerks can use at once
+692	A 2-clerk register for photo orders
+697	Parking Spot
+706	Holds as much as three small shelves
+727	C. Love Sign
+731	Combo Reg.
+733	Warmer
+771	Goldfish Dip
+774	Handmade crepes popular with teens
+776	Handmade donuts popular with teens
+781	Lantern
+785	Garden Rock
+813	Tanuki
+815	L. Register
+820	LAWSON register for photo orders
+825	L. Combo
+827	L. ATM
+832	Yorozu Sign
+836	L. Sign
+845	Std. Wall
+847	Std. Door
+853	L. Wall
+855	L. Door
+857	L. Mini Sign
+868	Energy Drink
+922	Kiwami Hojicha
+923	Hojicha
+925	Sencha
+926	Gyokuro Blend Tea
+927	Gyokuro
+933	Fresh-Pressed Juice
+935	Morning Market
+936	AM Market
+941	My First Pure Water
+967	Card King Elite EX
+969	Mega Cup Noodles
+972	LAWSON Ramen
+976	Prime Salt Yakisoba
+977	Salt Noodles
+978	Stewed Vegetables
+979	Stewed Veg.
+980	Light Agedashi Tofu
+981	Agedashi
+986	Tender Wafu Katsu
+988	Squid Jerky DX
+994	Octopus
+995	Cod & Cheese Bites
+999	Farm Pumpkin Chips
+1005	Berry Choco Puffs
+1008	Croquette
+1016	Health Boost EX
+1019	Pure Flakes
+1020	Breakfast Boost
+1021	AM Boost
+1028	A Word from Wheat
+1029	Wheat Notes
+1036	Famed Kalbi Gukbap
+1041	Rustic Curry
+1045	Pure Bento
+1046	Seasonal Bento DX
+1047	4 Seasons
+1048	LAWSON Bento DX
+1049	L. Bento
+1053	Power Bento
+1060	Deluxe Rum Raisin
+1062	Raise your/nstore rating!
+1063	Raise Rating
+1068	Expand a store/nto size 2/nor bigger!
+1070	Develop any/nnew product!
+1071	Develop Item
+1072	Get a fire/nstation!
+1180	Parcel Register
+1181	Combo Register
+1182	LAWSON Register
+1183	LAWSON Door
+1184	LAWSON Mini Sign
+1185	Schoolkid
+1186	Jr. high kid
+1187	Office guy
+1188	Wheelchair M
+1189	Wheelchair F
+1190	Steamed Bun
+1191	Tea EX
+1192	Mega Cup
+1193	Jumbo Bun

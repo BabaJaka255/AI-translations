@@ -2,15 +2,15 @@
 
 The formatter at 0x1447F0 takes a0 = amount (64-bit), a1 = output buffer, a2 = suffix (0 none, 1 per month,
 2 per day). It builds ASCII in a scratch buffer and runs the game's half-to-full-width converter (0x160958), so
-ASCII ',' and '-' come out as full-width glyphs. The new routine fits inside the old one (0x2A0 bytes) with its
-strings stored after the code. patch(elf) is called by c3_build.
+ASCII ',' and '-' come out as full-width glyphs. The formatter and the narrow HUD helper fit inside
+the old routine (0x2A0 bytes). patch(elf) is called by c3_build.
 """
 import struct
 
 BASE = 0x1447F0          # vaddr of the formatter
 END = 0x144A90           # first byte after it
 DELTA = 0x10F000         # vaddr - file offset
-STRCAT, SPRINTF, DIVDI3, MODDI3, HAN2ZEN = 0x1F4050, 0x1F3FC0, 0x1EF398, 0x1EFA30, 0x160958
+HAN2ZEN = 0x160958
 
 R = {n: i for i, n in enumerate("zero at v0 v1 a0 a1 a2 a3 t0 t1 t2 t3 t4 t5 t6 t7 s0 s1 s2 s3 s4 s5 s6 s7 t8 t9 k0 k1 gp sp fp ra".split())}
 
@@ -41,6 +41,9 @@ class Asm:
     def lui(self, rt, imm): self.i(15, "zero", rt, imm)
     def sd(self, rt, off, base): self.i(63, base, rt, off)
     def ld(self, rt, off, base): self.i(55, base, rt, off)
+    def lbu(self, rt, off, base): self.i(36, base, rt, off)
+    def andi(self, rt, rs, imm): self.i(12, rs, rt, imm)
+    def dsrl(self, rd, rt, sa): self.r("zero", rt, rd, sa, 0x3A)
     def sb(self, rt, off, base): self.i(40, base, rt, off)
     def move(self, rd, rs): self.r(rs, "zero", rd, 0, 0x2D)          # daddu
     def dsubu(self, rd, rs, rt): self.r(rs, rt, rd, 0, 0x2F)
@@ -100,126 +103,183 @@ class Asm:
 
 
 def build():
+    """Format backwards so all groups, including trillions, get commas.
+
+    The EE has 32-bit unsigned division. Divide a 64-bit magnitude by
+    ten in 32/16/16-bit limbs, carrying each remainder to the next limb.
+    This also handles the magnitude of the most negative signed value.
+    """
     a = Asm(BASE)
-    a.addiu("sp", "sp", -0x150)
-    for k, reg in enumerate(("s0", "s1", "s2", "s3", "s4")):
-        a.sd(reg, 0x120 + 8 * k, "sp")
-    a.sd("ra", 0x148, "sp")
-    a.move("s1", "a0")
-    a.move("s3", "a1")
-    a.move("s2", "a2")
-    a.addiu("s4", "sp", 0x20)       # text is built here, sprintf scratch at sp+0
-    a.sb("zero", 0, "s4")
-    a.bgez("s1", "pos")
-    a.nop()
-    a.dsubu("s1", "zero", "s1")
-    a.move("a0", "s4")
-    a.la("a1", "minus")
-    a.call(STRCAT)
-    a.label("pos")
-    a.move("a0", "s4")
-    a.la("a1", "yen")
-    a.call(STRCAT)
-    # billions (64-bit division), then three groups of three digits
-    a.move("a0", "s1")
-    a.lui("a1", 0x3B9A)
-    a.ori("a1", "a1", 0xCA00)        # 1,000,000,000
-    a.call(DIVDI3)
-    a.sll("s0", "v0", 0)             # s0 = billions; non-zero also means "digits started"
-    a.move("a0", "s1")
-    a.lui("a1", 0x3B9A)
-    a.ori("a1", "a1", 0xCA00)
-    a.call(MODDI3)
-    a.sll("s1", "v0", 0)             # s1 = rest, < 1e9
-    a.beq("s0", "zero", "g0")
-    a.nop()
-    a.move("a0", "sp")
-    a.la("a1", "fmt_d")
-    a.move("a2", "s0")
-    a.call(SPRINTF)
-    a.move("a0", "s4")
-    a.move("a1", "sp")
-    a.call(STRCAT)
-    for g, div in enumerate((1000000, 1000, 1)):
-        last = div == 1
-        a.label(f"g{g}")
-        a.lui("t0", div >> 16)
-        a.ori("t0", "t0", div & 0xFFFF)
-        a.divu("s1", "t0")
-        a.nop()
-        a.nop()
-        a.mflo("t1")
-        a.mfhi("t2")
-        a.sll("s1", "t2", 0)
-        a.bne("s0", "zero", f"c{g}")
-        a.nop()
-        if not last:
-            a.beq("t1", "zero", f"g{g + 1}")
-            a.nop()
-        a.la("a1", "fmt_d")
-        a.addiu("s0", "zero", 1)
-        a.b(f"p{g}")
-        a.nop()
-        a.label(f"c{g}")
-        a.la("a1", "fmt_c")
-        a.label(f"p{g}")
-        a.move("a0", "sp")
-        a.move("a2", "t1")
-        a.call(SPRINTF)
-        a.move("a0", "s4")
-        a.move("a1", "sp")
-        a.call(STRCAT)
-    a.label("g3")
+    a.addiu("sp", "sp", -0x70)
+    a.sd("ra", 0x60, "sp")
+    a.sd("s0", 0x58, "sp")
+    a.move("s0", "a1")
+    # sp+0x50 is just past the final digit. Even with the longest suffix,
+    # 19 digits, six commas and the sign, the buffer fits in this frame.
+    a.addiu("a1", "sp", 0x50)
     a.addiu("t0", "zero", 1)
-    a.beq("s2", "t0", "mo")
-    a.nop()
+    a.beq("a2", "t0", "monthly")
+    a.sb("zero", 0, "a1")
     a.addiu("t0", "zero", 2)
-    a.bne("s2", "t0", "out")
+    a.bne("a2", "t0", "amount")
     a.nop()
-    a.la("a1", "day")
-    a.b("cat")
-    a.nop()
-    a.label("mo")
-    a.la("a1", "mo_s")
-    a.label("cat")
-    a.move("a0", "s4")
-    a.call(STRCAT)
-    a.label("out")
-    a.move("a0", "s3")
-    a.move("a1", "s4")
-    a.call(HAN2ZEN)
-    a.move("v0", "s3")
-    for k, reg in enumerate(("s0", "s1", "s2", "s3", "s4")):
-        a.ld(reg, 0x120 + 8 * k, "sp")
-    a.ld("ra", 0x148, "sp")
+    for label, suffix in [("daily", b"\x81\x5eday"), ("monthly", b"\x81\x5emo")]:
+        a.label(label)
+        for i, ch in enumerate(suffix):
+            a.addiu("t0", "zero", ch)
+            a.sb("t0", i, "a1")
+        a.b("amount")
+        a.sb("zero", len(suffix), "a1")
+
+    a.label("amount")
+    a.bgez("a0", "positive")
+    a.move("t1", "a0")
+    a.dsubu("t1", "zero", "t1")
+    a.label("positive")
+    a.addiu("t0", "zero", 10)
+    a.label("group")
+    a.addiu("t7", "zero", 3)
+    a.label("digit")
+    a.dsrl32("t2", "t1", 0)
+    a.divu("t2", "t0")
+    a.dsrl("t3", "t1", 16)
+    a.andi("t3", "t3", 0xffff)
+    a.mflo("t4")
+    a.mfhi("t2")
+    a.sll("t2", "t2", 16)
+    a.addu("t3", "t2", "t3")
+    a.divu("t3", "t0")
+    a.dsll32("t4", "t4", 0)
+    a.andi("t1", "t1", 0xffff)
+    a.mflo("t5")
+    a.mfhi("t2")
+    a.sll("t2", "t2", 16)
+    a.addu("t1", "t2", "t1")
+    a.divu("t1", "t0")
+    a.dsll("t5", "t5", 16)
+    a.daddu("t4", "t4", "t5")
+    a.mflo("t1")
+    a.mfhi("t2")
+    a.daddu("t1", "t1", "t4")
+    a.addiu("t2", "t2", ord("0"))
+    a.addiu("a1", "a1", -1)
+    a.sb("t2", 0, "a1")
+    a.beq("t1", "zero", "prefix")
+    a.addiu("t7", "t7", -1)
+    a.bne("t7", "zero", "digit")
+    a.addiu("t2", "zero", ord(","))
+    a.addiu("a1", "a1", -1)
+    a.b("group")
+    a.sb("t2", 0, "a1")
+
+    a.label("prefix")
+    a.addiu("a1", "a1", -2)
+    a.addiu("t2", "zero", 0x81)
+    a.sb("t2", 0, "a1")
+    a.addiu("t2", "zero", 0x8f)
+    a.bgez("a0", "convert")
+    a.sb("t2", 1, "a1")
+    a.addiu("a1", "a1", -1)
+    a.addiu("t2", "zero", ord("-"))
+    a.sb("t2", 0, "a1")
+    a.label("convert")
+    a.jal(HAN2ZEN)
+    a.move("a0", "s0")
+    a.move("v0", "s0")
+    a.ld("s0", 0x58, "sp")
+    a.ld("ra", 0x60, "sp")
     a.jr("ra")
-    a.addiu("sp", "sp", 0x150)
-    data = [("minus", b"-\0"), ("yen", b"\x81\x8f\0"), ("fmt_d", b"%d\0"), ("fmt_c", b",%03d\0"),
-            ("mo_s", b"\x81\x5emo\0"), ("day", b"\x81\x5eday\0")]
-    blob = a.finish(data)
-    assert len(blob) <= END - BASE, (len(blob), END - BASE)
+    a.addiu("sp", "sp", 0x70)
+    blob = a.finish([])
+    if BASE + len(blob) > NARROW:
+        raise ValueError("Currency formatter overlaps the HUD helper")
     return blob
 
 
-DRAW = 0x1BB910                 # draw a text string at the current position
-H1 = 0x112B18                   # helper: draw the amount held in the game's number params (in 10,000s)
+DRAW = 0x1BB910
+H1 = 0x112B18
+WINDOW = 0x112AA8
+NARROW = 0x144990
+
+
+def narrow_amount():
+    """a0 is the HUD buffer and a1 is the original two-line option.
+
+    Only the temporary string changes. The converter emitted ￥, digits, ，
+    and possibly －, all two-byte glyphs. For 13+ cells, use alternate codes
+    at +0x1000. Where the game reserved two lines, longer values may also
+    wrap immediately after a comma, keeping the last nine digits together.
+    """
+    a = Asm(NARROW)
+    a.lbu("t0", 24, "a0")
+    a.move("t1", "a0")
+    a.beq("t0", "zero", "done")
+    a.lbu("t0", 0, "t1")
+    a.label("narrow")
+    a.addiu("t0", "t0", 0x10)
+    a.sb("t0", 0, "t1")
+    a.lbu("t0", 2, "t1")
+    a.bne("t0", "zero", "narrow")
+    a.addiu("t1", "t1", 2)
+    a.addiu("t0", "zero", 1)
+    a.bne("a1", "t0", "done")
+    a.dsubu("t0", "t1", "a0")
+    a.i(11, "t0", "t0", 33)  # sltiu t0, t0, 33 (at most 16 cells)
+    a.bne("t0", "zero", "done")
+    a.addiu("t2", "t1", -22)
+    # Make room for the two ASCII bytes of /n. Copy the NUL as well.
+    a.label("shift")
+    a.lbu("t0", 0, "t1")
+    a.sb("t0", 2, "t1")
+    a.bne("t1", "t2", "shift")
+    a.addiu("t1", "t1", -1)
+    a.addiu("t0", "zero", ord("/"))
+    a.sb("t0", 0, "t2")
+    a.addiu("t0", "zero", ord("n"))
+    a.sb("t0", 1, "t2")
+    a.label("done")
+    a.jr("ra")
+    a.nop()
+    blob = a.finish([])
+    if NARROW + len(blob) > END:
+        raise ValueError("HUD helper overlaps the next function")
+    return blob
 
 
 def money_window():
-    """0x112AF8: the funds display. Format the amount (s3) with the new routine and draw it."""
-    a = Asm(0x112AF8)
+    """Reuse the 0x70-byte drawing frame with space for the full amount."""
+    a = Asm(WINDOW)
+    a.addiu("sp", "sp", -0x70)
+    a.sd("ra", 0x60, "sp")
+    a.sd("s3", 0x48, "sp")
+    a.sd("t0", 0x50, "sp")
+    a.addiu("t1", "zero", -1)
+    # As in the original, any -1 coordinate keeps the current cursor.
+    a.beq("a0", "t1", "format")
+    a.move("s3", "a3")
+    a.beq("a1", "t1", "format")
+    a.nop()
+    a.beq("a2", "t1", "format")
+    a.nop()
+    a.call(0x1BE018)
+    a.label("format")
+    a.sb("zero", 24, "sp")  # shorter strings won't touch this byte
     a.move("a0", "s3")
     a.move("a1", "sp")
     a.jal(BASE)
     a.move("a2", "zero")
+    a.lbu("a1", 0x50, "sp")
+    a.jal(NARROW)
+    a.move("a0", "sp")
     a.jal(DRAW)
     a.move("a0", "sp")
-    a.b("epi")
-    a.ld("s0", 0x30, "sp")
-    a.labels["epi"] = 0x112C98
-    blob = a.finish([])
+    a.ld("s3", 0x48, "sp")
+    a.ld("ra", 0x60, "sp")
+    a.jr("ra")
+    a.addiu("sp", "sp", 0x70)
     assert a.pc() <= H1
-    return blob
+    return a.finish([])
+
 
 
 def helper():
@@ -236,24 +296,27 @@ def helper():
     a.nop()
     a.nop()
     a.mflo("t1")
-    a.addu("t1", "t1", "t2")
-    a.dsll32("a0", "t1", 0)
-    a.dsrl32("a0", "a0", 0)          # zero-extended amount in 10,000s
+    a.addu("a0", "t1", "t2")         # reconstruct the signed 32-bit input to div
     a.dsll("t4", "a0", 13)           # x 10000 = 8192 + 1024 + 512 + 256 + 16
     for sh in (10, 9, 8, 4):
         a.dsll("t5", "a0", sh)
         a.daddu("t4", "t4", "t5")
     a.move("a0", "t4")
     a.move("a1", "sp")
+    a.sb("zero", 24, "sp")
     a.jal(BASE)
     a.move("a2", "zero")
+    # The Dome and Capitol each cost ¥10,000,000,000 in Building Info.
+    a.move("a1", "zero")
+    a.jal(NARROW)
+    a.move("a0", "sp")
     a.jal(DRAW)
     a.move("a0", "sp")
     a.ld("ra", 0x48, "sp")
     a.jr("ra")
     a.addiu("sp", "sp", 0x50)
     blob = a.finish([])
-    assert a.pc() <= 0x112C94
+    assert a.pc() <= 0x112BA0  # c3_pad.STUBS
     return blob
 
 
@@ -279,7 +342,13 @@ def patch(elf):
         assert struct.unpack_from("<I", elf, f)[0] == expect, (hex(vaddr), hex(struct.unpack_from("<I", elf, f)[0]))
         elf[f:f + len(data)] = data
 
-    put(0x112AF8, money_window(), 0x16600007)            # bnez s3, ...
+    compact = narrow_amount()
+    elf[NARROW - DELTA:NARROW - DELTA + len(compact)] = compact
+    put(WINDOW, money_window(), 0x27BDFF90)
+    # The original HUD passed the two-line flag only above +99,999,999.
+    # Always allow the second line here, including for debts. Other panels
+    # keep their own flags. Short amounts still use the one-line path.
+    put(0x113e38, struct.pack("<I", 0x10000005), 0x14400005)
     h = helper()  # lands in the now unused tail of the old funds display code
     elf[H1 - DELTA:H1 - DELTA + len(h)] = h
 

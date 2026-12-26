@@ -32,8 +32,15 @@ from c3tex import tim_parse  # noqa: E402
 GAP = 2  # px the renderer adds after each glyph in fonts 0-2 (RAM 0x41F118, set at run time)
 KEEP_KANJI = "円年月日時分秒万億店号"  # used by number/date formatting in code-built strings
 FIRST_PAIR_CODE = 0x889F
+# Keep these codes separate from the saved-game pair map. The name-entry
+# font has its own table, so the keyboard's kanji are unaffected.
+NARROW_MAP = {19, 63, 68, 1074, 1085, 1096, 1110, 1115, 1119}
+NARROW_OFFSET = 0x1000
+NARROW_CHARS = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789￥，－‐"
 LATIN = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789!?.,-'&:;()%+#*/\"~¥…=×\u2014"
-CTRL = re.compile(r"/m(?:\([^)]*\))+|/k[A-Z]|/[A-Za-z][0-9]*|/[0-9]|%0?[0-9]*[sd]")  # /kA-/kV: wait codes take a letter
+# Breaks never take an argument. A number starting the next line still needs
+# glyph encoding. The /kA-/kV wait codes take a letter.
+CTRL = re.compile(r"/m(?:\([^)]*\))+|/k[A-Z]|/[nrNp]|/[A-Za-z][0-9]*|/[0-9]|%0?[0-9]*[sd]")
 
 
 def _codes():
@@ -233,7 +240,32 @@ def pair_ranking(corpus):
     return [p for p, _ in cnt.most_common() if all(c == " " or sjis(c) for c in p)]
 
 
-def build(elf, tf, sn, pairs, fonts=("small", "large", "talk"), max_pairs=None, pick=None):
+def narrow_label(text):
+    """Single-character map labels. Keep spaces at the normal advance."""
+    out = bytearray()
+    for ch in text:
+        if ch == " ":
+            out.append(32)
+        elif ch in NARROW_CHARS or ch == "-":
+            out += struct.pack(">H", sjis(ch) + NARROW_OFFSET)
+        else:
+            raise ValueError(f"Unsupported character in narrow label: {ch!r}")
+    return bytes(out)
+
+
+def _narrow(g, ch):
+    """Resample only horizontally. Blue on these pages is the transparent key."""
+    from PIL import Image
+    w, h = len(g[0]), len(g)
+    width = min(w, {"￥": 9, "－": 7, "，": 3, "1": 5}.get(ch, 7 if ch.isdigit() else round(w * 0.70)))
+    key = (0, 0, 255, 255)
+    im = Image.new("RGBA", (w, h))
+    im.putdata([px if px != key else (0, 0, 0, 0) for row in g for px in row])
+    px = im.resize((width, h), Image.Resampling.LANCZOS).load()
+    return [[key if px[x, y][3] < 100 else px[x, y][:3] + (255,) for x in range(width)] for y in range(h)]
+
+
+def build(elf, tf, sn, pairs, fonts=("small", "large", "talk"), max_pairs=None, pick=None, narrow=False):
     """Rebuild the three truefont fonts with kept glyphs + as many pairs as all fonts can hold.
     pick(p): optional code chooser (" " = the blank glyph); returns None to leave pair p out."""
     data = {f: font_glyphs(elf, tf, sn, f) for f in fonts}
@@ -301,6 +333,19 @@ def build(elf, tf, sn, pairs, fonts=("small", "large", "talk"), max_pairs=None, 
         for f in fonts:
             placed[f][code] = packers[f].add(imgs[f])
         mapping[p] = code
+    if narrow:
+        for f in fonts:
+            for ch in NARROW_CHARS:
+                c = sjis(ch)
+                alt = c + NARROW_OFFSET
+                if alt in placed[f] or c not in placed[f]:
+                    raise ValueError(f"Unexpected narrow glyph {f} {ch!r}")
+                # If a label is copied into a speech bubble, use the normal
+                # talk glyph. Keep room for all legacy pairs in that font.
+                pos = placed[f][c] if f == "talk" else packers[f].add(_narrow(kept[f][c], ch))
+                if pos is None:
+                    raise ValueError(f"No space for narrow {f} glyph {ch!r}")
+                placed[f][alt] = pos
     # write pages and tables
     for f in fonts:
         packers[f].store(tf)

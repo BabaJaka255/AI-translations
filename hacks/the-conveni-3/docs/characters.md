@@ -26,7 +26,7 @@ characters, so every voice has to stay short.
 - Example: ２号店を作りましょう。メニューの「新規出店」でできますよ♪
   → "Let's open Store #2! Use Open New Store.♪"
 
-UNSURE: whether A, B and C are separate angels or one angel with moods; the art should tell. Checking in the emulator.
+The graphics archive contains three distinct advisor sprites in `a38_00` through `a38_02`. The letters A, B and C are editorial shorthand for the three voices. The art alone does not establish their names or how the story relates them.
 
 ## System text
 - Neutral, short, title case for menu items and goals ("Reach ¥10 Billion in Total Sales").

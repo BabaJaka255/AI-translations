@@ -1,58 +1,64 @@
 # The Conveni 3: Corner the Market!
-An English translation of *The Conveni 3: Ano Machi o Dokusen seyo* (ザ・コンビニ3 ～あの町を独占せよ～, Hamster, PS2), a convenience-store business sim. All menus, the tutorial, the advisor angel, staff, events, scenario text and the map tickers are in English, plus the menu buttons, headers, memory card labels and the title screen subtitle. Money shows in yen with commas (¥230,000,000). Real chain names (LAWSON and others) are kept, and "conveni" is kept as the word for the stores (explained once in the tutorial).
 
-## Base game
-- Platform: PlayStation 2 (CD, SLPM-62322)
-- Required file: `Conveni 3, The - Ano Machi o Dokusen seyo (Japan).bin` (Redump), or a 2048-byte-sector ISO made from it
-- Size / header: bin 750,753,696 bytes (MODE2/2352); ISO 653,717,504 bytes
-- Redump bin CRC32: `2143FE1F` / SHA-1: `597f58e9bef568d7ab07273210c625fd0252386d`
-- ISO CRC32: `E2F31095` / SHA-1: `4fa209d0a691238593adcd4738096c5bd7c5fdcd`
-- Patched result (both patches give the same ISO): 656,054,272 bytes. CRC32: `FACA0293` / SHA-1: `83e7a6cbe6b670cc1e06aa31a7c56391844b2a49`
+**English fan translation · 0.9.8-beta · PlayStation 2**
 
-## How to apply
-Pick the patch that matches your image:
-- `patches/Conveni3_EN_v0.9.7-beta_RedumpBin.xdelta` for the Redump .bin
-- `patches/Conveni3_EN_v0.9.7-beta_ISO.xdelta` for an ISO made from that bin
+Run a chain of convenience stores in *The Conveni 3: Ano Machi o Dokusen seyo* (ザ・コンビニ3 ～あの町を独占せよ～). The translation keeps the word *conveni*, real chain and product names such as LAWSON and Karaage-kun, and prices in yen.
 
-Use xdelta UI, Delta Patcher, or the command line:
+## Apply the patch
+
+Use your own clean Japanese disc image (SLPM-62322). **Choose one patch** by the format of your input. Both produce a playable ISO. Start from the Japanese image even if you used an earlier beta.
+
+| Input | Bytes | CRC32 | Download |
+|---|---:|---|---|
+| Redump BIN, MODE2/2352 | 750,753,696 | `2143FE1F` | [BIN patch](patches/Conveni3_EN_v0.9.8-beta_RedumpBin.xdelta) |
+| ISO, 2048-byte sectors | 653,717,504 | `E2F31095` | [ISO patch](patches/Conveni3_EN_v0.9.8-beta_ISO.xdelta) |
+
+The Redump filename is `Conveni 3, The - Ano Machi o Dokusen seyo (Japan).bin`. Check the SHA-1 if you are unsure which image you have.
+
+| Image | SHA-1 |
+|---|---|
+| Japanese BIN | `597f58e9bef568d7ab07273210c625fd0252386d` |
+| Japanese ISO | `4fa209d0a691238593adcd4738096c5bd7c5fdcd` |
+| English ISO | `1c0fd473edd90fc01209ca04bdbcca5ef4760c10` |
+
+Use an xdelta3 patcher or run this command with the paths to your image and the matching patch. Choose a new output filename.
+
+```sh
+xdelta3 -d -B 1073741824 -s "your-image.bin" "patches/Conveni3_EN_v0.9.8-beta_RedumpBin.xdelta" "Conveni3-EN.iso"
 ```
-xdelta3 -d -B 1073741824 -s "<your image>" "<patch>.xdelta" "Conveni3-EN.iso"
-```
-`-B` lets xdelta read the whole source image; GUI patchers handle this themselves. Play the resulting .iso in PCSX2 or with your usual loader.
 
-## Status and testing
-Version 0.9.7-beta.
+For a clean ISO, use `your-image.iso` and `patches/Conveni3_EN_v0.9.8-beta_ISO.xdelta` in the same command. The English ISO is **656,054,272 bytes**, CRC32 `2077C5C6`. Open the resulting ISO in PCSX2 or your usual loader.
 
-Both deltas produced the same ISO. All 15,101 translated CN3 locations passed. The three revised clock routines passed all 24 hours in instruction tests. This beta still needs PCSX2 and physical memory-card tests.
+## What changed in 0.9.8
 
-- **Emulator:** tested in PCSX2: boot, title, tutorial, menus, store setup, map, Store Status, tickers, clerk and fixture panels. Every text slot is checked by the build for length and missing glyphs.
-- **Playtests:** the project lead played the betas in an emulator and sent three rounds of feedback, which led to v0.9.1 to v0.9.6. **Not tested on real hardware.**
-- The Clerk Info changes in v0.9.5 and v0.9.6 were checked in the built files but not seen on screen.
-- **Not every random event popup was seen in play.**
-- Both patches were re-applied to clean images before publishing and give the result hashes above.
+- The name keyboard opens on the Latin alphabet. R1 and R2 move between character sets. The confirmation bar uses proportional lettering, including the choices for formatting and saving.
+- Both tutorials keep the directions and the button prompt together. Dialogs such as the missing-license warning now show the lines that English spaces could hide.
+- Phone messages wait for confirmation after you pick up. You can still miss a call. The Daily Report keeps word spacing when it combines lines.
+- The Trophy Room header, previously missed shopper names, scenario text, staff histories, shelf labels and fixture descriptions received a second pass.
+- The patch redraws signs in 140 event images, along with store fixtures, the advertising menu, ending screens and title-screen sale banners. The store-hours editor shows 12 at midnight and noon.
+- The map fits longer place names and prices. Funds keep all digits and commas, including very large negative balances.
 
-Known issues:
-- Signs and posters drawn inside event pictures stay in Japanese, as does the ザ・コンビニ 3 logo.
-- Some long staff names are shortened (for example "Family G.") to fit the staff panels.
-- A few of the angel's tips that show as two short bubbles still move on by themselves.
+## Saves and testing
 
-## Build on this
-Full source is in [`src/`](src/BUILD.md): the build and insertion tools, the `rhtk` toolkit, the script (Japanese and English, one entry per string, edited through TSV files), texture edits and the font used for the speech-bubble letters. One command builds the English ISO from your own disc. The build was **verified byte for byte**: a fresh copy rebuilt the same patched ISO, and the ISO patch re-encoded identically. Formats, code changes, addresses and box sizes are in [`docs/ENGINE_NOTES.md`](docs/ENGINE_NOTES.md), the glossary in [`docs/`](docs/), screenshots and text previews in [`docs/images/`](docs/images/), and how it was made in [`DEVLOG.md`](DEVLOG.md).
+Keep a backup of your memory card. A 0.9.7-beta campaign and a campaign saved during 0.9.8 testing both loaded after restarting PCSX2. The patch keeps the existing save ID and letter-pair codes. A save can contain its own copies of names, reports and scenario text, so an existing campaign can retain old wording. Start a new scenario to see all script changes.
 
-## About AI use
-This project was made with substantial help from Claude (Anthropic). Claude did the reverse engineering (archives, compression, file checksums, fonts), the code and data changes (letter-pair glyphs, word wrap, yen formatting, redrawn textures and fonts), and the translation of the script. The human project lead chose the game, supplied their own disc image, approved the glossary and title, played the betas and reported what needed fixing.
+Testing used **PCSX2 2.8.2** and a separate virtual memory card. It covered starting a chain, formatting a test card, entering a name, hiring staff, opening a store, answering calls, viewing reports, saving and loading. Some less common screens were tested by selecting specific records or setting unlock flags in emulator memory. These checks do not represent a complete playthrough or testing on a physical PS2.
 
-## License
-Code, tools and docs made for this project: MIT. Translation text and new art: CC BY 4.0. Inter (in `src/tools/fonts/`) is under the SIL Open Font License 1.1, included next to it. Extracted game material (original script, screenshots) remains the property of its rights holders and is included for research and modding.
+The Japanese series logo, some brand marks, decorative product packaging and the original Japanese input characters remain. A few long staff names use surnames or initials to fit beside the status icons. If you spot an untranslated message or a clipped line, the scenario, menu path, screenshot and version used to start the save are particularly useful.
 
-## Credits
-- Direction, glossary approval and playtesting: the project lead
-- Translation and hacking: Claude (Anthropic)
-- Tools: PCSX2, xdelta3
-- Speech-bubble Latin letters drawn from Inter (SIL Open Font License)
-- Original game: *The Conveni 3* © Hamster / Masterpiece. This is an unofficial fan translation. Please share the patch, not the game.
+## Build and audit
+
+See the [build instructions](src/BUILD.md), [technical notes](docs/ENGINE_NOTES.md), [glossary](docs/glossary.md) and [development log](DEVLOG.md). The [earlier screenshots](docs/images/) document previous betas. The source includes the translation tables, font and artwork tools, disc builder, a layout preview and tests that read the finished ISO.
+
+## Credits and license
+
+The project lead chose the game and English title, supplied the disc, approved the glossary, playtested the betas and reported problems. Claude (Anthropic) carried out the original reverse engineering, tools and translation. Codex (OpenAI) assisted with the follow-up audits, translation edits, artwork, code fixes and testing. Tools include PCSX2, xdelta3 and Unicorn.
+
+Project code, tools and documentation use the MIT license. Translation text and new art use CC BY 4.0. Inter, used for the speech-bubble lettering, is distributed under the [SIL Open Font License 1.1](src/tools/fonts/Inter-LICENSE.txt). Original game material, including the Japanese script and screenshots, remains the property of its rights holders. *The Conveni 3* © Hamster / Masterpiece. This is an unofficial fan project. Please distribute only the patches.
 
 ## Changelog
+
+- **0.9.8-beta** (2026-12-26) — Fix missing dialog lines, reports, button spacing and long amounts. Revise tutorials, scenario goals, names and event artwork. Add save compatibility checks and instruction tests.
 - **0.9.7-beta** (2026-12-23) — Translate preset layout names, save title and fallback labels. Show 12 at noon and midnight.
 - **0.9.6 beta:** Clerk career lines read "Moved to #2" and "Moved to Main (buyout)"; the Japanese ditto mark (〃) is gone.
 - **0.9.5 beta:** Clerk Info age line is "22, M" so it fits; career line reads "Joined your Main".
