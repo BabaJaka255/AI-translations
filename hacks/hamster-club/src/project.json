@@ -18,7 +18,10 @@
     "patches/hacks.ips",
     "patches/roomlabels.ips",
     "patches/banners.ips",
-    "patches/contest.ips"
+    "patches/contest.ips",
+    "patches/scenes.ips",
+    "patches/animations.ips",
+    "patches/prints.ips"
   ],
   "blocks": [
     {
@@ -164,6 +167,94 @@
         ],
         [
           "0xdad1",
+          16
+        ],
+        [
+          "0xdb51",
+          16
+        ],
+        [
+          "0xdbd1",
+          16
+        ],
+        [
+          "0xdc51",
+          16
+        ],
+        [
+          "0xdcd1",
+          16
+        ],
+        [
+          "0xdd51",
+          16
+        ],
+        [
+          "0xddd1",
+          16
+        ],
+        [
+          "0xde51",
+          16
+        ],
+        [
+          "0xded1",
+          16
+        ],
+        [
+          "0xdf51",
+          16
+        ],
+        [
+          "0xdfd1",
+          16
+        ],
+        [
+          "0xe051",
+          16
+        ],
+        [
+          "0xe0d1",
+          16
+        ],
+        [
+          "0xe151",
+          16
+        ],
+        [
+          "0xe1d1",
+          16
+        ],
+        [
+          "0xe251",
+          16
+        ],
+        [
+          "0xe2d1",
+          16
+        ],
+        [
+          "0xe351",
+          16
+        ],
+        [
+          "0xe3d1",
+          16
+        ],
+        [
+          "0xe451",
+          16
+        ],
+        [
+          "0xe4d1",
+          16
+        ],
+        [
+          "0xe551",
+          16
+        ],
+        [
+          "0xe5d1",
           16
         ]
       ],
@@ -358,10 +449,14 @@
           "0x2005",
           16,
           8
+        ],
+        [
+          "0x1FF5",
+          16
         ]
       ],
       "box": {
-        "max_chars": 8,
+        "max_chars": 6,
         "max_lines": 1
       }
     },
@@ -536,7 +631,7 @@
         {
           "at": "0x6819",
           "len": 21,
-          "max": 21,
+          "max": 17,
           "hl": [
             "0x67FD"
           ],
@@ -547,7 +642,7 @@
         {
           "at": "0x682E",
           "len": 21,
-          "max": 21,
+          "max": 18,
           "hl": [
             "0x680B"
           ],
@@ -558,12 +653,12 @@
         {
           "at": "0x6843",
           "len": 17,
-          "max": 17
+          "max": 13
         },
         {
           "at": "0x6854",
           "len": 17,
-          "max": 17,
+          "max": 13,
           "hl": [
             "0x67E1"
           ],
@@ -744,6 +839,17 @@
           "a": [
             "0x4B75"
           ]
+        },
+        {
+          "at": "0x56CC",
+          "len": 13,
+          "max": 18,
+          "hl": [
+            "0x5668"
+          ],
+          "a": [
+            "0x5671"
+          ]
         }
       ],
       "box": {
@@ -840,7 +946,7 @@
         {
           "at": "0x3CCBB",
           "len": 16,
-          "max": 16,
+          "max": 13,
           "hl": [
             "0x3CC3A"
           ],
@@ -851,7 +957,7 @@
         {
           "at": "0x3CCCB",
           "len": 16,
-          "max": 16,
+          "max": 13,
           "hl": [
             "0x3CE56"
           ],
@@ -862,7 +968,7 @@
         {
           "at": "0x3CCDB",
           "len": 4,
-          "max": 4,
+          "max": 6,
           "hl": [
             "0x3CC85",
             "0x3CEE7"
@@ -1610,7 +1716,7 @@
         {
           "at": "0x31152",
           "len": 8,
-          "max": 10,
+          "max": 7,
           "hl": [
             "0x310BE"
           ],
@@ -1632,7 +1738,7 @@
         {
           "at": "0x3115D",
           "len": 8,
-          "max": 8,
+          "max": 7,
           "hl": [
             "0x310F0"
           ],
@@ -1731,7 +1837,7 @@
         {
           "at": "0x3194A",
           "len": 17,
-          "max": 17,
+          "max": 16,
           "hl": [
             "0x3187A"
           ],
@@ -1742,7 +1848,7 @@
         {
           "at": "0x3195B",
           "len": 15,
-          "max": 18,
+          "max": 15,
           "hl": [
             "0x31888"
           ],
@@ -1753,7 +1859,7 @@
         {
           "at": "0x3196A",
           "len": 9,
-          "max": 18,
+          "max": 15,
           "hl": [
             "0x31896"
           ],
@@ -1764,7 +1870,7 @@
         {
           "at": "0x31973",
           "len": 14,
-          "max": 18,
+          "max": 17,
           "hl": [
             "0x318BC"
           ],
@@ -1775,7 +1881,7 @@
         {
           "at": "0x31981",
           "len": 13,
-          "max": 18,
+          "max": 17,
           "hl": [
             "0x318CA"
           ],
@@ -1786,7 +1892,7 @@
         {
           "at": "0x3198E",
           "len": 18,
-          "max": 18,
+          "max": 17,
           "hl": [
             "0x318D8"
           ],
@@ -1808,7 +1914,7 @@
         {
           "at": "0x319AC",
           "len": 22,
-          "max": 22,
+          "max": 18,
           "hl": [
             "0x318F6"
           ],
@@ -1819,7 +1925,7 @@
         {
           "at": "0x31B14",
           "len": 22,
-          "max": 22,
+          "max": 18,
           "hl": [
             "0x31AAF"
           ],
@@ -1863,7 +1969,7 @@
         {
           "at": "0x31E31",
           "len": 7,
-          "max": 7,
+          "max": 10,
           "hl": [
             "0x31DDE"
           ],
@@ -1946,7 +2052,7 @@
         {
           "at": "0x32D7E",
           "len": 22,
-          "max": 22,
+          "max": 18,
           "hl": [
             "0x3298A",
             "0x32C84"
@@ -1990,6 +2096,17 @@
           "at": "0x32DC0",
           "len": 18,
           "max": 18
+        },
+        {
+          "at": "0x3116B",
+          "len": 10,
+          "max": 10,
+          "hl": [
+            "0x31109"
+          ],
+          "a": [
+            "0x31112"
+          ]
         }
       ],
       "box": {
@@ -2577,15 +2694,6 @@
       "notes": "sound-effect lettering, trick 18"
     },
     {
-      "name": "trick19_16C000",
-      "png": "gfx/edit/art/trick19_16C000.png",
-      "offset": "0x16C000",
-      "format": "2bpp_gb",
-      "count": 128,
-      "order": "linear",
-      "notes": "sound-effect lettering, trick 19"
-    },
-    {
       "name": "trick20_13E7F0",
       "png": "gfx/edit/art/trick20_13E7F0.png",
       "offset": "0x13E7F0",
@@ -2827,15 +2935,6 @@
       "count": 174,
       "order": "obj8x16",
       "notes": "sound-effect lettering, trick 55"
-    },
-    {
-      "name": "trick57_17C000",
-      "png": "gfx/edit/art/trick57_17C000.png",
-      "offset": "0x17C000",
-      "format": "2bpp_gb",
-      "count": 142,
-      "order": "obj8x16",
-      "notes": "sound-effect lettering, trick 57"
     },
     {
       "name": "trick58_138F30",

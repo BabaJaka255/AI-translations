@@ -9,8 +9,8 @@ Authoring format, one entry per line:  NNNN<TAB>text
   M:menu       a menu only (a leading ¶ is kept)
   =raw         exact en text, no wrapping (rhtk syntax)
 Pages are word-wrapped to 18 columns and 2 lines; overflow continues on a
-new page (<wait><clr>). Line 2 uses column 18 only for punctuation (the
-"press A" icon blinks there). A sentence that would run off a page but fits
+new page (<wait><clr>). Reserve the last column of line 2 for punctuation
+above the blinking triangle. A sentence that would run off a page but fits
 on one page starts a new page; sentences that still run over are printed as
 warnings so they can be reworded. Text after ／ must fit on its line.
 Menu labels: 8 columns in a 2-column row, 17 alone.
@@ -24,14 +24,16 @@ import re
 import sys
 
 W, LINES = 18, 2
-# The blinking "press A" icon sits over the last column of line 2, so line 2
-# only uses column 18 for punctuation (the Japanese script does the same).
-PUNCT = '.,!?…"\''
+# Keep a margin for the blinking triangle at the bottom of the box.
+# A comma has a descender in the last row and needs a clear column.
+PUNCT = '.!?…"\''
 
 
 def fits(line: int, end: int, word: str) -> bool:
     """Can a word ending at column `end` go on this line of the page?"""
     return end <= W - 1 or (end == W and (line % LINES == 0 or word[-1] in PUNCT))
+
+
 NAME_W = {"0": 8, "1": 8, "2": 5, "3": 8, "4": 0, "5": 0}
 MARK = {"／": "<br>", "‖": "<wait><clr>", "⏎": "<wait>", "¶": "<clr>"}
 
@@ -120,9 +122,13 @@ def wrap(text: str, start_line: int = 0) -> str:
 
 
 def menu(spec: str) -> str:
+    if spec.count("/") >= LINES:
+        raise ValueError(f"too many menu rows: {spec!r}")
     rows = []
     for row in spec.split("/"):
         cols = [c.strip() for c in row.split("|")]
+        if len(cols) > 2:
+            raise ValueError(f"too many menu columns: {row!r}")
         limit = 8 if len(cols) == 2 else 17
         for c in cols:
             if width(c) > limit:
@@ -144,33 +150,54 @@ def build(src: str) -> str:
     return wrap(text, start) + (menu(m) if m else "")
 
 
-def main(path: str, script: str = "script/events.json"):
-    s = json.load(open(script, encoding="utf-8"))
-    by = {e["id"][-4:]: e for e in s["entries"]}
-    n = 0
-    for ln in open(path, encoding="utf-8"):
-        ln = ln.rstrip("\n")
+def fill(entries, lines):
+    """Require a unique translation for each message, even on a rebuild."""
+    by = {e["id"][-4:]: e for e in entries}
+    if len(by) != len(entries):
+        raise ValueError("duplicate event IDs in the JSON script")
+    control = {k for k, e in by.items() if e["jp"] in ("<clr>", "<clr><name 05>")}
+    seen = set()
+    for i, ln in enumerate(lines, start=1):
+        ln = ln.rstrip("\r\n")
         if not ln.strip() or ln.startswith("#"):
             continue
-        key, _, src = ln.partition("\t")
+        key, sep, src = ln.partition("\t")
+        if not sep or not src.strip() or key not in by or key in control:
+            raise ValueError(f"line {i}: invalid message or event ID {key!r}")
+        if key in seen:
+            raise ValueError(f"line {i}: repeated event {key}")
+        seen.add(key)
         try:
             WARN.clear()
-            by[key]["en"] = build(src)
-        except ValueError as ex:
-            sys.exit(f"{key}: {ex}")
+            text = build(src)
+            slots = r"<name \d{2}>"
+            if not text.strip() or re.findall(slots, text) != re.findall(slots, by[key]["jp"]):
+                raise ValueError("empty translation or changed name slots")
+            by[key]["en"] = text
+        except (ValueError, KeyError) as ex:
+            raise ValueError(f"{key}: {ex}") from ex
         for w in WARN:
             print(f"{key}: {w}")
-        n += 1
-    # entries that are only control codes need no translation
-    jp_chars = re.compile(r"[぀-ヿ㐀-鿿・]")
-    for e in s["entries"]:
-        if not e["en"] and not jp_chars.search(re.sub(r"<[^>]*>", "", e["jp"])):
-            e["en"] = e["jp"].replace("　", " ")
-            n += 1
-    with open(script, "w", encoding="utf-8") as f:
+    missing = by.keys() - control - seen
+    if missing:
+        raise ValueError(f"missing event translations: {', '.join(sorted(missing))}")
+    for key in control:
+        by[key]["en"] = by[key]["jp"]
+    return len(seen), len(control)
+
+
+def main(path: str, script: str = "script/events.json"):
+    with open(script, encoding="utf-8") as f:
+        s = json.load(f)
+    with open(path, encoding="utf-8") as f:
+        try:
+            written, controls = fill(s["entries"], f)
+        except ValueError as ex:
+            sys.exit(str(ex))
+    with open(script, "w", encoding="utf-8", newline="\n") as f:
         json.dump(s, f, ensure_ascii=False, indent=1)
         f.write("\n")
-    print(f"{n} entries filled")
+    print(f"{written} authored messages, {controls} control-only entries")
 
 
 if __name__ == "__main__":

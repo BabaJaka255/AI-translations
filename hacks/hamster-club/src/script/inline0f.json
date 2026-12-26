@@ -98,8 +98,8 @@
    "pointers": [],
    "jp": "えさがまったくありません。",
    "en": "No food left.",
-   "notes": "Food screen message box wraps at 13 columns.",
-   "max_chars": 16
+   "notes": "The nutrition panel starts at column 15. Only 13 visible cells follow the left margin.",
+   "max_chars": 13
   },
   {
    "id": "inline0f_0010",
@@ -107,9 +107,9 @@
    "length": 16,
    "pointers": [],
    "jp": "　おおめ　ふつう　すくなめ",
-   "en": " Big Avg Tiny",
-   "notes": "Portion menu in the 13-column box; the cursor stops at columns 1, 5 and 9.",
-   "max_chars": 16
+   "en": " Big Med Tiny",
+   "notes": "Three portions. Keep cursor positions at 0, 4 and 8.",
+   "max_chars": 13
   },
   {
    "id": "inline0f_0011",
@@ -117,9 +117,9 @@
    "length": 4,
    "pointers": [],
    "jp": "のこり：",
-   "en": "Left",
-   "notes": "",
-   "max_chars": 4
+   "en": "Stock:",
+   "notes": "13 columns shared with a space and a six-letter amount. See make_hacks.py at 0x3CF1F.",
+   "max_chars": 6
   },
   {
    "id": "inline0f_0012",
@@ -277,7 +277,7 @@
    "length": 10,
    "pointers": [],
    "jp": "よろこんでいます。",
-   "en": "It's glad.",
+   "en": "So happy!",
    "notes": "",
    "max_chars": 10
   },
@@ -377,7 +377,7 @@
    "length": 10,
    "pointers": [],
    "jp": "よろこんでいます。",
-   "en": "It's glad.",
+   "en": "So happy!",
    "notes": "",
    "max_chars": 10
   },
@@ -507,7 +507,7 @@
    "length": 12,
    "pointers": [],
    "jp": "ハムスター／さいだい：",
-   "en": "Hamster max:",
+   "en": "Hamsters:",
    "notes": "",
    "max_chars": 12
   },
@@ -517,7 +517,7 @@
    "length": 12,
    "pointers": [],
    "jp": "　アイテム／さいだい：",
-   "en": "   Item max:",
+   "en": "   Items:",
    "notes": "",
    "max_chars": 12
   },
@@ -527,8 +527,8 @@
    "length": 10,
    "pointers": [],
    "jp": "そうじしていません",
-   "en": "Uncleaned",
-   "notes": "52 and 53 share one length byte: keep both at 10 or less.",
+   "en": "Not done",
+   "notes": "Cleaned this week is a separate flag from cage condition. Shares the 10-byte length with 53.",
    "max_chars": 10
   },
   {
@@ -727,7 +727,7 @@
    "length": 6,
    "pointers": [],
    "jp": "ポイント：",
-   "en": "Pts.:",
+   "en": "Pts:",
    "notes": "",
    "max_chars": 6
   },

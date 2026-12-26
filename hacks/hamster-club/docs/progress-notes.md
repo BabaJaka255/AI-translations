@@ -1,4 +1,9 @@
-# Progress
+# Early progress notes
+
+This is the original working checklist. The [development log](../DEVLOG.md)
+and [build guide](../src/BUILD.md) cover v0.14. The three apparent single
+glyphs below were verified as scene headers. The current script has 462
+event records. See [engine notes](ENGINE_NOTES.md) for the other text systems.
 
 | Phase | Status | Notes |
 |---|---|---|

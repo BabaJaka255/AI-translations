@@ -1,59 +1,52 @@
 # Hamster Club
-An English translation of *Hamster Club* (ハムスター倶楽部, Jorudan, 1999), a hamster-raising sim for the Game Boy Color. The patch covers:
-* the whole story and event script (465 messages), with an English font;
-* English name entry for you, your hamsters and your cages, with a choice of honorific (-san, -kun, -chan or none) that the shop staff use;
-* all menus and care screens: home menu, status, stats, lineage, tricks, habits, items, food, cages, schedule, weekly report and the save prompt;
-* all eight contests: announcers, rival names, title banners, help screens, judges' scores and results boards;
-* artwork lettering redrawn in English: the title logo, boot and copyright screens, event banners and the sound effects in 60 trick animations.
 
-Japanese honorifics are kept on purpose. The game caps names at 8 letters, so a few long names are shortened (for example ジョセフィーヌ is "Josefine").
+[Download the v0.14 English patch](patches/HamsterClub_EN_v0.14.bps) for *Hamster Club* (ハムスター倶楽部, Jorudan, 1999). This is a test build for both the original Game Boy and Game Boy Color.
 
-## Base game
-- Platform: Game Boy Color (GB/GBC dual mode)
-- Required file: Hamster Club (Japan), header title `HAMSTERCLUBAJNJ`. Not yet compared against the No-Intro DAT.
-- Size / header: 2,097,152 bytes (2 MiB), no header. Header and global checksums are correct.
-- CRC32: `8A4D86A0` / SHA-1: `6ab81c4dec3263502a1781b600218285836c5302`
-- Patched result: 4,194,304 bytes (expanded to 4 MiB for the English text). CRC32: `AAF0B9A1` / SHA-1: `66cfecc5bd4b62947e089a513466574aec134012`
+## How to play
 
-## How to apply
-1. Get `patches/HamsterClub_EN_v0.13.bps`.
-2. Apply it to a copy of the ROM with Floating IPS (Flips), beat, or Rom Patcher JS. BPS checks the source checksum, so a different dump is refused.
-3. The result is 4 MiB; that is expected. Play it in an accurate GBC emulator or on a flash cart.
+1. Start with your own unmodified Japanese game, even if you have played an earlier English version. Keep a backup of your battery save.
+2. Apply `HamsterClub_EN_v0.14.bps` to a copy using Floating IPS, beat or Rom Patcher JS. BPS checks the source checksum.
+3. Open the resulting 4 MiB game in your emulator or on a compatible flash cart. The extra space holds the English text. Use the game's Save and Continue features when changing versions. An emulator save state can contain old script addresses.
 
-## Status and testing
+| File | Bytes | CRC32 | SHA-1 |
+|---|---:|---|---|
+| *Hamster Club (Japan)*, no copier header | 2,097,152 | `8A4D86A0` | `6ab81c4dec3263502a1781b600218285836c5302` |
+| v0.14 English | 4,194,304 | `6E310549` | `6cac6f188c6d69ebb94856c7ac9012e16e7566d0` |
 
-**Audit update, 2026-12-23.** The revised bean labels were checked in an emulator. The other testing limits below still apply.
+The cartridge title is `HAMSTERCLUBAJNJ`. The source checksums are from the project lead's dump.
 
-Version 0.13, a **test build**.
+## Translation
 
-- **Emulator only:** played in PyBoy (headless, CGB mode). A fresh game was played through week 3 (intro, naming, shop, room, cage care, schedule, weekly report, contest entry). All eight contests were reached through RAM pokes and checked from screenshots.
-- **Not tested on real hardware or a flash cart.**
-- **Not played start to finish.** The birth event has not been seen, and the Breeders' Cup versions of the contests have not been played (they use the same screens as the HAM'S Cup ones).
-- The lead played builds in their own emulator and reported the contest problems fixed in v0.10.
-- The patch was re-applied to a clean copy of the ROM before publishing and matches the build hashes above.
+- The story, shop conversations, weekly events, care menus, reports, training, schedules, hamster status and lineage are in English.
+- You can name yourself, your hamsters and their cages. Choose *-san*, *-kun*, *-chan* or no honorific. The game stores eight letters per name. Josephine appears as **Josefine** in the contest list, and Oscar-kun becomes **Oscar** in the name box.
+- All eight contests have English titles, help, commentary and results. For the player-controlled Monkey Bars event, tap **B on the left** and **A on the right** in time with the gauge. In Wheel Race, tap **A or B** to run.
+- Learn at least one trick before entering the Lovely Contest or Pretty Cup. Leapfrog results show the full distance in meters, such as `0.7667 m`.
+- The artwork includes separate title screens for both systems, care and story illustrations, contest signs, animated trick lettering and Game Boy Printer pictures.
+- For a link check, place one hamster in the breeding cage in each game. Connect the two games and have **one player** press A.
 
-Known issues:
-- Some sound-effect words in the redrawn art are loose choices (for example CHI, WAG, RUB) and may change after review.
-- Tricks 19 and 57 keep their original sweat and pain marks; two bits of lettering in tricks 84 and 85 never appeared in testing and were left alone.
+## Testing and limits
 
-## Build on this
-Full source is in [`src/`](src/BUILD.md): the build tools, the `rhtk` toolkit, the script (Japanese and English, one entry per string), tables, original and edited graphics, and the emulator save states the art tools use. One command rebuilds the patch, and the published BPS was **verified byte for byte** from a clean copy. Engine details (encoding, bytecode, hooks, addresses, free space) are in [`docs/ENGINE_NOTES.md`](docs/ENGINE_NOTES.md), the glossary and voice sheet in [`docs/`](docs/), and the full story of how it was made in [`DEVLOG.md`](DEVLOG.md).
+v0.14 was rebuilt from the clean game, then rebuilt again with the generated art and patch inputs recreated. Both builds produced the same BPS. The repository's copy of Rom Patcher JS also reproduced the game above.
 
-## About AI use
-This project was made with substantial help from Claude (Anthropic). Claude did the reverse engineering of the text engine and graphics, all of the ROM-hacking code (font, text relocation, name entry, contest screens), the translation of the whole script, and the English redraw of the baked-in artwork. The human project lead chose the game, supplied their own cartridge dump, approved the glossary and character voices, made wording calls (such as "Heal" in the shop) and reported bugs from play.
+- Fresh games in PyBoy covered both display modes, name entry, shopping, feeding, cleaning, weekly progression, learning tricks, illness, death, adopting a replacement and continuing from a battery save. mGBA and SameBoy also loaded a save from this test. A v0.13 battery save with a custom cage name continued in both display modes. Names already stored in a save are unchanged.
+- Separate emulator tests used controlled starting states and RAM changes to check rare messages, birth, old age, all 26 shop and gift name templates, nine weights, the food menu and all eight contests in both cups through results and the return to the room. All 88 trick animations returned to judging.
+- Two linked SameBoy instances exercised the friendship and fighting outcomes. A simulated printer checked all 88 pictures, including the 23 that have no lettering, three ink levels and a disconnected-printer error.
 
-## License
-Code, tools and docs made for this project: MIT. Translation text and new art: CC BY 4.0. Extracted game material (original script, ripped graphics, save states) remains the property of its rights holders and is included for research and modding.
+**Still unverified** are a complete playthrough of every story branch, all ranks and results, a physical cartridge or flash cart, a real link cable and a real printer. Several sound effects have very little space and use short English equivalents. If you spot a problem, a screenshot and the week, menu or trick name will help locate it.
 
-## Credits
-- Direction, review and bug reports: the project lead
-- Translation, ROM hacking and art redraw: Claude (Anthropic)
-- Tools: PyBoy (emulation for screenshots and VRAM), Pillow
-- Original game: *Hamster Club* © 1999 Jorudan / Medetai / Aoba Shuppan. This is an unofficial fan translation. Please share the patch, not patched ROMs.
+## Source and credits
+
+See [build and test instructions](src/BUILD.md), [engine notes](docs/ENGINE_NOTES.md), [glossary](docs/glossary.md), [character voices](docs/characters.md) and the [development log](DEVLOG.md).
+
+The human project lead chose the game, supplied the dump, approved the glossary and voices, made wording decisions and reported bugs. Claude (Anthropic) did the original reverse engineering, code, translation and lettering. OpenAI Codex handled the follow-up audits, script revisions, additional artwork and regression tests. Tools include the bundled `rhtk`, Pillow, PyBoy, SameBoy and mGBA.
+
+Code, tools and documentation made for this project are MIT licensed. Translation text and new art are CC BY 4.0. Extracted game material remains the property of the rights holders. *Hamster Club* © 1999 Jorudan / Medetai / Aoba Shuppan. This is an unofficial fan translation. Please distribute the patch only.
 
 ## Changelog
-- **0.13** (2026-12-23) — Use LookBean and CuteBean consistently in the event, inventory and shop lists. SilkBean still affects coat quality.
-- **0.12:** All Japanese lettering in the artwork is now English: title logo, boot and copyright screens, the ACCIDENT banner and its BIRTH/DEATH/ACCIDENT/SICK/ESCAPE labels, the cough marks in the illness picture, and the sound effects in 60 trick animations.
-- **0.11:** Last leftover line translated (vacuum accident in the "Outside" cage); contest result box lines; the four sports events named Snack, Bars, Seeds and Wheel everywhere; the shop's heal option is "Heal".
-- **0.10:** Contest screens fixed: event titles, contestant lines, judges' scores, Leapfrog results, Seed Catch score bar, results boards, the Pretty Cup's goodbye line.
-- **0.9:** First complete test build.
+
+- **0.14** (2026-12-26) — Restored missing names, weight and old-age text, revised dialogue and contest controls, moved the blinking prompt clear of text, and fixed stock and printer labels. Localized the monochrome title, additional story and contest artwork, missed animation poses and 65 printer pictures. Added build, gameplay, screen, trick and printer checks.
+- **0.13** (2026-12-23) — Standardized LookBean and CuteBean in events, inventory and shop lists. SilkBean affects coat quality.
+- **0.12** — Redrew the color title, boot and copyright art, weekly event banners and labels, cough marks and lettering in 60 tricks.
+- **0.11** — Translated the vacuum accident, adjusted result boxes, standardized the four sports labels and renamed the shop treatment option Heal.
+- **0.10** — Corrected event names, contestant lines, scoring, result boards and the Pretty Cup farewell.
+- **0.9** — First complete test build.

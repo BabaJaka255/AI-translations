@@ -38,7 +38,7 @@
    "pointers": [],
    "jp": "サウンドテスト",
    "en": "Sound test",
-   "notes": "3-6 are a debug menu.",
+   "notes": "3-6 are part of the debug menu.",
    "max_chars": 10
   },
   {
@@ -47,9 +47,9 @@
    "length": 8,
    "pointers": [],
    "jp": "イべントテスト",
-   "en": "Event test",
-   "notes": "",
-   "max_chars": 10
+   "en": "Events",
+   "notes": "The event number starts at column 11. Leave column 10 blank.",
+   "max_chars": 7
   },
   {
    "id": "inline0c_0005",
@@ -69,7 +69,7 @@
    "jp": "エンディング",
    "en": "Ending",
    "notes": "",
-   "max_chars": 8
+   "max_chars": 7
   },
   {
    "id": "inline0c_0007",
@@ -157,9 +157,9 @@
    "length": 17,
    "pointers": [],
    "jp": "はんしょくケージがありません。",
-   "en": "No breeding cage.",
+   "en": "No breeding cage",
    "notes": "",
-   "max_chars": 17
+   "max_chars": 16
   },
   {
    "id": "inline0c_0016",
@@ -167,9 +167,9 @@
    "length": 15,
    "pointers": [],
    "jp": "まずは、はんしょくケージを",
-   "en": "First, get a",
+   "en": "You'll need to",
    "notes": "Lines 16-17 and 18-20 are one sentence each.",
-   "max_chars": 18
+   "max_chars": 15
   },
   {
    "id": "inline0c_0017",
@@ -177,9 +177,9 @@
    "length": 9,
    "pointers": [],
    "jp": "てにいれましょう。",
-   "en": "breeding cage.",
+   "en": "get one first.",
    "notes": "",
-   "max_chars": 18
+   "max_chars": 15
   },
   {
    "id": "inline0c_0018",
@@ -187,9 +187,9 @@
    "length": 14,
    "pointers": [],
    "jp": "はんしょくケージのなかに、",
-   "en": "Put a hamster",
+   "en": "Put one hamster",
    "notes": "",
-   "max_chars": 18
+   "max_chars": 17
   },
   {
    "id": "inline0c_0019",
@@ -197,9 +197,9 @@
    "length": 13,
    "pointers": [],
    "jp": "あいしょうチェックをしたい",
-   "en": "to check in",
+   "en": "in the breeding",
    "notes": "",
-   "max_chars": 18
+   "max_chars": 17
   },
   {
    "id": "inline0c_0020",
@@ -207,9 +207,9 @@
    "length": 18,
    "pointers": [],
    "jp": "ハムスター1ぴき、いれておいてね。",
-   "en": "the breeding cage.",
+   "en": "cage to test it.",
    "notes": "",
-   "max_chars": 18
+   "max_chars": 17
   },
   {
    "id": "inline0c_0021",
@@ -227,9 +227,9 @@
    "length": 22,
    "pointers": [],
    "jp": "つうしんケーブルでつなげてください。",
-   "en": "Connect a link cable.",
+   "en": "Connect the cable.",
    "notes": "",
-   "max_chars": 22
+   "max_chars": 18
   },
   {
    "id": "inline0c_0023",
@@ -237,9 +237,9 @@
    "length": 22,
    "pointers": [],
    "jp": "じゅんびできたらAボタンをおしてね。",
-   "en": "Press A when ready.",
-   "notes": "",
-   "max_chars": 22
+   "en": "One player taps A.",
+   "notes": "Both systems wait for a peer. Tapping A on only one starts the exchange.",
+   "max_chars": 18
   },
   {
    "id": "inline0c_0024",
@@ -277,9 +277,9 @@
    "length": 7,
    "pointers": [],
    "jp": "がきました。",
-   "en": " came.",
-   "notes": "",
-   "max_chars": 7
+   "en": " arrived!",
+   "notes": "Follows an eight-letter hamster name on a fresh 18-column row.",
+   "max_chars": 10
   },
   {
    "id": "inline0c_0028",
@@ -297,7 +297,7 @@
    "length": 10,
    "pointers": [],
    "jp": "なかよくなりました。",
-   "en": "Became friends.",
+   "en": "became friends.",
    "notes": "",
    "max_chars": 16
   },
@@ -307,7 +307,7 @@
    "length": 15,
    "pointers": [],
    "jp": "ケンカがたえないようです。",
-   "en": "Always fighting.",
+   "en": "always fight.",
    "notes": "",
    "max_chars": 16
   },
@@ -317,8 +317,8 @@
    "length": 8,
    "pointers": [],
    "jp": "いんさつ：ふつう",
-   "en": "Ink:Norm",
-   "notes": "31-35: Pocket Printer darkness.",
+   "en": "Ink: Mid",
+   "notes": "Initial setting. Left/right at 0x32B69 replace only the last three glyphs, starting at tile $8CF0.",
    "max_chars": 8
   },
   {
@@ -327,8 +327,8 @@
    "length": 8,
    "pointers": [],
    "jp": "いんさつ：こい　",
-   "en": "Ink:Dark",
-   "notes": "",
+   "en": "Ink: Drk",
+   "notes": "Alternate full label, kept in sync with the three-letter setting.",
    "max_chars": 8
   },
   {
@@ -367,9 +367,9 @@
    "length": 22,
    "pointers": [],
    "jp": "じゅんびできたらAボタンをおしてね。",
-   "en": "Press A when ready.",
+   "en": "Ready? Press A.",
    "notes": "",
-   "max_chars": 22
+   "max_chars": 18
   },
   {
    "id": "inline0c_0037",
@@ -440,6 +440,16 @@
    "en": "Unknown error.",
    "notes": "",
    "max_chars": 18
+  },
+  {
+   "id": "inline0c_0044",
+   "offset": "0x3116B",
+   "length": 10,
+   "pointers": [],
+   "jp": "ポケットプリンタ",
+   "en": "GB Printer",
+   "notes": "Printer entry in the sound test. Separate from the title menu.",
+   "max_chars": 10
   }
  ]
 }

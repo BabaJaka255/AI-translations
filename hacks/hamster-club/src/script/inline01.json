@@ -87,7 +87,7 @@
    "length": 10,
    "pointers": [],
    "jp": "なかよくなりました。",
-   "en": "Became friends.",
+   "en": "became friends.",
    "notes": "",
    "max_chars": 16
   },
@@ -97,7 +97,7 @@
    "length": 15,
    "pointers": [],
    "jp": "ケンカがたえないようです。",
-   "en": "Always fighting.",
+   "en": "always fight.",
    "notes": "",
    "max_chars": 16
   },
@@ -117,7 +117,7 @@
    "length": 13,
    "pointers": [],
    "jp": "こどもができました。",
-   "en": "Had babies!",
+   "en": "had babies!",
    "notes": "",
    "max_chars": 16
   },
@@ -137,9 +137,9 @@
    "length": 21,
    "pointers": [],
    "jp": "スぺシャルカップ　うんどうしょうぶ",
-   "en": "Special Cup Athletics",
-   "notes": "21 columns, exactly full.",
-   "max_chars": 21
+   "en": "Athletics match",
+   "notes": "The Special Cup banner is above the picture. A 21-letter caption overran the Entry line.",
+   "max_chars": 17
   },
   {
    "id": "inline01_0014",
@@ -147,9 +147,9 @@
    "length": 21,
    "pointers": [],
    "jp": "スぺシャルカップ　あいきょうしょうぶ",
-   "en": "Special Cup Charm",
-   "notes": "",
-   "max_chars": 21
+   "en": "   Charm match",
+   "notes": "The Charm caption starts one column earlier than Athletics.",
+   "max_chars": 18
   },
   {
    "id": "inline01_0015",
@@ -159,7 +159,7 @@
    "jp": "HAM’Sカップ　　ランク",
    "en": "HAM'S Cup  Rk",
    "notes": "The game draws the rank digit at column 13, right after the Japanese ランク, so the text must be exactly 13 columns.",
-   "max_chars": 17
+   "max_chars": 13
   },
   {
    "id": "inline01_0016",
@@ -169,7 +169,7 @@
    "jp": "ブリーダーズカップ　ランク",
    "en": "Breeders'  Rk",
    "notes": "The game draws the rank digit at column 13, right after the Japanese ランク, so the text must be exactly 13 columns.",
-   "max_chars": 17
+   "max_chars": 13
   },
   {
    "id": "inline01_0017",
@@ -247,8 +247,8 @@
    "length": 5,
    "pointers": [],
    "jp": "しょうきん",
-   "en": "Prize ",
-   "notes": "Result box: 'Prize 800G won!' (the amount and 'G won!' follow).",
+   "en": "Won ",
+   "notes": "The result routine appends the amount and G!, as in 'Won 75G!'.",
    "max_chars": 6
   },
   {
@@ -257,7 +257,7 @@
    "length": 7,
    "pointers": [],
    "jp": "Gをゲット！",
-   "en": "G won!",
+   "en": "G!",
    "notes": "",
    "max_chars": 7
   },
@@ -330,6 +330,16 @@
    "en": "Looks",
    "notes": "",
    "max_chars": 6
+  },
+  {
+   "id": "inline01_0033",
+   "offset": "0x56CC",
+   "length": 13,
+   "pointers": [],
+   "jp": "じゅみょうのようです。",
+   "en": "Died of old age:",
+   "notes": "Weekly report when the death flag is 2. Flag 1 uses inline01_0006.",
+   "max_chars": 18
   }
  ]
 }

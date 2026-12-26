@@ -16,8 +16,8 @@
    "length": 16,
    "pointers": [],
    "jp": "むっしむっし",
-   "en": "Fidget",
-   "notes": "UNSURE: むっしむっし, guessed as fidgeting."
+   "en": "Dig In",
+   "notes": "Digs through a pile, then lifts a mouthful. Matches DIG in the border."
   },
   {
    "id": "tricks_0002",
@@ -25,8 +25,8 @@
    "length": 16,
    "pointers": [],
    "jp": "もしゃもしゃ",
-   "en": "Ruffle",
-   "notes": ""
+   "en": "Chomp",
+   "notes": "Both cheeks are full. The animated ribbons say NOM."
   },
   {
    "id": "tricks_0003",
@@ -133,8 +133,8 @@
    "length": 16,
    "pointers": [],
    "jp": "ぷりぷり",
-   "en": "Wiggle",
-   "notes": ""
+   "en": "Plop",
+   "notes": "Leaves droppings while running across the hand."
   },
   {
    "id": "tricks_0015",
@@ -277,8 +277,8 @@
    "length": 16,
    "pointers": [],
    "jp": "ピコピコ",
-   "en": "Earflick",
-   "notes": "UNSURE: ピコピコ, guessed as ear flicking."
+   "en": "Tail wag",
+   "notes": "Tail movement confirmed in all three ピコピコ animations. Trick 84 shows the tail in close-up."
   },
   {
    "id": "tricks_0031",
@@ -304,8 +304,8 @@
    "length": 16,
    "pointers": [],
    "jp": "あしきゅー",
-   "en": "Kick",
-   "notes": "UNSURE: あしきゅー, guessed as a kick."
+   "en": "Toe curl",
+   "notes": "The toes curl in close-up."
   },
   {
    "id": "tricks_0034",
@@ -421,8 +421,8 @@
    "length": 16,
    "pointers": [],
    "jp": "よじよじつつ〜",
-   "en": "Climb~",
-   "notes": ""
+   "en": "Slip",
+   "notes": "Loses its grip after climbing. よじよじつつ〜."
   },
   {
    "id": "tricks_0047",
@@ -610,7 +610,7 @@
    "length": 16,
    "pointers": [],
    "jp": "ピコピコ",
-   "en": "Earflick",
+   "en": "Tail wag",
    "notes": ""
   },
   {
@@ -647,7 +647,7 @@
    "pointers": [],
    "jp": "おそうじショック",
    "en": "Shock",
-   "notes": "UNSURE: おそうじショック (cleaning shock)."
+   "notes": "Startled as the cage is cleaned."
   },
   {
    "id": "tricks_0072",
@@ -664,8 +664,8 @@
    "length": 16,
    "pointers": [],
    "jp": "きあいのみ",
-   "en": "Psych-up",
-   "notes": "UNSURE: きあいのみ, read as 気合 (psyching up)."
+   "en": "PowerSip",
+   "notes": "きあいのみ. The hamster winds up, then goes for the water bottle."
   },
   {
    "id": "tricks_0074",
@@ -754,7 +754,7 @@
    "length": 16,
    "pointers": [],
    "jp": "ピコピコ",
-   "en": "Earflick",
+   "en": "Tail wag",
    "notes": ""
   },
   {

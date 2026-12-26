@@ -7,19 +7,26 @@ erased and redrawn on screen coordinates and written back into the tiles.
 sheets: {name: (Sheet, vram_addr, vram_bank, kind)} with kind 'obj' or 'bg'.
 """
 import os, collections
+from io import BytesIO
+from pathlib import Path
 from pyboy import PyBoy
 
-BUILD = os.path.join(os.path.dirname(os.path.abspath(__file__)), '../build/hamster-club-gbc-en.gbc')
+ORIGINAL = os.path.join(os.path.dirname(os.path.abspath(__file__)), '../rom/original.gbc')
 
 def col(c):
     return tuple(((c >> s) & 31) * 255 // 31 for s in (0, 5, 10))
 
 class Frame:
-    def __init__(self, state, sheets, rom=BUILD, pb=None):
+    def __init__(self, state, sheets, rom=ORIGINAL, pb=None):
         own = pb is None
         if own:
-            pb = PyBoy(rom, window='null', sound_emulated=False)
-            pb.load_state(open(state, 'rb') if isinstance(state, str) else state)
+            pb = PyBoy(BytesIO(Path(rom).read_bytes()), window='null', sound_emulated=False, cgb=True)
+            pb.set_emulation_speed(0)
+            if isinstance(state, (str, Path)):
+                with open(state, 'rb') as st:
+                    pb.load_state(st)
+            else:
+                pb.load_state(state)
             pb.tick(1, True)
         M = pb.memory
         self.lcdc = M[0xFF40]; scy, scx = M[0xFF42], M[0xFF43]; wy, wx = M[0xFF4A], M[0xFF4B]

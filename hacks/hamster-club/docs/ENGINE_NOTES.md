@@ -78,7 +78,8 @@ hash, and the DAT itself needs a download from datomatic.no-intro.org.
 | F9 s t1 t2 t3 t4 | 1 + 8 | branch on a hamster stat band (4 targets) |
 
 - Messages: `hcscript.messages()` groups glyphs with EE/EF/F0/F2 into one entry,
-  split at every jump target. 465 entries, about 17 KB of Japanese.
+  split at every jump target. There are 462 entries, including 87 control-only
+  entries. See the v0.14 notes below for the three retired IDs.
 - Menu option text sits right before the ED command: options start with a 0x00
   space where the cursor goes. Two columns, cursor at columns 0 and 9, so an
   option label can be 8 characters at most.
@@ -86,8 +87,9 @@ hash, and the DAT itself needs a download from datomatic.no-intro.org.
   01-04 rival girl (02 laughing), 05 rival boy, 06 rival boy (flustered),
   07-09 narration screens, 0A player reaction.
 
-### Other text (not dumped yet)
-Found by scanning for kana runs outside the script; each needs its own block:
+### Early survey of other text
+The original kana scan identified several kinds of text outside the story.
+The current catalogue is in `src/project.json`.
 - Fixed-width tables padded with 0xA3 (＊): hamster tricks, cleanliness states,
   food names and amounts, training levels, contest names (around 0x2A8D-0x2E00).
 - Care-result messages and item names (around 0x3DBA3, 0x3ED61).
@@ -113,7 +115,7 @@ Found by scanning for kana runs outside the script; each needs its own block:
 ### Other text map
 `tools/textscan.py` scores byte bigrams against the dumped script to find the
 rest of the Japanese. Its output for banks 0x00-0x0F is in
-`notes/text-candidates.txt` (banks 0x12+ only give graphics noise). Areas:
+`data/text-candidates.txt` (banks 0x12+ only give graphics noise). Areas:
 - bank 00 0x2200-0x2E80: personality traits, tricks, cleaning/health states,
   food names and amounts, training levels (fixed width, ＊-padded)
 - bank 01 0x4BF9-0x7880: care events (sick, died, babies), cup names, item lists
@@ -125,14 +127,13 @@ rest of the Japanese. Its output for banks 0x00-0x0F is in
 - bank 0C 0x314C7-0x32D9A: save prompt, breeding compatibility, printer
 - bank 0F 0x3C5A9-0x3ED76: schedule, care results, items
 - Name entry (title あなたの、なまえは？ and the keyboard grid) draws with the
-  same font codes, so it shows English letters in place of kana until its
-  tables are translated.
+  same font codes. Its screen and cursor tables are patched together.
 - Name entry keyboard data is in bank 02 around 0xB600-0xBB90: the AB page's
   character grid is at 0xBB59 (ABCDE PQRST 01234 ’，。、・＆！？ ... FGHIJ UVWXY
   56789：…〜ー／『』【】 KLMNO Z), and the kana pages and their cursor
   neighbor tables sit just before it (0xB813-0xBB58). Code that edits the name
   (dakuten handling, cursor, 8-character limit, D895/D899) is at 0xB6C0-0xB800.
-  Plan: hiragana page -> lowercase + punctuation, keep the AB page.
+  The hiragana page became lowercase and punctuation. The AB page remains.
   Done 2026-10-30 (tools/make_keyboard.py -> patches/keyboard.ips):
   three pages, each a 32x18 tile map in bank 0x36 (hiragana 0xD8000, katakana
   0xD8800, AB 0xD9000; title on row 1, keys on rows 8-16) plus the character
@@ -145,7 +146,7 @@ rest of the Japanese. Its output for banks 0x00-0x0F is in
   "ケージ", written at 0x9824 over the player title; make_font.py redraws them
   as "Cage"). 7E/7D on a page trigger dakuten merging, so they're gone from
   the English pages. Default names (しげっち etc., ＊-padded) are in the bank 03
-  tables at 0xD7D1 and still Japanese.
+  tables starting at 0xD7D1. The names block now covers all of them.
 There are 22 separate print routines (`ld hl,$6250` sites) across banks, so
 each screen's strings need checking for their own codes and lengths.
 
@@ -172,8 +173,8 @@ each screen's strings need checking for their own codes and lengths.
   (0x38A5, 0x38AC, 0x38B1) to 6-byte strings at bank 0 0x3FD0 and changes the
   copy length at 0x38B7 to 6 (project.json `honorifics`). Tested: all four
   choices print correctly.
-- The blinking "press A" icon covers the 18th column of line 2. The Japanese
-  script only puts punctuation there; tools/hc_tr.py enforces the same.
+- The original blink icon covered column 18 of line 2. v0.14 fits a triangle
+  below the text and keeps the punctuation rule in `hc_tr.py`.
 
 ### Fixed-width tables in bank 00 (dumped 2026-10-31)
 - Index helpers in bank 0: 0x0A85 = word pointer table lookup, 0x0A92 = hl += a*8,
@@ -181,13 +182,13 @@ each screen's strings need checking for their own codes and lengths.
   hl = string, de = tile buffer (one tile per glyph), bc = the dakuten row,
   a = length. 0xA3 padding is skipped (draws nothing), so a short string leaves
   the rest of its tiles alone.
-- 0x2005 body types x16 (8), 0x2085 traits x16 (91, through 0x2625), 0x2635 mood
+- 0x1FF5 body types x16 (9), 0x2085 traits x16 (91, through 0x2625), 0x2635 mood
   ratings x8 (5), 0x265D tricks x16 (88), 0x2BDD cleanliness x8, 0x2C1D cleaning
   results x16, 0x2C9D health x8, 0x2CDD food x16 (10), 0x2D7D food left x8 (9),
   0x2DC5 training progress x16 (11).
 - Status window (bank 02 0x8D70-0x8E2E): label "Mood:"/"Cond:" at column 0, value
   tiles follow; patches/hacks.ips moves the values from column 4 to 5, so they
-  have 5 columns. Body type follows "Wt.:" at column 4 (6 columns). Trait at
+  have 5 columns. Body type follows "Wt:" at column 4 (6 columns). Trait at
   column 1 (8 columns).
 
 ### Home menu graphics
@@ -199,7 +200,7 @@ each screen's strings need checking for their own codes and lengths.
 - Announcer messages are length-prefixed (1 byte, then text) and auto-wrap at 18
   columns; the Japanese pads line 1 with spaces, so the English does too (2 lines).
   Pointer tables: bank 04 0x109DA (21, Charm Awards), bank 07 0x1CB80 (4 used;
-  entries 4-5 point past the text, at code), bank 08 0x21DAD (20, Pretty Cup).
+  entries 4-5 point past the text, at code), bank 08 0x21DAD (21, Pretty Cup).
   Each bank's draw code is the same: index*2 into the table, then 0x0CEB with
   hl = text, de = 0x8C00, which renders to the WRAM buffer at 0xD000 for VBlank
   to copy. Blocks announce04/07/08 (rhtk `length_prefix`).
@@ -231,7 +232,7 @@ each screen's strings need checking for their own codes and lengths.
   0x8940, then the cage name at 0x8980; a longer word spills into the name).
 - Cage status food line: food name, separator tile (code at 0x3E8E4, now ':'),
   のこり (now a space), amount. Food screen: message box is 13 columns; the
-  amount after "Left" is moved one tile right (0x3CF1F).
+  amount starts at column 7 after "Stock: " (0x3CF1F).
 - Weekly report stat labels: bank 01 0x4D55-0x4D6F, back to back, drawn by code
   at 0x4B26-0x4B6C (inline01 entries 27-32).
 - Contest entry banners: tools/make_banners.py -> patches/banners.ips; table of
@@ -243,17 +244,18 @@ each screen's strings need checking for their own codes and lengths.
   table[0x318A + C2A5*2] (alt table 0x31EA if C31F), written to D8DA (high
   nibble = rank, low = event 1-8). Week indexes for rank-1 events: Pretty 0,
   100m 1, Leapfrog 4, Lovely 6, Snack 9, Bars 12, Seed 16, Wheel 20. The Charm
-  Awards (Lovely) loop forever if the hamster knows no trick (record +0x30..37,
-  hamster 1 at 0xC4BF), so poke C4EF.. too.
+  Awards (Lovely) can stall if a test forces entry with no trick. Normal
+  registration refused this in both rank 1 and rank 2. Give a test hamster
+  a valid trick first (record +0x30..37, hamster 1 at 0xC4BF).
 - Help screen titles: bank 09 0x250DD, 8 x 18 bytes, drawn by 0x0C77 -> block
   racetitles.
-- announce08 has 21 entries (the last, 0x21FF0, is the goodbye line).
+- The 21 announce08 pointers resolve to 18 unique entries. The final one at
+  0x21FF0 is the goodbye line.
 - tools/make_contest.py -> patches/contest.ips: the "Contestant N"/"-san" lines
   the code builds with immediate stores (banks 04/07/08), the Pretty Cup score
   template (0x22B92) and Leapfrog result templates (0x1D3E8, 0x1D40B), the
   Seed Catch score bar labels and the podium screen boards. Details and
-  offsets in its docstring. UNSURE: the Leapfrog "0M65.83" format; kept as
-  "0m65.83" (meters, then cm?).
+  offsets in its docstring. See below for the Leapfrog distance format.
 - Podium screen: tilesets 0xBE190/0xBD9B0/0xBD1B0, maps 0xB9800 (results),
   0xBA000/0xBB000/0xB4000/0xB5000 (1st/2nd/3rd/last), 0xBA800/0xBB800/0xB4800/
   0xB5800 (grading stamps). 12 board tiles are still free.
@@ -261,15 +263,15 @@ each screen's strings need checking for their own codes and lengths.
 
 ### Review pass (2026-11-02)
 
-- Last leftover string: the vacuum accident popup すいこんじゃった！ at 0x3C2D4
+- The vacuum accident popup すいこんじゃった！ at 0x3C2D4
   (bank 0F 0x417C). It fires on A/B in the cage-clean screen when D8D8==3 (the
   "Outside" cage), a hamster is in C4A2-C4A5 and random < 7. Drawn by
   `ld hl,$42D4` at 0x3C280 / `ld a,$0A` at 0x3C289 to 0x99A0; the hamster name
   goes to 0x99E2. Now in block inline0f. To force it in testing, use a copy of
   the build with 0x3C19F changed from 7 to 0xFF.
-- Contest result box (bank 01 0x75D0-0x76A0): "Prize " (0x7830, max 6) at
-  0x9961, then the amount, then "G won!"; points: the number at 0x9901, then
-  " points" (0x783C, max 7) at 0x9903. The portrait starts at column 10, so
+- Contest result box (bank 01 0x75D0-0x76A0): "Won " (0x7830) with its
+  first visible tile at 0x9982, then the amount, then "G!". The point count
+  starts at 0x9901, with " points" (0x783C, max 7) at 0x9903. The portrait starts at column 10, so
   the points line must end by column 9.
 - Weekly report events: state FFA2=5 is the report (bank 01 0x4000). Per
   hamster flags D8E8 sick, D8F8 missing, D908 cat, D918 death. Poke one to 1 at
@@ -281,12 +283,9 @@ each screen's strings need checking for their own codes and lengths.
 
 ### Baked-in art (2026-11-02)
 
-Everything with Japanese lettering drawn into the pixels is ripped to
-`gfx/orig/art/` (README.md there lists each sheet, what it says and a
-suggested English version) and listed in project.json `gfx`. The build only
-reinserts sheets that exist in `gfx/edit/art/`, so the project lead's redraws go there.
-Each sheet packs back to the original bytes, and reinserting the unedited
-sheets leaves the build identical.
+The initial inventory in `gfx/orig/art/` covers the original redraws. Each
+indexed sheet for insertion is listed in `project.json`. Three further IPS
+overlays handle scenes, animation poses and printer cards in v0.14.
 
 - Report events: ACCIDENT banner 0x6F550 (60 tiles, 8x16 sprites, 10x3
   cells, OBJ palettes from 0x6F910); the two-kanji labels 0x6F920 (40 tiles,
@@ -301,8 +300,8 @@ sheets leaves the build identical.
   a Pretty Cup (week 0) state and setting all 8 trick slots C4EF..C4F6 to the
   trick number (1-based: trick N is tricks.json entry N-1). Loads shared by
   every trick (not lettering): 0xE7390, 0xFEA50, 0xFE250, 0x6DCC0, 0x70410,
-  0xBF3D0, 0xB0800, 0xB0000, 0xB09E0. 62 tricks have lettering (68 sheets);
-  sprite sheets use rhtk's new `obj8x16` order.
+  0xBF3D0, 0xB0800, 0xB0000, 0xB09E0. Sprite sheets use rhtk's `obj8x16` order.
+  The first round redrew 60 tricks. The current count is 75.
 - Pressing A during a trick skips to its end, so captures that press A miss
   lettering that only appears late (17 tricks). Start the trick, then stop
   pressing buttons. Trick code is a state machine on FFA5; its sprites come
@@ -311,6 +310,78 @@ sheets leaves the build identical.
   (for example trick 4: 0x14851 hamster, 0x14871 lettering; trick 8: 0x153FD).
   Lettering sprites only cover the glyph shapes, so new words must stay inside
   that coverage (tools/frame.py reports ink that has no tile).
-- Not seen yet: the birth event (出産 label exists, so it may have its own
-  picture).
+- The birth event has a separate picture. See the v0.14 notes below.
 
+## v0.14 audit and reproduction notes (2026-12-26)
+
+### Event control flow and UI
+
+- The EB subcommands 09, 0E and 0F leave the interpreter. Their handlers at
+  0x3659, 0x3720 and 0x3733 jump through 0x0AB3. Reading past these commands
+  put three portrait bytes in the old dump as messages. `hcscript.py` stops
+  there and reserves IDs 0068, 0070 and 0421. The scene headers stay intact.
+  The build currently moves 285 of 462 records. `check_english.py` follows
+  both sides of the branches, carries the cursor into shared lines, and
+  checks every moved message and return jump in the finished game.
+- The 51 table entries and the extra breeding scene give 52 starting points
+  for the static check. This count does not imply that every scene can be
+  reached during normal play. `hc_tr.py` rejects missing and duplicate edits
+  and changes to dynamic name slots.
+- 0x56CC is the old-age line, separate from an ordinary death. Its reader
+  starts at 0x5668. 0x3116B is the hidden sound-test printer label, read
+  from 0x31109. Checking direct loads into HL plus a length in A catches
+  these even if they disappear from the project configuration. The scan
+  checks 166 sites, including the title in `keyboard.ips`, punctuation,
+  BGM/SE/ME and display placeholders. Indexed data needs separate tests.
+  A short ミニゲーム string at 0x31165 has no identified caller and was
+  left in place.
+- F8 selects a template before name entry. All 26 operands were run through
+  name confirmation. Four Djungarian templates were already translated.
+  The other 22 include five sets of four breed defaults and two named gifts.
+  The 16-byte source slots are padded with A3. The visible limit is eight
+  letters. Existing names in battery RAM are preserved.
+- The weight lookup at 0x2F2F can select 0x1FF5 for values 0–19. This extra
+  entry is appended as `states_0038` to keep the older IDs stable. The
+  inventory's 13-tile row holds `Stock: ` and up to six more letters. The
+  amount starts at D140 in the drawing buffer. The adjacent nutrition panel
+  stays put. The six-column values are shared with the cage food display.
+- The story and ending prompts reuse font tile B7. The visible pixels span
+  x=146–152 and y=136–139. The text ends at y=134 and the bottom border starts
+  at y=141. Both OAM entries and the original blinking logic are retained.
+  See 0xC78E, 0xC79C, 0xD4C0, 0xB187, 0xB195, 0xB20C and 0xB215.
+
+### Contests, pictures and printer
+
+- Monkey Bars checks B for the left and A for the right. Pressing both can
+  fail on the right because B is checked first. In Wheel Race an A or B
+  tap gives the same boost in DC48. The input routines are unchanged.
+- Leapfrog's formatter at 0x1D2FA subtracts 48 from DC6F..DC70, starts
+  the tenths counter at one and divides by 24. The four-byte rows at
+  0x1D324 encode the fractions of a tenth. The game renders the first
+  three digits from the selected row. For example, a raw distance of 208
+  is (208 − 24) / 240 metres, shown in Japanese as 0M76.67. The English
+  template renders 0.7667 m. At 0x1D3C3 the last two writes go to DBDD
+  and DBDE. Scoring, precision and the original lookup table are intact.
+  The optional results test reads DBD4..DBE2 at 0x1D3CA and checks all
+  four contestants in both cups.
+- `make_banners.py` also covers the Special Cup. `make_scenes.py` uses
+  the monochrome title map at 0x74800 and tiles at 0x6C000. The two Breeders'
+  Cup stage signs use maps at 0xA7000 and 0xA7800. Shared tiles outside a
+  redraw are protected. The birth illustration uses 0xC6570 and 0x60000,
+  and the Gorgeous Cage prize uses 0x59A20 and 0x57000.
+- `make_animations.py` starts with the edited PNGs packed over the original
+  game. This matters when the new caption restores an original pixel.
+  Making the IPS against a clean cartridge would miss that restoration.
+  The combined redraws change the graphics loaded by 75 tricks. The 13 with
+  no lettering in the reviewed frames are 19, 22, 27, 32, 35, 41, 50, 57,
+  71, 72, 78, 83 and 88. Trick numbers here are one-based.
+- Printer routine 0x32E67 indexes 88 three-byte records at 0x32E8E. Each
+  stores a bank and a little-endian CPU address. Follow the pointer for
+  each picture. A picture contains 256 tiles in row order, 4,096 bytes or
+  128 × 128 pixels. `make_prints.py` changes 65 and verifies the remaining
+  23 against the original. The pictures have their own lettering and poses.
+- `check_prints.py` records the game's serial buffer at 0x06B5 and supplies
+  device ID and ready replies at 0x0453 and 0x0477. Nine data packets of
+  640 bytes form a 20 × 18 tile print with blank borders. The test checks
+  the transmitted settings, checksums and image bytes. The ink menu only
+  rewrites three tiles when toggled, so all choices use the same prefix.

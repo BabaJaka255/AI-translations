@@ -7,7 +7,7 @@
    "length": 18,
    "pointers": [],
    "jp": "このワタクシたちをまかすとは、100",
-   "en": "To defeat us, you",
+   "en": "You defeated us?",
    "notes": "Rival girl after losing the Special Cup (two lines, 18 columns kept to be safe).",
    "max_chars": 18
   },
@@ -17,7 +17,7 @@
    "length": 20,
    "pointers": [],
    "jp": "ねんにひとりのいつざいですわねっ！！",
-   "en": "are a rare genius!",
+   "en": "Such rare talent!",
    "notes": "",
    "max_chars": 18
   },
@@ -47,7 +47,7 @@
    "length": 16,
    "pointers": [],
    "jp": "[AF]この、おそろしくシュミのわるい",
-   "en": "[AF]What a tacky",
+   "en": "[AF]Can I really use",
    "notes": "The player thinking about the rival's gift cage; [AF] [B0] are its parentheses.",
    "max_chars": 18
   },
@@ -57,7 +57,7 @@
    "length": 19,
    "pointers": [],
    "jp": "　ケージは、ちょっとつかえないかも[B0]",
-   "en": "cage. No thanks.[B0]",
+   "en": "a cage this ugly?[B0]",
    "notes": "",
    "max_chars": 18
   },
@@ -157,7 +157,7 @@
    "length": 13,
    "pointers": [],
    "jp": "とにかくでかいですが",
-   "en": "It's huge, but",
+   "en": "It's big, but it's",
    "notes": "",
    "max_chars": 18
   },
@@ -167,7 +167,7 @@
    "length": 18,
    "pointers": [],
    "jp": "ビルよりも、おおきくはありません。",
-   "en": "not skyscraper-big",
+   "en": "no skyscraper.",
    "notes": "",
    "max_chars": 18
   },

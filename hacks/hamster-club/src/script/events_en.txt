@@ -1,39 +1,39 @@
 # Hamster Club event script, English. Format: tools/hc_tr.py docstring.
-# Left untranslated on purpose: 0068, 0070, 0421 (one-glyph entries, likely misparsed bytes).
+# IDs 0068, 0070 and 0421 are retired. They were scene setup bytes.
 0000	Hi there! Welcome to the Hamster Club!‖Oh? I don't think we've met before.‖Would you tell me your name?‖
 0001	M: -san|-kun/ -chan|None
 0002	¶So, {n0}{n2}. Nice to meet you.‖If this is your first hamster,‖I'll give you one／as a gift.‖They're easier to raise than most.‖Pick any one of these three.⏎
 0003	M:¶Shigechi|Pu-chan/Endo-kun
-0004	¶Friendly, but／a bit of a rascal.‖How about lively／"Shigechi"?‖@@Yes/No
-0005	¶Nervous, but the best athlete.‖How about "Endo-kun"?‖@@Yes/No
-0006	¶Easygoing and the／easiest to raise.‖It loves to sit.‖Who knows what／it's thinking…‖How about "Pu-chan"?‖@@Yes/No
+0004	¶Friendly, but／a bit of a rascal.‖Pick our liveliest／one, Shigechi?‖@@Yes/No
+0005	¶A bit jumpy, but／our best athlete!‖Pick Endo-kun?‖@@Yes/No
+0006	¶Easygoing and the／easiest to raise.‖Loves to sit, too.‖Who knows what／Pu-chan thinks…‖Pick Pu-chan?‖@@Yes/No
 0007	¶Want to rename this little one?‖@@Yes/No
 0008	{n1}…／What a cute name.⏎
-0009	¶Also, a home to raise it in… It's called a cage.‖It's a cheap one, but it's yours.‖
+0009	¶You'll need a cage／for it, too.‖This one's simple,／but it's yours!‖
 0010	You can name the cage, too.‖
 0011	You've got your／hands full now.‖Take it all home／first, okay?‖Come back later／for more tips.⏎
-0012	Oh, {n0}{n2}. You came.‖Want some tips on／raising hamsters?‖@@Yes/No
-0013	¶For starters, set food and items.‖Then pick training for your hamster.‖That'll do it.‖
+0012	Oh, {n0}{n2}!／You're back!‖Want some tips on／raising hamsters?‖@@Yes/No
+0013	¶First, put food／and items in the‖cage. Then choose／some training.‖That's all you／need for now!‖
 0014	M:Items?|Food?/Training?
 0015	¶Right, items.‖Without a nest box／and a wheel,‖your hamster gets／in a bad mood.‖Without a toilet／and water bottle,‖its health drops.‖No money for items?‖Then keep it out／of the cage.‖Its mood and／health won't drop.‖But do buy items／for it soon, okay?‖Oh, and each cage／holds a different‖number of items,／so be careful.‖The one I gave you／holds up to 2.‖
-0016	¶Growth depends／on training.‖Cute or strong, it／comes down to you.‖Set a training／menu. Each week,‖its stats change／to match it.‖
-0017	¶Never, ever let the food run out!‖Go buy some later.‖Every food has its own nutrients.‖Pellets are best at first.‖Then set it on the／cage screen.‖
+0016	¶Training shapes／how hamsters grow.‖Cute or strong?／It's up to you!‖Pick a training／plan. Each week,‖your hamster's／stats will change‖based on the plan／you picked.‖
+0017	¶Never, ever let／the food run out!‖Be sure to buy／some later, okay?‖Each food has its／own nutrients.‖I'd start with／pellets.‖Once you buy food,‖be sure to set it／on the cage menu.‖
 0019	Oh?‖
 0020	Oh-ho-ho-ho-ho-ho!‖A commoner hamster／like that will‖never be cute, no／matter what.‖
 0021	Grr!‖
-0022	A hamster that／cannot even enter‖the HAM'S Cup is／not worth keeping.‖@@You're a pest!/What HAM'S Cup?
-0023	¶Is that so?‖I would say "pest"／suits that grubby‖hamster better.‖You belong in the／lowest HAM'S Cups.⏎
+0022	A hamster that／cannot even enter‖the HAM'S Cup is／not worth keeping.‖@@You're a pest!/What's that cup?
+0023	¶Is that so?‖I would say "pest"／better suits that‖grubby hamster／of yours.‖Do stick to the／lowest ranks.⏎
 0025	In the HAM'S Cup,／hamster owners‖come to see whose／hamster is best.‖Cups have ranks.‖At first, you can／go up to Rank 2.‖Win there, and you／can enter cups of‖a higher rank.‖
 0026	That is how it works.‖Not that you could／ever win one.‖To win, you need a／hamster like this.‖
 0027	Allow me to／present Josephine.‖
 0028	Good day, then!／Oh-ho-ho-ho-ho-ho!‖
-0029	It seems you have ranked up.‖However, your rank／is still too low‖to face my／Josephine.‖After all, it is only Rank 2. Merely "Rank 2". Tee-hee.‖Oh, I have not yet／asked your name.‖@@Tell my name/Give a fake name
+0029	Ah, you have gone／up a rank.‖But you are still／far too low to‖face my Josephine.‖After all, it is／only Rank 2.‖Rank 2! Tee-hee.‖Oh, I have not yet／asked your name.‖@@Give my real name/Give a fake name
 0030	¶Hmm, {n3}, is it? How dreadfully plain…‖
 0031	I know. I shall call you {n3}-chi.‖{n3}-chi… What a lovely ring it has.‖Good day, then!／Oh-ho-ho-ho-ho-ho!‖
-0032	We meet again.‖……‖The HAM'S Cup…‖lets you try one／rank above yours,‖but winning a rank／up is very hard.‖Wins at higher／ranks count more.‖Josephine's at／Rank 5, the top.‖You won't catch up that easily.‖……‖{n3}-chi, huh…／Heh.‖Has a certain ring to it…‖
+0032	We meet again.‖……‖In the HAM'S Cup,／you can enter one‖rank above your／hamster's own.‖It's tough to win／at a higher rank.‖But you'll climb／the ranks faster.‖Josephine's at／Rank 5, the top.‖You won't catch up／that easily.‖……‖{n3}-chi, huh…／Heh.‖Has a certain ring／to it…‖
 0033	I-I mean, never mind. Anyway, do your best.‖
 0034	{n3}-chi!‖At last, you can／face my Josephine.‖But if you believe／you are my equal,‖you are sorely／mistaken.‖{n3}-chi, your／"commoner hamster"‖only caught up to／Josephine by luck.‖"Chance", "luck",／a "fluke".‖That is all.‖If you truly wish to face me…‖win the Breeders'／Cup and become‖a Breeder Master.‖
-0035	It will be tough,／so I shall give‖you Oscar-kun.‖He is special, so／he cannot breed.‖He will not learn tricks, either.‖But his athletics are outstanding.‖@@Accept/No thanks
+0035	It will be tough.‖Here, I shall give／you Oscar-kun.‖He is special, so／he cannot breed.‖He will not learn／tricks, either.‖But what a fine／athlete he is!‖@@Accept/No thanks
 0037	Would you give this one a name?‖
 0038	{n1}…／Well, I suppose.‖
 0039	Which cage shall he go in?‖{n4}
@@ -44,9 +44,9 @@
 0044	You lose,／{n3}-chi!‖
 0045	You still need far／more practice.‖Oh-ho-ho-ho-ho-ho!‖
 0046	I lost again. How frustrating.‖
-0047	But in Charm,／I have not lost.‖
-0048	But in Athletics,／I have not lost.‖
-0049	I lost. I cannot say a single word!‖
+0047	But I am unbeaten／in Charm.‖
+0048	But I am unbeaten／in Athletics.‖
+0049	I lost. I am quite／speechless!‖
 0050	It cannot be helped.‖Take Josephine's／daughter, then.‖@@Accept/No thanks
 0052	Would you give this one a name?‖
 0053	{n1}…／Well, I suppose.‖
@@ -62,8 +62,8 @@
 0065	¶How dare you say that? Such cheek.‖One day, I shall／settle this.‖
 0066	¶I shall celebrate your win someday.‖Good day, then!／Oh-ho-ho-ho-ho-ho!‖
 0067	¶That aside.‖To celebrate, I／shall share a tip.‖I acquired some／Black-bellied‖hamsters recently.‖But I already have／Josephine,‖so I sold them all／to the shop.‖You should go take a look.‖What? You do not／know them?‖Oh, very well.‖Mr. Explainer,／switch on!‖
-0069	{n3}-chi!‖Remember I said I／would celebrate?‖To celebrate, I／shall share a tip.‖I acquired some／Black-bellied‖hamsters recently.‖But I already have／Josephine,‖so I sold them all／to the shop.‖You should go take a look.‖What? You do not／know them?‖Oh, very well.‖Mr. Explainer,／switch on!‖
-0071	Look for {n1}.／⏎Find it quickly!‖
+0069	{n3}-chi!‖Remember I said I／would celebrate?‖Well, here is a／tip for you.‖I acquired some／Black-bellied‖hamsters recently.‖But I already have／Josephine,‖so I sold them all／to the shop.‖You should go take／a look.‖What? You do not／know them?‖Oh, very well.‖Mr. Explainer,／switch on!‖
+0071	Look for {n1}.‖Hurry, before／it's too late!‖
 0072	¶Where will you look?‖
 0073	M:Dresser|Rack/Curtains|Desk
 0074	M:Curtains|Desk/Rack
@@ -76,7 +76,7 @@
 0081	M:Curtains/Rack
 0082	M:Curtains/Desk
 0083	M:Rack/Desk
-0084	¶Not here. Let's look somewhere else.‖
+0084	¶Not here.／Let's look again.‖
 0086	So this is where it was hiding!‖
 0088	It's too late now.／There's no hope…‖
 0089	The babies have grown up.‖
@@ -85,7 +85,7 @@
 0092	¶Which cage will it go in?‖{n4}
 0093	¶That cage is／already full.‖
 0094	¶The Hamster Club／took in the rest.‖
-0095	¶You can't have any more hamsters.‖The Hamster Club／took the babies.‖
+0095	¶You can't keep any／more hamsters.‖The Hamster Club／took them all in.‖
 0096	It's allowance day. Hooray!⏎
 0097	¶You got 100G.‖
 0098	¶You got 500G.‖
@@ -101,38 +101,38 @@
 0111	M:¶Nest box|Water/Seesaw|Toilet
 0112	¶You already have／4 of those.‖
 0113	¶You already have／that one.‖
-0114	¶A home for your hamster.‖Now you can train／"nest-building".‖
+0114	¶A little home for／your hamster.‖Use it to teach／nest-building.‖
 0115	M:Buy/Don't buy
 0116	¶Perfect for getting exercise!‖
 0117	M:Buy/Don't buy
 0118	¶Fresh water keeps／hamsters lively!‖
 0119	M:Buy/Don't buy
-0120	¶Always keep the cage clean.‖Now you can train／"toilet" use.‖
+0120	¶Keep that cage／nice and clean!‖Use this to start／toilet training.‖
 0121	M:Buy/Don't buy
-0122	¶A home for your hamster.‖Now you can train／"nest-building".‖
+0122	¶A little home for／your hamster.‖Use it to teach／nest-building.‖
 0123	M:Buy/Don't buy
 0124	¶Perfect for getting exercise!‖
 0125	M:Buy/Don't buy
 0126	¶Fresh water keeps／hamsters lively!‖
 0127	M:Buy/Don't buy
-0128	¶Always keep the cage clean.‖Now you can train／"toilet" use.‖
+0128	¶Keep that cage／nice and clean!‖Use this to start／toilet training.‖
 0129	M:Buy/Don't buy
-0130	¶A home for your hamster.‖Now you can train／"nest-building".‖
+0130	¶A little home for／your hamster.‖Use it to teach／nest-building.‖
 0131	M:Buy/Don't buy
 0132	¶Perfect for getting exercise!‖
 0133	M:Buy/Don't buy
 0134	¶Fresh water keeps／hamsters lively!‖
 0135	M:Buy/Don't buy
-0136	¶Always keep the cage clean.‖Now you can train／"toilet" use.‖
+0136	¶Keep that cage／nice and clean!‖Use this to start／toilet training.‖
 0137	M:Buy/Don't buy
 0139	M:Basic items/Special items
-0140	¶For now, it's just／Hamster Balls.‖It makes "walks"／more effective.‖
+0140	¶All I have now is／the Hamster Ball.‖It helps you get／more out of walks.‖
 0141	M:Buy/Don't buy
 0143	M:Basic items/Special items
 0144	M:¶Hamster Ball/Brush
-0145	¶It makes "walks"／more effective.‖
+0145	¶It helps you get／more out of walks.‖
 0146	M:Buy/Don't buy
-0147	¶"Grooming" works／better with it.‖
+0147	¶It makes grooming／more effective.‖
 0148	M:Buy/Don't buy
 0150	M:Cheap food/Pricey food
 0151	M:¶Cheap|Treats/Pricey
@@ -172,9 +172,9 @@
 0195	M:Buy/Don't buy
 0196	¶Dried sardines.／Very nutritious.‖
 0197	M:Buy/Don't buy
-0199	For when you／outgrow my cage.‖
+0199	Outgrown the cage／I gave you?‖
 0200	¶I have no more／cages to sell you.‖
-0201	¶There's no room／for a new cage.‖Trade in one you／don't need.‖Leave that one／empty, okay?‖
+0201	¶There's no room／for a new cage.‖Trade in one you／don't need.‖Empty it first.／No hamsters, okay?‖
 0202	¶Give the cage a name.‖
 0203	¶How about Normal Cage 1?‖It's basic, but／easy to use.‖
 0204	M:Others|Pass/Buy
@@ -211,22 +211,22 @@
 0248	¶There's no room／for a new cage.‖Trade in one of／yours for it?‖@@Yes/No
 0249	¶Pick a cage to／trade in.⏎
 0251	¶That cage has hamsters in it.‖
-0252	¶How about the Plastic Cage?‖Your hamster's／stats drop slower.‖
+0252	¶How about the／Plastic Cage?‖Stats are less／likely to drop.‖
 0253	M:Others|Pass/Buy
 0255	¶There's no room／for a new cage.‖Trade in one of／yours for it?‖@@Yes/No
 0256	¶Pick a cage to／trade in.⏎
 0258	¶That cage has hamsters in it.‖
-0259	¶Two-Story Plastic／Cage, perhaps?‖Your hamster's／stats drop slower.‖It holds up to 2／hamsters, too.‖
+0259	¶Two-Story Plastic／Cage, perhaps?‖Stats are less／likely to drop.‖It holds up to 2／hamsters, too.‖
 0260	M:Others|Pass/Buy
 0262	¶There's no room／for a new cage.‖Trade in one of／yours for it?‖@@Yes/No
 0263	¶Pick a cage to／trade in.⏎
 0265	¶That cage has hamsters in it.‖
-0266	¶How about the Breeding Cage?‖Pair a male and a／female for babies.‖
+0266	¶How about the／Breeding Cage?‖Put a male and a／female together‖and you might get／babies!‖
 0267	M:Others|Pass/Buy
 0269	¶There's no room／for a new cage.‖Trade in one of／yours for it?‖@@Yes/No
 0270	¶Pick a cage to／trade in.⏎
 0272	¶That cage has hamsters in it.‖
-0273	¶How about the Exercise Cage?‖Athletics rise／faster in it.‖
+0273	¶How about the／Exercise Cage?‖It helps build／Athletics faster.‖
 0274	M:Others|Pass/Buy
 0276	¶There's no room／for a new cage.‖Trade in one of／yours for it?‖@@Yes/No
 0277	¶Pick a cage to／trade in.⏎
@@ -241,7 +241,7 @@
 0290	¶There's no room／for a new cage.‖Trade in one of／yours for it?‖@@Yes/No
 0291	¶Pick a cage to／trade in.⏎
 0293	¶That cage has hamsters in it.‖
-0294	¶Maybe the Future／Super Cage?‖Computer control／makes growth easy.‖
+0294	¶Maybe the Future／Super Cage?‖Its computer helps／hamsters grow.‖
 0295	M:Others|Pass/Buy
 0297	¶There's no room／for a new cage.‖Trade in one of／yours for it?‖@@Yes/No
 0298	¶Pick a cage to／trade in.⏎
@@ -280,7 +280,7 @@
 0359	{n1} looks／a little sick.‖Shall I heal it?‖
 0360	M:Yes/No
 0362	……‖
-0363	There, all better.‖Just let it rest and it'll heal.‖
+0363	There, that should／do it.‖A little rest and／it'll be fine.‖
 0365	Looks like no one else is sick.‖
 0366	¶Which hamster will you show me?‖
 0367	{n1}…／
@@ -292,42 +292,42 @@
 0373	It seems fairly smart.‖
 0374	Oh, it's smarter than I thought.‖
 0375	What a super smart hamster!‖
-0376	Its athletics are maxed out.‖
-0377	Its athletics are／growing nicely.‖
-0378	Its athletics can still go way up.‖
-0379	Its athletics are／still untrained.‖
-0380	Its charm is maxed out.‖
-0381	Its charm is／growing nicely.‖
-0382	Its charm can still go way up.‖
-0383	Its charm is still untrained.‖
+0376	Its Athletics have／hit their limit!‖
+0377	Its Athletics are／coming along well.‖
+0378	Its Athletics can／still improve.‖
+0379	It hasn't built up／its Athletics yet.‖
+0380	Its Charm is maxed／out!‖
+0381	Its Charm is／coming along well.‖
+0382	Its Charm can／still improve.‖
+0383	It hasn't built up／its Charm yet.‖
 0384	M:I see/Please take it in
 0385	¶Should I really／take {n1}?‖@@Yes/No
 0386	¶{n1} was taken in by the shop.‖
-0387	¶I can't take ones／that are breeding.‖
+0387	¶In a Breeding／Cage?‖I can't take that／little one in.‖
 0388	¶Thank you! Come again!‖
 0389	Oh, {n0}{n2}.／Welcome!‖The HAM'S Cup's／going well, huh?‖New items are in,／so take a look.⏎
 0390	Oh, {n0}{n2}.／Welcome!‖The HAM'S Cup's／going well, huh?‖I've stocked more／new items, too.⏎
 0391	How's it going?‖If your hamster's／not growing well,‖how about some／tasty food?‖I'll have treats／ready for you.‖
 0392	It's been over a／year since we met.‖Time flies, huh?⏎／Have you changed?‖Work hard and be a／great breeder.‖I'll cheer you on.‖Oh, and some new／hamsters came in.‖
-0393	If you're entering／the Breeders' Cup,‖maybe you could／use more hamsters.‖Now that you're／used to it,‖why not buy a／new hamster?‖
-0394	……‖The first time you／lose a hamster,‖it's a real shock,／isn't it…‖But hamsters are／living things.‖Sometimes nothing／can be done.‖
-0395	Cheer up!‖Goodbyes happen,／but so do hellos.‖
+0393	Entering the／Breeders' Cup?‖You may need a few／more hamsters.‖You've got the／hang of it now.‖How about buying／a new one?‖
+0394	……‖Losing your first／hamster…‖It's such a shock,／isn't it?‖But no hamster can／live forever.‖Sometimes there's／nothing we can do.‖
+0395	Chin up, okay?‖Goodbyes are hard,／but you'll make‖new friends, too.‖
 0396	Feeling stuck in a／rut lately?‖Try a new hamster／for a change.‖
 0397	You've got lots of／hamsters now.‖But the same kind／gets boring.‖Want a new one?‖
 0398	I figured you'd／need one soon,‖so I got a new／cage ready.‖As hamsters grow,／their cages need‖to grow, too.‖
 0399	Oh, a bigger cage／just came in.‖Your hamsters must／be pretty big now.‖Cages should grow／with the hamster.‖
-0400	A new cage is in.‖It's not that big,／but it's sturdy.‖Those who know／will see it.‖That kind of cage.‖For trips to cups,／it's just right.‖
+0400	A new cage is in.‖It's not that big,／but it's sturdy.‖A trained eye can／spot the quality.‖Just the thing for／trips to contests!‖
 0401	A bigger cage／just came in.‖Your hamsters can／stretch out in it.‖Big hamsters will／love it, too.‖
 0402	A really huge cage／just came in.‖Size-wise, it's／perfect.‖With so much room,／they can relax.‖Extra space is／always nice.‖
 0403	A cage with an odd／shape came in.‖From above, it's／shaped like a U.‖It has lots of／variety inside.‖Lively hamsters,／and ones who like‖small spaces, will／both love it.‖
 0404	A tall cage is in.‖A high ceiling／keeps it roomy.‖It's great for／lively hamsters.‖
 0405	A plastic cage／just came in.‖It's supposed to／keep warm, too,‖but mostly, it／looks nice.‖
-0406	A two-story cage／just came in.‖It looks fun, and／hamsters can roam.‖Two stories means／good use of space.‖
+0406	Our new plastic／cage has 2 floors!‖It looks fun and／gives hamsters‖plenty of room／to roam.‖Two floors make／good use of space.‖
 0407	A breeding cage／just came in.‖Why not try／breeding yours?‖It could be fun.‖To breed them,／you'll need one.‖
 0408	An exercise cage／just came in.‖Are your hamsters／getting exercise?‖If they need more,／I recommend this.‖They need to move,／you know.‖
 0409	A new cage is in.‖It makes hamsters／look even cuter.‖A cute hamster／needs a cute cage.‖Details matter,／don't they?‖
 0410	A new cage is in.‖It's called a／Pyramid Cage.‖What a strange／shape, huh?‖They say the shape／has special power.‖Maybe something／magical happens.‖If you're curious,／give it a try,‖and if anything／happens, tell me.‖
-0411	An unusual cage／just came in.‖It's all run by a／computer, I hear,‖but I'm no good／with machines.‖From what I hear,／it's very handy.‖If you like／machines, try it.‖
+0411	An unusual cage／just came in.‖A computer runs／the whole thing!‖I'm no good with／machines myself,‖but I'm told it／makes things easy.‖If you like／gadgets, try it!‖
 0412	You're doing well／at Breeders' Cups.‖I've got better／basic items now.‖
 0413	Wow, amazing!‖Now you can enter／any Breeders' Cup.‖I've got the best／basic items ready.‖
 0414	Oh, welcome! New／food just came in.‖Two kinds: Healthy／Tofu and Cheese.‖They're the finest／food there is.‖Healthy Tofu has／lots of vitamins‖and minerals.‖Cheese has tons of／calories.‖With this food,／they'll do great.‖
@@ -339,19 +339,19 @@
 0420	¶That cage looks／full already.‖
 0422	……‖What is it?‖@@The Breeders' Cup/I love you!
 0424	You know about the／Breeders' Cup?‖
-0425	Unlike HAM'S Cups,／owners join in.‖It's not just your／hamster's ability.‖Yours counts too.‖The top-ranked one／is the "Breeder‖Master", the most／respected of all.‖
+0425	In the HAM'S Cup,／your hamster acts‖on its own. In the／Breeders' Cup,‖you compete too.‖You'll both need／skill to win.‖The top rank earns／you the title of‖Breeder Master.‖There's no greater／honor.‖
 0426	I'll show you the／schedule.‖We'll meet again.‖
 0428	Wh-what!?‖……‖I'm going home…‖@@Wait!/Bye-bye
 0430	I'll explain the／Breeders' Cup.‖No more weird／stuff, okay?‖
 0431	No more weird／stuff, okay?‖
-0433	Oh my, {n0}{n2}…‖What was that?‖Listen. The／Breeders' Cup…‖Unlike HAM'S Cups,／owners join in.‖It's not just your／hamster's ability.‖Yours counts too.‖The top-ranked one／is the "Breeder‖Master", the most／respected of all.‖Let me show you／the schedule.‖So, what will you／do today?‖
+0433	Oh my, {n0}{n2}…‖What was that?‖Now, about the／Breeders' Cup…‖In the HAM'S Cup,／your hamster does‖all the work. Here／you compete too.‖You'll both need／skill to win.‖At the top rank,／you become a‖Breeder Master!‖Everyone looks up／to them!‖Let me show you／the schedule.‖So, what will you／do today?‖
 0434	Hey, {n0}…‖Looks like your hamster got sick.‖If you paid it proper attention,‖it wouldn't get sick.‖Give your hamster some real love.⏎
 0435	About breeding…‖First, get a／Breeding Cage.‖Put 2 hamsters／in it.‖In 2 weeks, you'll／see if they click.‖If not, swap in a／new one and watch.‖Even if it fails／once, keep trying.‖It might work out／next time.‖If they do click,／leave them be,‖and soon, babies／will be born.‖Oh, I forgot.‖Same-sex pairs can／get along, too,‖but of course, no／babies. Naturally.‖
-0436	Hey, {n0}…‖Do you think about／food nutrition?‖Each food shows／VCM numbers.‖They show which／nutrients it has.‖That's a guide to／how it will grow.‖The number by V／shows vitamins.‖More means better／coat and looks.‖The number by C／shows calories.‖More means more／stamina.‖Too much makes it／fat, so watch it.‖The number by M／shows minerals.‖More raises its／inner stats.‖Cuteness, smarts,／and so on.‖Think about the／hamster you want,‖and balance the 3／nutrients.‖That's key to／raising hamsters.‖Remember that.⏎
-0438	……‖So you won the／Special Cup.‖
+0436	Hey, {n0}…‖Do you check what／your hamster eats?‖Look for V, C and／M on each food.‖Those numbers show／how much of each‖nutrient it has.‖That affects how／hamsters grow.‖V is for vitamins.‖They help improve／Coat and Looks.‖C is for calories.‖They help build／Stamina.‖Too many and your／hamster gets fat.‖M is for minerals.‖They boost Smarts／and Cuteness.‖Think about your／hamster's needs.‖Balance all three.‖Remember that.⏎
+0438	……‖You won the／Special Cup…‖Against Josephine,／no less.‖
 0439	The Breeder Master／title is yours.‖Congratulations.‖
 0440	We'll meet again.‖
-0441	Oh, right.‖You did it all／without allowance.‖As a reward, all／tricks can now be‖seen with the／Pocket Printer.‖
+0441	Oh, right.‖You made it with／no allowance.‖Here's a reward.‖Open GB Printer.‖You can now see／every trick there.‖
 0442	We'll meet again.‖
 0443	Thud!‖…Sorry.‖……‖Haven't seen you around. First HAM'S Cup?‖@@Yes/No
 0444	¶I see. Hope you win…‖
@@ -360,18 +360,18 @@
 0447	Well, I guess that's that.‖
 0448	Didn't get your／name, did I?‖……‖I see. {n0}.／We'll meet again.‖
 0449	I'm impressed. You're really something.‖
-0450	Don't sweat it.‖They say winning／is half luck.‖I'll expect more／next time.‖
-0451	Hey, {n0}…‖So you're entering／Breeders' Cups.‖But here's what to watch out for.‖Wins there don't／rank up hamsters.‖They rank you up,／as the breeder.‖One more thing.‖Enter one ranked／above the cup,‖and you get no／Rank Points.‖Remember that.‖
+0450	Don't sweat it.‖Sometimes it comes／down to luck.‖I'm counting on／you next time.‖
+0451	Hey, {n0}…‖So you're entering／the Breeders' Cup.‖Keep this in mind.‖A win raises your／rank as a breeder.‖Your hamster's／rank stays put.‖One more thing.‖If your hamster／outranks the cup,‖you won't earn／any Rank Points.‖Remember that.‖
 0452	Hey, {n0}…‖You've gotten used／to raising them.‖
 0453	Ready to try the Breeders' Cup?‖@@Yes|Huh?/No
 0454	¶I see. Do your best…‖I'll show you the／schedule.‖We'll meet again.‖
 0455	¶The HAM'S Cup is／tough enough, huh…‖We'll meet again.‖
-0456	¶Unlike HAM'S Cups,／owners join in.‖It's not just your／hamster's ability.‖Yours counts too.‖The top-ranked one／is the "Breeder‖Master", the most／respected of all.‖Now then…‖
+0456	¶In the HAM'S Cup,／your hamster acts‖on its own. In the／Breeders' Cup,‖you compete too.‖You'll both need／skill to win.‖The top rank earns／you the title of‖Breeder Master.‖There's no greater／honor.‖Now then…‖
 0457	{n0}…‖Play with your hamster more.‖Playing may not／seem like much,‖but it lifts your／hamster's mood.‖Loved hamsters／gain stats faster.‖So don't scoff at／just playing.‖
-0458	Hey, {n0}…‖I hear you've got／baby hamsters.‖Congratulations.‖But for now, don't／play with them.‖Babies or parents.‖Just watch quietly／until they grow.‖
+0458	Hey, {n0}…‖I hear you've got／baby hamsters.‖Congratulations.‖You can't play／with the babies‖or their parents／just yet.‖Watch over them／until the little‖ones grow up.‖
 0459	……‖By the way, do you get an allowance?‖@@100G|1000G/500G|None
 0460	¶I see. That must be pretty tough.‖We'll meet again.‖
 0461	¶I see. You can get by on that.‖We'll meet again.‖
-0462	¶You get more than I expected. That makes raising easier.‖We'll meet again.‖
+0462	¶That's more than／I expected.‖That should make／raising hamsters‖a little easier.‖We'll meet again.‖
 0463	¶Wh-wow. You raise／them on your own?‖Keep it up. Good／things will come.‖We'll meet again.‖
-0464	Hey, {n0}…‖Toilet training,／nest-building…‖The cage needs a／"toilet" for one,‖and a "nest box"／for the other.‖Otherwise, it／won't work.‖…Be careful.‖We'll meet again.‖
+0464	Hey, {n0}…‖Toilet training?‖Put a toilet in／the cage.‖For nest-building,／put in a nest box.‖You'll need the／right item first.‖…Remember that.‖We'll meet again.‖

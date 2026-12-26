@@ -89,7 +89,7 @@ How the English patch was made, in order. "The lead" is the human who ran the pr
   together. Sound-effect words like CHI, WAG, GRIP, ITCH, FREEZE!, GO NE and RUB are loose renderings and were
   flagged to the lead for review.
 
-## Testing summary
+## Testing through v0.12
 - Claude: PyBoy 2.9 (headless) only. Fresh game to week 3, all 8 contests (forced), all trick animations,
   boot and title. Every build: QA 0 errors, BPS re-applied to the clean ROM.
 - The lead: played builds in their own emulator and reported the contest problems. No real-hardware or flash-cart
@@ -104,9 +104,95 @@ How the English patch was made, in order. "The lead" is the human who ran the pr
   rebuilt from a clean copy and matched the release byte for byte.
 - Art direction and the final say on wording were the lead's.
 
-## Known gaps and ideas
+## Open questions recorded after v0.12
 - Compare the dump with the No-Intro DAT (no hash was found published online).
 - Find and check the birth event screen; play the Breeders' Cup variants.
 - A read-through of the whole script by a native speaker in the emulator.
 - Review the looser sound-effect words.
 - The `title` and `boot` art functions need two save states that were not kept (see `src/BUILD.md`).
+
+## Follow-up review, v0.13 (2026-12-23)
+
+LookBean and CuteBean now agree in the shop, inventory and event script.
+SilkBean affects coat quality. The revised labels were checked in an emulator.
+
+## Detailed audit, v0.14 (2026-12-26)
+
+OpenAI Codex reproduced the v0.13 patch from the lead's Japanese dump, then
+compared the Japanese and English scripts, traced text and graphics loads,
+and checked the results in emulators. The earlier log describes the original
+round of work. Several things it marked complete were still visible in Japanese.
+
+### Script and layout
+
+Of the existing records, 142 changed in English, including 63 in the event
+script. These include wording, names, wrapping and spacing. Another 25
+records were missing altogether. They cover 22 shop or gift defaults, the
+lowest weight class, the old-age notice and the hidden printer label. Three
+apparent messages were bytes that select portraits for other scenes.
+Removing them from the dump leaves 1,242 records across 21 blocks.
+
+The shop tutorial now distinguishes buying food from placing it in the cage.
+Dialogue preserves the player's chosen honorific and the shop's Heal label.
+The rival's cage joke, her introduction of Josephine, the replacement hamster
+and the link instructions were reviewed in context. The full-width line
+"present Josephine." exposed a collision with the blinking prompt. The
+game's own triangle fits below the letters and above the frame.
+
+### What the pictures revealed
+
+The original Game Boy has a separate title. The color title was English in
+v0.13 and the monochrome title was Japanese. The Special Cup entry, two
+Breeders' Cup signs, the Gorgeous Cage prize, the retry instruction, birth
+cries and several care and ending illustrations also needed work.
+
+The trick viewer can hide text if the player taps A early. For each of the
+88 tricks, the test played 1,600 frames before dismissing the animation.
+Compared with v0.13, 53 tricks changed. Fifteen of these had no prior edits
+to the graphics they load. Examples include the short fall in Climb, a
+ladybug's reaction in Ribbon and the alternate background in Twitch. Later
+passes caught alternate punch and climbing poses and the upside-down vanilla
+label on the cup. The electric mat's ぽかぽか means warmth. Tail wag, Toe curl
+and several other names now describe the action on screen.
+
+The final comparison found changes in 2,033 of 5,027 distinct images, counted
+within each animation. First appearances stayed at the same frames. Every
+test returned to judging. The remaining 13 tricks showed symbols or action
+without readable words in the frames reviewed. The full list and locations
+are in the [engine notes](docs/ENGINE_NOTES.md).
+
+Printing a trick uses a separate picture stored in the cartridge. All 88 were
+unchanged in v0.13. Of these, 65 had lettering to redraw. A simulated printer
+received all 88 images. The 792 data packets matched the expected pictures
+and margins. Cycling ink levels exposed one character left over from the
+previous label. The common prefix now leaves three tiles for each setting.
+
+### Play tests and limits
+
+- Button-only play in PyBoy 2.9.1 reached the next year, adopted a replacement,
+  saved and continued from a cold boot in both modes. The automated routes
+  ran for 48 weeks in GB mode and 80 weeks in GBC mode. A separate run reached
+  the replacement offer in week 34. mGBA and SameBoy both loaded the resulting
+  battery save and showed Djungie in Small. A v0.13 battery save was also
+  loaded in v0.14 in each mode, retaining an eight-letter custom cage name.
+- The full screen test checked 118 captures. They included the birth and old-age
+  reports, full-length names, all 26 gift and shop name templates, the weight
+  range, food inventory and the title and help screens of all eight contests
+  in each cup. All 16 test entries returned to the room. A forced Lovely
+  Contest entry can stall with no tricks. Normal registration refused the
+  same hamster until it knew a trick. The Leapfrog result now prints the
+  original five digits as a distance in meters and prize messages read
+  "Won 75G!" with the actual amount. The two A+B instructions were
+  misleading. The game handles A and B separately.
+- Two SameBoy instances exchanged full-length names and reached both friendship
+  and fighting results. One partner initiates the exchange. The single-instance
+  PyBoy test stalled on the speed switch in the Japanese game too. No serial
+  code was changed.
+- The tests used emulation. They do not cover every contest rank or story
+  path, a physical Game Boy, printer or link cable. A native-speaker review
+  would still help with the short sound effects and character voices.
+
+Two clean builds, one using the checked-in graphics and IPS files and another
+regenerating them, gave the same BPS. The site's copy of Rom Patcher JS
+produced the same game and refused incorrect sources. See the
+[build guide](src/BUILD.md) for the checks and expected hashes.
