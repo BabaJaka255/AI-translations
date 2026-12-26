@@ -61,7 +61,7 @@
    "length": 8,
    "pointers": [],
    "jp": "まだまだ",
-   "en": "Not yet",
+   "en": "No luck",
    "notes": ""
   },
   {
@@ -70,7 +70,7 @@
    "length": 8,
    "pointers": [],
    "jp": "イマイチ",
-   "en": "Lacking",
+   "en": "Shaky",
    "notes": ""
   },
   {
@@ -106,7 +106,7 @@
    "length": 8,
    "pointers": [],
    "jp": "いいじょうたい",
-   "en": "Decent",
+   "en": "Good",
    "notes": ""
   },
   {
@@ -115,7 +115,7 @@
    "length": 8,
    "pointers": [],
    "jp": "かなりよい",
-   "en": "Good",
+   "en": "Great",
    "notes": ""
   },
   {
@@ -124,7 +124,7 @@
    "length": 8,
    "pointers": [],
    "jp": "とてもよい",
-   "en": "Great",
+   "en": "Superb",
    "notes": ""
   },
   {
@@ -133,7 +133,7 @@
    "length": 8,
    "pointers": [],
    "jp": "バッチリ",
-   "en": "Superb",
+   "en": "Spot on",
    "notes": ""
   },
   {
@@ -376,7 +376,7 @@
    "length": 17,
    "pointers": [],
    "jp": "きれいになでてあげました。",
-   "en": "Gave it pets.",
+   "en": "Stroked its fur.",
    "notes": ""
   },
   {
@@ -619,7 +619,7 @@
    "length": 4,
    "pointers": [],
    "jp": "ふつうに",
-   "en": "Avg",
+   "en": "Med",
    "notes": ""
   },
   {

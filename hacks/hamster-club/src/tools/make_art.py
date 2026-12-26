@@ -10,7 +10,7 @@ gfx/edit/art/<sheet>.png, which `rhtk build` reinserts.
 import sys, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import letter as L
-from sheet import Sheet, styled, shift
+from sheet import Sheet, styled, shift, warm
 
 ITEMS = {}
 def item(fn):
@@ -167,15 +167,23 @@ def banner():
     return w, h
 
 # ---------------------------------------------------------------- title logo
-SCRATCH = os.environ.get('HC_STATES', os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'gfx', 'states', 'boot'))
+def boot_screen(frame, sheets):
+    """Reconstruct the tile layout from a clean CGB boot if no state was supplied."""
+    from screen import Screen
+    saved = os.environ.get('HC_STATES')
+    if saved:
+        state = os.path.join(saved, 'boot_%d.state' % frame)
+        if os.path.isfile(state):
+            return Screen(state, sheets)
+    # Screen normally advances a loaded state by one frame.
+    return Screen(None, sheets, rom='rom/original.gbc', ticks=frame + 1)
 
 @item
 def title():
     """ハムスター倶楽部 -> HAMSTER CLUB on the title band (BG rows 1-6).
     Blank band cells use one shared tile, so ink is kept out of them."""
-    from screen import Screen
     t88, t90 = Sheet('title_logo_bg8800'), Sheet('title_logo_bg9000')
-    scr = Screen(os.path.join(SCRATCH, 'boot_1080.state'), {'t88': (t88, 0x8800, 0), 't90': (t90, 0x9000, 0)})
+    scr = boot_screen(1080, {'t88': (t88, 0x8800, 0), 't90': (t90, 0x9000, 0)})
     r0, c0, r1, c1 = 1, 0, 7, 20
     users = scr.users()
     region = {(r, c) for r in range(r0, r1) for c in range(c0, c1)}
@@ -211,9 +219,11 @@ def title():
             if m[j][i] and not m[j][i - 1] and m[j][i + 1] and m[j][i + 2] and 1 <= j - top <= 7:
                 cv.put(x + i + 1, y + j, 0)
     conf = scr.write(g, r0, c0, r1, c1)
-    if conf: print('title conflicts:', conf[:5], len(conf))
+    if conf:
+        raise ValueError(f"title: conflicting tiles {conf[:5]}")
     t88.save(); t90.save()
-    scr.render().save(os.path.join(SCRATCH, 'title_preview.png'))
+    os.makedirs('build', exist_ok=True)
+    scr.render().save(os.path.join('build', 'title_preview.png'))
     return w, h
 
 # ---------------------------------------------------------------- boot screens
@@ -285,14 +295,13 @@ def small_text(text, gap=1):
 @item
 def boot():
     """Copyright line, Jorudan logo and Nekogumi logo on the boot screens."""
-    from screen import Screen
     b88, b90 = Sheet('boot_logos_bg8800'), Sheet('boot_logos_bg9000')
     sheets = {'b88': (b88, 0x8800, 0), 'b90': (b90, 0x9000, 0)}
     tile = lambda sh, t: [[sh.get((t % (sh.w // 8)) * 8 + i, (t // (sh.w // 8)) * 8 + j) for i in range(8)] for j in range(8)]
     checker = lambda r, c: tile(b90, 1 if (r + c) % 2 == 0 else 2)
 
     # 1. ©めで鯛 / あおば出版 -> © Medetai / Aoba Shuppan (rows 8-9, black = value 0)
-    scr = Screen(os.path.join(SCRATCH, 'boot_240.state'), sheets)
+    scr = boot_screen(240, sheets)
     cv = Canvas(scr, 8, 0, 10, 20)
     cv.fill_cells(checker)
     m = small_text("© Medetai / Aoba Shuppan")
@@ -300,7 +309,7 @@ def boot():
     cv.commit('credit')
 
     # 2. ジョルダン -> JORUDAN (rows 2-5, gray = value 0, beside the blue mark)
-    scr = Screen(os.path.join(SCRATCH, 'boot_540.state'), sheets)
+    scr = boot_screen(540, sheets)
     cv = Canvas(scr, 2, 4, 6, 20)
     cv.fill_cells(checker)
     m = L.render("JORUDAN", cap=14, weight=3.2, width=8, spacing=3, seed=3)
@@ -308,7 +317,7 @@ def boot():
     cv.commit('jorudan')
 
     # 3. ねこぐみ -> NEKOGUMI (under the cat, rows 14-16)
-    scr = Screen(os.path.join(SCRATCH, 'boot_540.state'), sheets)
+    scr = boot_screen(540, sheets)
     cv = Canvas(scr, 14, 5, 17, 15)
     # keep the cat's chin (row 14 top) by only clearing gray text pixels below y=1
     for y in range(cv.h):
@@ -378,7 +387,8 @@ def sfx(tid, frame, rect, text, fill, outline=None, shadow=None, erase=lambda v:
     ink = styled_ink(m, mx + offset[0], my + offset[1], fill, outline, shadow, ring=ring)
     targets = {(n, t) for n in sh for t in tiles} if tiles is not None else set(sh)
     bad = f.edit(clear or rect, targets, erase, erase_to, ink, keep=keep, shared_ok=shared_ok)
-    if bad: print('  trick', tid, text, ': %d ink pixels had no tile' % bad)
+    if bad:
+        raise ValueError(f"trick {tid}, frame {frame}, {text!r}: {bad} pixels could not be placed")
     return f
 
 
@@ -416,7 +426,7 @@ def trick01():
 def trick08():
     """ちょ… / ちょーだい -> GIM… / GIM ME!"""
     sfx(8, 1, (16, 24, 48, 40), "GIM", fill=2, outline=1, clear=(16, 24, 48, 56), weight=2.2, slant=0.1, seed=3)
-    sfx(8, 8, (121, 24, 147, 72), "GIM\nME!", fill=2, outline=1, weight=2.2, slant=0.1, seed=5, cap=17, gap=3)
+    sfx(8, 8, (122, 24, 146, 72), "GIM\nME!", fill=2, outline=1, weight=2.2, slant=0.1, seed=5, cap=17, gap=7)
     save_trick(8)
 
 @item
@@ -438,7 +448,7 @@ def trick11():
 @item
 def trick15():
     """ぽて (plop) on a pink sticker -> PLOP"""
-    sfx(15, 3, (8, 0, 33, 16), "PLOP", fill=3, outline=1, ring=2, clear=(8, 0, 33, 16),
+    sfx(15, 3, (8, 0, 32, 16), "PLOP", fill=3, outline=1, ring=2, tiles=range(0x5A, 0x60),
         weight=1.2, slant=0.1, bounce=0.3, spacing=0.5, seed=2)
     save_trick(15)
 
@@ -446,7 +456,7 @@ def trick15():
 def trick16():
     """おろろろろ〜 (thin, running down a narrow column) -> UH UH UH UH"""
     uh = lambda k: L.trim(L.render("UH", cap=6, weight=1.0, width=3.0, wobble=0.2, slant=0.15, seed=k))
-    m = compose([(uh(0), 0, 0), (uh(1), 2, 12), (uh(2), 5, 24), (uh(3), 8, 37)])
+    m = compose([(uh(0), 0, 0), (uh(1), 2, 12), (uh(2), 5, 24), (tiny("UH"), 8, 37)])
     sfx(16, 5, (8, 9, 8 + len(m[0]), 9 + len(m)), "", fill=3, mask=m, align='tl', clear=(8, 8, 25, 62))
     save_trick(16)
 
@@ -454,7 +464,7 @@ def trick16():
 def trick17():
     """むしゃ, written twice down the side -> MUN/CH (shaped to the tiles the words use)"""
     kw = dict(slant=0.08, wobble=0.2, seed=6)
-    a = L.trim(L.render("MUN", cap=12, width=3.3, weight=1.6, spacing=0.4, **kw))
+    a = L.trim(L.render("MUN", cap=11, width=3, weight=1.4, spacing=0.3, **kw))
     b = L.trim(L.render("CH", cap=12, width=4.5, weight=1.8, spacing=0.6, **kw))
     sfx(17, 5, (32, 1, 56, 40), "", fill=3, mask=compose([(a, 0, 0), (b, 1, 16)]), align='tl',
         clear=(32, 0, 56, 34), erase_to=0)
@@ -473,8 +483,8 @@ def trick18():
 @item
 def trick20():
     """ぐ〜っ with a long stroke (snoring, belly up) -> Z z z"""
-    z = [L.trim(L.render("Z", cap=c, weight=2.0, width=c * 0.8, slant=0.1, seed=k)) for k, c in enumerate((11, 8, 6))]
-    m = compose([(z[0], 0, 0), (z[1], 6, 15), (z[2], 15, 30)])
+    z = [L.trim(L.render("Z", cap=c, weight=2.0, width=c * 0.8, slant=0.1, seed=k)) for k, c in enumerate((11, 7, 6))]
+    m = compose([(z[0], 0, 0), (z[1], 7, 14), (z[2], 15, 30)])
     keep = lambda x, y: x + y == 143 or (x >= 51 and y < 100)
     sfx(20, 1, (25, 58, 25 + len(m[0]) + 2, 58 + len(m) + 2), "", fill=3, mask=m, align='left',
         clear=(24, 58, 58, 112), erase=lambda v: v == 3, erase_to=1, keep=keep)
@@ -505,7 +515,7 @@ def trick28():
 @item
 def trick29():
     """コロン (rolling over), chunky pink -> ROLL"""
-    sfx(29, 2, (72, 82, 152, 110), "ROLL", fill=2, outline=3, ring=3, clear=(72, 80, 152, 112),
+    sfx(29, 2, (72, 82, 144, 110), "ROLL", fill=2, outline=3, ring=3, clear=(72, 80, 152, 112),
         weight=3.0, slant=-0.1, bounce=1.2, seed=2)
     save_trick(29)
 
@@ -557,15 +567,15 @@ def trick44():
 @item
 def trick45():
     """びょ〜ん (springing up): びょ at the top, ん at the end of the line -> BOI ... NG"""
-    sfx(45, 2, (80, 9, 106, 32), "BOI", fill=3, outline=1, clear=(80, 8, 112, 32), weight=2.0, width=6, slant=0.1, seed=1)
+    sfx(45, 2, (80, 9, 104, 32), "BOI", fill=3, outline=1, clear=(80, 8, 112, 32), weight=2.0, width=6, slant=0.1, seed=1)
     sfx(45, 2, (112, 72, 136, 88), "NG", fill=3, outline=1, clear=(112, 72, 136, 88), weight=2.0, slant=0.1, seed=2)
     save_trick(45)
 
 @item
 def trick46():
     """もぐ もぐ (chewing) -> NOM NOM"""
-    sfx(46, 1, (72, 8, 104, 27), "NOM", fill=3, clear=(72, 8, 104, 26), weight=2.2, slant=0.2, bounce=0.8, seed=1)
-    sfx(46, 1, (104, 16, 136, 38), "NOM", fill=3, clear=(96, 16, 136, 40), erase=lambda v: v == 3,
+    sfx(46, 1, (72, 8, 104, 24), "NOM", fill=3, clear=(72, 8, 104, 26), weight=2.2, slant=0.2, bounce=0.8, seed=1)
+    sfx(46, 1, (104, 16, 136, 32), "NOM", fill=3, clear=(96, 16, 136, 40), erase=lambda v: v == 3,
         weight=2.2, slant=0.2, bounce=0.8, seed=2)
     save_trick(46)
 
@@ -574,7 +584,7 @@ def trick47():
     """よじ (clambering), small and thin, twice -> HUP"""
     sfx(47, 1, (56, 56, 72, 80), "HUP", fill=3, weight=1.0, slant=0.2, wobble=0.2, bounce=0.6, seed=1,
         tiles=range(184, 192))
-    sfx(47, 2, (57, 101, 72, 116), "HUP", fill=3, weight=1.0, width=3.2, cap=6, slant=0.2, wobble=0.2, bounce=0.6,
+    sfx(47, 2, (60, 101, 76, 116), "HUP", fill=3, weight=1.0, width=3.2, cap=6, slant=0.2, wobble=0.2, bounce=0.6,
         seed=2, tiles=range(192, 196), clear=(56, 96, 80, 120))
     save_trick(47)
 
@@ -582,7 +592,7 @@ def trick47():
 def trick48():
     """ぐり (rubbing), big outlined letters on a slant -> R U B"""
     r = [L.trim(L.render(c, cap=15, width=10, weight=4.0, slant=0.1, seed=k)) for k, c in enumerate("RUB")]
-    m = compose([(r[0], 0, 0), (r[1], 13, 9), (r[2], 25, 24)])
+    m = compose([(r[0], 0, 0), (r[1], 13, 9), (r[2], 23, 24)])
     sfx(48, 1, (38, 6, 90, 60), "", fill=2, outline=3, mask=m, align='tl', clear=(32, 0, 88, 56))
     save_trick(48)
 
@@ -602,7 +612,7 @@ def trick51():
     # the top of じ sits on the white cage wall: take out its strokes but not the bars
     sfx(51, 3, (0, 24, 1, 25), "", fill=3, mask=[[0]], clear=(0, 24, 40, 41), erase=lambda v: v == 3, erase_to=0,
         keep=lambda x, y: x in bars or (y >= 34 and x < 4), tiles=set(range(256)) - {4, 46})
-    sfx(51, 3, (8, 50, 40, 71), "OW", fill=0, outline=3, clear=(0, 34, 40, 73), erase=lambda v: v in (0, 3),
+    sfx(51, 3, (8, 56, 40, 72), "OW", fill=0, outline=3, clear=(0, 34, 40, 73), erase=lambda v: v in (0, 3),
         erase_to=1, keep=lambda x, y: y < 41 and (x in bars or y < 34 + x // 5), tiles=set(range(256)) - {4, 46},
         weight=2.6, slant=0.1, bounce=0.8, seed=2)
     # put back the bars and the wall/floor edge the old letters covered
@@ -616,7 +626,7 @@ def trick51():
 @item
 def trick54():
     """ぬぼっ (blank, dazed look), slanting up -> DUH"""
-    sfx(54, 1, (10, 4, 64, 38), "DUH", fill=3, outline=2, clear=(8, 0, 66, 40), weight=3.0, slant=0.15,
+    sfx(54, 1, (16, 8, 56, 32), "DUH", fill=3, outline=2, clear=(8, 0, 66, 40), weight=3.0, slant=0.15,
         angle=12, bounce=0.8, seed=3)
     save_trick(54)
 
@@ -694,19 +704,19 @@ def trick73():
 @item
 def trick77():
     """ふぁ〜ん (yawn) -> YAAAWN"""
-    sfx(77, 2, (33, 18, 112, 48), "YAAAWN", fill=3, outline=1, clear=(32, 16, 114, 48), weight=2.2, slant=0.1,
-        bounce=1.2, wobble=0.3, seed=3, sizes=[1.25, 1, 0.9, 0.8, 1, 1])
+    # The top strip has a 24-pixel hole. Taper the word onto the solid lower strip.
+    sfx(77, 2, (32, 18, 72, 46), "YAA", fill=3, outline=1, clear=(32, 16, 112, 48), weight=2.3, slant=0.1,
+        bounce=1, wobble=0.3, seed=3, sizes=[1.25, 1, 0.8])
+    sfx(77, 2, (72, 32, 112, 48), "AWN", fill=3, outline=1,
+        weight=2.1, slant=0.1, seed=4, width=9, bounce=0.35)
     save_trick(77)
 
 @item
 def trick86():
-    """ぽか (bonk), tiny red on a sticker, top to bottom -> BOP"""
-    B = [[1, 1, 0], [1, 1, 1], [1, 0, 1], [1, 1, 1]]
-    O = [[1, 1, 1], [1, 0, 1], [1, 0, 1], [1, 1, 1]]
-    P = [[1, 1, 1], [1, 0, 1], [1, 1, 1], [1, 0, 0]]
-    gap = [[0, 0, 0]]
-    sfx(86, 1, (34, 64, 39, 80), "", fill=2, outline=1, mask=B + gap + O + gap + P, align='tl',
-        clear=(32, 64, 40, 80), names={'trick86_187FD0'})
+    """ぽかぽか (warm) as the hamster drifts off on the mat."""
+    sh = tricks.sheets(86)['trick86_187FD0'][0]
+    sh.fill(0, 0, 8, 16, 0)
+    styled(sh, warm(), 1, 0, 2, outline=1)
     save_trick(86)
 
 @item
@@ -737,8 +747,8 @@ def rot_cw(m):
 
 @item
 def trick02():
-    """Repeating 16px strip along the top and bottom (むし-like, hard to read) -> WAG WAG"""
-    sfx(2, 1, (16, 16, 32, 32), "", fill=0, mask=tiny("WAG", 1, 2), clear=(16, 16, 32, 32), erase_to=2,
+    """A hamster digging into a pile of food. The 16px strip repeats on both sides."""
+    sfx(2, 1, (16, 16, 32, 32), "", fill=0, mask=tiny("DIG", 1, 2), clear=(16, 16, 32, 32), erase_to=2,
         shared_ok=True)
     save_trick(2)
 
@@ -820,8 +830,8 @@ def trick24():
 def trick52():
     """すぴ… (soft snoring), top to bottom -> Z z z"""
     z = lambda c, k: L.trim(L.render("Z", cap=c, weight=1.6, width=c * 0.8, slant=0.15, seed=k))
-    m = compose([(z(11, 1), 0, 0), (z(9, 2), 4, 14), (z(7, 3), 8, 26)])
-    sfx(52, 5, (106, 6, 106 + len(m[0]), 6 + len(m)), "", fill=2, mask=m, align='tl', clear=(100, 0, 132, 60))
+    m = compose([(z(7, 1), 0, 0), (z(6, 2), 4, 9), (z(5, 3), 7, 17)])
+    sfx(52, 5, (105, 12, 105 + len(m[0]), 12 + len(m)), "", fill=2, mask=m, align='tl', clear=(100, 0, 132, 60))
     save_trick(52)
 
 @item
@@ -831,9 +841,9 @@ def trick53():
         weight=1.4, slant=0.1, seed=2)
     sfx(53, 13, (24, 16, 40, 31), "OH", fill=2, clear=(24, 16, 40, 32), tiles=range(96, 100),
         weight=1.4, slant=0.1, seed=2)
-    kw = dict(cap=8, weight=1.3, width=5, slant=0.1, seed=3)
+    kw = dict(cap=6, weight=1.2, width=5, slant=0.1, seed=3)
     m = compose([(L.trim(L.render("RO", **kw)), 0, 0), (L.trim(L.render("LL", **kw)), 16, 8)])
-    sfx(53, 14, (1, 105, 1 + len(m[0]), 105 + len(m)), "", fill=3, mask=m, align='tl', clear=(0, 102, 32, 128),
+    sfx(53, 14, (1, 104, 1 + len(m[0]), 104 + len(m)), "", fill=3, mask=m, align='tl', clear=(0, 102, 32, 128),
         tiles=range(112, 119))
     save_trick(53)
 
@@ -863,23 +873,30 @@ def trick62():
         weight=1.0, width=5, cap=5, gap=2, slant=0.1, seed=2)
     sfx(62, 5, (69, 40, 104, 56), "FLOP", fill=3, clear=(69, 38, 106, 64), weight=1.6, slant=0.15,
         bounce=0.4, seed=3)
-    sfx(62, 6, (74, 40, 100, 64), "FL\nOP", fill=3, clear=(73, 38, 100, 64), weight=1.6, slant=0.15,
+    sfx(62, 6, (72, 40, 88, 64), "FL\nOP", fill=3, clear=(73, 38, 100, 64), weight=1.6, slant=0.15,
         seed=4, gap=2)
     save_trick(62)
 
 @item
 def trick63():
     """ぽこっ (pop) in a bubble and big, ひく (sniff), すっ‥ (a sniff) -> POP / POP! / SNIF / SNIFF"""
-    sfx(63, 4, (75, 52, 92, 68), "POP", fill=3, erase_to=0, clear=(74, 50, 93, 69),
-        keep=lambda x, y: (x >= 88 and y <= 53) or x <= 74, weight=1.4, slant=0.1, seed=2,
-        names={'trick63_181650'})
+    # The left stem at x=72 is part of ぽ, not the balloon outline.
+    # Keep the slanted upper edge and reconnect it above the first P.
+    mask = [[0] * 17 for _ in range(4)] + tiny("POP", 1, 2)
+    for j, row in enumerate(mask[4:]):
+        mask[j + 4] = [0] * 3 + row + [0] * 3
+    for j in range(4):
+        mask[j][max(0, 2 - j)] = 1
+    sfx(63, 4, (72, 52, 89, 66), "", fill=3, erase_to=0, clear=(72, 51, 93, 69),
+        keep=lambda x, y: (x >= 88 and y <= 53) or (x < 78 and y <= 51),
+        mask=mask, align='tl', names={'trick63_181650'})
     sfx(63, 9, (96, 16, 120, 40), "PO", fill=3, outline=1, clear=(92, 14, 132, 58),
         names={'trick63_1427A0'}, tiles=range(56, 128), weight=2.2, slant=0.15, bounce=0.5, seed=3)
     sfx(63, 9, (112, 40, 128, 56), "P!", fill=3, outline=1, clear=(112, 40, 112, 40),
         names={'trick63_1427A0'}, tiles=range(56, 128), weight=1.8, slant=0.15, seed=5)
     for fr, pitch, tl in ((5, 6, (2, 3, 18, 34)), (6, 6, (4, 5, 20, 36)), (7, 7, (6, 7, 22, 38, 54))):
         m = compose([(tiny(c, 2, 1), 0, pitch * k) for k, c in enumerate("SNIF")])
-        sfx(63, fr, (81, 41, 81 + len(m[0]), 41 + len(m)), "", fill=3, mask=m, align='tl',
+        sfx(63, fr, (80, 41, 80 + len(m[0]), 41 + len(m)), "", fill=3, mask=m, align='tl',
             clear=(80, 40, 96, 72), names={'trick63_1427A0'}, tiles=tl)
     sfx(63, 8, (80, 38, 112, 56), "SNIFF", fill=3, clear=(80, 36, 112, 56), names={'trick63_1427A0'},
         tiles=range(0, 48), weight=1.8, slant=0.1, seed=4)
@@ -887,12 +904,12 @@ def trick63():
 
 @item
 def trick65():
-    """あ… (oh…) and ない (it's not there), tiny; ない wobbles between three tile sets -> OH / GO NE"""
+    """あ… (oh…) and ない (it's not there), tiny; ない wobbles between three tile sets -> OH / GONE"""
     sfx(65, 7, (40, 32, 56, 44), "OH", fill=3, clear=(40, 30, 58, 46), tiles=(7, 8, 23, 24),
         weight=1.0, slant=0.1, seed=2)
-    m = compose([(tiny("GO"), 0, 0), (tiny("NE"), 0, 16)])
+    m = compose([(tiny(ch), 0, 6 * pos) for pos, ch in enumerate("GONE")])
     for fr, x, tl in ((3, 33, (2, 3, 18, 19, 34)), (4, 31, (1, 17, 33)), (5, 35, (0, 16, 32))):
-        sfx(65, fr, (x, 33, x + len(m[0]), 33 + len(m)), "", fill=3, mask=m, align='tl',
+        sfx(65, fr, (x + 1, 32, x + 1 + len(m[0]), 32 + len(m)), "", fill=3, mask=m, align='tl',
             clear=(24, 30, 50, 58), tiles=tl)
     save_trick(65)
 
@@ -923,8 +940,8 @@ def trick82():
 
 @item
 def trick84():
-    """ぴ (ear twitch), purple in a thought bubble -> TWI/TCH"""
-    sfx(84, 5, (38, 22, 66, 56), "TWI\nTCH", fill=2, outline=3, clear=(36, 20, 68, 58),
+    """ぴ (tail flick), purple in a thought bubble -> TWI/TCH"""
+    sfx(84, 5, (40, 24, 64, 56), "TWI\nTCH", fill=2, outline=3, clear=(36, 20, 68, 58),
         weight=2.0, slant=0.12, seed=2, gap=2)
     save_trick(84)
 

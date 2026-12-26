@@ -11,7 +11,7 @@ Three kinds of fixes, all found by playing every event (see notes/rom.md
    Japanese, so a line keeps its 18 columns only if the English counts it.
 2. Templates the code copies to RAM and fills with digits: the Pretty Cup
    judges' scores (bank 08) and the Leapfrog result (bank 07). The digit
-   positions stay; only the words around them change.
+   values stay intact. make_hacks.py moves Leapfrog's final two digits.
 3. Graphics: the Seed Catch score bar labels, the "results" board, the
    1st/2nd/3rd/last boards and the four grading stamps of the podium screen.
 
@@ -49,10 +49,11 @@ TEMPLATES = [
     # the total on the last "##". " 0てん、" x3, 3 spaces, x2, 2 spaces, "50てーん！"
     (0x22B92, "006f132e9e006f132e9e006f132e9e000000006f132e9e006f132e9e0000746f137a2e7b",
      "##pt,##pt,##pt,   ##pt,##pt,  ##pts!"),
-    # Leapfrog result, copied to 0xDBD4; digits are written at 5, 7, 8, 10, 11.
-    # "きろくは、0M00．00です" and "きろくは、0M00です"  UNSURE: M is meters
-    (0x1D3E8, "072b081a9e6f8b6f6fe26f6f137e0d", "Jump #m##.##   "),
-    (0x1D40B, "072b081a9e6f8b6f6f137e0d", "Jump #m##   "),
+    # Leapfrog uses 24 steps per tenth of a metre ($52FA, bank 7).
+    # "きろくは、0M00．00です" and "きろくは、0M00です". The English
+    # result at DBD4 receives digits at offsets 5, 7, 8, 9, 10.
+    (0x1D3E8, "072b081a9e6f8b6f6fe26f6f137e0d", "Jump #.#### m  "),
+    (0x1D40B, "072b081a9e6f8b6f6f137e0d", "Jump #.## m "),
 ]
 
 

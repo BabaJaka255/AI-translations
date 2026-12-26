@@ -34,7 +34,7 @@
    "length": 18,
    "pointers": [],
    "jp": "　Aボタン　：メッセージおくり",
-   "en": "     A: Message",
+   "en": "     A: Next line",
    "notes": ""
   },
   {
@@ -169,7 +169,7 @@
    "length": 18,
    "pointers": [],
    "jp": "ABボタン　：走る",
-   "en": "   A+B: Run",
+   "en": "A or B: Tap to run",
    "notes": ""
   },
   {
@@ -232,7 +232,7 @@
    "length": 18,
    "pointers": [],
    "jp": "　　　ゲージのうごきにあわせて",
-   "en": "Press A+B in time",
+   "en": "Tap B on the left",
    "notes": ""
   },
   {
@@ -241,7 +241,7 @@
    "length": 18,
    "pointers": [],
    "jp": "　　　　ABボタンをおすと、",
-   "en": "with the gauge to",
+   "en": "and A on the right",
    "notes": ""
   },
   {
@@ -250,7 +250,7 @@
    "length": 18,
    "pointers": [],
    "jp": "　　　　スピードアップします",
-   "en": "speed up.",
+   "en": "to speed up.",
    "notes": ""
   },
   {

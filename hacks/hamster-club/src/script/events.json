@@ -51,7 +51,7 @@
    "length": 68,
    "pointers": [],
    "jp": "<clr>ひとなつっこいけど、あばれんぼうが<br>\nタマにキズ。<wait><clr>いちばんげんきな「しげっち」で<br>\nいいかしら？<wait><clr>　はい<br>\n　いいえ",
-   "en": "<clr>Friendly, but<br>a bit of a rascal.<wait><clr>How about lively<br>\"Shigechi\"?<wait><clr> Yes<br> No",
+   "en": "<clr>Friendly, but<br>a bit of a rascal.<wait><clr>Pick our liveliest<br>one, Shigechi?<wait><clr> Yes<br> No",
    "notes": "",
    "scene": 0,
    "face": "00"
@@ -62,7 +62,7 @@
    "length": 60,
    "pointers": [],
    "jp": "<clr>しんけいしつだけど、<br>\nうんどうのうりょくはピカイチ。<wait><clr>「えんどーくん」でいいかしら？<wait><clr>　はい<br>\n　いいえ",
-   "en": "<clr>Nervous, but the<br>best athlete.<wait><clr>How about<br>\"Endo-kun\"?<wait><clr> Yes<br> No",
+   "en": "<clr>A bit jumpy, but<br>our best athlete!<wait><clr>Pick Endo-kun?<wait><clr> Yes<br> No",
    "notes": "",
    "scene": 0,
    "face": "00"
@@ -73,7 +73,7 @@
    "length": 79,
    "pointers": [],
    "jp": "<clr>おっとりしてて、もっともそだて<br>\nやすい、おすわりハムスター。<wait><clr>ちょっとナニかんがえてるかわからない「ぷーちゃん」でいいかしら？<wait><clr>　はい<br>\n　いいえ",
-   "en": "<clr>Easygoing and the<br>easiest to raise.<wait><clr>It loves to sit.<wait><clr>Who knows what<br>it's thinking…<wait><clr>How about<br>\"Pu-chan\"?<wait><clr> Yes<br> No",
+   "en": "<clr>Easygoing and the<br>easiest to raise.<wait><clr>Loves to sit, too.<wait><clr>Who knows what<br>Pu-chan thinks…<wait><clr>Pick Pu-chan?<wait><clr> Yes<br> No",
    "notes": "",
    "scene": 0,
    "face": "00"
@@ -106,7 +106,7 @@
    "length": 58,
    "pointers": [],
    "jp": "<clr>あと、ハムスターをそだてるためのカゴ・・・ケージっていうんだけど、<wait><clr>やすものだけどあげるね。<wait><clr>",
-   "en": "<clr>Also, a home to<br>raise it in…<wait><clr>It's called a<br>cage.<wait><clr>It's a cheap one,<br>but it's yours.<wait><clr>",
+   "en": "<clr>You'll need a cage<br>for it, too.<wait><clr>This one's simple,<br>but it's yours!<wait><clr>",
    "notes": "",
    "scene": 0,
    "face": "00"
@@ -139,7 +139,7 @@
    "length": 46,
    "pointers": [],
    "jp": "あら、<name 00><name 02>。<br>\nきてくれたわね。<wait><clr>いくせいのコツをせつめいしておく？<wait><clr>　はい<br>\n　いいえ",
-   "en": "Oh, <name 00><name 02>.<br>You came.<wait><clr>Want some tips on<br>raising hamsters?<wait><clr> Yes<br> No",
+   "en": "Oh, <name 00><name 02>!<br>You're back!<wait><clr>Want some tips on<br>raising hamsters?<wait><clr> Yes<br> No",
    "notes": "",
    "scene": 1,
    "face": "00"
@@ -150,7 +150,7 @@
    "length": 62,
    "pointers": [],
    "jp": "<clr>さいしょのうちは、<br>\nケージはエサとアイテムのせってい、<wait><clr>ハムスターには、ちょうきょうだけでもなんとかなるわね。<wait><clr>",
-   "en": "<clr>For starters, set<br>food and items.<wait><clr>Then pick training<br>for your hamster.<wait><clr>That'll do it.<wait><clr>",
+   "en": "<clr>First, put food<br>and items in the<wait><clr>cage. Then choose<br>some training.<wait><clr>That's all you<br>need for now!<wait><clr>",
    "notes": "",
    "scene": 1,
    "face": "00"
@@ -183,7 +183,7 @@
    "length": 148,
    "pointers": [],
    "jp": "<clr>ハムスターのせいちょうは、おもに<br>\n「ちょうきょう」によってきまるの。<wait><clr>かわいくそだてるも、つよくそだてるもあなたのちょうきょうしだいってコト。<wait><clr>ちょうきょうは、せっていしておくと<br>\nつぎのしゅうへすすめたトキに<wait><clr>せっていしたメニューにおうじて<br>\nのうりょくが、へんかするわよ。<wait><clr>",
-   "en": "<clr>Growth depends<br>on training.<wait><clr>Cute or strong, it<br>comes down to you.<wait><clr>Set a training<br>menu. Each week,<wait><clr>its stats change<br>to match it.<wait><clr>",
+   "en": "<clr>Training shapes<br>how hamsters grow.<wait><clr>Cute or strong?<br>It's up to you!<wait><clr>Pick a training<br>plan. Each week,<wait><clr>your hamster's<br>stats will change<wait><clr>based on the plan<br>you picked.<wait><clr>",
    "notes": "",
    "scene": 1,
    "face": "00"
@@ -194,7 +194,7 @@
    "length": 111,
    "pointers": [],
    "jp": "<clr>エサはぜったいきらしたらダメよ。<br>\nあとで、かっといてね。<wait><clr>エサによってえいようもちがうわよ。<br>\nさいしょはぺレットがおすすめね。<wait><clr>かったら、ケージがめんでエサを<br>\nせっていするの、わすれないでね。<wait><clr>",
-   "en": "<clr>Never, ever let<br>the food run out!<wait><clr>Go buy some later.<wait><clr>Every food has its<br>own nutrients.<wait><clr>Pellets are best<br>at first.<wait><clr>Then set it on the<br>cage screen.<wait><clr>",
+   "en": "<clr>Never, ever let<br>the food run out!<wait><clr>Be sure to buy<br>some later, okay?<wait><clr>Each food has its<br>own nutrients.<wait><clr>I'd start with<br>pellets.<wait><clr>Once you buy food,<wait><clr>be sure to set it<br>on the cage menu.<wait><clr>",
    "notes": "",
    "scene": 1,
    "face": "00"
@@ -249,7 +249,7 @@
    "length": 68,
    "pointers": [],
    "jp": "HAM’Sカップにもでられないようなハムスターなんてかうだけムダなのよ。<wait><clr>　ムカツクね〜ちゃん<br>\n　HAM’Sカップってなに？",
-   "en": "A hamster that<br>cannot even enter<wait><clr>the HAM'S Cup is<br>not worth keeping.<wait><clr> You're a pest!<br> What HAM'S Cup?",
+   "en": "A hamster that<br>cannot even enter<wait><clr>the HAM'S Cup is<br>not worth keeping.<wait><clr> You're a pest!<br> What's that cup?",
    "notes": "",
    "scene": 1,
    "face": "03"
@@ -260,7 +260,7 @@
    "length": 96,
    "pointers": [],
    "jp": "<clr>そうかしら？　ワタクシには、<br>\nそのきたならしいハムスターにこそ<wait><clr>「ムカツク」ということばが<br>\nふさわしくおもえますわ。<wait><clr>あなたには、ランクのひくい<br>\nHAM’Sカップがおにあいね。<wait>",
-   "en": "<clr>Is that so?<wait><clr>I would say \"pest\"<br>suits that grubby<wait><clr>hamster better.<wait><clr>You belong in the<br>lowest HAM'S Cups.<wait>",
+   "en": "<clr>Is that so?<wait><clr>I would say \"pest\"<br>better suits that<wait><clr>grubby hamster<br>of yours.<wait><clr>Do stick to the<br>lowest ranks.<wait>",
    "notes": "",
    "scene": 1,
    "face": "03"
@@ -326,7 +326,7 @@
    "length": 161,
    "pointers": [],
    "jp": "どうやら、ランクアップしたようね。<wait><clr>ですけど、ワタクシのジョセフィーヌとたたかうには、まだまだランクが、<wait><clr>たりてませんわね。<wait><clr>しょせんはランク2、<br>\n『ランク2』ですものねぇ、クスッ。<wait><clr>あら、そういえば、あなたのナマエを<br>\nまだうかがっていなかったかしら？<wait><clr>　なまえをおしえる<br>\n　ウソのなまえ",
-   "en": "It seems you have<br>ranked up.<wait><clr>However, your rank<br>is still too low<wait><clr>to face my<br>Josephine.<wait><clr>After all, it is<br>only Rank 2.<wait><clr>Merely \"Rank 2\".<br>Tee-hee.<wait><clr>Oh, I have not yet<br>asked your name.<wait><clr> Tell my name<br> Give a fake name",
+   "en": "Ah, you have gone<br>up a rank.<wait><clr>But you are still<br>far too low to<wait><clr>face my Josephine.<wait><clr>After all, it is<br>only Rank 2.<wait><clr>Rank 2! Tee-hee.<wait><clr>Oh, I have not yet<br>asked your name.<wait><clr> Give my real name<br> Give a fake name",
    "notes": "",
    "scene": 5,
    "face": "03"
@@ -359,7 +359,7 @@
    "length": 246,
    "pointers": [],
    "jp": "またあったな。<wait><clr>・・・・・・・・・・・・・・・。<wait><clr>HAM’Sカップは・・・<wait><clr>そのハムスターよりも1つうえの<br>\nランクまでチャレンジできるが、<wait><clr>1つうえのランクでかつのは、<br>\nしなんのワザだ。<wait><clr>だが、よりたかいランクでかつほど、<br>\nランクがはやくあがるんだ。<wait><clr>ちなみに、ジョセフィーヌは<br>\nさいこうのランク5だ。<wait><clr>そうカンタンには、おいつけないぞ。<wait><clr>・・・・・・・・・・・・・・・。<wait><clr><name 03>っちか・・・<br>\nフッ、あじのあるよびかただな・・・。<wait><clr>",
-   "en": "We meet again.<wait><clr>……<wait><clr>The HAM'S Cup…<wait><clr>lets you try one<br>rank above yours,<wait><clr>but winning a rank<br>up is very hard.<wait><clr>Wins at higher<br>ranks count more.<wait><clr>Josephine's at<br>Rank 5, the top.<wait><clr>You won't catch up<br>that easily.<wait><clr>……<wait><clr><name 03>-chi, huh…<br>Heh.<wait><clr>Has a certain ring<br>to it…<wait><clr>",
+   "en": "We meet again.<wait><clr>……<wait><clr>In the HAM'S Cup,<br>you can enter one<wait><clr>rank above your<br>hamster's own.<wait><clr>It's tough to win<br>at a higher rank.<wait><clr>But you'll climb<br>the ranks faster.<wait><clr>Josephine's at<br>Rank 5, the top.<wait><clr>You won't catch up<br>that easily.<wait><clr>……<wait><clr><name 03>-chi, huh…<br>Heh.<wait><clr>Has a certain ring<br>to it…<wait><clr>",
    "notes": "",
    "scene": 5,
    "face": "05"
@@ -392,7 +392,7 @@
    "length": 130,
    "pointers": [],
    "jp": "たいへんでしょうから、うちの<br>\nオスカーくんをさしあげますわ。<wait><clr>とくべつなハムスターですから、<br>\nはんしょくできないですわよ。<wait><clr>わざもおぼえないですわ。<wait><clr>ですけど、うんどうのうりょくは<br>\nバツグンですわよ。<wait><clr>　もらう<br>\n　いらない",
-   "en": "It will be tough,<br>so I shall give<wait><clr>you Oscar-kun.<wait><clr>He is special, so<br>he cannot breed.<wait><clr>He will not learn<br>tricks, either.<wait><clr>But his athletics<br>are outstanding.<wait><clr> Accept<br> No thanks",
+   "en": "It will be tough.<wait><clr>Here, I shall give<br>you Oscar-kun.<wait><clr>He is special, so<br>he cannot breed.<wait><clr>He will not learn<br>tricks, either.<wait><clr>But what a fine<br>athlete he is!<wait><clr> Accept<br> No thanks",
    "notes": "",
    "scene": 8,
    "face": "03"
@@ -524,7 +524,7 @@
    "length": 32,
    "pointers": [],
    "jp": "でもまだ、あいきょうしょうぶなら<br>\nまけてないですわ。<wait><clr>",
-   "en": "But in Charm,<br>I have not lost.<wait><clr>",
+   "en": "But I am unbeaten<br>in Charm.<wait><clr>",
    "notes": "",
    "scene": 44,
    "face": "04"
@@ -535,7 +535,7 @@
    "length": 32,
    "pointers": [],
    "jp": "でもまだ、うんどうしょうぶなら<br>\nまけてないですわ。<wait><clr>",
-   "en": "But in Athletics,<br>I have not lost.<wait><clr>",
+   "en": "But I am unbeaten<br>in Athletics.<wait><clr>",
    "notes": "",
    "scene": 44,
    "face": "04"
@@ -546,7 +546,7 @@
    "length": 24,
    "pointers": [],
    "jp": "まけましたわ。<br>\nぐうのねもでませんわっ！<wait><clr>",
-   "en": "I lost. I cannot<br>say a single word!<wait><clr>",
+   "en": "I lost. I am quite<br>speechless!<wait><clr>",
    "notes": "",
    "scene": 45,
    "face": "04"
@@ -750,36 +750,14 @@
    "face": "03"
   },
   {
-   "id": "events_0068",
-   "offset": "0xF853",
-   "length": 1,
-   "pointers": [],
-   "jp": "う",
-   "en": "",
-   "notes": "",
-   "scene": 41,
-   "face": "03"
-  },
-  {
    "id": "events_0069",
    "offset": "0xF859",
    "length": 216,
    "pointers": [],
    "jp": "<name 03>っち！<wait><clr>まえにおいわいするっていったの、<br>\nおぼえているかしら？<wait><clr>おいわいに、いいことをおしえて<br>\nさしあげますわ。<wait><clr>こんど、あたらしくクロハラハムスターてにいれましたの。<wait><clr>けれど、ワタクシにはジョセフィーヌがいますから、<wait><clr>ぜんぶショップへ<br>\nうってしまいましたの。<wait><clr>あとでいってみるといいですわ。<wait><clr>え、クロハラをしらない？<wait><clr>しかたがないですわね。<br>\nせつめいくん、スイッチオン！ですわ。<wait><clr>",
-   "en": "<name 03>-chi!<wait><clr>Remember I said I<br>would celebrate?<wait><clr>To celebrate, I<br>shall share a tip.<wait><clr>I acquired some<br>Black-bellied<wait><clr>hamsters recently.<wait><clr>But I already have<br>Josephine,<wait><clr>so I sold them all<br>to the shop.<wait><clr>You should go take<br>a look.<wait><clr>What? You do not<br>know them?<wait><clr>Oh, very well.<wait><clr>Mr. Explainer,<br>switch on!<wait><clr>",
+   "en": "<name 03>-chi!<wait><clr>Remember I said I<br>would celebrate?<wait><clr>Well, here is a<br>tip for you.<wait><clr>I acquired some<br>Black-bellied<wait><clr>hamsters recently.<wait><clr>But I already have<br>Josephine,<wait><clr>so I sold them all<br>to the shop.<wait><clr>You should go take<br>a look.<wait><clr>What? You do not<br>know them?<wait><clr>Oh, very well.<wait><clr>Mr. Explainer,<br>switch on!<wait><clr>",
    "notes": "",
-   "scene": 41,
-   "face": "03"
-  },
-  {
-   "id": "events_0070",
-   "offset": "0xF933",
-   "length": 1,
-   "pointers": [],
-   "jp": "き",
-   "en": "",
-   "notes": "",
-   "scene": 41,
+   "scene": 42,
    "face": "03"
   },
   {
@@ -788,7 +766,7 @@
    "length": 31,
    "pointers": [],
    "jp": "<name 01>をさがします。<br>\n<wait>はやくみつけないと、ておくれに！！<wait><clr>",
-   "en": "Look for <name 01>.<br><wait>Find it quickly!<wait><clr>",
+   "en": "Look for <name 01>.<wait><clr>Hurry, before<br>it's too late!<wait><clr>",
    "notes": "",
    "scene": 33,
    "face": "07"
@@ -931,7 +909,7 @@
    "length": 25,
    "pointers": [],
    "jp": "<clr>いないようです。<br>\nほかをさがしましょう。<wait><clr>",
-   "en": "<clr>Not here.<wait><clr>Let's look<br>somewhere else.<wait><clr>",
+   "en": "<clr>Not here.<br>Let's look again.<wait><clr>",
    "notes": "",
    "scene": 33,
    "face": "07"
@@ -1052,7 +1030,7 @@
    "length": 57,
    "pointers": [],
    "jp": "<clr>これいじょう、ハムスターを<br>\nふやせません。<wait><clr>こどもは、ハムスターくらぶで<br>\nひきとってもらいました。<wait><clr>",
-   "en": "<clr>You can't have any<br>more hamsters.<wait><clr>The Hamster Club<br>took the babies.<wait><clr>",
+   "en": "<clr>You can't keep any<br>more hamsters.<wait><clr>The Hamster Club<br>took them all in.<wait><clr>",
    "notes": "",
    "scene": 34,
    "face": "08"
@@ -1261,7 +1239,7 @@
    "length": 37,
    "pointers": [],
    "jp": "<clr>ハムスターのおうちです。<br>\nこれで「すづくり」もしつけられるわ。<wait><clr>",
-   "en": "<clr>A home for your<br>hamster.<wait><clr>Now you can train<br>\"nest-building\".<wait><clr>",
+   "en": "<clr>A little home for<br>your hamster.<wait><clr>Use it to teach<br>nest-building.<wait><clr>",
    "notes": "",
    "scene": 2,
    "face": "00"
@@ -1327,7 +1305,7 @@
    "length": 36,
    "pointers": [],
    "jp": "<clr>ケージはいつもきれいにね。<br>\nこれで「トイレ」もしつけられるわ。<wait><clr>",
-   "en": "<clr>Always keep the<br>cage clean.<wait><clr>Now you can train<br>\"toilet\" use.<wait><clr>",
+   "en": "<clr>Keep that cage<br>nice and clean!<wait><clr>Use this to start<br>toilet training.<wait><clr>",
    "notes": "",
    "scene": 2,
    "face": "00"
@@ -1349,7 +1327,7 @@
    "length": 37,
    "pointers": [],
    "jp": "<clr>ハムスターのおうちです。<br>\nこれで「すづくり」もしつけられるわ。<wait><clr>",
-   "en": "<clr>A home for your<br>hamster.<wait><clr>Now you can train<br>\"nest-building\".<wait><clr>",
+   "en": "<clr>A little home for<br>your hamster.<wait><clr>Use it to teach<br>nest-building.<wait><clr>",
    "notes": "",
    "scene": 2,
    "face": "00"
@@ -1415,7 +1393,7 @@
    "length": 36,
    "pointers": [],
    "jp": "<clr>ケージはいつもきれいにね。<br>\nこれで「トイレ」もしつけられるわ。<wait><clr>",
-   "en": "<clr>Always keep the<br>cage clean.<wait><clr>Now you can train<br>\"toilet\" use.<wait><clr>",
+   "en": "<clr>Keep that cage<br>nice and clean!<wait><clr>Use this to start<br>toilet training.<wait><clr>",
    "notes": "",
    "scene": 2,
    "face": "00"
@@ -1437,7 +1415,7 @@
    "length": 37,
    "pointers": [],
    "jp": "<clr>ハムスターのおうちです。<br>\nこれで「すづくり」もしつけられるわ。<wait><clr>",
-   "en": "<clr>A home for your<br>hamster.<wait><clr>Now you can train<br>\"nest-building\".<wait><clr>",
+   "en": "<clr>A little home for<br>your hamster.<wait><clr>Use it to teach<br>nest-building.<wait><clr>",
    "notes": "",
    "scene": 2,
    "face": "00"
@@ -1503,7 +1481,7 @@
    "length": 36,
    "pointers": [],
    "jp": "<clr>ケージはいつもきれいにね。<br>\nこれで「トイレ」もしつけられるわ。<wait><clr>",
-   "en": "<clr>Always keep the<br>cage clean.<wait><clr>Now you can train<br>\"toilet\" use.<wait><clr>",
+   "en": "<clr>Keep that cage<br>nice and clean!<wait><clr>Use this to start<br>toilet training.<wait><clr>",
    "notes": "",
    "scene": 2,
    "face": "00"
@@ -1547,7 +1525,7 @@
    "length": 41,
    "pointers": [],
    "jp": "<clr>いまはハムスターボールだけね。<br>\n「さんぽ」のこうりつがあがるわよ。<wait><clr>",
-   "en": "<clr>For now, it's just<br>Hamster Balls.<wait><clr>It makes \"walks\"<br>more effective.<wait><clr>",
+   "en": "<clr>All I have now is<br>the Hamster Ball.<wait><clr>It helps you get<br>more out of walks.<wait><clr>",
    "notes": "",
    "scene": 2,
    "face": "00"
@@ -1602,7 +1580,7 @@
    "length": 23,
    "pointers": [],
    "jp": "<clr>「さんぽ」のこうりつがあがるわよ。<wait><clr>",
-   "en": "<clr>It makes \"walks\"<br>more effective.<wait><clr>",
+   "en": "<clr>It helps you get<br>more out of walks.<wait><clr>",
    "notes": "",
    "scene": 2,
    "face": "00"
@@ -1624,7 +1602,7 @@
    "length": 23,
    "pointers": [],
    "jp": "<clr>「おていれ」のこうりつがあがるわよ。<wait><clr>",
-   "en": "<clr>\"Grooming\" works<br>better with it.<wait><clr>",
+   "en": "<clr>It makes grooming<br>more effective.<wait><clr>",
    "notes": "",
    "scene": 2,
    "face": "00"
@@ -2196,7 +2174,7 @@
    "length": 29,
    "pointers": [],
    "jp": "あなたにあげたケージじゃ<br>\nたりなくなったら、ね。<wait><clr>",
-   "en": "For when you<br>outgrow my cage.<wait><clr>",
+   "en": "Outgrown the cage<br>I gave you?<wait><clr>",
    "notes": "",
    "scene": 2,
    "face": "00"
@@ -2218,7 +2196,7 @@
    "length": 88,
    "pointers": [],
    "jp": "<clr>あたらしいケージのおきばしょが<br>\nないようね。<wait><clr>いらないケージとこうかんしなくちゃ。<wait><clr>いらないケージはハムスターとか<br>\nいれないで、カラッポにしておいてね。<wait><clr>",
-   "en": "<clr>There's no room<br>for a new cage.<wait><clr>Trade in one you<br>don't need.<wait><clr>Leave that one<br>empty, okay?<wait><clr>",
+   "en": "<clr>There's no room<br>for a new cage.<wait><clr>Trade in one you<br>don't need.<wait><clr>Empty it first.<br>No hamsters, okay?<wait><clr>",
    "notes": "",
    "scene": 2,
    "face": "00"
@@ -2779,7 +2757,7 @@
    "length": 51,
    "pointers": [],
    "jp": "<clr>プラスチックケージはどうかしら？<wait><clr>ハムスターののうりょくが、<br>\nさがりにくくなるわよ。<wait><clr>",
-   "en": "<clr>How about the<br>Plastic Cage?<wait><clr>Your hamster's<br>stats drop slower.<wait><clr>",
+   "en": "<clr>How about the<br>Plastic Cage?<wait><clr>Stats are less<br>likely to drop.<wait><clr>",
    "notes": "",
    "scene": 2,
    "face": "00"
@@ -2856,7 +2834,7 @@
    "length": 77,
    "pointers": [],
    "jp": "<clr>プラスチック2だんケージは<br>\nどうかしら？<wait><clr>ハムスターののうりょくが、<br>\nさがりにくくなるわよ。<wait><clr>ハムスターも2ひきまでいれられるの。<wait><clr>",
-   "en": "<clr>Two-Story Plastic<br>Cage, perhaps?<wait><clr>Your hamster's<br>stats drop slower.<wait><clr>It holds up to 2<br>hamsters, too.<wait><clr>",
+   "en": "<clr>Two-Story Plastic<br>Cage, perhaps?<wait><clr>Stats are less<br>likely to drop.<wait><clr>It holds up to 2<br>hamsters, too.<wait><clr>",
    "notes": "",
    "scene": 2,
    "face": "00"
@@ -2933,7 +2911,7 @@
    "length": 55,
    "pointers": [],
    "jp": "<clr>はんしょくケージはどうかしら？<wait><clr>オスとメスのハムスターをいれれば、<br>\nこどもがうまれるかもね。<wait><clr>",
-   "en": "<clr>How about the<br>Breeding Cage?<wait><clr>Pair a male and a<br>female for babies.<wait><clr>",
+   "en": "<clr>How about the<br>Breeding Cage?<wait><clr>Put a male and a<br>female together<wait><clr>and you might get<br>babies!<wait><clr>",
    "notes": "",
    "scene": 2,
    "face": "00"
@@ -3010,7 +2988,7 @@
    "length": 54,
    "pointers": [],
    "jp": "<clr>うんどうケージはどうかしら？<wait><clr>ハムスターのうんどうのうりょくが、<br>\nあがりやすくなるわよ。<wait><clr>",
-   "en": "<clr>How about the<br>Exercise Cage?<wait><clr>Athletics rise<br>faster in it.<wait><clr>",
+   "en": "<clr>How about the<br>Exercise Cage?<wait><clr>It helps build<br>Athletics faster.<wait><clr>",
    "notes": "",
    "scene": 2,
    "face": "00"
@@ -3241,7 +3219,7 @@
    "length": 66,
    "pointers": [],
    "jp": "<clr>きんみらいスーパーケージは<br>\nどうかしら？<wait><clr>コンピューターかんりで、こうりつよくハムスターがそだってくれるわよ。<wait><clr>",
-   "en": "<clr>Maybe the Future<br>Super Cage?<wait><clr>Computer control<br>makes growth easy.<wait><clr>",
+   "en": "<clr>Maybe the Future<br>Super Cage?<wait><clr>Its computer helps<br>hamsters grow.<wait><clr>",
    "notes": "",
    "scene": 2,
    "face": "00"
@@ -4000,7 +3978,7 @@
    "length": 37,
    "pointers": [],
    "jp": "はい、これでだいじょうぶ。<wait><clr>あとは、ほっとけばなおるわよ。<wait><clr>",
-   "en": "There, all better.<wait><clr>Just let it rest<br>and it'll heal.<wait><clr>",
+   "en": "There, that should<br>do it.<wait><clr>A little rest and<br>it'll be fine.<wait><clr>",
    "notes": "",
    "scene": 2,
    "face": "00"
@@ -4143,7 +4121,7 @@
    "length": 32,
    "pointers": [],
    "jp": "うんどうのうりょくは、<br>\nげんかいまでそだってるわね。<wait><clr>",
-   "en": "Its athletics are<br>maxed out.<wait><clr>",
+   "en": "Its Athletics have<br>hit their limit!<wait><clr>",
    "notes": "",
    "scene": 2,
    "face": "00"
@@ -4154,7 +4132,7 @@
    "length": 27,
    "pointers": [],
    "jp": "うんどうのうりょくは、<br>\nかなりそだってるわね。<wait><clr>",
-   "en": "Its athletics are<br>growing nicely.<wait><clr>",
+   "en": "Its Athletics are<br>coming along well.<wait><clr>",
    "notes": "",
    "scene": 2,
    "face": "00"
@@ -4165,7 +4143,7 @@
    "length": 30,
    "pointers": [],
    "jp": "うんどうのうりょくは、<br>\nまだまだあげられそうよ。<wait><clr>",
-   "en": "Its athletics can<br>still go way up.<wait><clr>",
+   "en": "Its Athletics can<br>still improve.<wait><clr>",
    "notes": "",
    "scene": 2,
    "face": "00"
@@ -4176,7 +4154,7 @@
    "length": 31,
    "pointers": [],
    "jp": "うんどうのうりょくは、<br>\nぜんぜんそだってないわね。<wait><clr>",
-   "en": "Its athletics are<br>still untrained.<wait><clr>",
+   "en": "It hasn't built up<br>its Athletics yet.<wait><clr>",
    "notes": "",
    "scene": 2,
    "face": "00"
@@ -4187,7 +4165,7 @@
    "length": 32,
    "pointers": [],
    "jp": "あいきょうのうりょくは、<br>\nげんかいまでそだってるわね。<wait><clr>",
-   "en": "Its charm is maxed<br>out.<wait><clr>",
+   "en": "Its Charm is maxed<br>out!<wait><clr>",
    "notes": "",
    "scene": 2,
    "face": "00"
@@ -4198,7 +4176,7 @@
    "length": 27,
    "pointers": [],
    "jp": "あいきょうのうりょくは、<br>\nかなりそだってるわね。<wait><clr>",
-   "en": "Its charm is<br>growing nicely.<wait><clr>",
+   "en": "Its Charm is<br>coming along well.<wait><clr>",
    "notes": "",
    "scene": 2,
    "face": "00"
@@ -4209,7 +4187,7 @@
    "length": 30,
    "pointers": [],
    "jp": "あいきょうのうりょくは、<br>\nまだまだあげられそうよ。<wait><clr>",
-   "en": "Its charm can<br>still go way up.<wait><clr>",
+   "en": "Its Charm can<br>still improve.<wait><clr>",
    "notes": "",
    "scene": 2,
    "face": "00"
@@ -4220,7 +4198,7 @@
    "length": 31,
    "pointers": [],
    "jp": "あいきょうのうりょくは、<br>\nぜんぜんそだってないわね。<wait><clr>",
-   "en": "Its charm is still<br>untrained.<wait><clr>",
+   "en": "It hasn't built up<br>its Charm yet.<wait><clr>",
    "notes": "",
    "scene": 2,
    "face": "00"
@@ -4264,7 +4242,7 @@
    "length": 30,
    "pointers": [],
    "jp": "<clr>はんしょくケージのなかにいるコは<br>\nひきとれないわよ。<wait><clr>",
-   "en": "<clr>I can't take ones<br>that are breeding.<wait><clr>",
+   "en": "<clr>In a Breeding<br>Cage?<wait><clr>I can't take that<br>little one in.<wait><clr>",
    "notes": "",
    "scene": 2,
    "face": "00"
@@ -4330,7 +4308,7 @@
    "length": 91,
    "pointers": [],
    "jp": "ブリーダーズカップに<br>\nしゅつじょうするのなら、<wait><clr>ハムスターがもっといても<br>\nいいかもね。<wait><clr>そだてるのにもなれてきたみたいだし、あたらしいハムスターをかってみる？<wait><clr>",
-   "en": "If you're entering<br>the Breeders' Cup,<wait><clr>maybe you could<br>use more hamsters.<wait><clr>Now that you're<br>used to it,<wait><clr>why not buy a<br>new hamster?<wait><clr>",
+   "en": "Entering the<br>Breeders' Cup?<wait><clr>You may need a few<br>more hamsters.<wait><clr>You've got the<br>hang of it now.<wait><clr>How about buying<br>a new one?<wait><clr>",
    "notes": "",
    "scene": 11,
    "face": "00"
@@ -4341,7 +4319,7 @@
    "length": 91,
    "pointers": [],
    "jp": "・・・・・・・・・・・・・・・。<wait><clr>ハムスター、はじめてしんじゃったときショックだったよね・・・。<wait><clr>でもね、ハムスターもいきものだから、どうしようもないことなのよ。<wait><clr>",
-   "en": "……<wait><clr>The first time you<br>lose a hamster,<wait><clr>it's a real shock,<br>isn't it…<wait><clr>But hamsters are<br>living things.<wait><clr>Sometimes nothing<br>can be done.<wait><clr>",
+   "en": "……<wait><clr>Losing your first<br>hamster…<wait><clr>It's such a shock,<br>isn't it?<wait><clr>But no hamster can<br>live forever.<wait><clr>Sometimes there's<br>nothing we can do.<wait><clr>",
    "notes": "",
    "scene": 13,
    "face": "0B"
@@ -4352,7 +4330,7 @@
    "length": 46,
    "pointers": [],
    "jp": "げんきだしてね！<wait><clr>わかれもあるけど、あたらしい<br>\nであいだってあるんだから。<wait><clr>",
-   "en": "Cheer up!<wait><clr>Goodbyes happen,<br>but so do hellos.<wait><clr>",
+   "en": "Chin up, okay?<wait><clr>Goodbyes are hard,<br>but you'll make<wait><clr>new friends, too.<wait><clr>",
    "notes": "",
    "scene": 13,
    "face": "00"
@@ -4407,7 +4385,7 @@
    "length": 135,
    "pointers": [],
    "jp": "あたらしいケージがはいったわよ。<wait><clr>サイズとかは、すごくおおきい<br>\nわけじゃないんだけど、<wait><clr>つくりがしっかりしていて、<br>\nみるひとがみればわかる、<wait><clr>そんなかんじかしら。<wait><clr>たいかいとかにつれていくときには<br>\nこれぐらいのにいれてあげたいわね。<wait><clr>",
-   "en": "A new cage is in.<wait><clr>It's not that big,<br>but it's sturdy.<wait><clr>Those who know<br>will see it.<wait><clr>That kind of cage.<wait><clr>For trips to cups,<br>it's just right.<wait><clr>",
+   "en": "A new cage is in.<wait><clr>It's not that big,<br>but it's sturdy.<wait><clr>A trained eye can<br>spot the quality.<wait><clr>Just the thing for<br>trips to contests!<wait><clr>",
    "notes": "",
    "scene": 21,
    "face": "00"
@@ -4473,7 +4451,7 @@
    "length": 107,
    "pointers": [],
    "jp": "2だんになってる、プラスチックの<br>\nケージがはいったわよ。<wait><clr>みためがおもしろいだけではなく、<br>\nハムスターものびのびできるわ。<wait><clr>2だんになってるから、<br>\nスぺースをゆうこうにつかえるわね。<wait><clr>",
-   "en": "A two-story cage<br>just came in.<wait><clr>It looks fun, and<br>hamsters can roam.<wait><clr>Two stories means<br>good use of space.<wait><clr>",
+   "en": "Our new plastic<br>cage has 2 floors!<wait><clr>It looks fun and<br>gives hamsters<wait><clr>plenty of room<br>to roam.<wait><clr>Two floors make<br>good use of space.<wait><clr>",
    "notes": "",
    "scene": 27,
    "face": "00"
@@ -4528,7 +4506,7 @@
    "length": 160,
    "pointers": [],
    "jp": "かわったケージがにゅうかしたわよ。<wait><clr>すべてコンピューターで<br>\nせいぎょされるらしいんだけど、<wait><clr>わたしはきかいはにがてなので<br>\nよくわからないの。<wait><clr>だから、きいたはなしなんだけど<br>\nいろいろと、らくになるらしいわ。<wait><clr>きかいとかにがてじゃなければ<br>\nかってみるのもいいんじゃないかしら。<wait><clr>",
-   "en": "An unusual cage<br>just came in.<wait><clr>It's all run by a<br>computer, I hear,<wait><clr>but I'm no good<br>with machines.<wait><clr>From what I hear,<br>it's very handy.<wait><clr>If you like<br>machines, try it.<wait><clr>",
+   "en": "An unusual cage<br>just came in.<wait><clr>A computer runs<br>the whole thing!<wait><clr>I'm no good with<br>machines myself,<wait><clr>but I'm told it<br>makes things easy.<wait><clr>If you like<br>gadgets, try it!<wait><clr>",
    "notes": "",
    "scene": 32,
    "face": "00"
@@ -4633,17 +4611,6 @@
    "face": "00"
   },
   {
-   "id": "events_0421",
-   "offset": "0x2F2E1",
-   "length": 1,
-   "pointers": [],
-   "jp": "お",
-   "en": "",
-   "notes": "",
-   "scene": 16,
-   "face": "00"
-  },
-  {
    "id": "events_0422",
    "offset": "0x2F2E7",
    "length": 51,
@@ -4682,7 +4649,7 @@
    "length": 143,
    "pointers": [],
    "jp": "HAM’Sカップとちがって、<br>\nかいぬしもさんかするんだ。<wait><clr>ハムスターのチカラだけでなく、<br>\nおまえのチカラもひつようだ。<wait><clr>それだけに、ブリーダーズカップで<br>\nさいこうのランクをもつものは<wait><clr>「ブリーダーマスター」とよばれ、<br>\nもっともそんけいされている。<wait><clr>",
-   "en": "Unlike HAM'S Cups,<br>owners join in.<wait><clr>It's not just your<br>hamster's ability.<wait><clr>Yours counts too.<wait><clr>The top-ranked one<br>is the \"Breeder<wait><clr>Master\", the most<br>respected of all.<wait><clr>",
+   "en": "In the HAM'S Cup,<br>your hamster acts<wait><clr>on its own. In the<br>Breeders' Cup,<wait><clr>you compete too.<wait><clr>You'll both need<br>skill to win.<wait><clr>The top rank earns<br>you the title of<wait><clr>Breeder Master.<wait><clr>There's no greater<br>honor.<wait><clr>",
    "notes": "",
    "scene": 9,
    "face": "05"
@@ -4770,7 +4737,7 @@
    "length": 249,
    "pointers": [],
    "jp": "あらあら、<name 00><name 02>。<br>\nナニやってるのかしら。<wait><clr>いい？　ブリーダーズカップって<br>\nいうのはね・・・<wait><clr>HAM’Sカップとちがって、<br>\nかいぬしもさんかするのよ。<wait><clr>ハムスターのチカラだけでなく、<br>\nあなたのチカラもひつようなの。<wait><clr>それだけに、ブリーダーズカップで<br>\nさいこうのランクをもつひとは<wait><clr>「ブリーダーマスター」とよばれ、<br>\nもっともそんけいされているのよ。<wait><clr>ブリーダーズカップのスケジュールを<br>\nおしえておくね。<wait><clr>それで、きょうはどうするの？<wait><clr>",
-   "en": "Oh my,<br><name 00><name 02>…<wait><clr>What was that?<wait><clr>Listen. The<br>Breeders' Cup…<wait><clr>Unlike HAM'S Cups,<br>owners join in.<wait><clr>It's not just your<br>hamster's ability.<wait><clr>Yours counts too.<wait><clr>The top-ranked one<br>is the \"Breeder<wait><clr>Master\", the most<br>respected of all.<wait><clr>Let me show you<br>the schedule.<wait><clr>So, what will you<br>do today?<wait><clr>",
+   "en": "Oh my,<br><name 00><name 02>…<wait><clr>What was that?<wait><clr>Now, about the<br>Breeders' Cup…<wait><clr>In the HAM'S Cup,<br>your hamster does<wait><clr>all the work. Here<br>you compete too.<wait><clr>You'll both need<br>skill to win.<wait><clr>At the top rank,<br>you become a<wait><clr>Breeder Master!<wait><clr>Everyone looks up<br>to them!<wait><clr>Let me show you<br>the schedule.<wait><clr>So, what will you<br>do today?<wait><clr>",
    "notes": "",
    "scene": 9,
    "face": "00"
@@ -4803,7 +4770,7 @@
    "length": 587,
    "pointers": [],
    "jp": "おい<name 00>…<wait><clr>おまえはハムスターのエサの<br>\nえいようをちゃんとかんがえているか？<wait><clr>エサにはVCMという<br>\nそれぞれのすうじによって、<wait><clr>どういうえいようがふくまれてるか<br>\nしめされている。<wait><clr>どのえいようが、どれだけ<br>\nふくまれているかが、<wait><clr>ハムスターがどういうふうに<br>\nせいちょうするかのめやすになるんだ。<wait><clr>たとえばVのところにあるすうじは、<wait><clr>ビタミンというえいようがどれだけ<br>\nはいってるかをしめしている。<wait><clr>これがおおいほどハムスターの<br>\nけヅヤやようしなどがよくなるんだ。<wait><clr>Cのところにあるすうじは、<wait><clr>カロリーというえいようのりょうを<br>\nしめしている。<wait><clr>これがおおいほど、ハムスターの<br>\nたいりょくなんかがあがるんだ。<wait><clr>とりすぎると、ふとってしまうので<br>\nちゅういしてやらないとな。<wait><clr>Mのところにあるすうじは、<wait><clr>ミネラルというえいようのりょうを<br>\nしめしている。<wait><clr>これがおおいほど、ハムスターの<br>\nかわいさやかしこさなどの、<wait><clr>ないめんてきなのうりょくが<br>\nあがるんだ。<wait><clr>と、いったように3つのえいようを<br>\nどんなハムスターにそだてたいか、<wait><clr>よくかんがえてバランスよく<br>\nエサをあげることが、<wait><clr>ハムスターをそだてるうえで<br>\nじゅうようなんだ。<wait><clr>おぼえておくといい。<wait>",
-   "en": "Hey, <name 00>…<wait><clr>Do you think about<br>food nutrition?<wait><clr>Each food shows<br>VCM numbers.<wait><clr>They show which<br>nutrients it has.<wait><clr>That's a guide to<br>how it will grow.<wait><clr>The number by V<br>shows vitamins.<wait><clr>More means better<br>coat and looks.<wait><clr>The number by C<br>shows calories.<wait><clr>More means more<br>stamina.<wait><clr>Too much makes it<br>fat, so watch it.<wait><clr>The number by M<br>shows minerals.<wait><clr>More raises its<br>inner stats.<wait><clr>Cuteness, smarts,<br>and so on.<wait><clr>Think about the<br>hamster you want,<wait><clr>and balance the 3<br>nutrients.<wait><clr>That's key to<br>raising hamsters.<wait><clr>Remember that.<wait>",
+   "en": "Hey, <name 00>…<wait><clr>Do you check what<br>your hamster eats?<wait><clr>Look for V, C and<br>M on each food.<wait><clr>Those numbers show<br>how much of each<wait><clr>nutrient it has.<wait><clr>That affects how<br>hamsters grow.<wait><clr>V is for vitamins.<wait><clr>They help improve<br>Coat and Looks.<wait><clr>C is for calories.<wait><clr>They help build<br>Stamina.<wait><clr>Too many and your<br>hamster gets fat.<wait><clr>M is for minerals.<wait><clr>They boost Smarts<br>and Cuteness.<wait><clr>Think about your<br>hamster's needs.<wait><clr>Balance all three.<wait><clr>Remember that.<wait>",
    "notes": "",
    "scene": 2,
    "face": "05"
@@ -4825,7 +4792,7 @@
    "length": 51,
    "pointers": [],
    "jp": "・・・・・・・・・・・・・・・。<wait><clr>スぺシャルカップで、ジョセフィーヌにかったようだな。<wait><clr>",
-   "en": "……<wait><clr>So you won the<br>Special Cup.<wait><clr>",
+   "en": "……<wait><clr>You won the<br>Special Cup…<wait><clr>Against Josephine,<br>no less.<wait><clr>",
    "notes": "",
    "scene": 50,
    "face": "05"
@@ -4858,7 +4825,7 @@
    "length": 70,
    "pointers": [],
    "jp": "そうだ、おこづかいなしで<br>\nがんばったごほうびに、<wait><clr>ポケットプリンタでのわざを、<br>\nすべてみれるようにしておこう。<wait><clr>",
-   "en": "Oh, right.<wait><clr>You did it all<br>without allowance.<wait><clr>As a reward, all<br>tricks can now be<wait><clr>seen with the<br>Pocket Printer.<wait><clr>",
+   "en": "Oh, right.<wait><clr>You made it with<br>no allowance.<wait><clr>Here's a reward.<wait><clr>Open GB Printer.<wait><clr>You can now see<br>every trick there.<wait><clr>",
    "notes": "",
    "scene": 50,
    "face": "05"
@@ -4957,7 +4924,7 @@
    "length": 45,
    "pointers": [],
    "jp": "きにすることはない。<wait><clr>しょうぶはトキのうんともいう。<wait><clr>つぎに、きたいしている。<wait><clr>",
-   "en": "Don't sweat it.<wait><clr>They say winning<br>is half luck.<wait><clr>I'll expect more<br>next time.<wait><clr>",
+   "en": "Don't sweat it.<wait><clr>Sometimes it comes<br>down to luck.<wait><clr>I'm counting on<br>you next time.<wait><clr>",
    "notes": "",
    "scene": 4,
    "face": "05"
@@ -4968,7 +4935,7 @@
    "length": 216,
    "pointers": [],
    "jp": "おい<name 00>…<wait><clr>ブリーダーズカップにでるんだな。<wait><clr>しかし、<br>\nちゅういしないといけないのは、<wait><clr>このたいかいで、かったとしても<br>\nハムスターのランクではなく、<wait><clr>ブリーダーであるおまえのランクが<br>\nあがるということだ。<wait><clr>もうひとつ。<wait><clr>ブリーダーズカップのランクよりたかいハムスターでしゅつじょうしても、<wait><clr>ランクポイントを<br>\nもらえないということだ。<wait><clr>そのことはおぼえておくんだな。<wait><clr>",
-   "en": "Hey, <name 00>…<wait><clr>So you're entering<br>Breeders' Cups.<wait><clr>But here's what to<br>watch out for.<wait><clr>Wins there don't<br>rank up hamsters.<wait><clr>They rank you up,<br>as the breeder.<wait><clr>One more thing.<wait><clr>Enter one ranked<br>above the cup,<wait><clr>and you get no<br>Rank Points.<wait><clr>Remember that.<wait><clr>",
+   "en": "Hey, <name 00>…<wait><clr>So you're entering<br>the Breeders' Cup.<wait><clr>Keep this in mind.<wait><clr>A win raises your<br>rank as a breeder.<wait><clr>Your hamster's<br>rank stays put.<wait><clr>One more thing.<wait><clr>If your hamster<br>outranks the cup,<wait><clr>you won't earn<br>any Rank Points.<wait><clr>Remember that.<wait><clr>",
    "notes": "",
    "scene": 35,
    "face": "05"
@@ -5023,7 +4990,7 @@
    "length": 151,
    "pointers": [],
    "jp": "<clr>HAM’Sカップとちがって、<br>\nかいぬしもさんかするんだ。<wait><clr>ハムスターのチカラだけでなく、<br>\nおまえのチカラもひつようだ。<wait><clr>それだけに、ブリーダーズカップで<br>\nさいこうのランクをもつものは<wait><clr>「ブリーダーマスター」とよばれ、<br>\nもっともそんけいされている。<wait><clr>さて・・・<wait><clr>",
-   "en": "<clr>Unlike HAM'S Cups,<br>owners join in.<wait><clr>It's not just your<br>hamster's ability.<wait><clr>Yours counts too.<wait><clr>The top-ranked one<br>is the \"Breeder<wait><clr>Master\", the most<br>respected of all.<wait><clr>Now then…<wait><clr>",
+   "en": "<clr>In the HAM'S Cup,<br>your hamster acts<wait><clr>on its own. In the<br>Breeders' Cup,<wait><clr>you compete too.<wait><clr>You'll both need<br>skill to win.<wait><clr>The top rank earns<br>you the title of<wait><clr>Breeder Master.<wait><clr>There's no greater<br>honor.<wait><clr>Now then…<wait><clr>",
    "notes": "",
    "scene": 46,
    "face": "05"
@@ -5045,7 +5012,7 @@
    "length": 153,
    "pointers": [],
    "jp": "おい<name 00>…<wait><clr>ハムスターにこどもが<br>\nうまれたらしいな。<wait><clr>おめでとう。<wait><clr>しかし、うまれたからといって、<wait><clr>すぐに、こどものハムスターだけでなくおやのハムスターと、<wait><clr>あそんだりすることはできないぞ。<wait><clr>こどものハムスターが<br>\nいちにんまえになるまで、<wait><clr>そっとみまもってやれ。<wait><clr>",
-   "en": "Hey, <name 00>…<wait><clr>I hear you've got<br>baby hamsters.<wait><clr>Congratulations.<wait><clr>But for now, don't<br>play with them.<wait><clr>Babies or parents.<wait><clr>Just watch quietly<br>until they grow.<wait><clr>",
+   "en": "Hey, <name 00>…<wait><clr>I hear you've got<br>baby hamsters.<wait><clr>Congratulations.<wait><clr>You can't play<br>with the babies<wait><clr>or their parents<br>just yet.<wait><clr>Watch over them<br>until the little<wait><clr>ones grow up.<wait><clr>",
    "notes": "",
    "scene": 38,
    "face": "05"
@@ -5089,7 +5056,7 @@
    "length": 39,
    "pointers": [],
    "jp": "<clr>いがいともらっているな。<br>\nいくせいも、らくになるな。<wait><clr>また、あおう。<wait><clr>",
-   "en": "<clr>You get more than<br>I expected.<wait><clr>That makes raising<br>easier.<wait><clr>We'll meet again.<wait><clr>",
+   "en": "<clr>That's more than<br>I expected.<wait><clr>That should make<br>raising hamsters<wait><clr>a little easier.<wait><clr>We'll meet again.<wait><clr>",
    "notes": "",
    "scene": 47,
    "face": "05"
@@ -5111,7 +5078,7 @@
    "length": 128,
    "pointers": [],
    "jp": "おい<name 00>…<wait><clr>トイレやすづくりを<br>\nしつけたいのはわかるが、<wait><clr>しつけるハムスターのいるケージに、<br>\nトイレなら「トイレ」、<wait><clr>すづくりなら「すばこ」をおかないと、ちゃんと、しつけられないぞ。<wait><clr>・・・きをつけたほうがいい。<wait><clr>また、あおう。<wait><clr>",
-   "en": "Hey, <name 00>…<wait><clr>Toilet training,<br>nest-building…<wait><clr>The cage needs a<br>\"toilet\" for one,<wait><clr>and a \"nest box\"<br>for the other.<wait><clr>Otherwise, it<br>won't work.<wait><clr>…Be careful.<wait><clr>We'll meet again.<wait><clr>",
+   "en": "Hey, <name 00>…<wait><clr>Toilet training?<wait><clr>Put a toilet in<br>the cage.<wait><clr>For nest-building,<br>put in a nest box.<wait><clr>You'll need the<br>right item first.<wait><clr>…Remember that.<wait><clr>We'll meet again.<wait><clr>",
    "notes": "",
    "scene": 49,
    "face": "05"

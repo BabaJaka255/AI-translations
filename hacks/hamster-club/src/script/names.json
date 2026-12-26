@@ -179,7 +179,7 @@
    "pointers": [],
    "jp": "じゃんが",
    "en": "Djungie",
-   "notes": "Default name for the Djungarian babies (じゃんが). UNSURE: Djungie as a cute short form."
+   "notes": "Default nickname for all four ages and sexes of Djungarian hamsters."
   },
   {
    "id": "names_0020",
@@ -207,6 +207,204 @@
    "jp": "じゃんが",
    "en": "Djungie",
    "notes": ""
+  },
+  {
+   "id": "names_0023",
+   "offset": "0xDB51",
+   "length": 16,
+   "pointers": [],
+   "jp": "ごぉるでん",
+   "en": "Golden",
+   "notes": "Shop templates continue for all four age/sex combinations of each breed."
+  },
+  {
+   "id": "names_0024",
+   "offset": "0xDBD1",
+   "length": 16,
+   "pointers": [],
+   "jp": "ごぉるでん",
+   "en": "Golden",
+   "notes": ""
+  },
+  {
+   "id": "names_0025",
+   "offset": "0xDC51",
+   "length": 16,
+   "pointers": [],
+   "jp": "ごぉるでん",
+   "en": "Golden",
+   "notes": ""
+  },
+  {
+   "id": "names_0026",
+   "offset": "0xDCD1",
+   "length": 16,
+   "pointers": [],
+   "jp": "ごぉるでん",
+   "en": "Golden",
+   "notes": ""
+  },
+  {
+   "id": "names_0027",
+   "offset": "0xDD51",
+   "length": 16,
+   "pointers": [],
+   "jp": "ろぼ",
+   "en": "Robo",
+   "notes": ""
+  },
+  {
+   "id": "names_0028",
+   "offset": "0xDDD1",
+   "length": 16,
+   "pointers": [],
+   "jp": "ろぼ",
+   "en": "Robo",
+   "notes": ""
+  },
+  {
+   "id": "names_0029",
+   "offset": "0xDE51",
+   "length": 16,
+   "pointers": [],
+   "jp": "ろぼ",
+   "en": "Robo",
+   "notes": ""
+  },
+  {
+   "id": "names_0030",
+   "offset": "0xDED1",
+   "length": 16,
+   "pointers": [],
+   "jp": "ろぼ",
+   "en": "Robo",
+   "notes": ""
+  },
+  {
+   "id": "names_0031",
+   "offset": "0xDF51",
+   "length": 16,
+   "pointers": [],
+   "jp": "きゃんべる",
+   "en": "Campbell",
+   "notes": ""
+  },
+  {
+   "id": "names_0032",
+   "offset": "0xDFD1",
+   "length": 16,
+   "pointers": [],
+   "jp": "きゃんべる",
+   "en": "Campbell",
+   "notes": ""
+  },
+  {
+   "id": "names_0033",
+   "offset": "0xE051",
+   "length": 16,
+   "pointers": [],
+   "jp": "きゃんべる",
+   "en": "Campbell",
+   "notes": ""
+  },
+  {
+   "id": "names_0034",
+   "offset": "0xE0D1",
+   "length": 16,
+   "pointers": [],
+   "jp": "きゃんべる",
+   "en": "Campbell",
+   "notes": ""
+  },
+  {
+   "id": "names_0035",
+   "offset": "0xE151",
+   "length": 16,
+   "pointers": [],
+   "jp": "ちゃい",
+   "en": "Chai",
+   "notes": ""
+  },
+  {
+   "id": "names_0036",
+   "offset": "0xE1D1",
+   "length": 16,
+   "pointers": [],
+   "jp": "ちゃい",
+   "en": "Chai",
+   "notes": ""
+  },
+  {
+   "id": "names_0037",
+   "offset": "0xE251",
+   "length": 16,
+   "pointers": [],
+   "jp": "ちゃい",
+   "en": "Chai",
+   "notes": ""
+  },
+  {
+   "id": "names_0038",
+   "offset": "0xE2D1",
+   "length": 16,
+   "pointers": [],
+   "jp": "ちゃい",
+   "en": "Chai",
+   "notes": ""
+  },
+  {
+   "id": "names_0039",
+   "offset": "0xE351",
+   "length": 16,
+   "pointers": [],
+   "jp": "くろはーら",
+   "en": "B-Belly",
+   "notes": ""
+  },
+  {
+   "id": "names_0040",
+   "offset": "0xE3D1",
+   "length": 16,
+   "pointers": [],
+   "jp": "くろはーら",
+   "en": "B-Belly",
+   "notes": ""
+  },
+  {
+   "id": "names_0041",
+   "offset": "0xE451",
+   "length": 16,
+   "pointers": [],
+   "jp": "くろはーら",
+   "en": "B-Belly",
+   "notes": ""
+  },
+  {
+   "id": "names_0042",
+   "offset": "0xE4D1",
+   "length": 16,
+   "pointers": [],
+   "jp": "くろはーら",
+   "en": "B-Belly",
+   "notes": ""
+  },
+  {
+   "id": "names_0043",
+   "offset": "0xE551",
+   "length": 16,
+   "pointers": [],
+   "jp": "オスカーくん",
+   "en": "Oscar",
+   "notes": "Oscar-kun in dialogue. Oscar fits the eight-letter name field."
+  },
+  {
+   "id": "names_0044",
+   "offset": "0xE5D1",
+   "length": 16,
+   "pointers": [],
+   "jp": "カトリーヌ",
+   "en": "Cathrine",
+   "notes": "Josephine's daughter. Catherine shortened for the eight-letter field."
   }
  ]
 }

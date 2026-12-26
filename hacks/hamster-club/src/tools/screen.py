@@ -7,18 +7,24 @@ the edited region are reported, because changing them would change the other
 place too.
 """
 import os, collections
+from io import BytesIO
+from pathlib import Path
 from pyboy import PyBoy
 
-BUILD = os.path.join(os.path.dirname(os.path.abspath(__file__)), '../build/hamster-club-gbc-en.gbc')
+ORIGINAL = os.path.join(os.path.dirname(os.path.abspath(__file__)), '../rom/original.gbc')
 
 def col(c):
     return tuple(((c >> s) & 31) * 255 // 31 for s in (0, 5, 10))
 
 class Screen:
-    def __init__(self, state, sheets, rom=BUILD, ticks=1):
+    def __init__(self, state, sheets, rom=ORIGINAL, ticks=1):
         """sheets: {name: (Sheet, vram_addr, vram_bank)}"""
-        pb = PyBoy(rom, window='null', sound_emulated=False)
-        pb.load_state(open(state, 'rb'))
+        # Start with empty battery RAM, even if the developer has a live save.
+        pb = PyBoy(BytesIO(Path(rom).read_bytes()), window='null', sound_emulated=False, cgb=True)
+        pb.set_emulation_speed(0)
+        if state is not None:
+            with open(state, 'rb') as st:
+                pb.load_state(st)
         pb.tick(ticks, True)
         M = pb.memory
         self.lcdc = M[0xFF40]; self.scx = M[0xFF43]; self.scy = M[0xFF42]

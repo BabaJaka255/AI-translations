@@ -1,7 +1,7 @@
 """Build patches/banners.ips: English title banners on the contest entry screens.
 
-Each of the eight events has its own entry screen: a tileset (loaded to 0x9000)
-and a BG map (bank 1D and others), loaded by the code at 0x6F8B-0x7224. The
+Each of the eight events and the Special Cup has its own entry screen with
+a tileset and BG map loaded by the code at 0x6F8B-0x72F0. The
 title banner is map rows 2-3, columns 1-18: Japanese lettering, white with a
 yellow top edge and a red shadow, on navy (palette 5; colors 0 white, 1 yellow,
 2 red, 3 navy). The banner's tiles are used nowhere else on the screen, so they
@@ -34,6 +34,7 @@ BANNERS = [
     (0x6EA50, 0x5C800, "30M MONKEY BARS"),  # 30Mうんてい
     (0x6EE40, 0x76800, "SEED CATCH"),       # たね キャッチ
     (0xEDA70, 0x69000, "WHEEL RACE!"),      # 回し車レース!! (one "!" per the style guide)
+    (0x12ECC0, 0x12F5B0, "SPECIAL CUP!"),   # スペシャル・カップ!!
 ]
 # main font codes: A = 0x7F, digits 0x6F-0x78, ! = 0x7B (tables/en.tbl)
 CODES = {**{chr(65 + i): 0x7F + i for i in range(26)},

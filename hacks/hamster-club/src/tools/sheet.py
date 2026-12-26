@@ -68,6 +68,12 @@ class Sheet:
             info.add_text('rhtk_tiles', str(self.tiles))
         self.img.save(os.path.join(EDIT, self.name + '.png'), pnginfo=info)
 
+def warm():
+    """WARM in 5 x 16 pixels for the electric mat animation and printer card."""
+    rows = (17, 21, 10, 0, 14, 31, 17, 0, 30, 17, 30, 17, 0, 27, 21, 17)
+    return [[(v >> b) & 1 for b in range(4, -1, -1)] for v in rows]
+
+
 def shift(mask, dx, dy):
     h, w = len(mask), len(mask[0])
     out = [[0] * (w + abs(dx)) for _ in range(h + abs(dy))]

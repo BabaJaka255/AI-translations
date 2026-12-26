@@ -4,7 +4,7 @@ The interpreter lives in bank 0 at 0x32A3. Scene table: 51 entries of
 (bank, addr16) at ROM 0xE650. Each scene starts with one setup byte, then
 bytecode. Bytes < 0xE8 are glyphs (0x00 is a space,
 0x7E/0x7D dakuten go on the row above,
-0xA3 returns from an F2 string). Bytes 0xE8-0xF9 are commands; see notes/rom.md.
+0xA3 returns from an F2 string). See ../docs/ENGINE_NOTES.md for commands 0xE8-0xF9.
 
 Usage: python3 tools/hcscript.py rom/original.gbc  -> prints a summary
 """
@@ -23,6 +23,11 @@ F7_EXTRA = {0: 2, 1: 2, 2: 0, 3: 0, 4: 0, 5: 0, 6: 2, 7: 1, 8: 0, 9: 2, 10: 0}
 TEXT_CMDS = {0xEE, 0xEF, 0xF0}  # clear box, new line, wait for button: part of a message
 NAME_CMD = 0xF2                 # insert a name (string ends with 0xA3): part of a message
 ENDS = {0xE8, 0xEC, 0xED, 0xF9}  # no fall-through
+# These three EB handlers ($3659, $3720, $3733) leave the interpreter via
+# $0AB3. The next byte in ROM is another scene's portrait, never a glyph.
+EB_ENDS = {0x09, 0x0E, 0x0F}
+# Keep the authoring file and references to the original IDs stable.
+RETIRED_IDS = {68, 70, 421}
 
 
 def file_off(bank: int, addr: int) -> int:
@@ -91,9 +96,12 @@ def walk(rom: bytes, extra=()):
                 owner[off] = i
                 for t in op.targets:
                     todo.append((bk, t))
-                if op.cmd in ENDS:
+                if op.cmd in ENDS or (op.cmd == 0xEB and rom[off + 1] in EB_ENDS):
                     break
                 off += op.size
+    for i, _, start in entries:
+        if start in ops:
+            raise ValueError(f"scene {i} setup at {start:#x} decoded as a command or glyph")
     return ops, entries, owner
 
 
@@ -132,12 +140,16 @@ def dump(rom: bytes, block: dict, table) -> dict:
         if op.cmd == 0xF6:
             face[owner[o]] = rom[o + 1]
         portrait_at[o] = face.get(owner[o], setup[owner[o]])
-    for n, (s, e) in enumerate(messages(rom, ops)):
+    n = 0
+    for s, e in messages(rom, ops):
+        while n in RETIRED_IDS:
+            n += 1
         text, _ = table.decode(rom[:e], s, stop_at_end=False)
         sc = owner[s]
         entries_out.append({"id": f"{block['name']}_{n:04d}", "offset": f"0x{s:X}", "length": e - s,
                             "pointers": [], "jp": text, "en": "",
                             "notes": "", "scene": sc, "face": f"{portrait_at[s]:02X}"})
+        n += 1
     return {"block": block["name"], "entries": entries_out}
 
 
@@ -250,8 +262,10 @@ def _honorifics(rom: bytearray, block: dict, table) -> None:
 
 def insert(rom: bytearray, block: dict, script: dict, table, log=print) -> dict:
     """rhtk plugin entry point."""
-    ops, _, _ = walk(bytes(rom), _extra(block))
+    ops, scenes_in_use, _ = walk(bytes(rom), _extra(block))
     targets = {t for op in ops.values() for t in op.targets}
+    targets.update(o + 1 for _, _, o in scenes_in_use)
+    slots = dict(messages(bytes(rom), ops))
     hook_at = int(block.get("hook_at", "0x3FA0"), 0)
     code = hook_code(hook_at)
     if any(rom[hook_at:hook_at + len(code)]):
@@ -274,6 +288,8 @@ def insert(rom: bytearray, block: dict, script: dict, table, log=print) -> dict:
         data = table.encode(e["en"])
         s = int(e["offset"], 0)
         end = s + e["length"]
+        if slots.get(s) != end:
+            raise ValueError(f"{e['id']}: invalid message slot at {s:#x}")
         if len(data) <= end - s:
             rom[s:s + len(data)] = data
             _fill(rom, s + len(data), end)
@@ -282,7 +298,8 @@ def insert(rom: bytearray, block: dict, script: dict, table, log=print) -> dict:
         tail = end
         while tail - s < 4:
             op = ops.get(tail)
-            if op is None or tail in targets or op.cmd in ENDS or op.targets:
+            if (op is None or tail in targets or tail in slots or op.cmd in ENDS or op.targets
+                    or (op.cmd == 0xEB and rom[tail + 1] in EB_ENDS)):
                 raise ValueError(f"{e['id']}: message is {end - s} bytes and can't grow to fit a far jump")
             tail += op.size
         chunk = data + bytes(rom[end:tail])
