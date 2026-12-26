@@ -1,95 +1,118 @@
-# Building The Conveni 3 English patch
+# Building The Conveni 3 in English
 
-Use the following input and output checksums for version 0.9.7-beta.
+These instructions reproduce **0.9.8-beta**. Run the commands in this game's `src/` directory. Use your own Japanese disc. Keep the input, working files and output separate.
 
-## Requirements
-- Linux or WSL with Python 3.10+ (tested with 3.13), `pip install -r toolkit/requirements.txt` (Pillow).
-- `xdelta3` (to make or apply patches) and `7z` (to unpack the Redump archive). On Debian/Ubuntu:
-  `apt-get install xdelta3 p7zip-full`.
-- Optional, for testing: PCSX2 2.4.0 with your own BIOS (`toolkit/scripts/pcsx2-setup.sh`), Xvfb, xdotool, ImageMagick.
+## Environment
 
-The toolkit (`rhtk`) is included in `toolkit/`. Tools find it there or through the `RHTK` environment variable.
-
-## The disc
-Use your own Redump dump and convert it to a 2048-byte-sector ISO in the git-ignored `src/rom/`:
-
-| | |
-|---|---|
-| Redump file | `Conveni 3, The - Ano Machi o Dokusen seyo (Japan).bin`, MODE2/2352, 750,753,696 bytes |
-| bin CRC32 / SHA-1 | `2143FE1F` / `597f58e9bef568d7ab07273210c625fd0252386d` |
-| ISO (after conversion) | 653,717,504 bytes, CRC32 `E2F31095`, SHA-1 `4fa209d0a691238593adcd4738096c5bd7c5fdcd` |
+The build uses Python, Pillow and the included `toolkit/rhtk`. The reference run used Linux under WSL, Python 3.14.4, Pillow 12.3.0, FreeType 2.14.3, libraqm 0.10.5, HarfBuzz 14.2.1 and FriBidi 1.0.16. Font revisions and rasterizer versions can change pixels and the resulting disc hash. The MIPS tests also use Unicorn 2.1.4. The build itself needs neither a BIOS nor an emulator.
 
 ```sh
 cd src
-sh toolkit/rhtk.sh ps2 to-iso "rom/Conveni 3, The - Ano Machi o Dokusen seyo (Japan).bin" rom/conveni3.iso
+mkdir -p rom build
+export PYTHONPATH="$PWD/toolkit"
+python3 -m pip install Pillow==12.3.0
 ```
 
-## Build
+Use a virtual environment if appropriate. Install `fonts-inter` and `fonts-freefont-ttf` on Debian or Ubuntu, or extract those packages and set `C3_FONT_ROOT` to the extracted `usr/share/fonts` directory. It defaults to `/usr/share/fonts`. The first font in this table is included in the project. Resolve the other four relative to `C3_FONT_ROOT`.
+
+| Font | SHA-256 |
+|---|---|
+| `tools/fonts/Inter-ExtraBold.otf` | `2012ceaf1470372c415f95c00495a1ad1ebdcd1cd6a6225808f011d459a9b12a` |
+| `opentype/inter/Inter-BoldItalic.otf` | `0c9f737ae44cc19dd2962733f6e1a00aa4a53768efc7dd98cd29d3609db311dd` |
+| `opentype/inter/Inter-SemiBold.otf` | `bd68706b7bf8b3c580ae57685a2116bb1704b3a9998309ccfec7cd486f8a593e` |
+| `opentype/inter/Inter-SemiBoldItalic.otf` | `98d8779d2fb0a90cf62125e2ea191b6124ceb971e07a9463d3b397f6e2b87933` |
+| `truetype/freefont/FreeSansBold.ttf` | `e0a07c1e9495262c430fde74e80daadd0b2a353eb444a47b265c62f5a5836af5` |
+
+## Make the ISO
+
+Use a clean SLPM-62322 dump. If you already have the exact 2048-byte-sector ISO, skip the conversion.
+
 ```sh
+bin="rom/Conveni 3, The - Ano Machi o Dokusen seyo (Japan).bin"
+python3 -m rhtk ps2 to-iso "$bin" rom/conveni3.iso
+sha1sum "$bin" rom/conveni3.iso
 python3 tools/c3_build.py rom/conveni3.iso build/conveni3-en.iso --report build/report.json
+sha1sum build/conveni3-en.iso
 ```
-About 15 to 25 minutes, mostly recompressing the PAC archives. The original ISO is never modified.
-`build/report.json` summarizes the build. The revised release builder stops before publishing an image when a required script entry is missing, exceeds its slot or lacks a glyph.
 
-Patched result: `build/conveni3-en.iso`, 656,054,272 bytes, CRC32 `FACA0293`,
-SHA-1 `83e7a6cbe6b670cc1e06aa31a7c56391844b2a49`.
+| Image | Bytes | CRC32 | SHA-1 |
+|---|---:|---|---|
+| Japanese BIN, MODE2/2352 | 750,753,696 | `2143FE1F` | `597f58e9bef568d7ab07273210c625fd0252386d` |
+| Japanese ISO | 653,717,504 | `E2F31095` | `4fa209d0a691238593adcd4738096c5bd7c5fdcd` |
+| English ISO | 656,054,272 | `2077C5C6` | `1c0fd473edd90fc01209ca04bdbcca5ef4760c10` |
 
-Make the patches. xdelta stores filenames in its header. These examples use copies
-named `c3.iso` (original) and `b44.iso` (build 44):
-```sh
-cp rom/conveni3.iso c3.iso; cp build/conveni3-en.iso b44.iso
-xdelta3 -e -6 -S lzma -B 1073741824 -s c3.iso b44.iso ../patches/Conveni3_EN_v0.9.7-beta_ISO.xdelta
-xdelta3 -e -6 -S lzma -B 1073741824 -s "rom/Conveni 3, The - Ano Machi o Dokusen seyo (Japan).bin" b44.iso ../patches/Conveni3_EN_v0.9.7-beta_RedumpBin.xdelta
-```
-Tested with xdelta3 3.0.11. Other versions may produce different patch bytes with the same result; the check
-that matters is the patched ISO's hash above.
+Allow about ten minutes for the build on a recent PC. Most of that time goes to PAC recompression. The builder checks the source hash and reads the merged scripts in `script/`. Missing required text, missing glyphs or field overflows stop the release build. Expect 1,572 ELF entries, 1,190 CN3 entries in 15,113 locations, 488 saved letter-pair assignments, 506 artwork edits and 140 event pictures with artwork changes. Only `/PAC/CN3.PAC` relocates within the ISO.
 
-## What the build does (tools/c3_build.py)
-1. **ELF (SLPM_623.22):** space advance 15 -> 6 px; the small, large and talk fonts are rebuilt with letter-pair
-   glyphs (`c3_glyphs.py`: the most common English letter pairs get one Shift-JIS code each, ranked from all the
-   English in the script, so English costs about 1 byte per letter); English is written into each string's
-   fixed slot; the money formatter is replaced (`c3_yen.py`: ¥230,000,000 instead of 2億3000万円); clock and date
-   padding (`c3_pad.py`, new `/Qn` code: "AM 7:06"), money with commas in fixture prices (`c3_gcode.py`, new `/Gn` code), fixture-panel word wrap (`c3_wordwrap.py`), title subtitle
-   (`c3_title.py`).
-2. **ALLDATA.PAC:** the font texture (truefont.tex) and texture labels (`c3_gfx.py`, from `gfx/edits.json`);
-   ONETEX.PAC where an edit needs it.
-3. **PAC/CN3.PAC:** English written into every location of each map-data string; members recompressed (LZS).
-4. **Checksums:** the ELF holds two checksum tables over 126 files; every changed file is re-summed
-   (`c3pac.fix_sum`), or the game hangs on a black screen.
-5. The ISO is copied and the changed files replaced (`rhtk ps2 patch`).
+## Verify the result
 
-## The script
-- `script/elf.json` (1,822 strings from the program) and `script/cn3.json` (1,083 unique strings from the map
-  archive, each listing every member/offset/slot where it appears). Each entry has `id`, the location
-  (`offset` and `length` for the ELF; `where` = [member, offset, slot size] and `cap` for CN3), `jp`, `en`,
-  `notes`, and `skip`/`kind` for code bytes that only look like text.
-- **Translations are edited in `script/tr/*.tsv`**, not in the JSON. Each line is `id<TAB>english` (or
-  `japanese<TAB>english` for `addjp` files); `id!` means "no letter pairs" (strings drawn with the name font).
-  `python3 tools/c3_merge.py` re-merges every TSV into the JSON in the canonical order (later files win) and runs
-  the width and size checks. Always re-merge everything; adding one TSV alone once reverted the tutorial wrap.
-  Set `C3_ELF` to an extracted ELF (from a built ISO, so the widths match the English fonts):
-  `sh toolkit/rhtk.sh ps2 extract build/conveni3-en.iso build/disc`.
-- Control codes in strings: `/n` line, `/r` soft line, `/p` page, `/w045` wait, `/k` + letter key prompt,
-  `/Qn` 2-digit number, `/Gn` money with commas, `/0`-`/9` numbers, other `/X` codes (see `../docs/ENGINE_NOTES.md`). Never put `/X` codes other than `/n` in fixture
-  descriptions (View Details freezes).
-- Limits: slot sizes are fixed (ELF `length`, CN3 16/32/64/128/224/256/259 bytes); box widths and line counts
-  per box type are in ENGINE_NOTES. `tools/c3_preview.py <built.iso>` draws every box in the game's own fonts and
-  flags splits and overflows (`../docs/images/preview/`).
-- Wrapping helpers: `c3_wrap_pages.py` (tutorial pages, margin 75), `c3_wrap.py`, `c3_wrap_desc.py`, `c3_wrap_qa.py`.
-
-## Other tools
-`c3_dump.py`, `c3_cn3dump.py` (the original dumps), `c3pac.py` (PAC/LZS), `c3tex.py`, `c3_texdump.py` (textures),
-`c3font.py`, `font_proof.py`, `c3_ram_patch.py`, `c3_state_test.py`, `p2s.py` (PCSX2 save-state experiments),
-`emu*.sh` (drive PCSX2 headless with xdotool), `tools/fonts/Inter-ExtraBold.otf` (SIL OFL, used to draw the
-speech-bubble Latin letters), `tools/attic/` (an older word-wrap attempt that froze the game, kept for reference).
-`data/elf_strings_scan.json` is a raw text scan of the ELF.
-
-## Release verification
-
-From `src/` with Python assertions enabled, run the following after building.
+Keep assertions enabled. The verifier compares the actual disc files, offsets, pointers, glyph assignments, archive checksums, name keyboard, scenario copies, layouts and bytes around each occupied CN3 field. The preview renders the built fonts and text into 2,078 boxes in 22 groups. It cannot predict every combination of a player's names and runtime values.
 
 ```sh
-python3 tools/verify_release.py rom/conveni3.iso build/conveni3-en.iso tools/verify_pairs.json
+python3 tools/verify_release.py rom/conveni3.iso build/conveni3-en.iso
+python3 tools/c3_preview.py build/conveni3-en.iso build/preview --check
+python3 -m pip install unicorn==2.1.4
+python3 tools/verify_clock.py build/conveni3-en.iso
+python3 tools/verify_funds.py build/conveni3-en.iso
+python3 tools/verify_messages.py build/conveni3-en.iso
 ```
 
-For the optional instruction tests install Unicorn and run `python3 tools/verify_clock.py build/conveni3-en.iso`. The pair map is specific to this release.
+The last three tests execute MIPS code from the finished ISO. They cover hours 0–23 at three sites, yen formatting and cursor advance, mixed-width dialogs, reports, phone artwork selection and the LAWSON Pass conditions. See the [development log](../DEVLOG.md) for emulator coverage.
+
+## Encode and test the two patches
+
+Use xdelta3 with LZMA support (reference version 3.0.11). `-A` omits source and target filenames from the patch header. Use an empty output directory for the patch files. Each patch goes directly from its Japanese input to the same English ISO.
+
+```sh
+iso_patch=build/Conveni3_EN_v0.9.8-beta_ISO.xdelta
+bin_patch=build/Conveni3_EN_v0.9.8-beta_RedumpBin.xdelta
+xdelta3 -e -6 -S lzma -A -B 1073741824 -s rom/conveni3.iso build/conveni3-en.iso "$iso_patch"
+xdelta3 -e -6 -S lzma -A -B 1073741824 -s "$bin" build/conveni3-en.iso "$bin_patch"
+xdelta3 -d -B 1073741824 -s rom/conveni3.iso "$iso_patch" build/from-iso.iso
+xdelta3 -d -B 1073741824 -s "$bin" "$bin_patch" build/from-bin.iso
+cmp build/conveni3-en.iso build/from-iso.iso
+cmp build/conveni3-en.iso build/from-bin.iso
+sha256sum "$iso_patch" "$bin_patch"
+```
+
+| Patch | Bytes | SHA-256 |
+|---|---:|---|
+| ISO | 5,035,467 | `693b529282a90c3a6f70c6b95710680dbd2121f59821043c6d1c8776a364817a` |
+| Redump BIN | 5,121,534 | `a74df17b05db6bbc6f6c5a4381861446d390f883beff668e7c5b9f4b27508d31` |
+
+An encoder version change can alter the patch hashes. Always compare the two decoded images with the build.
+
+## Work on the translation
+
+Edit `script/tr/*.tsv`. Each row is `id<TAB>english` or `japanese<TAB>english` in the label lookup file. `id!` selects single characters for strings drawn with the name font. Keep `tools/verify_pairs.json` stable. Existing saves can refer to these glyph codes.
+
+The checked-in JSON holds stable record IDs and per-entry flags. Use it as the seed if you need to re-extract the Japanese text. This optional step reads the original ELF and CN3 archive and takes the width table from a previously built English ELF.
+
+```sh
+python3 - <<'PY'
+from pathlib import Path
+from rhtk import ps2
+
+with ps2.Iso('rom/conveni3.iso') as disc:
+    Path('build/japanese.elf').write_bytes(disc.read_file('SLPM_623.22'))
+    Path('build/CN3.PAC').write_bytes(disc.read_file('PAC/CN3.PAC'))
+with ps2.Iso('build/conveni3-en.iso') as disc:
+    Path('build/english.elf').write_bytes(disc.read_file('SLPM_623.22'))
+PY
+python3 tools/c3_dump.py build/japanese.elf script/elf.json
+python3 tools/c3_cn3dump.py build/CN3.PAC script/cn3.json
+```
+
+After any TSV change, merge all files in order. Point `C3_ELF` at your extracted English executable.
+
+```sh
+export C3_ELF="$PWD/build/english.elf"
+python3 tools/c3_merge.py
+```
+
+The ELF merge reads labels, numbered files and finally `elf_angel.tsv`. The CN3 merge reads numbered files except `_fit`, then careers, names and angel text, then the numbered `_fit` overrides. Later entries win. Rebuild and run the checks again.
+
+The legacy merge check compares English width with Japanese text width. It reports 101 relative width differences and three new command sets in this version. The latter are the spacing in ELF 638 and the tutorial commands in ELF 787 and 788. There are no unknown glyph, byte limit, argument count or digit-after-break warnings. Check widths against the actual boxes with `c3_preview.py` and test dynamic text in game.
+
+Text commands vary by renderer. `/n` breaks a line, `/r` is a soft break, `/p` changes page and `/kB` waits for input in the advisor script. `/Qn` pads a two-digit number and `/Gn` formats a price. Fixture descriptions accept `/n` only. Other commands there can freeze View Details.
+
+The build uses `c3_records.py` for fixed-field boundaries, `c3_glyphs.py` for glyph encoding, `c3_display.py` for UI and text routines, `c3_yen.py` for currency and `c3pac.py` for archive checksums. Artwork edits are in `gfx/edits.json`, `c3_gfx.py`, `c3_signs.py` and `c3_title.py`. See the [engine notes](../docs/ENGINE_NOTES.md) for address conventions and the earlier research.

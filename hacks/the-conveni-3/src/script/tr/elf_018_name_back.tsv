@@ -1,2 +1,2 @@
-# 2026-11-02: name-entry bottom bar "Back" (shown while the name is empty); the bar can't draw pair glyphs
-429!	Back
+# The controller bar can draw both pairs in the original slot.
+429	Back

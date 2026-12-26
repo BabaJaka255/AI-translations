@@ -1,14 +1,15 @@
 """Preview English text in the game's own fonts and boxes, without running the game.
 
-  python3 tools/c3_preview.py <built.iso> [out_dir]      (default out_dir: preview/)
+  python3 tools/c3_preview.py <built.iso> [out_dir] [--check]      (default out_dir: preview/)
 
 Draws every string of each box type with the real glyphs from the built ISO (talk font for speech bubbles,
 small font for panels), wraps it the way the game does (letter by letter once a line passes the box's width,
 which is what splits words like "rec/over"), and paginates it. Each box is outlined:
   green  = fits;  orange = the game will re-wrap a line (word split);  red = more lines than the box holds,
   so the game scrolls or opens a second bubble on its own.
-Box widths/line counts are the ones measured in game (notes/rom.md). One PNG sheet per box type, plus index.html.
+Box limits are estimates from in-game tests. One PNG sheet per box type, plus index.html.
 """
+import argparse
 import html
 import json
 import os
@@ -22,6 +23,7 @@ sys.path.insert(0, os.environ.get("RHTK", os.path.join(GAME, "toolkit")))
 from PIL import Image, ImageDraw  # noqa: E402
 
 import c3_glyphs as G  # noqa: E402
+import c3_records  # noqa: E402
 import c3_tr as T  # noqa: E402
 from c3font import idx, table  # noqa: E402
 from c3pac import lzs_decompress, pac_read  # noqa: E402
@@ -163,12 +165,17 @@ def sheet(boxes, cols=3):
 
 
 def main():
-    iso = sys.argv[1]
-    out = sys.argv[2] if len(sys.argv) > 2 else os.path.join(GAME, "preview")
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('iso')
+    parser.add_argument('out', nargs='?', default=os.path.join(GAME, "preview"))
+    parser.add_argument('--check', action='store_true', help='fail on overflow or unexpected line breaks')
+    args = parser.parse_args()
+    iso, out = args.iso, args.out
     os.makedirs(out, exist_ok=True)
     fonts = load_fonts(iso)
     talk = Font(fonts["talk"][0], (255, 79, 255), fonts["talk"][1])
     small = Font(fonts["small"][0], (0, 0, 255), fonts["small"][1])
+    narrow = Font({G.sjis(c): small.g[G.sjis(c) + G.NARROW_OFFSET] for c in G.NARROW_CHARS}, small.key)
     elf = {e["id"]: e for e in json.load(open(os.path.join(GAME, "script", "elf.json"), encoding="utf-8"))["entries"]}
     cn3 = {e["id"]: e for e in json.load(open(os.path.join(GAME, "script", "cn3.json"), encoding="utf-8"))["entries"]}
     groups = {}
@@ -177,12 +184,14 @@ def main():
         img, st = render_box(font, title, text, limit, lines)
         groups.setdefault(group, []).append((img, st, title))
 
-    # tutorials: each page in its own /m bubble (text width ~ box width - 65, observed), 335 before the first /m
+    # Reserve space for the border, spacing and prompt. In the 600-pixel
+    # licensing box a 525-pixel line created a second screen at runtime.
     for tid in (787, 788):
         limit, nlines = 335, 4
         for k, (pg, box) in enumerate(pages_of(elf[tid]["en"], keep_boxes=True)):
             if box:
-                limit, nlines = int(box[3]) - 65, int(box[4])
+                width = int(box[3])
+                limit, nlines = width - (90 if width == 600 else 75), int(box[4])
             if not pg:
                 continue
             add("tutorial", talk, f"#{tid} p{k + 1}", pg, limit, nlines)
@@ -190,42 +199,89 @@ def main():
     for i in range(743, 783):
         if elf.get(i, {}).get("en"):
             add("help", talk, f"elf #{i}", pages_of(elf[i]["en"])[0][0] if pages_of(elf[i]["en"]) else "", 351, 4)
-    for line in open(os.path.join(GAME, "script", "tr", "cn3_angel.tsv"), encoding="utf-8"):
-        if line[:1].isdigit():
-            i = int(line.split("\t")[0])
-            add("advice", talk, f"cn3 #{i}", pages_of(cn3[i]["en"])[0][0], 351, 4)
+    for i, e in cn3.items():
+        if any(m == 24 for m, off, cap in e['where']):
+            add("advice", talk, f"cn3 #{i}", pages_of(e["en"])[0][0], 351, 3)
+    for i in (73, 74, 1824, 1825, 1826, 1827):
+        add("chatter", talk, f"elf #{i}", pages_of(elf[i]["en"])[0][0], 351, 3)
+    for i in range(673, 699):
+        add("phone", talk, f"elf #{i}", elf[i]["en"], 395, 3)
     # Conveni Encyclopedia answers: tall box, ~390 px, 7 lines
     for i, e in sorted(elf.items()):
         o = int(e["offset"], 16)
         if 0x42E000 <= o < 0x431000 and e["jp"].count("/n") >= 2 and e["en"]:
             add("encyclopedia", talk, f"elf #{i}", pages_of(e["en"])[0][0], 390, 7)
+    # Building Info starts at x=485. The right border is at x=630.
+    at = {int(e["offset"], 16): e for e in elf.values()}
+    for offset in c3_records.MAP_LABELS:
+        e = at[offset]
+        font = narrow if e["id"] in G.NARROW_MAP else small
+        add("map_labels", font, f"elf #{e['id']}", e["en"], 140, 1)
+    # The title starts at x=163 and the selection frame ends at x=355.
+    for m, (title, brief, goal) in c3_records.MENU.items():
+        add("scenario_names", small, f"elf #{title}", elf[title]["en"], 185, 1)
+        if m < 27:
+            add("briefings", small, f"elf #{brief}", elf[brief]["en"], 232, 9)
+            # The opening flyover has three lines below "Scenario No.".
+            add("objectives", small, f"elf #{goal}", elf[goal]["en"], 224, 3)
     # Let's Play! scenario goals: small bubble on the scenario list, ~240 px, 4 lines
     for i in (357, 358, 359, 361, 363):
         add("scenario_goals", talk, f"elf #{i}", elf[i]["en"], 235, 4)
     # Fixture details panel: small font; description 2 lines, broken between words since tools/c3_wordwrap.py
     # (lines end at ~232 px, measured in game: 225 < limit <= 238); long name 1 line, ~250 px
-    for i, e in sorted(cn3.items()):
-        if any(w[0] == 26 for w in e["where"]) and e["en"]:
-            if e.get("field") == 64:
-                add("fixture_desc", small, f"cn3 #{i}", wordwrap(e["en"], small, 232), 232, 2)
-                # same text in the one-line bar under Edit Interior
-                add("fixture_bar", small, f"cn3 #{i}", e["en"], 440, 1)
-            elif e.get("field") == 32:
-                add("fixture_names", small, f"cn3 #{i}", e["en"], 250, 1)
+    # Walk each real slot. Identical names can occupy both long and short
+    # fields. Script flags alone miss shared labels and duplicate rows.
+    by_off = {int(o, 16): e for e in cn3.values() if not e.get('skip')
+              for m, o, cap in e['where'] if m == 26}
+    panels = {'fixture': ('fixture_names', 250), 'fixture (short)': ('fixture_short', 138),
+              'visitor': ('customers', 238), 'visitor (short)': ('customer_short', 138),
+              'product': ('products', 220), 'product (short)': ('product_short', 138)}
+    for pos, _, role in c3_records.fields(26):
+        if role not in panels and role != 'description':
+            continue
+        e = by_off[pos]
+        title = f"cn3 #{e['id']} @{pos:05X}"
+        if role == 'description':
+            add("fixture_desc", small, title, wordwrap(e["en"], small, 232), 232, 2)
+            add("fixture_bar", small, title, e["en"], 440, 1)
+        else:
+            group, limit = panels[role]
+            add(group, small, title, e["en"], limit, 1)
+
+    # Career text starts four bytes into the field in the original, after
+    # the year. All prewritten years are 1..6. Use the widest of those
+    # digits and check each distinct line once across all scenarios.
+    roles = {(m, pos + (4 if role == 'career' else 0)): role
+             for m in range(34) for pos, _, role in c3_records.fields(m)
+             if role in ('staff', 'career', 'resume')}
+    year = max('123456', key=small.width)
+    for i, e in cn3.items():
+        if e.get('skip'):
+            continue
+        for role in sorted({roles.get((m, int(off, 16)), '') for m, off, _ in e['where']} - {''}):
+            # The staff names also appear beside the stat icons. The
+            # centered résumé lines have 388 px between the borders.
+            add(role, small, f"cn3 #{i}", e["en"].replace('{y}', year), 139 if role == 'staff' else 378, 1)
 
     rows = []
+    flagged = 0
     for g, items in groups.items():
         bad = [t for _, st, t in items if st != "ok"]
+        flagged += len(bad)
         img = sheet([b for b, _, _ in items])
         img.save(os.path.join(out, f"{g}.png"))
         rows.append(f"<h2>{g} ({len(items)} boxes, {len(bad)} flagged)</h2>"
                      f"<p>{html.escape(', '.join(bad)) or 'all fit'}</p><img src='{g}.png'>")
         print(f"{g}: {len(items)} boxes, {len(bad)} flagged {bad[:12]}")
-    open(os.path.join(out, "index.html"), "w").write(
+    open(os.path.join(out, "index.html"), "w", encoding="utf-8").write(
         "<!doctype html><meta charset=utf-8><title>Conveni 3 text preview</title>"
         "<body style='background:#333;color:#eee;font-family:sans-serif'>"
         "<p>Green: fits. Orange: the game re-wraps a line. Red: too many lines (scrolls / second bubble).</p>"
         + "".join(rows))
+    total = sum(len(v) for v in groups.values())
+    print(f"{total} boxes across {len(groups)} groups, {flagged} flagged")
+    if args.check and flagged:
+        raise SystemExit(f"{flagged} text boxes to review")
 
 
 if __name__ == "__main__":

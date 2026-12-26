@@ -1,4 +1,6 @@
-# Progress
+# Original progress notes through 0.9.6
+
+These notes describe the earlier builds. See the [development log](../DEVLOG.md) and [engine notes](ENGINE_NOTES.md) for the subsequent audits, testing and remaining limitations.
 
 | Phase | Status | Notes |
 |---|---|---|

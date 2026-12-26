@@ -8248,6 +8248,950 @@
    ],
    "align": "center",
    "note": "置けません stamp under fixture icons (Edit Interior)"
+  },
+  {
+   "pac": "ALLDATA",
+   "member": 41,
+   "tim": 11,
+   "box": [
+    75,
+    2,
+    113,
+    23
+   ],
+   "text": "Hira",
+   "style": "keytab",
+   "erase": "col:75",
+   "align": "center",
+   "note": "Name entry section"
+  },
+  {
+   "pac": "ALLDATA",
+   "member": 41,
+   "tim": 11,
+   "box": [
+    75,
+    34,
+    113,
+    55
+   ],
+   "text": "Kata",
+   "style": "keytab",
+   "erase": "col:75",
+   "align": "center",
+   "note": "Name entry section"
+  },
+  {
+   "pac": "ALLDATA",
+   "member": 41,
+   "tim": 11,
+   "box": [
+    75,
+    66,
+    113,
+    87
+   ],
+   "text": "ABC",
+   "style": "keytab",
+   "erase": "col:75",
+   "align": "center",
+   "note": "Name entry section"
+  },
+  {
+   "pac": "ALLDATA",
+   "member": 41,
+   "tim": 11,
+   "box": [
+    75,
+    98,
+    113,
+    119
+   ],
+   "text": "Kanji",
+   "style": "keytab",
+   "erase": "col:75",
+   "align": "center",
+   "note": "Name entry section"
+  },
+  {
+   "pac": "ALLDATA",
+   "member": 41,
+   "tim": 11,
+   "box": [
+    75,
+    130,
+    113,
+    151
+   ],
+   "text": "Sym.",
+   "style": "keytab",
+   "erase": "col:75",
+   "align": "center",
+   "note": "Name entry section"
+  },
+  {
+   "pac": "ALLDATA",
+   "member": 41,
+   "tim": 11,
+   "box": [
+    85,
+    162,
+    112,
+    183
+   ],
+   "text": "A",
+   "style": "keytab",
+   "erase": "col:85",
+   "align": "center",
+   "note": "Kanji group by reading"
+  },
+  {
+   "pac": "ALLDATA",
+   "member": 41,
+   "tim": 11,
+   "box": [
+    85,
+    194,
+    112,
+    215
+   ],
+   "text": "Ka",
+   "style": "keytab",
+   "erase": "col:85",
+   "align": "center",
+   "note": "Kanji group by reading"
+  },
+  {
+   "pac": "ALLDATA",
+   "member": 41,
+   "tim": 11,
+   "box": [
+    85,
+    226,
+    112,
+    247
+   ],
+   "text": "Sa",
+   "style": "keytab",
+   "erase": "col:85",
+   "align": "center",
+   "note": "Kanji group by reading"
+  },
+  {
+   "pac": "ALLDATA",
+   "member": 41,
+   "tim": 11,
+   "box": [
+    85,
+    258,
+    112,
+    279
+   ],
+   "text": "Ta",
+   "style": "keytab",
+   "erase": "col:85",
+   "align": "center",
+   "note": "Kanji group by reading"
+  },
+  {
+   "pac": "ALLDATA",
+   "member": 41,
+   "tim": 11,
+   "box": [
+    85,
+    290,
+    112,
+    311
+   ],
+   "text": "Na",
+   "style": "keytab",
+   "erase": "col:85",
+   "align": "center",
+   "note": "Kanji group by reading"
+  },
+  {
+   "pac": "ALLDATA",
+   "member": 41,
+   "tim": 11,
+   "box": [
+    85,
+    322,
+    112,
+    343
+   ],
+   "text": "Ha",
+   "style": "keytab",
+   "erase": "col:85",
+   "align": "center",
+   "note": "Kanji group by reading"
+  },
+  {
+   "pac": "ALLDATA",
+   "member": 41,
+   "tim": 11,
+   "box": [
+    85,
+    354,
+    112,
+    375
+   ],
+   "text": "Ma",
+   "style": "keytab",
+   "erase": "col:85",
+   "align": "center",
+   "note": "Kanji group by reading"
+  },
+  {
+   "pac": "ALLDATA",
+   "member": 41,
+   "tim": 11,
+   "box": [
+    85,
+    386,
+    112,
+    407
+   ],
+   "text": "Ya",
+   "style": "keytab",
+   "erase": "col:85",
+   "align": "center",
+   "note": "Kanji group by reading"
+  },
+  {
+   "pac": "ALLDATA",
+   "member": 41,
+   "tim": 11,
+   "box": [
+    85,
+    418,
+    112,
+    439
+   ],
+   "text": "Ra",
+   "style": "keytab",
+   "erase": "col:85",
+   "align": "center",
+   "note": "Kanji group by reading"
+  },
+  {
+   "pac": "ALLDATA",
+   "member": 41,
+   "tim": 11,
+   "box": [
+    85,
+    450,
+    112,
+    471
+   ],
+   "text": "Wa",
+   "style": "keytab",
+   "erase": "col:85",
+   "align": "center",
+   "note": "Kanji group by reading"
+  },
+  {
+   "pac": "ALLDATA",
+   "member": 41,
+   "tim": 11,
+   "box": [
+    1,
+    1,
+    19,
+    24
+   ],
+   "text": "A",
+   "style": "kana_tab",
+   "erase": "col:75",
+   "align": "center",
+   "note": "Kanji index by reading"
+  },
+  {
+   "pac": "ALLDATA",
+   "member": 41,
+   "tim": 11,
+   "box": [
+    1,
+    33,
+    19,
+    56
+   ],
+   "text": "I",
+   "style": "kana_tab",
+   "erase": "col:75",
+   "align": "center",
+   "note": "Kanji index by reading"
+  },
+  {
+   "pac": "ALLDATA",
+   "member": 41,
+   "tim": 11,
+   "box": [
+    1,
+    65,
+    19,
+    88
+   ],
+   "text": "U",
+   "style": "kana_tab",
+   "erase": "col:75",
+   "align": "center",
+   "note": "Kanji index by reading"
+  },
+  {
+   "pac": "ALLDATA",
+   "member": 41,
+   "tim": 11,
+   "box": [
+    1,
+    97,
+    19,
+    120
+   ],
+   "text": "E",
+   "style": "kana_tab",
+   "erase": "col:75",
+   "align": "center",
+   "note": "Kanji index by reading"
+  },
+  {
+   "pac": "ALLDATA",
+   "member": 41,
+   "tim": 11,
+   "box": [
+    1,
+    129,
+    19,
+    152
+   ],
+   "text": "O",
+   "style": "kana_tab",
+   "erase": "col:75",
+   "align": "center",
+   "note": "Kanji index by reading"
+  },
+  {
+   "pac": "ALLDATA",
+   "member": 41,
+   "tim": 11,
+   "box": [
+    1,
+    161,
+    19,
+    184
+   ],
+   "text": "Ka",
+   "style": "kana_tab",
+   "erase": "col:85",
+   "align": "center",
+   "note": "Kanji index by reading"
+  },
+  {
+   "pac": "ALLDATA",
+   "member": 41,
+   "tim": 11,
+   "box": [
+    1,
+    193,
+    19,
+    216
+   ],
+   "text": "Ki",
+   "style": "kana_tab",
+   "erase": "col:85",
+   "align": "center",
+   "note": "Kanji index by reading"
+  },
+  {
+   "pac": "ALLDATA",
+   "member": 41,
+   "tim": 11,
+   "box": [
+    1,
+    225,
+    19,
+    248
+   ],
+   "text": "Ku",
+   "style": "kana_tab",
+   "erase": "col:85",
+   "align": "center",
+   "note": "Kanji index by reading"
+  },
+  {
+   "pac": "ALLDATA",
+   "member": 41,
+   "tim": 11,
+   "box": [
+    1,
+    257,
+    19,
+    280
+   ],
+   "text": "Ke",
+   "style": "kana_tab",
+   "erase": "col:85",
+   "align": "center",
+   "note": "Kanji index by reading"
+  },
+  {
+   "pac": "ALLDATA",
+   "member": 41,
+   "tim": 11,
+   "box": [
+    1,
+    289,
+    19,
+    312
+   ],
+   "text": "Ko",
+   "style": "kana_tab",
+   "erase": "col:85",
+   "align": "center",
+   "note": "Kanji index by reading"
+  },
+  {
+   "pac": "ALLDATA",
+   "member": 41,
+   "tim": 11,
+   "box": [
+    1,
+    321,
+    19,
+    344
+   ],
+   "text": "Sa",
+   "style": "kana_tab",
+   "erase": "col:85",
+   "align": "center",
+   "note": "Kanji index by reading"
+  },
+  {
+   "pac": "ALLDATA",
+   "member": 41,
+   "tim": 11,
+   "box": [
+    1,
+    353,
+    19,
+    376
+   ],
+   "text": "Shi",
+   "style": "kana_tab",
+   "erase": "col:85",
+   "align": "center",
+   "note": "Kanji index by reading"
+  },
+  {
+   "pac": "ALLDATA",
+   "member": 41,
+   "tim": 11,
+   "box": [
+    1,
+    385,
+    19,
+    408
+   ],
+   "text": "Su",
+   "style": "kana_tab",
+   "erase": "col:85",
+   "align": "center",
+   "note": "Kanji index by reading"
+  },
+  {
+   "pac": "ALLDATA",
+   "member": 41,
+   "tim": 11,
+   "box": [
+    1,
+    417,
+    19,
+    440
+   ],
+   "text": "Se",
+   "style": "kana_tab",
+   "erase": "col:85",
+   "align": "center",
+   "note": "Kanji index by reading"
+  },
+  {
+   "pac": "ALLDATA",
+   "member": 41,
+   "tim": 11,
+   "box": [
+    1,
+    449,
+    19,
+    472
+   ],
+   "text": "So",
+   "style": "kana_tab",
+   "erase": "col:85",
+   "align": "center",
+   "note": "Kanji index by reading"
+  },
+  {
+   "pac": "ALLDATA",
+   "member": 41,
+   "tim": 11,
+   "box": [
+    25,
+    1,
+    43,
+    24
+   ],
+   "text": "Ta",
+   "style": "kana_tab",
+   "erase": "col:75",
+   "align": "center",
+   "note": "Kanji index by reading"
+  },
+  {
+   "pac": "ALLDATA",
+   "member": 41,
+   "tim": 11,
+   "box": [
+    25,
+    33,
+    43,
+    56
+   ],
+   "text": "Chi",
+   "style": "kana_tab",
+   "erase": "col:75",
+   "align": "center",
+   "note": "Kanji index by reading"
+  },
+  {
+   "pac": "ALLDATA",
+   "member": 41,
+   "tim": 11,
+   "box": [
+    25,
+    65,
+    43,
+    88
+   ],
+   "text": "Tsu",
+   "style": "kana_tab",
+   "erase": "col:75",
+   "align": "center",
+   "note": "Kanji index by reading"
+  },
+  {
+   "pac": "ALLDATA",
+   "member": 41,
+   "tim": 11,
+   "box": [
+    25,
+    97,
+    43,
+    120
+   ],
+   "text": "Te",
+   "style": "kana_tab",
+   "erase": "col:75",
+   "align": "center",
+   "note": "Kanji index by reading"
+  },
+  {
+   "pac": "ALLDATA",
+   "member": 41,
+   "tim": 11,
+   "box": [
+    25,
+    129,
+    43,
+    152
+   ],
+   "text": "To",
+   "style": "kana_tab",
+   "erase": "col:75",
+   "align": "center",
+   "note": "Kanji index by reading"
+  },
+  {
+   "pac": "ALLDATA",
+   "member": 41,
+   "tim": 11,
+   "box": [
+    25,
+    161,
+    43,
+    184
+   ],
+   "text": "Na",
+   "style": "kana_tab",
+   "erase": "col:85",
+   "align": "center",
+   "note": "Kanji index by reading"
+  },
+  {
+   "pac": "ALLDATA",
+   "member": 41,
+   "tim": 11,
+   "box": [
+    25,
+    193,
+    43,
+    216
+   ],
+   "text": "Ni",
+   "style": "kana_tab",
+   "erase": "col:85",
+   "align": "center",
+   "note": "Kanji index by reading"
+  },
+  {
+   "pac": "ALLDATA",
+   "member": 41,
+   "tim": 11,
+   "box": [
+    25,
+    225,
+    43,
+    248
+   ],
+   "text": "Nu",
+   "style": "kana_tab",
+   "erase": "col:85",
+   "align": "center",
+   "note": "Kanji index by reading"
+  },
+  {
+   "pac": "ALLDATA",
+   "member": 41,
+   "tim": 11,
+   "box": [
+    25,
+    257,
+    43,
+    280
+   ],
+   "text": "Ne",
+   "style": "kana_tab",
+   "erase": "col:85",
+   "align": "center",
+   "note": "Kanji index by reading"
+  },
+  {
+   "pac": "ALLDATA",
+   "member": 41,
+   "tim": 11,
+   "box": [
+    25,
+    289,
+    43,
+    312
+   ],
+   "text": "No",
+   "style": "kana_tab",
+   "erase": "col:85",
+   "align": "center",
+   "note": "Kanji index by reading"
+  },
+  {
+   "pac": "ALLDATA",
+   "member": 41,
+   "tim": 11,
+   "box": [
+    25,
+    321,
+    43,
+    344
+   ],
+   "text": "Ha",
+   "style": "kana_tab",
+   "erase": "col:85",
+   "align": "center",
+   "note": "Kanji index by reading"
+  },
+  {
+   "pac": "ALLDATA",
+   "member": 41,
+   "tim": 11,
+   "box": [
+    25,
+    353,
+    43,
+    376
+   ],
+   "text": "Hi",
+   "style": "kana_tab",
+   "erase": "col:85",
+   "align": "center",
+   "note": "Kanji index by reading"
+  },
+  {
+   "pac": "ALLDATA",
+   "member": 41,
+   "tim": 11,
+   "box": [
+    25,
+    385,
+    43,
+    408
+   ],
+   "text": "Fu",
+   "style": "kana_tab",
+   "erase": "col:85",
+   "align": "center",
+   "note": "Kanji index by reading"
+  },
+  {
+   "pac": "ALLDATA",
+   "member": 41,
+   "tim": 11,
+   "box": [
+    25,
+    417,
+    43,
+    440
+   ],
+   "text": "He",
+   "style": "kana_tab",
+   "erase": "col:85",
+   "align": "center",
+   "note": "Kanji index by reading"
+  },
+  {
+   "pac": "ALLDATA",
+   "member": 41,
+   "tim": 11,
+   "box": [
+    25,
+    449,
+    43,
+    472
+   ],
+   "text": "Ho",
+   "style": "kana_tab",
+   "erase": "col:85",
+   "align": "center",
+   "note": "Kanji index by reading"
+  },
+  {
+   "pac": "ALLDATA",
+   "member": 41,
+   "tim": 11,
+   "box": [
+    49,
+    1,
+    67,
+    24
+   ],
+   "text": "Ma",
+   "style": "kana_tab",
+   "erase": "col:75",
+   "align": "center",
+   "note": "Kanji index by reading"
+  },
+  {
+   "pac": "ALLDATA",
+   "member": 41,
+   "tim": 11,
+   "box": [
+    49,
+    33,
+    67,
+    56
+   ],
+   "text": "Mi",
+   "style": "kana_tab",
+   "erase": "col:75",
+   "align": "center",
+   "note": "Kanji index by reading"
+  },
+  {
+   "pac": "ALLDATA",
+   "member": 41,
+   "tim": 11,
+   "box": [
+    49,
+    65,
+    67,
+    88
+   ],
+   "text": "Mu",
+   "style": "kana_tab",
+   "erase": "col:75",
+   "align": "center",
+   "note": "Kanji index by reading"
+  },
+  {
+   "pac": "ALLDATA",
+   "member": 41,
+   "tim": 11,
+   "box": [
+    49,
+    97,
+    67,
+    120
+   ],
+   "text": "Me",
+   "style": "kana_tab",
+   "erase": "col:75",
+   "align": "center",
+   "note": "Kanji index by reading"
+  },
+  {
+   "pac": "ALLDATA",
+   "member": 41,
+   "tim": 11,
+   "box": [
+    49,
+    129,
+    67,
+    152
+   ],
+   "text": "Mo",
+   "style": "kana_tab",
+   "erase": "col:75",
+   "align": "center",
+   "note": "Kanji index by reading"
+  },
+  {
+   "pac": "ALLDATA",
+   "member": 41,
+   "tim": 11,
+   "box": [
+    49,
+    161,
+    67,
+    184
+   ],
+   "text": "Ya",
+   "style": "kana_tab",
+   "erase": "col:85",
+   "align": "center",
+   "note": "Kanji index by reading"
+  },
+  {
+   "pac": "ALLDATA",
+   "member": 41,
+   "tim": 11,
+   "box": [
+    49,
+    193,
+    67,
+    216
+   ],
+   "text": "Yu",
+   "style": "kana_tab",
+   "erase": "col:85",
+   "align": "center",
+   "note": "Kanji index by reading"
+  },
+  {
+   "pac": "ALLDATA",
+   "member": 41,
+   "tim": 11,
+   "box": [
+    49,
+    225,
+    67,
+    248
+   ],
+   "text": "Yo",
+   "style": "kana_tab",
+   "erase": "col:85",
+   "align": "center",
+   "note": "Kanji index by reading"
+  },
+  {
+   "pac": "ALLDATA",
+   "member": 41,
+   "tim": 11,
+   "box": [
+    49,
+    257,
+    67,
+    280
+   ],
+   "text": "Ra",
+   "style": "kana_tab",
+   "erase": "col:85",
+   "align": "center",
+   "note": "Kanji index by reading"
+  },
+  {
+   "pac": "ALLDATA",
+   "member": 41,
+   "tim": 11,
+   "box": [
+    49,
+    289,
+    67,
+    312
+   ],
+   "text": "Ri",
+   "style": "kana_tab",
+   "erase": "col:85",
+   "align": "center",
+   "note": "Kanji index by reading"
+  },
+  {
+   "pac": "ALLDATA",
+   "member": 41,
+   "tim": 11,
+   "box": [
+    49,
+    321,
+    67,
+    344
+   ],
+   "text": "Ru",
+   "style": "kana_tab",
+   "erase": "col:85",
+   "align": "center",
+   "note": "Kanji index by reading"
+  },
+  {
+   "pac": "ALLDATA",
+   "member": 41,
+   "tim": 11,
+   "box": [
+    49,
+    353,
+    67,
+    376
+   ],
+   "text": "Re",
+   "style": "kana_tab",
+   "erase": "col:85",
+   "align": "center",
+   "note": "Kanji index by reading"
+  },
+  {
+   "pac": "ALLDATA",
+   "member": 41,
+   "tim": 11,
+   "box": [
+    49,
+    385,
+    67,
+    408
+   ],
+   "text": "Ro",
+   "style": "kana_tab",
+   "erase": "col:85",
+   "align": "center",
+   "note": "Kanji index by reading"
+  },
+  {
+   "pac": "ALLDATA",
+   "member": 41,
+   "tim": 11,
+   "box": [
+    49,
+    417,
+    67,
+    440
+   ],
+   "text": "Wa",
+   "style": "kana_tab",
+   "erase": "col:85",
+   "align": "center",
+   "note": "Kanji index by reading"
   }
  ]
 }

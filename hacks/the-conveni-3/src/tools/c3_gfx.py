@@ -18,13 +18,16 @@ GAME = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 import c3tex  # noqa: E402
 
+FONT_ROOT = os.environ.get("C3_FONT_ROOT", "/usr/share/fonts")
 FONTS = {
-    "bold": "/usr/share/fonts/opentype/inter/Inter-ExtraBold.otf",
-    "bolditalic": "/usr/share/fonts/opentype/inter/Inter-BoldItalic.otf",
-    "semibold": "/usr/share/fonts/opentype/inter/Inter-SemiBold.otf",
-    "sans": "/usr/share/fonts/truetype/freefont/FreeSansBold.ttf",
+    "bold": os.path.join(HERE, "fonts", "Inter-ExtraBold.otf"),
+    "bolditalic": os.path.join(FONT_ROOT, "opentype/inter/Inter-BoldItalic.otf"),
+    "semibold": os.path.join(FONT_ROOT, "opentype/inter/Inter-SemiBold.otf"),
+    "sans": os.path.join(FONT_ROOT, "truetype/freefont/FreeSansBold.ttf"),
 }
 STYLES = {
+    "kana_tab": {"ref": "Hg", "font": "bold", "scale": 0.56, "top": (255, 255, 255), "bottom": (245, 245, 255), "stroke": (15, 25, 70), "sw": 1},
+    "keytab": {"ref": "Hg", "font": "semibold", "top": (255, 255, 255), "bottom": (245, 245, 255), "stroke": (15, 25, 70), "sw": 1},
     # title menu items: yellow -> orange gradient, dark purple outline, italic
     "menu": {"ref": "Hg", "font": "bolditalic", "top": (255, 255, 120), "bottom": (255, 120, 0), "stroke": (40, 20, 60), "sw": 3},
     "menu_red": {"ref": "Hg", "font": "bolditalic", "top": (255, 90, 70), "bottom": (230, 20, 20), "stroke": (40, 20, 60), "sw": 3},
@@ -121,6 +124,13 @@ def nearest(pal, rgba, cache):
 def apply_one(d: bytearray, base, edits):
     """Apply the edits for one TIM inside buffer d (TIM at offset base)."""
     from PIL import Image
+    import c3_signs
+    signs = [e for e in edits if e.get('sign')]
+    edits = [e for e in edits if not e.get('sign')]
+    for sign in signs:
+        c3_signs.apply(d, base, sign)
+    if not edits:
+        return d
     img, t, pal = tim_indices(d, base)
     idx = img.copy()
     orig = img.copy()
@@ -199,8 +209,11 @@ def apply_one(d: bytearray, base, edits):
 
 
 def load_edits(path=None):
-    path = path or os.path.join(GAME, "gfx", "edits.json")
-    return json.load(open(path, encoding="utf-8"))["edits"] if os.path.exists(path) else []
+    if path is not None:
+        with open(path, encoding="utf-8") as f:
+            return json.load(f)["edits"]
+    import c3_signs
+    return load_edits(os.path.join(GAME, "gfx", "edits.json")) + list(c3_signs.edits())
 
 
 def group(edits):
@@ -213,13 +226,18 @@ def group(edits):
 def apply_alldata(files, edits, lzs_decompress, lzs_compress):
     """files: ALLDATA members (list, changed in place). Returns {member: (old, new)} for checksum fixes."""
     changed = {}
+    by_member = {}
     for (pac, m, k), es in sorted(group(edits).items()):
-        if pac != "ALLDATA":
-            continue
-        old = changed[m][0] if m in changed else files[m]
-        d = bytearray(lzs_decompress(files[m]) if files[m][:4] == b"LZS\0" else files[m])
-        base = c3tex.tex_entries(d)[k][0]
-        apply_one(d, base, es)
+        if pac == "ALLDATA":
+            by_member.setdefault(m, []).append((k, es))
+    # Edit all the TIMs first. A large menu archive used to be compressed
+    # and decompressed once per TIM, even though no offsets change.
+    for m, groups in by_member.items():
+        old = files[m]
+        d = bytearray(lzs_decompress(old) if old[:4] == b"LZS\0" else old)
+        tims = c3tex.tex_entries(d)
+        for k, es in groups:
+            apply_one(d, tims[k][0], es)
         files[m] = lzs_compress(bytes(d)) if old[:4] == b"LZS\0" else bytes(d)
         changed[m] = (old, files[m])
     return changed

@@ -1,5 +1,91 @@
-"""Rev 1 display fixes. Offsets refer to SLPM_623.22, not virtual addresses."""
+"""Display fixes. Offsets refer to SLPM_623.22, not virtual addresses."""
 import struct
+
+
+def phone(elf):
+    """Wait for confirmation after the player picks up the phone."""
+    # The ringing timeout at 0x19daa4 still allows missed calls. After
+    # answering, v1 is the confirm button. The movz overrides it with 2
+    # (auto-dismiss) at 300 frames. Do not use /kB here: this report goes
+    # through the half-width converter, not the advisor's script interpreter.
+    off = 0x8ebcc
+    if struct.unpack_from('<4I', elf, off) != (0x3844012c, 0x00c4180a, 0x10600074, 0xae22000c):
+        raise ValueError("Unexpected phone report timer")
+    struct.pack_into('<I', elf, off + 4, 0)
+
+
+def prompts(elf):
+    """Use normal glyph advances in the controller bar, including paired letters."""
+    # The bar already measures and draws the same string, then restores the
+    # font. Forcing every glyph to 20 px drops wide pairs such as "Do" in
+    # "Don't format", and adds large gaps between single Latin letters.
+    off = 0x51ff0
+    if struct.unpack_from('<II', elf, off) != (0x0c06f7ea, 0x24040014):
+        raise ValueError("Unexpected button bar spacing call")
+    struct.pack_into('<I', elf, off + 4, 0x24040000)  # a0 = 0, normal spacing
+
+
+def line_breaks(elf, blank):
+    """Scan dialog and report strings one byte at a time between commands.
+
+    An English space can occupy one byte. Skipping pairs then misses /n on
+    odd offsets and can even step past the final NUL. Slash (0x2F) cannot
+    occur in either byte of a Shift-JIS double-byte glyph. The original
+    command paths, width calculation and line delimiters are unchanged.
+    """
+    for off in (0x57d08, 0x57f40, 0x5a7c0):
+        # The first two loops already stored a0 in the branch delay slot.
+        # The third loop stores it here. Keep the same end-of-line branch
+        # and delay slot, terminating the buffer after the one copied byte.
+        early = off != 0x5a7c0
+        old = (0x92020001, 0x26100002) if early else (0x26100002, 0xa2240000)
+        old += (0x92040000, 0xa2220001, 0x10800003, 0xa2200002, 0x1000000a, 0x26310002)
+        if struct.unpack_from('<8I', elf, off) != old:
+            raise ValueError(f"Unexpected dialog scanner at {off:#x}")
+        struct.pack_into('<8I', elf, off,
+                         0x26100001, 0 if early else 0xa2240000,  # ++src, store current byte
+                         0x92040000, 0,                          # next byte
+                         0x10800003, 0xa2200001,                 # end? dst[1] = 0
+                         0x1000000a, 0x26310001)                 # loop, ++dst
+
+    # Reports and the single-line scenario summary flatten /n. A new
+    # line can also be inserted by the game between two announcements.
+    # Map either /n or /N to the two-byte blank in the English font.
+    # The copy never grows, including when src and dst are the same.
+    off = 0xaf400
+    if struct.unpack_from('<14I', elf, off) != (
+            0x54470007, 0xa0830000, 0x80a20001, 0x304200df, 0x54460003, 0xa0830000,
+            0x10000007, 0x24a50002, 0x24840001, 0x24a50001,
+            0x90a20000, 0x24a50001, 0xa0820000, 0x24840001):
+        raise ValueError("Unexpected report history scanner")
+    struct.pack_into('<I', elf, off, 0x5447000b)         # ordinary byte -> 0x1be430
+    struct.pack_into('<I', elf, off + 16, 0x54460007)    # literal slash -> 0x1be430
+    struct.pack_into('<8I', elf, off + 24,
+                     0x24020000 | (blank >> 8), 0xa0820000,     # high byte
+                     0x24020000 | (blank & 255), 0xa0820001,    # low byte
+                     0x24840001, 0x24a50001,                    # advance once for '/'
+                     0x24840001, 0x24a50001)                    # advance for every byte
+
+
+def keyboard(elf):
+    """Make the Latin alphabet and digits visible when entering a name."""
+    # Each row is a category tab (or -1) followed by a pointer to 17
+    # characters. Move complete rows so the displayed and typed keys agree.
+    # The skip buttons use a separate boundary table with a final sentinel.
+    start, jumps = 0x23ebb8, 0x23efe8
+    tabs = (0, 7, 14, 23, 26, 33, 59, 86, 100, 105, 117, 122, 126, 132, 134)
+    rows = [bytes(elf[i:i + 8]) for i in range(start, start + 26 * 8, 8)]
+    if struct.unpack_from('<15H', elf, jumps) != tabs:
+        raise ValueError("Unexpected keyboard section boundaries")
+    for i, row in enumerate(rows):
+        tab, pointer = struct.unpack('<iI', row)
+        if tab != (tabs.index(i) if i in tabs else -1) or not 0x532290 <= pointer <= 0x532628:
+            raise ValueError(f"Unexpected keyboard row {i}")
+    # A-Z, a-z, digits, Greek, Roman numerals, symbols, hiragana, katakana.
+    # All kanji pages and all character codes keep their original positions.
+    order = [14, 15, 16, 17, 21, 18, 19, 20, 22, 23, 24, 25, *range(14)]
+    elf[start:start + 26 * 8] = b''.join(rows[i] for i in order)
+    struct.pack_into('<4H', elf, jumps, 0, 9, 12, 19)
 
 
 def clocks(elf):
