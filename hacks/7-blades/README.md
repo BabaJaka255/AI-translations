@@ -1,4 +1,50 @@
-# 7 Blades (English, Japanese disc)
+# 7 Blades for PlayStation 2
+
+| Edition | What you need | Download |
+| --- | --- | --- |
+| **European game at 60 Hz, RC6** | Original European and Japanese ISOs, Python 3.10 or newer, 5 GB free | [Two-disc patcher ZIP](https://raw.githubusercontent.com/BabaJaka255/AI-translations/main/hacks/7-blades/patches/7-Blades-60Hz-RC6.zip) |
+| English on the Japanese game, 2026-11-10 | Original Japanese ISO and xdelta3 | [English xdelta](patches/7Blades_EN_test-2026-11-10.xdelta) |
+
+Choose one edition. Both produce a single playable ISO. Always start with clean disc images unless [upgrading an earlier 60 Hz build](src/README.md#upgrade-rc3n-rc4-or-rc5).
+
+## European game at 60 Hz
+
+RC6 keeps Konami’s European gameplay, balance, stage effects and English, French and German text. It runs at the NTSC field rate with about 30 gameplay updates per second and 448 active lines in 480i. The patcher combines video and audio from all 94 Japanese movies with the European level data embedded in those files. The Japanese movies can differ visually from the European ones. In-game weapon calligraphy stays as shipped.
+
+1. Extract the [RC6 ZIP](patches/7-Blades-60Hz-RC6.zip) and open a terminal in the folder containing `patch.py`. It uses only the Python standard library.
+2. Substitute your paths below, in **Europe, Japan, output** order. Pick a new output name. On macOS or Linux use `python3`. On Windows check `py -3 --version` and select a newer interpreter if needed, for example `py -3.14`.
+
+```powershell
+py -3 patch.py build "Europe.iso" "Japan.iso" "7 Blades 60Hz.iso"
+py -3 patch.py verify "7 Blades 60Hz.iso"
+```
+
+3. Boot the new image with video mode unforced. Use 4:3 and normal speed. Start from a cold boot when switching versions. Old emulator states can restore old instructions and disc offsets.
+
+| Original input | Bytes | SHA-1 |
+| --- | ---: | --- |
+| Europe SLES-50109 | 4,628,742,144 | `1919d69221124fd5e89a90481290b8b980547d56` |
+| Japan SLPM-65008 | 4,596,269,056 | `faa45d3fa1d382b6f78ad31463981382885f24c4` |
+
+The builder checks both discs before writing, verifies all 155 files and checks the final SHA-256 automatically. The separate `verify` command is useful after copying the image.
+
+| File | SHA-256 |
+| --- | --- |
+| RC6 patcher ZIP | `15e02e756ef30cc82a0e0a18bcd9736bc48ab9c3c033eb4a28a6a62ae7a3f013` |
+| RC6 ISO, 4,656,926,720 bytes | `2686a5990bf08f21fe4f4ff0f67e0c2d1f52e1a164298cb4eaa298a55894b4b0` |
+
+**Testing.** The project lead confirmed that RC5 passed the Street 1 explosions on a US PS2 over UDPFS. The defeat counter was visible and the katana special looked clean. RC6 changes the order of three instructions so a movie subtitle packet reaches memory before the display interrupt sees its address. RC6 has passed the automated and emulator checks. An RC6 console run and complete playthroughs remain unverified.
+
+[Release guide and upgrades](src/README.md) · [Build instructions](src/BUILD.md) · [Test results](src/TESTING.md) · [Hardware audit](src/HARDWARE.md) · [Development log](DEVLOG.md)
+
+The project lead supplied both discs, directed the conversion and tested on hardware. OpenAI Codex developed the conversion, patcher and tests using the existing project toolkit. The downloadable ZIP contains source, manifests, documentation and test measurements. You supply the game data.
+
+---
+
+## English on the Japanese disc
+
+The notes below cover the separate November 2026 English patch and its Japanese game engine.
+
 An English patch for the Japanese release of *7 Blades* (セブンブレイズ, Konami, PS2, SLPM-65008). It keeps the Japanese game and its 60 Hz program, and brings over the English text and assets of the official European release (SLES-50109). The English script is the European one, unchanged; nothing was retranslated. The European code was not run or converted: its subtitle engine and a few features were rebuilt for the Japanese program.
 
 English in this build:

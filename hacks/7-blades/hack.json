@@ -1,11 +1,18 @@
 {
   "slug": "7-blades",
-  "name": "7 Blades (English, Japanese disc)",
+  "name": "7 Blades (European 60 Hz)",
   "platform": "PlayStation 2",
-  "type": "translation",
-  "version": "en-test-2026-11-10",
-  "summary": "Brings the official European English of 7 Blades onto the 60 Hz Japanese disc, with the subtitle engine rebuilt for the Japanese program (test build).",
+  "type": "60 Hz conversion",
+  "version": "RC6",
+  "summary": "Run the European game in 480i at 60 Hz with its original gameplay changes and three languages. The two-disc patcher uses both regional releases. A separate English patch is available for the Japanese disc alone.",
   "base": {
+    "name": "7 Blades (Europe) SLES-50109.iso",
+    "size": 4628742144,
+    "crc32": "1E348FC5",
+    "sha1": "1919d69221124fd5e89a90481290b8b980547d56",
+    "header": false
+  },
+  "second_disc": {
     "name": "7 Blades (Japan) SLPM-65008.iso",
     "size": 4596269056,
     "crc32": "CC8D415A",
@@ -14,15 +21,29 @@
   },
   "patches": [
     {
+      "file": "patches/7-Blades-60Hz-RC6.zip",
+      "label": "RC6 · European and Japanese discs",
+      "format": "zip",
+      "sha256": "15e02e756ef30cc82a0e0a18bcd9736bc48ab9c3c033eb4a28a6a62ae7a3f013",
+      "result_sha256": "2686a5990bf08f21fe4f4ff0f67e0c2d1f52e1a164298cb4eaa298a55894b4b0"
+    },
+    {
       "file": "patches/7Blades_EN_test-2026-11-10.xdelta",
+      "label": "English test build · Japanese disc only",
+      "version": "en-test-2026-11-10",
+      "source": "unverified",
+      "base": "second_disc",
       "format": "xdelta",
       "result_crc32": "5395EE5E",
       "result_sha1": "96474e2e3c1ecd752c4dd192d7e721d73f9ae4ea"
     }
   ],
+  "instructions": "Extract the RC6 ZIP. Use Python 3.10 or newer with 5 GB free. In the extracted folder, run the command below with both original ISOs and a new output name. On Windows you can use py -3 in place of python3.",
+  "command": "python3 patch.py build \"Europe.iso\" \"Japan.iso\" \"7 Blades 60Hz.iso\"",
+  "note": "The older xdelta is a separate English translation for the Japanese game. Choose one patch. RC5 passed Street 1 on a US PS2. RC6 has been tested in emulation and still needs a console run.",
   "tested_on": "emulator",
-  "source": "unverified",
+  "source": "verified",
   "devlog": true,
   "ai_assisted": true,
-  "updated": "2026-11-22"
+  "updated": "2026-12-26"
 }

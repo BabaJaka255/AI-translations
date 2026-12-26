@@ -1,0 +1,9 @@
+firmware,vmode,phase,call,width,height,hz,game_loaded,game_state
+Europe,PAL,logo,600,640,512,50.0,False,0
+Europe,PAL,game,1167,512,448,59.94,True,1010
+Europe,NTSC,logo,600,640,512,50.0,False,0
+Europe,NTSC,game,1179,512,448,59.94,True,1010
+USA,PAL,logo,700,640,448,59.94,False,0
+USA,PAL,game,1307,512,448,59.94,True,1010
+USA,NTSC,logo,700,640,448,59.94,False,0
+USA,NTSC,game,1318,512,448,59.94,True,1010

@@ -9,7 +9,9 @@ I went into this knowing nothing about making romhacks and I think I know even l
 
 For now, consider these patches "good enough" proof-of-concepts that have ZERO guarantee for stability and quality. I'm not even sure if the "research" Claude provided is usable. It probably isn't.
 
-**Website: https://babajaka255.github.io/AI-translations/** lists every hack and lets you apply the patches in your browser.
+**Website: https://babajaka255.github.io/AI-translations/** lists every hack and lets you apply smaller patches in your browser.
+
+**[7 Blades at 60 Hz](hacks/7-blades/README.md)** has a [standalone two-disc patcher](https://raw.githubusercontent.com/BabaJaka255/AI-translations/main/hacks/7-blades/patches/7-Blades-60Hz-RC6.zip) for the European game. It uses your European and Japanese ISOs and Python 3.10 or newer. The older Japanese-disc English patch is still available separately.
 
 ## What's here
 Each hack lives in its own folder under [`hacks/`](hacks/):
@@ -26,7 +28,7 @@ Each hack lives in its own folder under [`hacks/`](hacks/):
 No ROMs, disc images or patched games are hosted here. You need your own copy of the game.
 
 ## About AI use
-Every hack here was made pretty much entirely from Claude (Anthropic): reverse engineering, code, translation and graphics work. A human chose the games, supplied the dumps, tested the builds, made wording calls and reported bugs. Each hack's `DEVLOG.md` and README say exactly who did what, and how much testing each one has had.
+Claude (Anthropic) did most of the original reverse engineering, code, translation and graphics work. OpenAI Codex helped with subsequent audits and developed the two-disc 7 Blades conversion. A human chose the games, supplied the dumps, tested the builds, made wording calls and reported bugs. Each hack's `DEVLOG.md` and README describe the work and testing.
 
 ## Building on this work
 Fixes, improvements, retranslations and ports to related games are welcome. Start with the hack's `src/BUILD.md` to rebuild the patch, then `docs/ENGINE_NOTES.md` and `DEVLOG.md`.

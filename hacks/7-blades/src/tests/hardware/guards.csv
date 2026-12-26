@@ -1,0 +1,117 @@
+pc,group,source,threshold,addresses,cases
+209538,timing,fp,77,209aa8 209b24 209b90 209bf8 209c00 209c0c,6B ring
+209590,timing,a0,153,,
+209628,timing,a0,76,,
+2096c0,timing,fp,52,209aa8 209b24 209b90 209bf8 209c00 209c0c,6B ring
+2096e4,timing,fp,60,209aa8 209b24 209b90 209bf8 209c00 209c0c,6B ring
+209fc4,timing,v0,17,,
+20a218,timing,v0,17,,
+20b078,feedback,a2,448,,
+20c254,timing,v1,153,,
+20c288,timing,a0,77,,
+20c2bc,timing,v1,78,,
+20c904,timing,v0,609,,
+20c940,timing,v1,43,,
+20cd88,timing,v1,121,,
+20ce1c,timing,v1,120,,
+20ce54,timing,v0,457,,
+20ce90,timing,v1,43,,
+20d170,timing,t1,121,,
+218808,feedback,a1,448,,
+2da0a0,clock_and_effects,s4,43,2da3b0 2da3c0 2da5d8 2da60c,640-vector batch + 8-vector burst
+2da0a4,timing,s4,9,2da3b0 2da3c0 2da5d8 2da60c,640-vector batch + 8-vector burst
+2da0ac,clock_and_effects,s4,43,2da3b0 2da3c0 2da5d8 2da60c,640-vector batch + 8-vector burst
+2da0b8,clock_and_effects,s4,43,2da3b0 2da3c0 2da5d8 2da60c,640-vector batch + 8-vector burst
+2da0c4,clock_and_effects,s4,43,2da3b0 2da3c0 2da5d8 2da60c,640-vector batch + 8-vector burst
+2da0f4,timing,s4,49,2da3b0 2da3c0 2da5d8 2da60c,640-vector batch + 8-vector burst
+2da1dc,timing,s4,71,2da5d8 2da60c,640-vector batch
+2da2b0,timing,s4,71,2da3b0 2da3c0 2da5d8 2da60c,640-vector batch + 8-vector burst
+2da8a4,timing,v1,113,,
+2dac7c,timing,s2,83,,
+2dac98,timing,s2,83,,
+2dafd4,timing,s1,70,,
+2dafe0,timing,s1,120,,
+2db054,timing,s1,65,,
+2db094,timing,s1,115,,
+2db0a8,timing,s1,181,,
+2db1a0,timing,s1,181,,
+2dc10c,timing,s2,80,,
+2dc42c,timing,v0,121,,
+2dca78,timing,s5,88,2dcb88 2dccd4,C5
+2dca9c,timing,s5,16,2dccd4,C5
+2dcaa0,timing,s5,89,2dccd4,C5
+2dcb1c,timing,s6,9,2dcb88,C5
+2dcb28,timing,s5,89,2dcb88 2dccd4,C5
+2dcb34,timing,s5,16,2dccd4,C5
+2dcb38,timing,s6,9,2dcb88,C5
+2dcc24,timing,s5,128,2dccd4,C5
+2dccc0,timing,s0,10,2dccd4,C5
+2dcd64,timing,v0,141,,
+2dcd94,projection,v1,158,,
+2dd3b0,timing,s4,90,,
+2dd3bc,timing,s4,151,,
+2dd4a8,timing,s4,61,,
+2dd51c,timing,s4,151,,
+2dd534,timing,s4,151,,
+2ddbd8,timing,v0,12,,
+2ddc1c,timing,v0,16,,
+2ddc48,timing,s0,8,2ddcac 2ddcf0 2ddda4 2ddda8,age 189-196
+2ddd2c,timing,s3,241,,
+2dddf4,timing,s3,241,,
+2e0528,feedback,v0,448,,
+2e22b4,timing,s1,20,,
+2e2560,timing,a0,61,,
+2e2568,timing,a0,16,,
+2e2594,timing,a0,44,,
+2e2734,timing,s2,20,,
+2e2758,timing,s2,20,,
+2ebb20,feedback,a0,8177,,
+2ebb2c,feedback,a0,8177,,
+2ebb38,feedback,a1,7153,,
+2f63cc,timing,v0,86,,
+2fdf18,bridge,a1,61,2fe0ec 2fe0f0 2fe0f4 2fe0f8 2fe0fc 2fe100 2fe104 2fe108 2fe10c 2fe110 2fe114 2fe118 2fe11c 2fe120 2fe124 2fe128 2fe12c 2fe130 2fe138 2fe140 2fe148 2fe150 2fe158 2fe15c 2fe160 2fe16c 2fe194 2fe1a4 2fe1cc 2fe1d8 2fe1f0 2fe1f8 2fe450 2fe458 2fe460 2fe494 2fe4bc 2fe4c0 2fe4c4 2fe4cc 2fe4f8 2fe61c 2fe620 2fe624 2fe654 2fe658 2fe65c,bridge groups
+2fdfbc,bridge,a1,121,2fe0ec 2fe0f0 2fe0f4 2fe0f8 2fe0fc 2fe100 2fe104 2fe108 2fe10c 2fe110 2fe114 2fe118 2fe11c 2fe120 2fe124 2fe128 2fe12c 2fe130 2fe138 2fe140 2fe148 2fe150 2fe158 2fe15c 2fe160 2fe16c 2fe194 2fe1a4 2fe1cc 2fe1d8 2fe1f0 2fe1f8 2fe450 2fe458 2fe460 2fe494 2fe4bc 2fe4c0 2fe4c4 2fe4cc 2fe4f8 2fe61c 2fe620 2fe624 2fe654 2fe658 2fe65c,bridge groups
+3003f0,bridge,v1,31,,
+3033cc,2A,v0,30,,
+3034f4,2A,v0,901,,
+3038dc,2A,v0,200,,
+303904,2A,v0,200,,
+30392c,2A,v0,5,,
+304070,timing,v1,100,,
+306b38,timing,v1,3900,,
+306b48,timing,v1,3900,,
+306c88,timing,a0,1801,,
+310968,timing,v0,90,,
+3162a0,doors,t0,20,,
+3162bc,doors,t0,20,,
+31630c,doors,t0,21,,
+31e6fc,doors,t0,12,,
+31e704,doors,t0,20,,
+31e710,doors,t0,20,,
+31e72c,doors,t0,20,,
+31e778,doors,t0,20,,
+31e7b8,doors,t0,12,,
+31e83c,doors,t0,12,,
+323508,timing,a0,91,,
+323924,timing,a1,91,,
+334280,2Q,v0,36,,
+334418,2Q,v0,1800,,
+33a50c,timing,v0,5401,,
+340020,2V,v1,108,,
+3400cc,2V,v0,108,,
+3402fc,2V,v1,108,,
+3403a4,2V,v0,108,,
+346428,timing,v0,600,,
+346440,timing,v1,301,,
+346a28,timing,v0,601,,
+3487b8,timing,v0,30,,
+34887c,timing,v0,30,,
+348be4,3B,v0,5,,
+353164,timing,v0,30,,
+3531b8,timing,v0,116,,
+35b7a4,timing,a2,150,,
+35b7b4,timing,a2,60,,
+38c668,M1,t1,2994,,
+38c680,M1,t0,3,,
+3b53b0,clock_and_effects,v0,60,,
+3e92b0,particles,v0,900,,

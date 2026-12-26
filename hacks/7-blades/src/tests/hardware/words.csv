@@ -1,0 +1,576 @@
+pc,group,old,new,word_change,slot,target,incoming,memory,address_use,indirect,divisor,stores,integer_arguments,limits,also_in_rc5
+209538,timing,slti,slti,0000000d,,,,,,,,,,,yes
+209574,timing,lui,lui,000000e4,,,,,,,,,,,yes
+209590,timing,slti,slti,000000e6,,,,,,,,,,,yes
+2095dc,timing,addiu,addiu,00000073,,,,,,,,2096ac,,,yes
+2095e8,timing,addiu,addiu,00000073,,,,,,,209604 209614,2096ac,,,yes
+209628,timing,slti,slti,00000073,,,2095d4,,,,,,,,yes
+209638,timing,addiu,addiu,00000073,,,,,,,209648 20965c 209668,20967c 2096ac,,,yes
+2096c0,timing,slti,slti,0000001e,,,,,,,,2096c8,,,yes
+2096e4,timing,slti,slti,0000000e,,,,,,,,209700,,,yes
+209a28,feedback,lui,lui,00000030,,,,,,,,209a34,,,yes
+209a38,feedback,lui,lui,000004c0,,,,,,,,209a48,,,yes
+209fc4,timing,slti,slti,0000001f,,,,,,,,,,,yes
+209fd0,timing,addiu,addiu,0000001d,,,,,,,,,,,yes
+209fd4,timing,addiu,addiu,0000001d,,,,,,,209fe8,,,,yes
+20a078,clock_and_effects,addiu,addiu,0000001d,,,,,,,20a094,,20a10c,,yes
+20a218,timing,slti,slti,0000001f,,,,,,,,,,,yes
+20a224,timing,addiu,addiu,0000001d,,,,,,,,20a228,,,yes
+20afec,feedback,nop,addiu,240101bf,,,,,,,,,,,yes
+20b058,feedback,addiu,addiu,000001e0,,,,,,,,,,,yes
+20b078,feedback,slti,slti,000003c1,,,,,,,,,,,yes
+20b07c,feedback,movz,movz,01a00000,,,,,,,,,,,yes
+20bb5c,timing,addiu,addiu,0000000c,,,,,,,,20bb68 20bb6c,20bb80,,yes
+20c254,timing,slti,slti,0000001c,,,,,,,,,,,yes
+20c288,timing,slti,slti,0000000c,,,,,,,,,,,yes
+20c294,timing,addiu,addiu,0000000c,,,,,,,20c2a4,20c2b0,,,yes
+20c2bc,timing,slti,slti,0000000c,,,,,,,,20c2c4,,,yes
+20c904,timing,slti,slti,00000070,,,,,,,,,,,yes
+20c910,timing,addiu,addiu,00000014,,,,,,,,,,,yes
+20c918,timing,addiu,addiu,00000014,,,,,,,,,,,yes
+20c940,timing,sltiu,sltiu,00000008,,,,,,,,,,,yes
+20cd88,timing,slti,slti,0000001c,,,,,,,,,,,yes
+20ce1c,timing,slti,slti,0000001c,,,,,,,,,,,yes
+20ce2c,timing,addiu,addiu,0000001c,,,,,,,20ce30,20ce88,,,yes
+20ce54,timing,slti,slti,00000044,,,,,,,,,,,yes
+20ce60,timing,addiu,addiu,00000014,,,,,,,,20ce88,,,yes
+20ce64,timing,addiu,addiu,00000028,,,,,,,20ce7c,20ce88,,,yes
+20ce90,timing,sltiu,sltiu,00000008,,,,,,,,,,,yes
+20d170,timing,slti,slti,0000001c,,,,,,,,,,,yes
+21877c,feedback,nop,addiu,240101bf,,,,,,,,,218854,,yes
+2187e8,feedback,addiu,addiu,000001e0,,,,,,,,,218854,,yes
+218808,feedback,slti,slti,000003c1,,,,,,,,,,,yes
+21880c,feedback,movz,movz,01a00000,,,,,,,,,218854,,yes
+224858,projection,jal,jal,00004bcb,,38c694,,,,,,,,,yes
+224864,projection,lui,lwc1,fb8c915c,,,,gp-0x5124,,,,,,,yes
+224868,projection,mtc1,nop,44816800,,,,,,,,,,,yes
+230ca4,timing,addiu,addiu,0000007c,,,,,,,,,,,yes
+230cec,timing,addiu,addiu,00000011,,,230cbc,,,,,,,,yes
+250338,timing,addiu,addiu,0000000a,,,2502e4 2502f4,,,,250348,,250380,,yes
+250550,timing,addiu,addiu,0000007c,,,2504c4 2504fc 25050c,,,,250560,,,,yes
+2506e4,timing,addiu,addiu,0000003e,,,2506a4 2506b4 2506c0,,,,2506f4,,,,yes
+2508d0,timing,addiu,addiu,0000000a,,,2508a8,,,,2508e0,,,,yes
+250ab4,timing,addiu,addiu,0000007c,,,250a8c,,,,250ac4,,,,yes
+26e7e8,timing,addiu,addiu,0000000d,,,26e7cc,,,,26e7f8,,,,yes
+2707e4,timing,addiu,addiu,000001d6,,,,,,,,2707fc,,,yes
+270a38,timing,addiu,addiu,00000008,yes,,,,,,,270a80,,,yes
+270a54,timing,addiu,addiu,00000009,yes,,,,,,,270a80,,,yes
+270a5c,timing,addiu,addiu,00000074,yes,,,,,,,270a68,,,yes
+270a7c,timing,addiu,addiu,00000012,,,,,,,,270a80,,,yes
+2730d0,timing,addiu,addiu,000001b3,,,,,,,,2730dc,,,yes
+2735b4,timing,addiu,addiu,00000074,,,,,,,,2735e0,273610,,yes
+2735c0,timing,addiu,addiu,00000002,,,,,,,,2735e4,,,yes
+295a30,timing,addiu,addiu,0000000d,,,295a14,,,,295a40,,,,yes
+296688,timing,addiu,addiu,00000007,yes,,,,,,29668c,,,,yes
+2a346c,timing,addiu,addiu,000000eb,,,,,,,,2a34ac,,,yes
+2a3484,timing,addiu,addiu,0000004d,,,,,,,,2a34ac,,,yes
+2d374c,feedback,lui,lui,00000400,,,,,,,,2d3770,,,yes
+2d3754,feedback,lui,lui,00001e00,,,,,,,,2d3778,,,yes
+2d375c,feedback,ori,ori,00000200,,,,,,,,2d377c,2d3784,,yes
+2da07c,clock_and_effects,addiu,addiu,0000000c,,,,,,,,,,,yes
+2da0a0,clock_and_effects,slti,slti,0000000f,yes,,,,,,,,,,yes
+2da0a4,timing,slti,slti,0000000e,,,,,,,,,,,yes
+2da0ac,clock_and_effects,slti,slti,0000000f,yes,,,,,,,,,,yes
+2da0b8,clock_and_effects,slti,slti,0000000f,yes,,,,,,,,,,yes
+2da0c4,clock_and_effects,slti,slti,0000000f,,,,,,,,,,,yes
+2da0f4,timing,slti,slti,00000018,,,2da0e4,,,,,,,,yes
+2da100,timing,addiu,addiu,00000008,,,,,,,,,2da18c,,yes
+2da120,timing,addiu,addiu,00000002,,,2da0f8,,,,,,,,yes
+2da140,timing,addiu,addiu,00000002,yes,,,,,,,2da270,,,yes
+2da14c,feedback,addiu,lui,18001e00,,,,,,,,,2da18c,,yes
+2da15c,feedback,lui,lui,00000200,,,,,,,,,2da18c,,yes
+2da164,feedback,subu,ori,34170823,,,,,,,,,2da18c,,yes
+2da16c,feedback,sll,nop,00052900,,,,,,,,,,,yes
+2da174,feedback,dsll,nop,00051c38,,,,,,,,,,,yes
+2da17c,feedback,or,subu,00070006,,,,,,,,,2da18c,,yes
+2da180,feedback,ori,ori,00001e00,,,,,,,,,2da18c,,yes
+2da194,timing,addiu,addiu,00000002,,,,,,,,2da270,,,yes
+2da1a8,timing,addiu,addiu,0000000e,,,,,2da3b0 2da3c0,,,,2da324 2da34c 2da374 2da3a0,,yes
+2da1dc,timing,slti,slti,0000007c,,,,,,,,2da1e4,,,yes
+2da2b0,timing,slti,slti,0000007c,,,,,,,,2da2c8,2da2d0,,yes
+2da2c0,timing,addiu,addiu,0000000e,,,,,2da3b0 2da3c0,,,,2da324 2da34c 2da374 2da3a0,,yes
+2da8a4,timing,slti,slti,0000002f,,,,,,,,,,,yes
+2dab64,timing,addiu,addiu,0000001d,,,,,,,,,2dac08 2dac28,,yes
+2dac74,timing,addiu,addiu,00000016,,,,,,,,,,,yes
+2dac7c,timing,slti,slti,00000016,yes,,,,,,,,,,yes
+2dac98,timing,slti,slti,00000016,,,,,,,,,,,yes
+2daca4,timing,addiu,addiu,0000001b,,,,,,,,,2dace4,,yes
+2dacc8,feedback,lui,lui,00000400,,,,,,,,,2dace4,,yes
+2dacd0,feedback,lui,lui,00000200,,,,,,,,,2dace4,,yes
+2dacd8,feedback,ori,ori,00001e00,,,,,,,,,2dace4,,yes
+2daf14,timing,addiu,addiu,00000075,,,,,,,,,,,yes
+2daf54,timing,addiu,addiu,00000011,,,2daf40,,,,,,,,yes
+2daf5c,timing,addiu,addiu,00000032,yes,,,,,,,,,,yes
+2daf6c,timing,addiu,addiu,00000032,,,,,,,,,,,yes
+2daf74,timing,addiu,addiu,0000007c,yes,,,,,,,,,,yes
+2daf84,timing,addiu,addiu,0000007c,,,,,,,,,,,yes
+2dafa0,timing,addiu,addiu,00000011,,,,,,,,,,,yes
+2dafbc,timing,addiu,addiu,00000031,,,,,,,,,,,yes
+2dafd4,timing,slti,slti,0000007c,,,2dafc0,,,,,,,,yes
+2dafe0,timing,slti,slti,0000001c,,,,,,,,,,,yes
+2dafec,timing,addiu,addiu,00000014,,,,,,,,,2db02c 2db088,,yes
+2db010,feedback,lui,lui,00000400,,,,,,,,,2db02c,,yes
+2db018,feedback,lui,lui,00000200,,,,,,,,,2db02c,,yes
+2db020,feedback,ori,ori,00001e00,,,,,,,,,2db02c,,yes
+2db054,timing,slti,slti,00000077,,,,,,,,,,,yes
+2db064,timing,addiu,addiu,00000010,,,,,,,,,,,yes
+2db094,timing,slti,slti,0000002c,,,,,,,,,,,yes
+2db0a8,timing,slti,slti,00000022,,,,,,,,2db0c8,2db0f0,,yes
+2db1a0,timing,slti,slti,00000022,,,2db09c,,,,,2db1a8,,,yes
+2dba80,feedback,lui,lui,000007e0,,,,,,,,,,,yes
+2dbaac,feedback,addiu,addiu,00000040,,,,,,,,2dbb1c 2dbb24 2dbb28 2dbb30,2dbacc 2dbb34,,yes
+2dbae8,feedback,addiu,addiu,00000200,,,,,,,,2dbb1c 2dbb30,2dbb34,,yes
+2dbb04,feedback,addiu,addiu,00000200,,,,,,,,2dbb24 2dbb28,,,yes
+2dbc50,feedback,addiu,addiu,000001e0,,,,,,,,2dbc90 2dbc9c,2dbc98,,yes
+2dbc74,feedback,addiu,addiu,00000200,,,,,,,,2dbc88 2dbc94,2dbc98,,yes
+2dbe38,feedback,addiu,addiu,00000020,,,,,,,,2dbe84,,,yes
+2dbe4c,feedback,addiu,addiu,00000200,,,,,,,,2dbe7c,2dbe80,,yes
+2dbe94,feedback,addiu,addiu,00000020,,,,,,,,2dbed0,,,yes
+2dbea8,feedback,addiu,addiu,00000200,,,,,,,,2dbec8,,,yes
+2dc0b4,feedback,lui,lui,00003c00,,,,,,,,,2dc0d4,,yes
+2dc0bc,feedback,lui,lui,00001e00,,,,,,,,,2dc0d4,,yes
+2dc0c4,feedback,ori,ori,00000200,,,,,,,,,2dc0d4,,yes
+2dc10c,timing,slti,slti,00000012,,,,,,,,,,,yes
+2dc42c,timing,slti,slti,0000001c,,,,,,,,,,,yes
+2dca64,projection,jal,jal,00004bcb,,38c694,,,,,,,,,yes
+2dca6c,timing,addiu,addiu,00000011,,,,,,,,,,,yes
+2dca78,timing,slti,slti,00000011,yes,,,,,,,,,,yes
+2dca98,timing,addiu,addiu,0000001f,yes,,,,2dcb88,,,,,,yes
+2dca9c,timing,slti,slti,0000001d,,,,,,,,,,,yes
+2dcaa0,timing,slti,slti,00000013,,,,,,,,2dcaa8,,,yes
+2dcb1c,timing,sltiu,sltiu,00000001,yes,,,,,,,,,,yes
+2dcb28,timing,slti,slti,00000013,,,2dca74,,,,,2dcb30,,,yes
+2dcb2c,timing,addiu,addiu,0000001f,,,,,2dcb88,,,,,,yes
+2dcb34,timing,slti,slti,0000001d,,,,,,,,,,,yes
+2dcb38,timing,sltiu,sltiu,00000001,,,,,,,,,,,yes
+2dcb40,timing,addiu,addiu,00000013,yes,,,,,,,,,,yes
+2dcbcc,timing,addiu,addiu,00000013,yes,,,,,,,,,,yes
+2dcbd8,timing,addiu,addiu,00000013,,,,,,,,,,,yes
+2dcbe0,timing,addiu,addiu,00000033,yes,,,,,,,,,,yes
+2dcbf0,timing,addiu,addiu,00000033,,,,,,,,,,,yes
+2dcbf8,timing,addiu,addiu,0000003e,yes,,,,,,,,,,yes
+2dcc08,timing,addiu,addiu,0000003e,,,,,,,,,,,yes
+2dcc24,timing,slti,slti,000000ea,,,,,,,,,,,yes
+2dcc30,timing,addiu,addiu,00000016,,,,,,,,2dcca4,,,yes
+2dcc74,feedback,lui,lui,00001e00,,,,,,,,2dcc94,,,yes
+2dcc80,feedback,lui,lui,00000400,,,,,,,,2dcc98,2dcca8,,yes
+2dcc88,feedback,ori,ori,00000200,,,,,,,,2dcca0,,,yes
+2dccbc,timing,addiu,addiu,00000011,,,,,2dccd4,,,,,,yes
+2dccc0,timing,slti,slti,00000002,,,,,,,,,,,yes
+2dcd64,timing,slti,slti,000000f8,,,,,,,,,,,yes
+2dcd88,projection,jal,jal,00004bcb,,38c694,,,,,,,,,yes
+2dcd94,projection,slti,slti,0000001d,,,,,,,,,,,yes
+2dd3b0,timing,slti,slti,00000011,,,,,,,,,,,yes
+2dd3b8,timing,addiu,addiu,0000000a,yes,,,,,,,2dd3e0,,,yes
+2dd3bc,timing,slti,slti,000000e9,,,,,,,,2dd3c4,,,yes
+2dd4a8,timing,slti,slti,0000000e,,,,,,,,,,,yes
+2dd51c,timing,slti,slti,000000e9,,,2dd3a8,,,,,2dd524,,,yes
+2dd534,timing,slti,slti,000000e9,,,2dd3b4,,,,,2dd53c,,,yes
+2ddb74,timing,addiu,addiu,0000007c,,,,,,,,,,,yes
+2ddbc4,timing,addiu,addiu,00000075,yes,,,,,,,,,,yes
+2ddbd4,timing,addiu,addiu,00000075,,,,,,,,,,,yes
+2ddbd8,timing,sltiu,sltiu,00000006,,,2ddbc0,,,,,,,,yes
+2ddbf0,timing,addiu,addiu,00000074,yes,,,,,,,,,,yes
+2ddc00,timing,addiu,addiu,00000074,,,,,,,,,,,yes
+2ddc08,timing,addiu,addiu,00000031,yes,,,,,,,,,,yes
+2ddc18,timing,addiu,addiu,00000031,,,,,,,,,,,yes
+2ddc1c,timing,sltiu,sltiu,0000001d,,,2ddc04,,,,,,,,yes
+2ddc30,timing,addiu,addiu,0000006f,,,2ddc20,,,,,,,,yes
+2ddc44,timing,addiu,addiu,00000020,,,2ddc34,,2ddcac 2ddcf0 2ddda4 2ddda8,,,,,,yes
+2ddc48,timing,sltiu,sltiu,0000000f,,,,,,,,,,,yes
+2ddd2c,timing,slti,slti,00000038,yes,,,,,,,,,,yes
+2dddf4,timing,slti,slti,00000038,,,2ddc4c,,,,,,,,yes
+2df584,feedback,addiu,addiu,00000060,,,,,,,,2df5b8,2df5bc,,yes
+2df58c,feedback,addiu,addiu,000000e0,,,,,,,,2df5b4,,,yes
+2df5e8,feedback,addiu,addiu,00000020,,,,,,,,2df61c,,,yes
+2df5f4,feedback,addiu,addiu,00000060,,,,,,,,2df610,,,yes
+2df9a0,feedback,addiu,addiu,00000020,,,,,,,,2df9ec 2df9f8,2df9f4,,yes
+2e04c4,feedback,addiu,addiu,000001e0,,,,,,,,2e04ec,2e0588,,yes
+2e0528,feedback,slti,slti,000003c0,yes,,,,,,,,,,yes
+2e053c,feedback,addiu,addiu,00000040,,,,,,,,2e0540,2e0588,,yes
+2e19c8,particles,jal,jal,00042372,,3e92b0,,,,,,,,,yes
+2e1f08,particles,lwc1,j,cc4ea4b1,,3e92e4,,,,,,,,,yes
+2e1f0c,particles,lui,lw,b3a5426a,yes,,,sp+0xfc,,,,,,,yes
+2e20c0,particles,lbu,lw,1c20d09c,,,,sp+0x1ac,,,,,,,yes
+2e2210,clock_and_effects,addiu,addiu,00000002,,,,,,,,2e2274 2e228c 2e2290 2e2298,,,yes
+2e22b4,timing,slti,slti,00000004,,,,,,,,,,,yes
+2e2330,clock_and_effects,addiu,addiu,00000002,,,,,,,,2e2394 2e2398 2e23b4 2e23b8 2e23c0,,,yes
+2e2470,feedback,daddu,addiu,264336d2,yes,,,,,,,2e24d0,2e24dc,,yes
+2e247c,feedback,daddu,addiu,264336d2,,,,,,,,2e24d0,2e24dc,,yes
+2e2480,feedback,addiu,dsll,24113cc7,,,2e246c,,,,,2e24d8,2e24dc,,yes
+2e2488,feedback,daddu,dsll,02730615,,,,,,,,2e24d8,2e24dc,,yes
+2e248c,feedback,dsll,dsll,00141e00,,,,,,,,2e24d8,2e24dc,,yes
+2e2490,feedback,dsll,subu,00730e1b,,,,,,,,2e24d0,2e24dc,,yes
+2e2494,feedback,dsll,or,0244141d,,,,,,,,2e24d8,2e24dc,,yes
+2e2498,feedback,subu,sll,00743123,,,,,,,,2e24d4,2e24dc,,yes
+2e249c,feedback,sll,or,00820925,,,,,,,,2e24d8,2e24dc,,yes
+2e24a0,feedback,or,sll,00c12925,,,,,,,,2e24d0,2e24dc,,yes
+2e24a4,feedback,sll,addiu,24a1e700,,,,,,,,2e24d4,2e24dc,,yes
+2e24a8,feedback,or,addiu,24e02225,,,,,,,,2e24d0,2e24dc,,yes
+2e24ac,feedback,dsll,dsll,00070000,,,,,,,,2e24d4,2e24dc,,yes
+2e24b0,feedback,dsll,dsll,00040000,,,,,,,,2e24d0,2e24dc,,yes
+2e24c0,feedback,lui,lui,00000400,,,,,,,,2e24c8,,,yes
+2e2560,timing,slti,slti,0000000f,,,,,,,,,,,yes
+2e2568,timing,slti,slti,0000001d,yes,,,,,,,,,,yes
+2e2588,clock_and_effects,addiu,addiu,00000002,,,,,,,,2e25c0 2e2600 2e2618 2e261c 2e2624,,,yes
+2e2594,timing,slti,slti,00000008,,,2e2580,,,,,,,,yes
+2e25a0,timing,addiu,addiu,00000008,,,,,,,,2e25c0 2e2600 2e2618 2e261c 2e2624,,,yes
+2e25a4,clock_and_effects,addiu,addiu,00000002,,,,,,,,2e25c0 2e2600 2e2618 2e261c 2e2624,,,yes
+2e268c,clock_and_effects,addiu,addiu,00000002,,,,,,,,2e26ec 2e2704 2e2708 2e2710,,,yes
+2e2734,timing,slti,slti,00000004,yes,,,,,,,,,,yes
+2e2758,timing,slti,slti,00000004,,,,,,,,,,,yes
+2e7314,2A,addiu,addiu,000000c6,,,,,,,,,,,yes
+2ebb0c,feedback,addiu,addiu,00000400,,,,,,,,,,,yes
+2ebb20,feedback,slti,slti,000037f0,yes,,,,,,,,,,yes
+2ebb2c,feedback,slti,slti,000037f0,,,,,,,,,,,yes
+2ebb30,feedback,addiu,addiu,000037f0,,,2ebb1c,,,,,,2ebb88,,yes
+2ebb38,feedback,slti,slti,000007f0,,,,,,,,,,,yes
+2ebb3c,feedback,addiu,addiu,000007f0,,,,,,,,,,,yes
+2ef204,base,addiu,addiu,00000100,,,,,,,,2ef250,2ef254,,yes
+2ef20c,base,addiu,addiu,00000100,,,,,,,,2ef258,2ef254,,yes
+2ef228,base,addiu,addiu,00001c00,,,,,,,,2ef250,,,yes
+2ef230,base,addiu,addiu,00001c00,,,,,,,,2ef258,2ef254,,yes
+2ef988,projection,jal,jal,00004bcb,,38c694,,,,,,,,,yes
+2ef990,projection,lui,lwc1,fb8dbd04,,,,gp-0x7dbc,,,,,,,yes
+2ef994,projection,mtc1,lwc1,830ccedc,,,,gp-0x5124,,,,,,,yes
+2ef99c,projection,float,nop,4600a346,yes,,,,,,,,,,yes
+2f2278,base,ori,ori,000000f0,,,,,,,,,2f227c,,yes
+2f25f4,base,addiu,addiu,000003c0,,,,,,,2f2624,2f2640,,,yes
+2f263c,base,addiu,addiu,00000200,,,,,,,,2f2640,,,yes
+2f3b2c,base,addiu,addiu,00000002,,,,,,,,,2f3b58,,yes
+2f3b34,base,addiu,addiu,0000001e,,,,,,,,,2f3b58,,yes
+2f3b3c,base,addiu,addiu,00000020,,,,,,,,,2f3d0c,,yes
+2f3c1c,base,addiu,addiu,00000040,yes,,,,,,,2f3c28 2f3c74,,,yes
+2f3cf0,base,addiu,addiu,0000003d,yes,,,,,,,,2f3cec,,yes
+2f3d04,base,addiu,addiu,0000002e,,,2f3ce0,,,,,,2f3d0c,,yes
+2f3dd0,captions,beq,bne,04000000,,2f3de0,,,,,,,,,yes
+2f3dd4,captions,daddu,daddu,00e00000,yes,,,,,,,2f3ed4,2f3de4,,yes
+2f3ecc,captions,sw,jal,a39faeec,,3dfde0,,,,,,,,,
+2f3ed0,captions,jal,daddu,0c0f5f55,yes,,,,,,,,2f3ecc,,
+2f3ed4,captions,daddu,sw,af90f1b9,,,,gp-0x2e6c,,,,,,,
+2f40cc,feedback,ori,ori,00000f00,,,,,,,,2f40e0,,,yes
+2f63cc,timing,sltiu,sltiu,00000011,,,,,,,,,,,yes
+2fddf8,bridge,addiu,addiu,00000005,,,,,,,,2fde1c,2fde54,,yes
+2fdeb4,bridge,addiu,addiu,00000007,,,,,,,,2fdeb8,,,yes
+2fdec8,bridge,addiu,addiu,000000eb,,,,,,,,,,,yes
+2fded0,bridge,addiu,addiu,00000758,yes,,,,,,,,,,yes
+2fdee0,bridge,addiu,addiu,0000000e,yes,,,,,,,,,,yes
+2fdee8,bridge,addiu,addiu,00000748,yes,,,,,,,,,,yes
+2fdef4,bridge,addiu,addiu,0000000e,yes,,,,,,,,,,yes
+2fdef8,bridge,addiu,addiu,00000007,,,,,,,,2fdf00,,,yes
+2fdf08,bridge,addiu,addiu,0000000e,yes,,,,,,,,,,yes
+2fdf18,bridge,slti,slti,0000000e,yes,,,,,,,,,,yes
+2fdf20,bridge,addiu,addiu,0000001c,yes,,,,,,,,,,yes
+2fdf28,bridge,addiu,addiu,00000007,yes,,,,,,,,,,yes
+2fdfbc,bridge,slti,slti,0000001c,yes,,,,,,,,,,yes
+2fdfc4,bridge,addiu,addiu,00000011,yes,,,,,,,,,,yes
+2fe054,bridge,addiu,addiu,000000eb,,,2fdfc0,,,,,,,,yes
+2fe060,bridge,addiu,addiu,00000007,,,2fdf14 2fdf24 2fdf2c 2fdfb8 2fdfc8,,2fe0ec 2fe0f0 2fe0f4 2fe0f8 2fe0fc 2fe100 2fe104 2fe108 2fe10c 2fe110 2fe114 2fe118 2fe11c 2fe120 2fe124 2fe128 2fe12c 2fe130 2fe138 2fe140 2fe148 2fe150 2fe158 2fe15c 2fe160 2fe16c 2fe194 2fe1a4 2fe1cc 2fe1d8 2fe1f0 2fe1f8 2fe450 2fe458 2fe460 2fe494 2fe4bc 2fe4c0 2fe4c4 2fe4cc 2fe4f8 2fe61c 2fe620 2fe624 2fe654 2fe658 2fe65c,,2fe068,2fe12c 2fe130 2fe2a8 2fe388,2fe168 2fe190 2fe1a0,,yes
+2fe5c8,bridge,addiu,addiu,0000003a,yes,,,,,,,,2fe5c4,,yes
+2fe5d8,bridge,addiu,addiu,0000000c,,,,,,,,,2fe5e4,,yes
+2fe710,bridge,addiu,addiu,00000002,,,2fdfb0 2fe04c 2fe5b0 2fe688,,,,,,,,yes
+2fe71c,bridge,addiu,addiu,00000005,,,,,,,,,,,yes
+2fe728,bridge,addiu,addiu,00000007,,,,,,,,,,,yes
+2fe734,bridge,addiu,addiu,0000000b,,,,,,,,,,,yes
+2fe740,bridge,addiu,addiu,00000018,,,,,,,,,,,yes
+2fe74c,bridge,addiu,addiu,0000000e,,,,,,,,,,,yes
+2fe758,bridge,addiu,addiu,0000007c,,,,,,,,,,,yes
+2fe764,bridge,addiu,addiu,00000013,,,,,,,,,,,yes
+2fe770,bridge,addiu,addiu,00000011,,,,,,,,,,,yes
+2fe77c,bridge,addiu,addiu,00000031,,,,,,,,,,,yes
+2fe788,bridge,addiu,addiu,00000032,,,,,,,,,,,yes
+2fe794,bridge,addiu,addiu,0000001c,,,,,,,,,,,yes
+2fe7a0,bridge,addiu,addiu,000000ee,,,,,,,,,,,yes
+2fe7cc,bridge,addiu,addiu,0000fff5,,,,,,,2fe7dc,2fe804,2fe84c,,yes
+2fe7dc,bridge,slt,divu,00e71831,,,,,,,,2fe804,2fe84c,,yes
+2fe7e0,bridge,addiu,nop,24820007,,,,,,,,,,,yes
+2fe7e4,bridge,movn,mflo,0083a019,,,,,,,,2fe804,2fe84c,,yes
+2fe7ec,bridge,sra,nop,0002b0c3,,,,,,,,,,,yes
+2feaac,bridge,addiu,addiu,0000003a,yes,,,,,,,,2feaa8,,yes
+2feacc,bridge,addiu,addiu,0000000c,,,,,,,,,2fead0,,yes
+2ffd10,bridge,addiu,addiu,00000074,yes,,,,,,,,2ffd0c,,yes
+2ffd18,bridge,addiu,addiu,0000003a,,,,,,,,,2ffd24,,yes
+2ffd84,bridge,addiu,addiu,0000003a,yes,,,,,,,,2ffd80,,yes
+2ffd8c,bridge,addiu,addiu,0000000c,,,,,,,,,2ffd98,,yes
+3003f0,bridge,slti,slti,00000005,,,,,,,,,,,yes
+3003fc,bridge,lui,lui,0000001d,,,,,,,,,,,yes
+300410,bridge,lui,lui,0000003e,,,,,,,,,,,yes
+300474,bridge,lui,lui,0000001d,,,3003f4,,,,,,,,yes
+3004a0,bridge,lui,lui,0000003e,,,,,,,,,,,yes
+300988,base,addiu,addiu,0000000e,,,300958,,,,,,,,yes
+3009c8,base,addiu,addiu,00000037,,,3009a0,,,,,,,,yes
+300a04,base,addiu,addiu,00000007,yes,,,,,,,,,,yes
+300a28,base,addiu,addiu,00000007,,,3009e0,,,,,,,,yes
+300a74,base,addiu,addiu,00000075,,,300a2c 300a4c,,,,,,,,yes
+300ab8,base,addiu,addiu,000001d6,,,300a8c,,,,,,,,yes
+300b90,base,addiu,addiu,0000016a,,,300ad0 300af8 300b20,,,,,,,,yes
+303130,2A,addiu,addiu,000000c2,,,,,,,,,,,yes
+3031b4,2A,lui,lwc1,fb87a2cc,,,,gp-0x6234,,,,,,,yes
+3031b8,2A,mtc1,nop,44813000,,,,,,,,,,,yes
+3031e0,2A,lui,lui,00000060,,,,,,,,,,,yes
+3033cc,2A,slti,slti,00000007,,,,,,,,,,,yes
+3034f4,2A,slti,slti,0000016a,,,,,,,,,,,yes
+303898,2A,bgtz,bgtz,00000018,,3038c4,,,,,,,,,yes
+3038ac,2A,lwc1,div,c7c19dd6,,,,,,,,3038c0,,,yes
+3038b0,2A,div,nop,0043001a,,,,,,,,,,,yes
+3038b4,2A,lui,nop,3c014461,,,,,,,,,,,yes
+3038b8,2A,mtc1,mfhi,44811810,,,,,,,,3038c0,,,yes
+3038bc,2A,beql,addiu,74220439,,,,,,,,3038c0,,,yes
+3038c0,2A,break,sh,a782cfb5,,,,gp-0x3188,,,,,,,yes
+3038c4,2A,mfhi,lui,3c0162d8,,,303898,,,,,,,,yes
+3038c8,2A,mtc1,mtc1,00050000,,,,,,,,,,,yes
+3038cc,2A,cop1,c.le.s,0080b016,,,,,,,,,,,yes
+3038d0,2A,float,nop,46020002,,,,,,,,,,,yes
+3038d4,2A,float,bc1f,03010007,,3038f4,,,,,,,,,yes
+3038d8,2A,float,lh,c182ce1c,yes,,,gp-0x3188,,,,,,,yes
+3038dc,2A,mfc1,slti,6c4108c8,,,,,,,,,,,yes
+3038e0,2A,sh,bne,b3e2ce7f,,303900,,,,,,,,,yes
+3038e4,2A,lui,sw,93818c48,yes,,,gp-0x3180,,,,,,,yes
+3038e8,2A,mtc1,addiu,608300c7,,,,,,,,3038f0,,,yes
+3038ec,2A,c.le.s,beq,5600b032,,303900,,,,,,,,,yes
+3038f0,2A,nop,sh,a782ce78,yes,,,gp-0x3188,,,,,,,yes
+3038f4,2A,bc1f,lw,ca82ce87,,,3038d4,gp-0x3180,,,,3038fc,,,yes
+3038f8,2A,lh,addiu,a3c0ce79,,,,,,,,3038fc,,,yes
+3038fc,2A,slti,sw,87c0ce27,,,,gp-0x3180,,,,,,,yes
+303900,2A,bne,lh,93c2ce73,,,3038e0 3038ec,gp-0x3188,,,,303a58 303a5c,,,yes
+303904,2A,sw,slti,87c3ce48,,,,,,,,,,,yes
+303908,2A,addiu,beq,34620098,,303a04,,,,,,,,,yes
+30390c,2A,beq,sll,10021884,yes,,,,,,,303a58 303a5c,,,yes
+303910,2A,sh,addu,a7e0de59,,,,,,,,,,,yes
+303914,2A,lw,addiu,abc0ce82,,,,,,,,,,,yes
+303918,2A,addiu,addiu,00410031,,,,,,,30391c,303a58 303a5c,,,yes
+30391c,2A,sw,divu,afc1ce9b,,,,,,,,,,,yes
+303920,2A,lh,nop,8782ce78,,,,,,,,,,,yes
+303924,2A,slti,nop,284200a7,,,,,,,,,,,yes
+303928,2A,beq,mfhi,10401027,,,,,,,,,,,yes
+30392c,2A,lui,sltiu,10400051,,,,,,,,,,,yes
+303930,2A,lhu,beq,87c2ce4d,,303a08,,,,,,,,,yes
+303934,2A,andi,lui,0c400053,yes,,,,303a8c 303a9c 303be8 303bf4 303cc0 303e7c 303e98 303eb0 303ec4,,,303c2c 303c30,303ef0,,yes
+303938,2A,bne,nop,14400033,,,,,,,,,,,yes
+30393c,2A,lui,nop,3c020054,,,,,,,,,,,yes
+304070,timing,slti,slti,00000037,,,,,,,,,,,yes
+304f14,2A,addiu,addiu,00000061,,,,,,,,304f1c,,,yes
+304f18,2A,addiu,addiu,00000005,,,,,,,,304f24,,,yes
+306af8,timing,addiu,addiu,000002d4,,,,,,,,,306b90 306c10,,yes
+306b18,timing,addiu,addiu,00000246,,,,,,,,,,,yes
+306b20,timing,addiu,addiu,0000065a,yes,,,,,,,,,,yes
+306b30,timing,addiu,addiu,0000065a,,,,,,,,,,,yes
+306b38,timing,sltiu,sltiu,0000038e,yes,,,,,,,,,,yes
+306b48,timing,sltiu,sltiu,0000038e,,,,,,,,,,,yes
+306b58,timing,addiu,addiu,000000b5,,,,,,,306b68,,306b90 306c10,,yes
+306b64,timing,addiu,addiu,0000038a,,,306b5c,,,,,,306b90 306c10,,yes
+306bc4,timing,addiu,addiu,0000007c,,,306b88 306bb0,,,,,,,,yes
+306c88,timing,sltiu,sltiu,000002d4,,,,,,,,,,,yes
+306c98,timing,addiu,addiu,000000b5,,,,,,,306ca8,,306cb8,,yes
+306c9c,timing,addiu,addiu,000002dc,,,,,,,,,306cb8,,yes
+306cec,timing,addiu,addiu,000002d4,,,306c8c,,,,,,,,yes
+306dac,timing,addiu,addiu,0000007c,,,306d40 306d7c 306d98,,,,,,,,yes
+310968,timing,sltiu,sltiu,00000011,,,,,,,,,,,yes
+3162a0,doors,slti,slti,00000005,yes,,,,,,,,,,yes
+3162bc,doors,slti,slti,00000005,,,,,,,,,,,yes
+3162c8,doors,addiu,addiu,000004cc,,,,,,,,316300,316320,,yes
+3162d8,doors,addiu,addiu,00007ffc,,,,,,,,316300,316320,,yes
+31630c,doors,slti,slti,00000006,,,316290,,,,,,,,yes
+31660c,doors,addiu,addiu,00000003,,,,,,,,,,,yes
+317090,timing,addiu,addiu,0000000e,yes,,,,,,,3170b8,,,yes
+3170a0,timing,addiu,addiu,0000000e,yes,,,,,,,3170b8,,,yes
+3170ac,timing,addiu,addiu,0000000e,,,,,,,,3170b8,,,yes
+3170d0,timing,addiu,addiu,0000000e,,,3170b4 3170c0,,,,,3170d4,,,yes
+3170f4,timing,addiu,addiu,0000000e,,,3170dc 3170e4,,,,,3170f8,,,yes
+317330,timing,addiu,addiu,00000011,,,,,,,,317348,,,yes
+31e6fc,doors,slti,slti,00000007,,,31e6cc,,,,,,,,yes
+31e704,doors,slti,slti,00000005,yes,,,,,,,,,,yes
+31e710,doors,slti,slti,00000005,yes,,,,,,,,,,yes
+31e72c,doors,slti,slti,00000005,,,,,,,,,,,yes
+31e738,doors,addiu,addiu,000002aa,,,,,,,,31e770,31e898,,yes
+31e748,doors,addiu,addiu,00007ffc,,,,,,,,31e770,31e898,,yes
+31e74c,doors,addiu,addiu,00000003,,,,,,,,31e770,,,yes
+31e778,doors,slti,slti,00000005,,,,,,,,,,,yes
+31e7b8,doors,slti,slti,00000007,,,31e794,,,,,,,,yes
+31e7c8,doors,addiu,addiu,000002aa,,,,,,,,31e808,31e898,,yes
+31e7d8,doors,addiu,addiu,00007ffc,,,,,,,,31e808,31e898,,yes
+31e7e0,doors,addiu,addiu,00000003,,,,,,,,31e808,,,yes
+31e83c,doors,slti,slti,00000007,,,31e818,,,,,,,,yes
+31e84c,doors,addiu,addiu,000002aa,,,,,,,,31e888,31e898,,yes
+31e85c,doors,addiu,addiu,00007ffc,,,,,,,,31e888,31e898,,yes
+31e864,doors,addiu,addiu,00000003,,,,,,,,31e888,,,yes
+31edd4,doors,addiu,addiu,00000003,,,,,,,,,,,yes
+31fbd8,timing,addiu,addiu,0000000e,,,31fb88 31fbb4 31fbc4,,,,,31fbf0 31fc0c,,,yes
+31fc28,timing,addiu,addiu,0000000e,,,,,,,,31fc2c,,,yes
+320044,timing,addiu,addiu,0000000e,,,,,,,,320050 320064 32006c,,,yes
+323508,timing,slti,slti,00000017,,,,,,,,,,,yes
+32376c,timing,addiu,addiu,00000011,,,,,,,,323784,,,yes
+323854,timing,lui,lui,00000022,,,32350c,,,,,,,,yes
+323924,timing,slti,slti,00000017,,,,,,,,,,,yes
+32392c,timing,addiu,addiu,00000011,yes,,,,,,,,,,yes
+323b88,timing,addiu,addiu,00000011,,,,,,,,323ba0,,,yes
+323c60,timing,lui,lui,00000022,,,,,,,,,,,yes
+323d3c,timing,addiu,addiu,00000005,,,,,,,,,,,yes
+323d44,timing,addiu,addiu,0000000e,yes,,,,,,,,,,yes
+324218,timing,addiu,addiu,00000007,yes,,,,,,324364,,,,yes
+32433c,timing,addiu,addiu,00000007,yes,,,,,,324364,,,,yes
+32435c,timing,addiu,addiu,00000007,,,324328,,,,324364,,,,yes
+331548,timing,addiu,addiu,00000007,,,,,,,,,,,yes
+331710,timing,addiu,addiu,00000007,,,,,,,,,,,yes
+331838,timing,addiu,addiu,00000007,,,,,,,,,,,yes
+331a44,timing,addiu,addiu,00000007,,,,,,,,,,,yes
+334280,2Q,slti,slti,0000003a,,,,,,,,,,,yes
+334418,2Q,slti,slti,000002d4,,,,,,,,,,,yes
+33a50c,timing,slti,slti,0000048c,,,33a4e0 33a4fc,,,,,,,,yes
+33ef38,timing,addiu,addiu,00000007,,,,,,,,,,,yes
+33ef54,timing,addiu,addiu,000000b5,,,33ef3c,,,,,,,,yes
+33ef9c,timing,addiu,addiu,000001d6,,,,,,,,,,,yes
+33efbc,timing,addiu,addiu,000001d6,,,,,,,,,,,yes
+340020,2V,slti,slti,00000036,,,,,,,,,,,yes
+3400cc,2V,slti,slti,00000036,,,,,,,,,,,yes
+3402fc,2V,slti,slti,00000036,,,,,,,,,,,yes
+3403a4,2V,slti,slti,00000036,,,,,,,,,,,yes
+3430a0,timing,addiu,addiu,00000007,,,,,,,,3430a8,,,yes
+3430d8,timing,addiu,addiu,000003ac,,,,,,,,3430e4,,,yes
+346428,timing,sltiu,sltiu,000003ac,,,,,,,,,,,yes
+346440,timing,sltiu,sltiu,000001d6,,,,,,,,,,,yes
+346a28,timing,sltiu,sltiu,000003ac,,,,,,,,,,,yes
+3473f0,timing,addiu,addiu,00000011,,,,,,,,,,,yes
+3487b8,timing,slti,slti,00000007,,,,,,,,,,,yes
+34887c,timing,slti,slti,00000007,,,,,,,,,,,yes
+348a7c,3B,addiu,jal,280f22f5,,348bcc,348964 348a0c,,,,,,,,yes
+348a80,3B,div,nop,00a2001a,yes,,,,,,,,,,yes
+348a84,3B,beql,beq,40400009,,348aa8,,,,,,,,,yes
+348a88,3B,break,nop,000001cd,yes,,,,,,,,,,yes
+348a8c,3B,mfhi,bne,14401813,,348a9c,348be8,,,,,,,,yes
+348a90,3B,bne,addiu,30650025,yes,,,,,,,3a5504,,,yes
+348a94,3B,lw,jr,8c64c9fc,,register,,,,,,,,,yes
+348a98,3B,addiu,nop,24050020,yes,,,,,,,,,,yes
+348aa0,3B,jal,j,04000000,,3a54d8,,,,,,,,,yes
+348aa4,3B,addiu,addiu,00000003,yes,,,,,,,3a54ec,,,yes
+348bb8,3B,addiu,addiu,00670007,,,,,,,,348bc0,348bbc,,yes
+348bbc,3B,addiu,jal,286822f2,,348bcc,,,,,,,,,yes
+348bc0,3B,div,sw,af27c2de,yes,,,gp-0x3d3c,,,,,,,yes
+348bc4,3B,sw,beq,bf85c2cf,,348bf4,,,,,,,,,yes
+348bc8,3B,beql,lw,dfc2c299,yes,,,gp-0x3d68,348bfc,,,,,,yes
+348bcc,3B,break,sll,0005114d,,,348a7c 348bbc,,,,,,,,yes
+348bd0,3B,mfhi,addu,00453031,,,,,,,,,,,yes
+348bd4,3B,bne,addiu,30c20005,,,,,,,,,,,yes
+348bd8,3B,lw,addiu,ab81c2bc,,,,,,,348bdc,,,,yes
+348bdc,3B,lw,divu,8fc7c9ef,,,,,,,,,,,yes
+348be0,3B,addiu,mfhi,24051030,,,,,,,,,,,yes
+348be4,3B,daddu,sltiu,2c423028,,,,,,,,,,,yes
+348be8,3B,jal,beq,1c0e6a9e,,348a8c,,,,,,,,,yes
+348bec,3B,addiu,lw,ab83c9f1,yes,,,gp-0x360c,3a54ec 3a54f0 3a54f4 3a54f8 3a54fc 3a5504,,,,,,yes
+348bf0,3B,lw,nop,8f82c298,,,,,,,,,,,yes
+353164,timing,sltiu,sltiu,00000007,,,,,,,,,,,yes
+3531b8,timing,sltiu,sltiu,00000014,,,,,,,,,,,yes
+35b7a4,timing,slti,slti,000000eb,,,,,,,,,,,yes
+35b7b4,timing,slti,slti,0000000e,,,,,,,,,,,yes
+35b7dc,timing,addiu,addiu,0000000a,,,,,,,,35b7f4,,,yes
+35b8f8,timing,addiu,addiu,0000000e,,,,,,,35b91c,,35b938 35b950 35b968 35b980,,yes
+35b914,timing,addiu,addiu,000000e9,,,,,,,,35be40 35be44 35be6c 35be70 35beac 35beb0 35bebc 35bedc 35bee0 35bf60 35bf64 35bf68 35bf70 35bf9c 35bfa0 35bfa8 35bfc8 35bfcc 35bfd0 35bfd4 35c3a8 35c3e4 35c480 35c488 35c4a4 35c4a8,35b938 35b950 35b968 35b980,,yes
+38c648,base,bne,beq,0662001e,,38c6a8,38c61c,,,,,,,,yes
+38c64c,base,slti,daddu,2802522c,yes,,,,,,,38c73c 38c74c,38c754,,yes
+38c650,M1,addiu,beq,345a0069,,38cff8,38cff0,,,,,,,,yes
+38c654,M1,addiu,lw,aaa10144,yes,,,s5+0x4,,,,,,,yes
+38c658,M1,beq,lui,2eca036b,,,,,,,,,38cfd0,,yes
+38c65c,M1,addiu,ori,110f016a,,,,,,,,,38cfd0,,yes
+38c660,M1,daddu,bne,16a83a76,,38cfd0,,,,,,,,,yes
+38c664,M1,xori,lw,b76bc628,yes,,,gp-0x3818,,,,,38cfd0 38cff8,,yes
+38c668,M1,beq,sltiu,3d2a0ba2,,,,,,,,,38cfd0 38cff8,,yes
+38c66c,M1,movz,bne,14023a52,,38cfd0,,,,,,,,,yes
+38c670,M1,bne,nop,1440000d,yes,,,,,,,,,,yes
+38c674,M1,daddu,mfc0,4268182d,,,,,,,,,38cfd0 38cff8,,yes
+38c678,M1,addiu,subu,25105423,,,,,,,,,38cfd0 38cff8,,yes
+38c67c,M1,sll,srl,001b5fc2,,,,,,,,,38cfd0 38cff8,,yes
+38c680,M1,mult,sltiu,2fca101b,,,,,,,,,38cfd0 38cff8,,yes
+38c684,M1,subu,bne,15731a71,,38cfd0,,,,,,,,,yes
+38c688,M1,beql,nop,50600001,yes,,,,,,,,,,yes
+38c68c,M1,break,j,080e3233,,38cff8,,,,,,,,,yes
+38c690,M1,addiu,nop,240a0200,yes,,,,,,,,,,yes
+38c694,projection,div,lui,3c4243fa,,,224858 2dca64 2dcd88 2ef988 3b5ac4,,,,,,,,yes
+38c698,projection,mflo,mtc1,44816012,,,,,,,,,,,yes
+38c69c,projection,andi,lui,0c454361,,,,,,,,,,,yes
+38c6a0,projection,beq,j,180e7a6c,,39e9b8,,,,,,,,,yes
+38c6a4,projection,addu,mtc1,4403b821,yes,,,,,,,,,,yes
+38cc90,base,addiu,addiu,00000001,,,,,,,,,38cc94,,yes
+38cca8,base,addiu,addiu,00000080,,,,,,,,,38ccac,,yes
+38ccb0,base,addiu,addiu,000003c0,yes,,,,,,,,38ccac,,yes
+38ccc4,base,addiu,addiu,00000080,,,,,,,,,38cccc,,yes
+38ccc8,base,addiu,addiu,000001e0,,,,,,,,,38cccc,,yes
+38cfcc,M1,nop,mfc0,40124800,yes,,,,,,,,38cfd0 38cff8,,yes
+38cff0,M1,bne,j,1c5ece63,,38c650,,,,,,,,,yes
+3a9580,clock_and_effects,bne,bne,00000038,,3a9708,,,,,,,,,yes
+3a96e8,clock_and_effects,lw,lbu,1c070174,,,,gp-0x3668,,,,,,,yes
+3a96ec,clock_and_effects,lw,lw,00010000,,,,gp-0x3718,,,,3a96fc,,,yes
+3a96f0,clock_and_effects,beq,movn,1006100e,,,,,,,,3a96fc,,,yes
+3a96f4,clock_and_effects,addiu,beq,3441fff3,,3a9708,,,,,,,,,yes
+3a96f8,clock_and_effects,ori,addiu,1213fff3,yes,,,,,,,3a9710,,,yes
+3a96fc,clock_and_effects,and,sw,ad8048cc,,,,gp-0x3718,,,,,,,yes
+3a9700,clock_and_effects,beq,beq,00000001,,3a970c,,,,,,,,,yes
+3a9704,clock_and_effects,sw,ori,9993c8ec,yes,,,,,,,3a9710,,,yes
+3a9708,clock_and_effects,addiu,addiu,00010000,,,3a9580 3a96f4,,,,,3a9710,,,yes
+3a970c,clock_and_effects,and,and,00010000,,,3a9700,,,,,3a9710,,,yes
+3a9714,clock_and_effects,ld,sb,7c3fc988,,,,gp-0x3668,,,,,,,yes
+3a9718,clock_and_effects,ld,ld,000f0010,,,,sp+0x10,,3a9720,,,,,yes
+3a971c,clock_and_effects,jr,ld,dc500008,,,,sp+0x0,,,,,,,yes
+3a9720,clock_and_effects,addiu,jr,245d0028,,register,,,,,,,,,yes
+3a9724,clock_and_effects,nop,addiu,27bd0020,yes,,,,,,,,,,yes
+3b53b0,clock_and_effects,slti,slti,0000000e,,,,,,,,,,,yes
+3b5430,clock_and_effects,sb,sb,00020000,yes,,,gp-0x3668,,,,,,,yes
+3b5688,clock_and_effects,sb,addiu,8782c999,,,,,,,,3b568c,,,yes
+3b568c,clock_and_effects,jr,sb,a062c990,,,,gp-0x3668,,,,,,,yes
+3b5690,clock_and_effects,addiu,jr,245d0068,,register,,,,,,,,,yes
+3b5694,clock_and_effects,nop,addiu,27bd0060,yes,,,,,,,,,,yes
+3b5ac4,projection,jal,jal,00004bcb,,38c694,,,,,,,,,yes
+3b5acc,projection,lui,lwc1,fb8dbd04,,,,gp-0x7dbc,,,,,,,yes
+3b5ad0,projection,mtc1,lwc1,830ccedc,,,,gp-0x5124,,,,,,,yes
+3b5ad4,projection,lui,nop,3c013f80,,,,,,,,,,,yes
+3b5ad8,projection,mtc1,nop,44816800,,,,,,,,,,,yes
+3bc734,feedback,lui,lui,00000068,,,,,,,,,,,yes
+3bc8f0,feedback,lui,lui,00000700,,,,,,,,3bc8f8,,,yes
+3bc8f4,feedback,ori,ori,00000340,,,,,,,,3bc8f8,,,yes
+3bc908,feedback,lui,lui,00000300,,,,,,,,3bc93c,3bc938,,yes
+3bc90c,feedback,ori,ori,00000340,,,,,,,,3bc93c,3bc938,,yes
+3bc944,feedback,lui,lui,00000075,,,,,,,,,,,yes
+3bc950,feedback,addiu,addiu,00000030,,,,,,,,3bc9c4,,,yes
+3bc954,feedback,addiu,addiu,00000050,,,,,,,,3bc9cc,,,yes
+3e92b0,particles,nop,sltiu,2c450384,,,2e19c8,,,,,,,,yes
+3e92b4,particles,nop,bne,14a00009,,3e92dc,,,,,,,,,yes
+3e92b8,particles,nop,addiu,24450002,yes,,,,,,,3e92d8,2e1fbc 2e2170,,yes
+3e92bc,particles,nop,addiu,24060006,,,,,,,3e92c0,3e92d8,2e1fbc 2e2170,,yes
+3e92c0,particles,nop,divu,00a6001b,,,,,,,,3e92d8,2e1fbc 2e2170,,yes
+3e92c4,particles,nop,mflo,00002812,,,,,,,,3e92d8,2e1fbc,,yes
+3e92c8,particles,nop,mfhi,00003010,,,,,,,,,2e1fbc 2e2170,,yes
+3e92cc,particles,nop,subu,00451023,,,,,,,,3e92d8,,,yes
+3e92d0,particles,nop,addiu,24420096,,,,,,,,3e92d8,,,yes
+3e92d4,particles,nop,movz,0006200a,,,,,,,,3e92e0,2e1fbc,,yes
+3e92d8,particles,nop,sw,afa20100,,,,sp+0x100,,,,,,,yes
+3e92dc,particles,nop,j,080b87de,,2e1f78,3e92b4,,,,,,,,yes
+3e92e0,particles,nop,sw,afa400fc,yes,,,sp+0xfc,,,,,,,yes
+3e92e4,particles,nop,beq,10800003,,3e92f4,2e1f08,,,,,,,,yes
+3e92e8,particles,nop,lwc1,c4410008,yes,,,v0+0x8,,,,,,,yes
+3e92ec,particles,nop,j,080b87c4,,2e1f10,,,,,,,,,yes
+3e92f0,particles,nop,lui,3c014296,yes,,,,,,,,,,yes
+3e92f4,particles,nop,j,080b87cd,,2e1f34,3e92e4,,,,,,,,yes
+49e3d4,base,literal,literal,00000001,,,,,,,,,,,yes
+49e3e0,base,literal,literal,000003c0,,,,,,,,,,,yes
+49e3f0,base,literal,literal,00000016,,,,,,,,,,,yes
+49e3f4,base,literal,literal,0000002c,,,,,,,,,,,yes
+49e3fc,base,literal,literal,00000001,,,,,,,,,,,yes
+49e408,base,literal,literal,000003c0,,,,,,,,,,,yes
+49e418,base,literal,literal,00000078,,,,,,,,,,,yes
+49e41c,base,literal,literal,000000f0,,,,,,,,,,,yes
+51a398,clock_and_effects,literal,literal,0070a2fe,,,,,,,,,,,yes
+51a39c,clock_and_effects,literal,literal,007ffffe,,,,,,,,,,,yes
+51a3a0,clock_and_effects,literal,literal,004bbe46,,,,,,,,,,,yes
+51a3a4,clock_and_effects,literal,literal,003b1a42,,,,,,,,,,,yes
+51a410,projection,literal,literal,006840bd,,,,,,,,,,,yes
+51a6d0,base,literal,literal,00d55555,,,,,,,,,,,yes
+51a6d4,base,literal,literal,00d55555,,,,,,,,,,,yes
+51a880,bridge,literal,literal,0061ace6,,,,,,,,,,,yes
+51a884,bridge,literal,literal,0060ba5f,,,,,,,,,,,yes
+51a888,bridge,literal,literal,0061ace6,,,,,,,,,,,yes
+51a88c,bridge,literal,literal,0060ba5f,,,,,,,,,,,yes
+51a93c,2A,literal,literal,01800000,,,,,,,,,,,yes
+51b4a4,2U,literal,literal,002b2a16,,,,,,,,,,,yes
+51b4a8,2U,literal,literal,002b2a16,,,,,,,,,,,yes
+51bb28,base,literal,literal,0019999a,,,,,,,,,,,yes
+51bb2c,base,literal,literal,0019999a,,,,,,,,,,,yes
+51bb30,base,literal,literal,0019999a,,,,,,,,,,,yes

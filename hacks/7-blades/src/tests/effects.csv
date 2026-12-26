@@ -1,0 +1,5 @@
+test,call,version,left,top,right,bottom,threshold,bright_pixels
+super,107,RC2,0,384,512,448,220,2163
+super,107,RC3,0,384,512,448,220,5098
+land0,88,RC2,239,384,281,411,135,259
+land0,88,RC3,239,384,281,411,135,702

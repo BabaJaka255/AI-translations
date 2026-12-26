@@ -1,0 +1,83 @@
+jp_address,eu_address,jp,eu,ratio,output,explanation
+0x209038,0x209590,153,127,0.83007,153,Restored NTSC timing
+0x20c830,0x20cd88,121,101,0.83471,121,Restored NTSC timing
+0x20c8c4,0x20ce1c,120,100,0.83333,120,Restored NTSC timing
+0x20c8d4,0x20ce2c,120,100,0.83333,120,Restored NTSC timing
+0x20cc18,0x20d170,121,101,0.83471,121,Restored NTSC timing
+0x23306c,0x230ca4,70,58,0.82857,70,Restored NTSC timing
+0x237ef8,0x234600,51,42,0.82353,42,Record index into 0x1a0-byte entries at 0x22ffdc
+0x275a4c,0x2707e4,300,250,0.83333,300,Restored NTSC timing
+0x275ca0,0x270a38,46,38,0.82609,46,Restored NTSC timing
+0x275cc4,0x270a5c,72,60,0.83333,72,Restored NTSC timing
+0x275ce4,0x270a7c,85,71,0.83529,85,Restored NTSC timing
+0x278974,0x2735b4,72,60,0.83333,72,Restored NTSC timing
+0x2842a0,0x27e268,192,160,0.83333,160,Stack frame size
+0x29c960,0x296688,30,25,0.83333,30,Restored NTSC timing
+0x2a9bd4,0x2a346c,150,125,0.83333,150,Restored NTSC timing
+0x2e28b4,0x2da8a4,113,94,0.83186,113,Restored NTSC timing
+0x2e2c94,0x2dac74,83,69,0.83133,83,Restored NTSC timing
+0x2e2c9c,0x2dac7c,83,69,0.83133,83,Restored NTSC timing
+0x2e2cb8,0x2dac98,83,69,0.83133,83,Restored NTSC timing
+0x2e2f74,0x2daf54,90,75,0.83333,90,Restored NTSC timing
+0x2e2f94,0x2daf74,69,57,0.82609,69,Restored NTSC timing
+0x2e2fa4,0x2daf84,69,57,0.82609,69,Restored NTSC timing
+0x2e2fdc,0x2dafbc,99,82,0.82828,99,Restored NTSC timing
+0x2e2ff4,0x2dafd4,70,58,0.82857,70,Restored NTSC timing
+0x2e3000,0x2dafe0,120,100,0.83333,120,Restored NTSC timing
+0x2e45a4,0x2dc42c,121,101,0.83471,121,Restored NTSC timing
+0x2e4d60,0x2dcbcc,89,74,0.83146,89,Restored NTSC timing
+0x2e4d6c,0x2dcbd8,89,74,0.83146,89,Restored NTSC timing
+0x2e4d74,0x2dcbe0,102,85,0.83333,102,Restored NTSC timing
+0x2e4d84,0x2dcbf0,102,85,0.83333,102,Restored NTSC timing
+0x2e5538,0x2dd3b0,90,75,0.83333,90,Restored NTSC timing
+0x2e5544,0x2dd3bc,151,126,0.83444,151,Restored NTSC timing
+0x2e5630,0x2dd4a8,61,51,0.83607,61,Restored NTSC timing
+0x2e56a4,0x2dd51c,151,126,0.83444,151,Restored NTSC timing
+0x2e56bc,0x2dd534,151,126,0.83444,151,Restored NTSC timing
+0x2e5cfc,0x2ddb74,70,58,0.82857,70,Restored NTSC timing
+0x2e5d78,0x2ddbf0,72,60,0.83333,72,Restored NTSC timing
+0x2e5d88,0x2ddc00,72,60,0.83333,72,Restored NTSC timing
+0x2e5eb4,0x2ddd2c,241,201,0.83402,241,Restored NTSC timing
+0x2e5f7c,0x2dddf4,241,201,0.83402,241,Restored NTSC timing
+0x300534,0x300988,60,50,0.83333,60,Restored NTSC timing
+0x300574,0x3009c8,100,83,0.83,100,Restored NTSC timing
+0x3005b0,0x300a04,30,25,0.83333,30,Restored NTSC timing
+0x3005d4,0x300a28,30,25,0.83333,30,Restored NTSC timing
+0x300620,0x300a74,64,53,0.82812,64,Restored NTSC timing
+0x300664,0x300ab8,300,250,0.83333,300,Restored NTSC timing
+0x305d9c,0x306af8,1800,1500,0.83333,1800,Restored NTSC timing
+0x305dbc,0x306b18,2700,2250,0.83333,2700,Restored NTSC timing
+0x305dc4,0x306b20,3300,2750,0.83333,3300,Restored NTSC timing
+0x305dd4,0x306b30,3300,2750,0.83333,3300,Restored NTSC timing
+0x305ddc,0x306b38,3900,3250,0.83333,3900,Restored NTSC timing
+0x305dec,0x306b48,3900,3250,0.83333,3900,Restored NTSC timing
+0x305dfc,0x306b58,450,375,0.83333,450,Restored NTSC timing
+0x305e68,0x306bc4,69,57,0.82609,69,Restored NTSC timing
+0x305f2c,0x306c88,1801,1501,0.83343,1801,Restored NTSC timing
+0x305f3c,0x306c98,450,375,0.83333,450,Restored NTSC timing
+0x305f90,0x306cec,1800,1500,0.83333,1800,Restored NTSC timing
+0x306050,0x306dac,69,57,0.82609,69,Restored NTSC timing
+0x30ff98,0x310968,90,75,0.83333,90,Restored NTSC timing
+0x31ee78,0x320044,60,50,0.83333,60,Restored NTSC timing
+0x33d610,0x33ef38,30,25,0.83333,30,Restored NTSC timing
+0x33d62c,0x33ef54,450,375,0.83333,450,Restored NTSC timing
+0x33d674,0x33ef9c,300,250,0.83333,300,Restored NTSC timing
+0x33d694,0x33efbc,300,250,0.83333,300,Restored NTSC timing
+0x341488,0x3430a0,30,25,0.83333,30,Restored NTSC timing
+0x3414c0,0x3430d8,600,500,0.83333,600,Restored NTSC timing
+0x344bc8,0x346428,600,500,0.83333,600,Restored NTSC timing
+0x344be0,0x346440,301,251,0.83389,301,Restored NTSC timing
+0x3451d8,0x346a28,601,501,0.83361,601,Restored NTSC timing
+0x346df8,0x3487b8,30,25,0.83333,30,Restored NTSC timing
+0x34cad8,0x34deb0,23,19,0.82609,19,3F allocation and actor counts
+0x34caf0,0x34dec8,23,19,0.82609,19,3F allocation and actor counts
+0x34cb34,0x34df0c,120,100,0.83333,100,3F allocation and actor counts
+0x34ceb8,0x34e258,30,25,0.83333,25,3F position group divisor
+0x34cedc,0x34e27c,30,25,0.83333,25,3F position group divisor
+0x34cf48,0x34e2e8,30,25,0.83333,25,3F position group divisor
+0x35a554,0x35b7a4,150,125,0.83333,150,Restored NTSC timing
+0x35a564,0x35b7b4,60,50,0.83333,60,Restored NTSC timing
+0x3befe0,0x3c1868,10752,8960,0.83333,8960,Relocated address of common storage
+0x3bf140,0x3c19e8,10752,8960,0.83333,8960,Relocated address of common storage
+0x3bf3a0,0x3c1d30,10752,8960,0.83333,8960,Relocated address of common storage
+0x3bf538,0x3c1ec8,10752,8960,0.83333,8960,Relocated address of common storage

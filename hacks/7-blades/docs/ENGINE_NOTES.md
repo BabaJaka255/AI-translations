@@ -1,5 +1,10 @@
 # ROM notes
 
+For the **European 60 Hz edition**, see the [conversion and build notes](../src/BUILD.md#european-pal60-full-movie-test),
+[instruction and memory audit](../src/HARDWARE.md) and [test results](../src/TESTING.md).
+The original notes below describe the Japanese English patch. The two executables
+have different addresses.
+
 Hacking knowledge for this game. Record anything a future session would otherwise rediscover.
 
 ## Versions (researched 2026-11-09, no images yet)

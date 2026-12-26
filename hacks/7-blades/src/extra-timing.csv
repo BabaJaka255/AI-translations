@@ -1,0 +1,17 @@
+group,EU VA,JP VA,stock,patched,unit
+68 particle coefficient,0x51a398,0x4ee5a8,0.024,0.022,float
+68 particle coefficient,0x51a39c,0x4ee5ac,1.61,1.39,float
+68 particle coefficient,0x51a3a0,0x4ee5b0,0.00081,0.00061,float
+68 particle coefficient,0x51a3a4,0x4ee5b4,0.087,0.067,float
+6B quarter turn,0x20a078,,13,16,immediate
+68 PAL hold/release,0x2da07c,,20,24,immediate
+68 PAL hold/release,0x2da0a0,,36,43,immediate
+68 PAL hold/release,0x2da0ac,,36,43,immediate
+68 PAL hold/release,0x2da0b8,,36,43,immediate
+68 PAL hold/release,0x2da0c4,,36,43,immediate
+fade multiplier,0x2e2210,,10,8,immediate
+fade multiplier,0x2e2330,,10,8,immediate
+fade multiplier,0x2e2588,,10,8,immediate
+fade multiplier,0x2e25a4,,10,8,immediate
+fade multiplier,0x2e268c,,10,8,immediate
+soft reset,0x3b53b0,,50,60,immediate

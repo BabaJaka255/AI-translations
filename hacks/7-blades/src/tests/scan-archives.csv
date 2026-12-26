@@ -1,0 +1,67 @@
+movie,map,configuration identical,first eight animation entries identical,changed interval (same texture),PAL only assets excluding subtitles and item_e.r
+G0010_1A,1A,True,True,,STAGE1A_SUISYA.rh0
+G0030_1B,1B,True,True,,
+G0050_1E,1E,False,True,,STAGE1D_HAHEN.rh0 STAGE1D_HASIGETA.rh0 STAGE1D_HASIGETB.rh0 STAGE1D_HASIITA.rh0 STAGE1D_KOWARETA.rh0 STAGE1D_RANKAN.rh0
+G0260_1C,1C,True,True,,STAGE1A_SUISYA.rh0
+G1000_TG,TG,True,True,,STAGE1A_SUISYA.rh0 replay2.dat replay4.dat
+G1040_1D,1D,False,True,,STAGE1D_6D.rh0 STAGE1D_HAHEN.rh0 STAGE1D_HASIGETA.rh0 STAGE1D_HASIGETB.rh0 STAGE1D_HASIITA.rh0 STAGE1D_KOWARETA.rh0 STAGE1D_RANKAN.rh0
+G0070_2A,2A,False,True,,syuriken_a.rh0 SYU_001.rh2 SYU_000.rh2 SYU_014.rh2 SYU_006.rh2 SYU_003.rh2 SYU_002.rh2 SYU_007.rh2 SYU_008.rh2 SYU_009.rh2 SYU_011.rh2 SYU_012.rh2 SYU_013.rh2 syuriken_b.rh0 SYU_004.rh2 syuriken_c.rh0 STAGE3J_BKR.rh0 3I_OKE02_J.rh2 3I_MKM02_J.rh2 bomb.grp
+G0090_2D,2D,True,True,,
+G0100_2D,2D,True,True,,
+G0111_2S,2S,True,True,,
+G0120_2T,2T,True,True,,
+G0130_2T,2T,True,True,,
+G0150_2E,2E,True,True,,
+G0160_2F,2F,True,True,,
+G0170_2V,2V,True,True,,nav2v.grp
+G0190_2I,2I,True,True,,
+G0200_2I,2I,True,True,,
+G0220_2I,2I,True,True,,
+G0230_2J,2J,False,True,,
+G0241_2M,2M,False,True,,
+G0250_2M,2M,False,True,,
+G0280_2L,2L,False,True,,daruma_.rh0
+G0300_2M,2M,False,True,,
+G0320_2G,2G,True,True,,
+G0331_2G,2G,True,True,,
+G0340_2P,2P,True,True,,
+G0350_2X,2X,True,True,,
+G1110_2S,2S,True,True,,
+G1150_2F,2F,True,True,,
+G1160_2V,2V,True,True,,nav2v.grp
+G1331_2P,2P,True,True,,
+G0370_3A,3A,True,True,,
+G0380_3X,3X,True,True,,
+G0390_3X,3X,True,True,,
+G0410_3J,3J,True,True,,
+G0420_3I,3I,True,True,,
+G1370_3B,3B,True,True,,
+Y0010_1A,1A,True,True,,STAGE1A_SUISYA.rh0
+Y1000_TY,TY,True,True,,STAGE1A_SUISYA.rh0 replay3.dat replay5.dat
+Y0070_2Q,2Q,True,True,,
+Y0080_2R,2R,True,True,,
+Y0100_2E,2E,True,True,,
+Y0110_2F,2F,True,True,,
+Y0120_2B,2B,True,True,,
+Y0130_2H,2H,True,True,,
+Y0140_2C,2C,True,True,,
+Y0160_2H,2H,True,True,,
+Y0170_2L,2L,False,True,,daruma_.rh0
+Y0180_2M,2M,False,True,,
+Y0241_2P,2P,True,True,,
+Y0242_2G,2G,True,True,,
+Y1070_2U,2U,False,True,,STAGE2U_KAGO.rh0 TEX0303_C.rh2 STAGE3J_BKR.rh0 3I_OKE02_J.rh2 3I_MKM02_J.rh2
+Y1075_2R,2R,True,True,,
+Y1100_2F,2F,True,True,,
+Y1110_2V,2V,True,True,,nav2v.grp
+Y1115_2H,2H,True,True,,
+Y1160_2K,2K,True,True,,
+Y1165_2M,2M,False,True,,
+Y1170_2M,2M,False,True,,
+Y1242_2P,2P,True,True,,
+Y0210_3C,3C,True,True,,
+Y0260_3E,3E,True,True,,
+Y0290_3G,3G,True,True,,
+Y0291_3K,3K,True,True,,
+Y0300_3H,3H,True,True,,
+Y1270_3F,3F,True,True,,

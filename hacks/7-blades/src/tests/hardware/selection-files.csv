@@ -1,0 +1,9 @@
+scene,file,st,first,last,n,base,max_packet,invalid,archive
+Gokurakumaru,m0.pss,1001,489,311,625,00750000,128,0,none
+Gokurakumaru,m1.pss,1001,1121,100,203,00750000,128,0,none
+Gokurakumaru,g0/gokusele.pss,1002,2503,213,429,00750000,128,0,none
+Gokurakumaru,g1/g0010_1a.pss,0,2985,192,399,00750680,128,0,table+body
+Yuri,m0.pss,1001,490,311,625,00750000,128,0,none
+Yuri,m1.pss,1001,1124,99,201,00750000,128,0,none
+Yuri,y0/yurisele.pss,1002,2504,224,451,00750000,128,0,none
+Yuri,y1/y0010_1a.pss,18,3007,176,369,00750540,128,0,table+body

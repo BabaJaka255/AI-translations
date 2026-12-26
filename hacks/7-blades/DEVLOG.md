@@ -1,4 +1,8 @@
-# 7 Blades (English, Japanese disc): development log
+# 7 Blades development log
+
+The November project put English text on the Japanese game. The
+[December project](#european-60-hz-edition-december-2026) runs the European
+game at 60 Hz. They produce separate images.
 
 How the patch was made, in order. "The lead" is the human who ran the project; "Claude" is the AI (Anthropic's
 Claude, working in a cloud sandbox with a Python toolkit, a MIPS cross-compiler and a headless PCSX2).
@@ -117,3 +121,34 @@ Claude, working in a cloud sandbox with a Python toolkit, a MIPS cross-compiler 
 - Test light presses and Yuri's moves on a DualShock 2.
 - A hardware run of the final build.
 - The English is the European localization as shipped; an edit pass against the Japanese audio was out of scope.
+
+## European 60 Hz edition, December 2026
+
+The project lead wanted to keep features from the European release. Early
+experiments added Yuri’s sight, the sunlight effect, the waterwheel, weapon
+labels, reflections and a breakable bridge to the Japanese build. The bridge
+also depended on camera logic, collision and stage archives. The lead chose
+the European engine to preserve these interactions and Konami’s combat tuning.
+The experimental Japanese tools remain in [the build notes](src/BUILD.md).
+
+OpenAI Codex developed the two-disc conversion using the existing remux and
+disc tools. The 94 movies carry Japanese audio and video. Sixty-six also
+carry European level data. The builder reconstructs those streams, relocates
+the files, updates both disc filesystems and validates every file. The
+conversion retimes shared game logic and individual missions, including the
+bridge, the 2H and 2I doors and both 2V routes. It preserves the European
+512-pixel gameplay width and adapts the projection to 448 active lines.
+
+The lead’s US PS2 tests caught three issues. A misplaced depth buffer hid the
+map character and left artifacts in the bottom 64 rows. The giant sword
+read a previous frame using the old dimensions. A branch in Street 1 skipped
+the instruction that set up the projectile array. The emulator kept running
+with an invalid address, so the regression tests now check the addresses
+themselves. The lead confirmed the map fix, Street 1 progression, the defeat
+counter and a katana special. The giant sword has been checked in emulation.
+
+RC6 moves the movie subtitle packet pointer store past cache writeback, a
+precaution found during the [hardware audit](src/HARDWARE.md). It changes
+12 bytes relative to RC5. [Recorded tests](src/TESTING.md) cover the motion,
+graphics, movie and mission checks. The current image has yet to be confirmed
+on a PS2 or played end to end.

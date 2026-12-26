@@ -1,0 +1,197 @@
+group,EU VA,JP VA,stock,patched
+Paired countdowns,0x230ca4,0x23306c,58,70
+Paired countdowns,0x230cec,0x2330b4,71,86
+Actor event interval,0x296688,0x29c960,25,30
+Stage and actor counters,0x2f63cc,0x2fa01c,71,86
+Stage and actor counters,0x304070,0x302b50,83,100
+Stage and actor counters,0x310968,0x30ff98,75,90
+Stage and actor counters,0x3473f0,0x345ba0,71,86
+Stage and actor counters,0x3487b8,0x346df8,25,30
+Stage and actor counters,0x34887c,0x346eac,25,30
+Stage and actor counters,0x353164,0x351db0,25,30
+Stage and actor counters,0x3531b8,0x351e04,96,116
+Recurring sound counter,0x331548,0x330080,32,39
+Recurring sound counter,0x331710,0x330248,32,39
+Recurring sound counter,0x331838,0x330370,32,39
+Recurring sound counter,0x331a44,0x33048c,32,39
+Stage 2 event schedule and cycle,0x306af8,0x305d9c,1500,1800
+Stage 2 event schedule and cycle,0x306b18,0x305dbc,2250,2700
+Stage 2 event schedule and cycle,0x306b20,0x305dc4,2750,3300
+Stage 2 event schedule and cycle,0x306b30,0x305dd4,2750,3300
+Stage 2 event schedule and cycle,0x306b38,0x305ddc,3250,3900
+Stage 2 event schedule and cycle,0x306b48,0x305dec,3250,3900
+Stage 2 event schedule and cycle,0x306b58,0x305dfc,375,450
+Stage 2 event schedule and cycle,0x306b64,0x305e08,-3250,-3900
+Stage 2 event schedule and cycle,0x306bc4,0x305e68,57,69
+Stage 2 event schedule and cycle,0x306c88,0x305f2c,1501,1801
+Stage 2 event schedule and cycle,0x306c98,0x305f3c,375,450
+Stage 2 event schedule and cycle,0x306c9c,0x305f40,-1500,-1800
+Stage 2 event schedule and cycle,0x306cec,0x305f90,1500,1800
+Stage 2 event schedule and cycle,0x306dac,0x306050,57,69
+Three-minute gate,0x33a50c,0x339598,4501,5401
+Reminder schedule,0x33ef38,0x33d610,25,30
+Reminder schedule,0x33ef54,0x33d62c,375,450
+Reminder schedule,0x33ef9c,0x33d674,250,300
+Reminder schedule,0x33efbc,0x33d694,250,300
+Timeouts and resets,0x3430a0,0x341488,25,30
+Timeouts and resets,0x3430d8,0x3414c0,500,600
+Timeouts and resets,0x346428,0x344bc8,500,600
+Timeouts and resets,0x346440,0x344be0,251,301
+Timeouts and resets,0x346a28,0x3451d8,501,601
+Indexed delays,0x317330,0x3169b8,75,90
+Indexed delays,0x31fbd8,0x31ea58,50,60
+Indexed delays,0x31fc28,0x31ea9c,50,60
+Indexed delays,0x320044,0x31ee78,50,60
+Indexed delays,0x32376c,0x3226a4,75,90
+Indexed delays,0x323b88,0x322ac4,75,90
+Paired limits and float scales,0x323508,0x322440,76,91
+Paired limits and float scales,0x323924,0x322860,76,91
+Paired limits and float scales,0x32392c,0x322868,75,90
+Paired limits and float scales,0x323854,0x32278c,75.0,90.0
+Paired limits and float scales,0x323c60,0x322b9c,75.0,90.0
+Shared divisor on three paths,0x324218,0x323164,25,30
+Shared divisor on three paths,0x32433c,0x3232ac,25,30
+Shared divisor on three paths,0x32435c,0x3232ac,25,30
+Ramp boundaries and offsets,0x35b7a4,0x35a554,125,150
+Ramp boundaries and offsets,0x35b7b4,0x35a564,50,60
+Ramp boundaries and offsets,0x35b7dc,0x35a58c,-50,-60
+Ramp boundaries and offsets,0x35b8f8,0x35a6a8,50,60
+Ramp boundaries and offsets,0x35b914,0x35a6c8,-125,-150
+Effect lifetimes,0x2707e4,0x275a4c,250,300
+Effect lifetimes,0x270a38,0x275ca0,38,46
+Effect lifetimes,0x270a54,0x275cbc,50,59
+Effect lifetimes,0x270a5c,0x275cc4,60,72
+Effect lifetimes,0x270a7c,0x275ce4,71,85
+Effect lifetimes,0x2730d0,0x2784a0,725,870
+Effect lifetimes,0x2dc42c,0x2e45a4,101,121
+Effect windows A,0x2dd3b0,0x2e5538,75,90
+Effect windows A,0x2dd3b8,0x2e5540,-50,-60
+Effect windows A,0x2dd3bc,0x2e5544,126,151
+Effect windows A,0x2dd4a8,0x2e5630,51,61
+Effect windows A,0x2dd51c,0x2e56a4,126,151
+Effect windows A,0x2dd534,0x2e56bc,126,151
+Effect windows B,0x2ddb74,0x2e5cfc,58,70
+Effect windows B,0x2ddbc4,0x2e5d4c,-61,-74
+Effect windows B,0x2ddbd4,0x2e5d5c,-61,-74
+Effect windows B,0x2ddbd8,0x2e5d60,10,12
+Effect windows B,0x2ddbf0,0x2e5d78,60,72
+Effect windows B,0x2ddc00,0x2e5d88,60,72
+Effect windows B,0x2ddc08,0x2e5d90,-83,-100
+Effect windows B,0x2ddc18,0x2e5da0,-83,-100
+Effect windows B,0x2ddc1c,0x2e5da4,13,16
+Effect windows B,0x2ddc30,0x2e5db8,166,201
+Effect windows B,0x2ddc44,0x2e5dcc,-157,-189
+Effect windows B,0x2ddc48,0x2e5dd0,7,8
+Effect windows B,0x2ddd2c,0x2e5eb4,201,241
+Effect windows B,0x2dddf4,0x2e5f7c,201,241
+Three-part brightness ramp,0x209538,0x208fe0,64,77
+Three-part brightness ramp,0x209574,0x20901c,63.0,76.0
+Three-part brightness ramp,0x209590,0x209038,127,153
+Three-part brightness ramp,0x2095dc,0x209084,63,76
+Three-part brightness ramp,0x2095e8,0x209090,63,76
+Three-part brightness ramp,0x209628,0x2090d0,63,76
+Three-part brightness ramp,0x209638,0x2090e0,63,76
+Three-part brightness ramp,0x2096c0,0x209168,42,52
+Three-part brightness ramp,0x2096e4,0x20918c,50,60
+Two-phase effect and fade,0x20bb5c,0x20b604,-66,-78
+Two-phase effect and fade,0x20c254,0x20bcfc,133,153
+Two-phase effect and fade,0x20c288,0x20bd30,65,77
+Two-phase effect and fade,0x20c294,0x20bd3c,65,77
+Two-phase effect and fade,0x20c2bc,0x20bd64,66,78
+Two-phase effect and fade,0x20c904,0x20c3ac,529,609
+Two-phase effect and fade,0x20c910,0x20c3b8,-132,-152
+Two-phase effect and fade,0x20c918,0x20c3c0,-132,-152
+Two-phase effect and fade,0x20c940,0x20c3e8,35,43
+Two-phase effect and fade,0x20cd88,0x20c830,101,121
+Two-phase effect and fade,0x20ce1c,0x20c8c4,100,120
+Two-phase effect and fade,0x20ce2c,0x20c8d4,100,120
+Two-phase effect and fade,0x20ce54,0x20c8fc,397,457
+Two-phase effect and fade,0x20ce60,0x20c908,-132,-152
+Two-phase effect and fade,0x20ce64,0x20c90c,-264,-304
+Two-phase effect and fade,0x20ce90,0x20c938,35,43
+Two-phase effect and fade,0x20d170,0x20cc18,101,121
+Particle phase,0x2da8a4,0x2e28b4,94,113
+Secondary effect and flash cues,0x2dab64,0x2e2b84,13,16
+Secondary effect and flash cues,0x2dac74,0x2e2c94,69,83
+Secondary effect and flash cues,0x2dac7c,0x2e2c9c,69,83
+Secondary effect and flash cues,0x2dac98,0x2e2cb8,69,83
+Secondary effect and flash cues,0x2daca4,0x2e2cc4,-133,-160
+Secondary effect and flash cues,0x2daf14,0x2e2f34,60,73
+Secondary effect and flash cues,0x2daf54,0x2e2f74,75,90
+Secondary effect and flash cues,0x2daf5c,0x2e2f7c,85,103
+Secondary effect and flash cues,0x2daf6c,0x2e2f8c,85,103
+Secondary effect and flash cues,0x2daf74,0x2e2f94,57,69
+Secondary effect and flash cues,0x2daf84,0x2e2fa4,57,69
+Secondary effect and flash cues,0x2dafa0,0x2e2fc0,71,86
+Secondary effect and flash cues,0x2dafbc,0x2e2fdc,82,99
+Secondary effect and flash cues,0x2dafd4,0x2e2ff4,58,70
+Secondary effect and flash cues,0x2dafe0,0x2e3000,100,120
+Secondary effect and flash cues,0x2dafec,0x2e300c,-100,-120
+Particle windows,0x2db054,0x2e3080,54,65
+Particle windows,0x2db064,0x2e3098,78,94
+Particle windows,0x2db094,0x2e30c0,95,115
+Particle windows,0x2db0a8,0x2e30d4,151,181
+Particle windows,0x2db1a0,0x2e31d0,151,181
+Zoom and flash,0x2dca6c,0x2e4bec,-72,-87
+Zoom and flash,0x2dca78,0x2e4bf8,73,88
+Zoom and flash,0x2dca98,0x2e4c40,-73,-88
+Zoom and flash,0x2dca9c,0x2e4c44,13,16
+Zoom and flash,0x2dcaa0,0x2e4c48,74,89
+Zoom and flash,0x2dcb1c,0x2e4cb4,8,9
+Zoom and flash,0x2dcb28,0x2e4cc8,74,89
+Zoom and flash,0x2dcb2c,0x2e4cc0,-73,-88
+Zoom and flash,0x2dcb34,0x2e4cc4,13,16
+Zoom and flash,0x2dcb38,0x2e4ccc,8,9
+Zoom and flash,0x2dcb40,0x2e4cd4,74,89
+Zoom and flash,0x2dcbcc,0x2e4d60,74,89
+Zoom and flash,0x2dcbd8,0x2e4d6c,74,89
+Zoom and flash,0x2dcbe0,0x2e4d74,85,102
+Zoom and flash,0x2dcbf0,0x2e4d84,85,102
+Zoom and flash,0x2dcbf8,0x2e4d8c,86,104
+Zoom and flash,0x2dcc08,0x2e4d9c,86,104
+Zoom and flash,0x2dcc24,0x2e4db4,106,128
+Zoom and flash,0x2dcc30,0x2e4dc0,-106,-128
+Zoom and flash,0x2dccbc,0x2e4e48,-74,-89
+Zoom and flash,0x2dccc0,0x2e4e4c,8,10
+Zoom and flash,0x2dcd64,0x2e4ef0,117,141
+Effect 82 onset and ramp,0x2735b4,0x278974,60,72
+Effect 82 onset and ramp,0x2735c0,0x278980,8,10
+Effect 83 staggered lifetimes,0x2a346c,0x2a9bd4,125,150
+Effect 83 staggered lifetimes,0x2a3484,0x2a9bec,385,460
+Effect 6B tail,0x209fc4,0x209a64,14,17
+Effect 6B tail,0x209fd0,0x209a70,13,16
+Effect 6B tail,0x209fd4,0x209a74,13,16
+Effect 6B tail,0x20a218,0x209ca8,14,17
+Effect 6B tail,0x20a224,0x209cb4,13,16
+Repeated event intervals,0x250338,0x253fd4,49,59
+Repeated event intervals,0x250550,0x25419c,56,68
+Repeated event intervals,0x2506e4,0x2542fc,87,105
+Repeated event intervals,0x2508d0,0x25449c,49,59
+Repeated event intervals,0x250ab4,0x254630,56,68
+Repeated event intervals,0x26e7e8,0x273890,22,27
+Repeated event intervals,0x295a30,0x29bb70,22,27
+Effect 68 spawn and decay,0x2da0a4,0x2e20a0,7,9
+Effect 68 spawn and decay,0x2da0f4,0x2e20d8,41,49
+Effect 68 spawn and decay,0x2da100,0x2e20e4,-40,-48
+Effect 68 spawn and decay,0x2da120,0x2e2104,5,7
+Effect 68 spawn and decay,0x2da140,0x2e2128,-5,-7
+Effect 68 spawn and decay,0x2da194,0x2e2188,-5,-7
+Effect 68 spawn and decay,0x2da1a8,0x2e219c,-8,-10
+Effect 68 spawn and decay,0x2da1dc,0x2e21d0,59,71
+Effect 68 spawn and decay,0x2da2b0,0x2e22a8,59,71
+Effect 68 spawn and decay,0x2da2c0,0x2e22b8,-8,-10
+Effect 79 emission,0x2dc10c,0x2e4280,66,80
+"Effects 74, 75, B5 and C3 ramps",0x2e22b4,0x2e92f8,16,20
+"Effects 74, 75, B5 and C3 ramps",0x2e2560,0x2e95b0,50,61
+"Effects 74, 75, B5 and C3 ramps",0x2e2568,0x2e95b8,13,16
+"Effects 74, 75, B5 and C3 ramps",0x2e2594,0x2e95d8,36,44
+"Effects 74, 75, B5 and C3 ramps",0x2e25a0,0x2e95e4,-36,-44
+"Effects 74, 75, B5 and C3 ramps",0x2e2734,0x2e9760,16,20
+"Effects 74, 75, B5 and C3 ramps",0x2e2758,0x2e9784,16,20
+2H door cooldowns,0x317090,0x316744,50,60
+2H door cooldowns,0x3170a0,0x316754,50,60
+2H door cooldowns,0x3170ac,0x316760,50,60
+2H door cooldowns,0x3170d0,0x316784,50,60
+2H door cooldowns,0x3170f4,0x3167a8,50,60
+Late mission positional cues,0x323d3c,0x322c7c,26,31
+Late mission positional cues,0x323d44,0x322c84,51,61

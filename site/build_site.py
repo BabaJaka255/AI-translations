@@ -70,7 +70,7 @@ def is_disc(h):
 def browser_patch(h):
     """The patch to offer in the browser, or None when the base image is too big."""
     base = h.get("base") or {}
-    if not base or not base.get("size") or base["size"] > BROWSER_LIMIT:
+    if h.get("second_disc") or not base or not base.get("size") or base["size"] > BROWSER_LIMIT:
         return None
     patches = [p for p in h.get("patches", []) if (h["_dir"] / p["file"]).is_file()]
     if not patches:
@@ -84,11 +84,18 @@ def badge(label_kind):
     return f'<span class="badge {kind}">{e(label)}</span>'
 
 
+def version_label(h):
+    version = str(h.get("version", ""))
+    return e(version if version.startswith("RC") else "v" + version)
+
+
 def doc_links(h):
     d, slug = h["_dir"], h["slug"]
     items = [
         ("README.md", "Full README"),
         ("src/BUILD.md", "Build from source"),
+        ("src/TESTING.md", "Test results"),
+        ("src/HARDWARE.md", "Hardware audit"),
         ("docs/ENGINE_NOTES.md", "Engine notes"),
         ("DEVLOG.md", "Development log"),
     ]
@@ -116,7 +123,7 @@ def page(title, body, depth, head=""):
 {body}
 </main>
 <footer>
-Patches only: bring your own legally dumped game. Every hack here was made with substantial help from Claude (Anthropic); each one's development log says who did what.
+Bring your own legally dumped game. The development logs describe AI contributions and testing by the project lead.
 In-browser patching by <a href="https://github.com/marcrobledo/RomPatcher.js">Rom Patcher JS</a> (MIT).
 </footer>
 </body>
@@ -135,14 +142,12 @@ def index_page(hacks):
 <span class="platform">{e(h.get('platform', ''))}</span>
 <span class="name">{e(h.get('name', h['slug']))}</span>
 <span class="summary">{e(h.get('summary', ''))}</span>
-<span class="meta">v{e(str(h.get('version', '')))} · {e(TESTED.get(h.get('tested_on'), ('', ''))[0])}</span>
+<span class="meta">{version_label(h)} · {e(TESTED.get(h.get('tested_on'), ('', ''))[0])}</span>
 </a>""")
     body = f"""<section class="intro">
 <h1>AI-translations</h1>
 <p class="lede">Collection of Claude-translated romhacks. Done mostly out of desperation. Use human translations when able.</p>
-<p>Each hack has an English patch you can apply right here in your browser, plus everything needed to rebuild it or build on it:
-the full source, the original and translated script, the engine notes and a log of how it was made. You need your own copy of the game;
-no ROMs or disc images are hosted here.</p>
+<p>Apply smaller patches in your browser or download a patch for offline use. Each game page lists the required files and links to the source and development notes. You supply the game images.</p>
 </section>
 <nav class="filters" aria-label="Filter by platform">{buttons}</nav>
 <section class="grid">
@@ -193,22 +198,25 @@ PATCHER_HTML = """<div id="rom-patcher-container">
 def hack_page(h):
     slug, base = h["slug"], h.get("base") or {}
     bp = browser_patch(h)
+    source = SOURCE.get(h.get("source"))
+    if h.get("second_disc") and h.get("source") == "verified":
+        source = ("Verified ISO rebuild", "good")
     badges = " ".join(
         b for b in (
             badge(TESTED[h["tested_on"]]) if h.get("tested_on") in TESTED else "",
-            badge(SOURCE[h["source"]]) if h.get("source") in SOURCE else "",
+            badge(source) if source else "",
             badge(("AI-assisted", "ai")) if h.get("ai_assisted") else "",
         ) if b
     )
 
     rows = []
-    if base:
+    for disc in filter(None, [base, h.get("second_disc")]):
         rows += [
-            ("Required file", f"<code>{e(base.get('name', ''))}</code>"),
-            ("Size", e(f"{base['size']:,} bytes ({human_size(base['size'])})") if base.get("size") else ""),
-            ("Header", "yes" if base.get("header") else "none"),
-            ("CRC32", f"<code>{e(base.get('crc32', ''))}</code>"),
-            ("SHA-1", f"<code>{e(base.get('sha1', ''))}</code>"),
+            ("Required file", f"<code>{e(disc.get('name', ''))}</code>"),
+            ("Size", e(f"{disc['size']:,} bytes ({human_size(disc['size'])})") if disc.get("size") else ""),
+            ("Header", "yes" if disc.get("header") else "none"),
+            ("CRC32", f"<code>{e(disc.get('crc32', ''))}</code>"),
+            ("SHA-1", f"<code>{e(disc.get('sha1', ''))}</code>"),
         ]
     req = "".join(f"<tr><th>{k}</th><td>{v}</td></tr>" for k, v in rows if v)
 
@@ -218,7 +226,12 @@ def hack_page(h):
         name = Path(p["file"]).name
         size = human_size((h["_dir"] / p["file"]).stat().st_size) if exists else ""
         link = f'<a href="{e(p["file"])}" download>{e(name)}</a>' if exists else e(name)
-        dl.append(f"<li>{link} <span class=\"muted\">{e(p.get('format', '').upper())} · {e(size)}</span></li>")
+        label = f'<strong>{e(p["label"])}</strong><br>' if p.get("label") else ""
+        details = ""
+        for key, item in (("sha256", "Download"), ("result_sha256", "Output ISO")):
+            if p.get(key):
+                details += f'<p class="muted">{item} SHA-256 <code>{e(p[key])}</code></p>'
+        dl.append(f"<li>{label}{link} <span class=\"muted\">{e(p.get('format', '').upper())} · {e(size)}</span>{details}</li>")
     for z in sorted((h["_dir"] / "patches").glob("*.zip")):
         rel = f"patches/{z.name}"
         if rel not in {p["file"] for p in h.get("patches", [])}:
@@ -262,6 +275,13 @@ window.addEventListener('load', function () {{
   }}
 }});
 </script>"""
+    elif h.get("instructions"):
+        patcher = f"""<section class="box">
+<h2>How to patch</h2>
+<p>{e(h['instructions'])}</p>
+<p><code>{e(h['command'])}</code></p>
+<p>{e(h.get('note', ''))} See the <a href="{readme}">README</a> for verification and upgrade steps.</p>
+</section>"""
     elif base:
         patcher = f"""<section class="box">
 <h2>How to patch</h2>
@@ -275,16 +295,17 @@ window.addEventListener('load', function () {{
     result_line = ""
     if results:
         p = results[0]
-        result_line = f'<p class="muted">Correctly patched result: CRC32 <code>{e(p.get("result_crc32", ""))}</code>, SHA-1 <code>{e(p["result_sha1"])}</code></p>'
+        title = "xdelta output" if p.get("label") and p.get("format") == "xdelta" else "Correctly patched result"
+        result_line = f'<p class="muted">{title} · CRC32 <code>{e(p.get("result_crc32", ""))}</code>, SHA-1 <code>{e(p["result_sha1"])}</code></p>'
 
     body = f"""<article>
 <p class="platform">{e(h.get('platform', ''))} · {e(h.get('type', ''))}</p>
 <h1>{e(h.get('name', slug))}</h1>
 <p class="lede">{e(h.get('summary', ''))}</p>
-<p class="badges"><span class="badge">v{e(str(h.get('version', '')))}</span> {badges}</p>
+<p class="badges"><span class="badge">{version_label(h)}</span> {badges}</p>
 <div class="cols">
 <section class="box">
-<h2>What you need</h2>
+<h2>{"Both discs for " + version_label(h) if h.get("second_disc") else "What you need"}</h2>
 {f'<table>{req}</table>' if req else '<p>No specific game file.</p>'}
 </section>
 <section class="box">
@@ -297,8 +318,7 @@ window.addEventListener('load', function () {{
 {patcher}
 <section class="box">
 <h2>Build on this</h2>
-<p>Everything used to make this patch is in the repository: the build scripts and tools, the original and translated script,
-extracted and edited graphics, engine notes with addresses, and a development log of how it was made, including what Claude did and what was tested by hand.</p>
+<p>See the project files for build instructions, engine notes, testing details and a record of how the patch was made.</p>
 <p class="links">{' · '.join(doc_links(h))}</p>
 <p class="muted">Updated {e(h.get('updated', ''))}.</p>
 </section>

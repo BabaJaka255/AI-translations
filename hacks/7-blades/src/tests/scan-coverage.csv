@@ -1,0 +1,11 @@
+item,value
+European program SHA256,72f85898525da0d0f1e0722be27d1b6ef7cc45543815c59bb456d6a24c727bc9
+Japanese program SHA256,c49a6e074796e85c3f7a2daba83f68af53ef33269f67d82b0ef69d84f1f02c2d
+goku60 program SHA256,8ee267e65ed594d84c8eaab275d1aa5fe9804dfa2343e866c05acd8fa6de1009
+first address inclusive,0x2f6000
+last address exclusive,0x35c000
+positions,104448
+anchor-aligned positions,58142
+one-unit EU changes,296
+one-unit JP changes in extended region,303
+directly paired one-unit changes,188
