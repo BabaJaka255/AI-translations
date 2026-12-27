@@ -6,9 +6,11 @@ from kslib import parse, sjis_ok, CTRL
 COPY2 = 1478
 d = open(sys.argv[1], 'rb').read()[:COPY2 * 2048]
 out = sys.argv[2]
-# immediate references: ldx #hi / ldy #lo
-refs = {}
-for m in re.finditer(rb'\xa2(.)\xa0(.)', d, re.S): refs.setdefault(m.group(1)[0] << 8 | m.group(2)[0], []).append(m.start())
+from collections import Counter
+from references import immediate
+from text_slots import ANIMAL_TABLES
+refs = Counter(p for _, _, p in immediate(d))
+
 def valid(p):
     lo, hi = d[p], d[p + 1]
     return (hi in CTRL) or sjis_ok(hi, lo)
@@ -38,6 +40,16 @@ while changed:
             r = parse(d, q)
             if r and r[0] and any('぀' <= ch <= 'ヿ' or '一' <= ch <= '鿿' for ch in r[0]):
                 found[q] = r; changed = True
+# The final two bytes of the index look like a kanji. Only accept the
+# actual start of the first animal, and check every other name too.
+for table in ANIMAL_TABLES:
+    start = table + 25
+    found.pop(start - 2, None)
+    for offset in d[table:start]:
+        p = start + offset
+        assert parse(d, p)
+        found[p] = parse(d, p)
+
 # drop entries contained in another entry
 ents = sorted(found.items())
 keep = []
@@ -47,9 +59,10 @@ for s, (t, n) in ents:
 items = []
 for i, (s, (t, n)) in enumerate(keep):
     sec = s // 2048
-    items.append(dict(id=i, off=s, sector=sec, size=n, jp=t, refs=len([1 for A, ps in refs.items() for q in ps
-                                                                        if (A & 0x1FFF) == ((s - (sec // 4 * 4 * 2048 if 0 else 0)) & 0x1FFF) and False])))
-json.dump(items, open(os.path.join(out, 'script.json'), 'w'), ensure_ascii=False, indent=0)
-with open(os.path.join(out, 'script_dump.txt'), 'w') as f:
+    items.append(dict(id=i, off=s, sector=sec, size=n, jp=t, refs=refs[s]))
+os.makedirs(out, exist_ok=True)
+with open(os.path.join(out, 'script.json'), 'w', encoding='utf8', newline='\n') as f:
+    json.dump(items, f, ensure_ascii=False, indent=0)
+with open(os.path.join(out, 'script_dump.txt'), 'w', encoding='utf8', newline='\n') as f:
     for it in items: f.write('%04d %06X s%03d %3dB  %s\n' % (it['id'], it['off'], it['sector'], it['size'], it['jp']))
 print(len(items), 'strings,', sum(len(it['jp']) for it in items), 'chars,', len(set(it['jp'] for it in items)), 'unique')

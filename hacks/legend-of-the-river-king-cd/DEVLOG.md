@@ -68,7 +68,101 @@ Published here; then the source, docs and this log were added. Both the IPS and 
 - **Checked its work:** screenshots from a fresh boot in Beetle PCE, and rebuilding the patch from source.
 - **What it couldn't do itself:** get into fights or land catches quickly, play to the ending, or judge the art. The tester covered the fights and catches.
 
-## Known gaps and ideas
+## Open questions before the v1.0 audit
 - **The ending has never been seen on screen.**
 - **System Card 1.0/2.0 is not supported.** It would need a smaller, compressed font in base memory.
 - **Short menu words:** some stay short because the slots are tiny (Item window 6 letters, food window 4).
+
+## v1.0 audit (27 Dec)
+
+The earlier notes describe the builds available at the time. OpenAI Codex
+audited v0.9.7 against the Japanese track and revised the translation and
+engine in v1.0. The [engine notes](docs/ENGINE_NOTES.md) give the addresses
+and checks for the new version.
+
+### Following the text
+
+The scan alone missed short strings and treated a few graphics as dialogue.
+Following 482 immediate print sites per disc copy and checking the computed
+tables separately made it possible to account for all 516 candidates. The
+revised script distinguishes counters from normal attacks, uses the series
+names and makes the quest requests more specific. A search of the separate
+Bay tileset also turned up a second inn sign and a small ice flag.
+
+The original guide used a narrow frame. Extending the frame rows and moving
+the cursor and value fields left room for both full stickleback names. A
+guide traversal seeded distinct numbers in the catch slots so an off-by-one
+error would be visible. It also confirmed which guide entry belongs to
+モロコ. The 52 illustrations were checked against Japanese captures.
+
+![Full catch name and length](docs/images/v1_stickleback.png)
+![The wide inn sign and ice flag in the Bay](docs/images/v1_bay.png)
+
+### Why the item menu mattered
+
+The translated labels looked fine even when the commands were broken.
+The game compares the first visible tile with a set of IDs. In one test,
+choosing Bun in v0.9.7 consumed Mint, the last food, and restored 60 HP.
+The same position in v1.0 consumes Bread and restores 5 HP. The other
+foods now take their proper inventory slots and heal for their own values.
+
+![Glasses find paste bait in a shop](docs/images/v1_glasses.png)
+![Bread consumed during the playthrough](docs/images/v1_bread.png)
+
+The first tile now carries its original ID or an explicitly remapped ID.
+After the fix, the playthrough could open the chest, launch the Tub, light
+Fireworks and break the gate. Separate boundary tests reproduced two bugs
+in the Japanese program. Filling the creel could skip quest credit and a wrapped
+index broke the EXP table above 55 max HP. Both corrections are part of the
+main patch, following the decisions made for the Famicom translation.
+
+![Tub reward for the final-slot Ricefish](docs/images/v1_tub.png)
+
+### Boot, backup memory and playback
+
+Moving the opening text into the house overlay freed space for the English
+font in ordinary CD RAM. The new build leaves the Japanese loaders alone.
+The US 2.0 BIOS booted, entered gameplay and displayed all 52 guide cards
+in Beetle PCE. The emulator still exposes expansion memory, so an original
+CD-ROM² console would be a useful independent check.
+
+A failed save checksum left an old area ID in work RAM. It caused the second
+error line to overwrite the first on both the Japanese and English discs.
+Clearing that scratch byte fixes the message on Resume and Guide. Tests
+compared the whole backup RAM before and after the error.
+
+In a separate test, the angler saved in the Bay with all three quest flags
+set and 128 EXP. The Japanese disc, v0.9.7 and v1.0 each restored the 128
+player bytes and wrote the same 2,048-byte backup after walking away and
+saving again. The same test passed in v1.0 with the US 2.0 card.
+
+The Japanese title checked the D-pad once every 16 frames. A short tap
+could disappear even though the game had polled the controller. Fresh Up
+and Down presses now use the next poll, with no change to the speed of a
+held direction. The same [guide recording](src/tests/guide.txt) opened
+every card and returned to the game on both BIOS versions in Beetle PCE
+and Beetle SuperGrafx. After a full underwater demo, the English title
+also reappeared and the guide opened again in Beetle PCE.
+
+A route first completed using checkpoints did not replay reliably from a
+cold boot. Short silent tracks changed CD seek timing, and restoring emulator
+states during recording could change bite timing. The final recording used
+the full disc layout and controller input from power-on. A second core was
+used to try inputs without rewinding the recording. The published replay
+requires no external states. See [the replay instructions](src/BUILD.md#optional-controller-replay)
+and [input log](src/tests/playthrough.txt).
+
+The run filled the fifth creel slot with the Sculpin in Glen and again
+with the Ricefish in Mid. The villagers recognized both, and the Tub maker
+handed over the Tub. The final route includes the Reel Rod chest, the
+tanuki, the gate, a failed escape from a Scorpion and the return trip.
+It reached the last screen at frame 354,907. The input log contains 94
+video checkpoints.
+
+<details>
+<summary>The last catch and the ending</summary>
+
+![Landing the River King](docs/images/v1_king.png)
+![The final screen at home in Glen](docs/images/v1_end.png)
+
+</details>

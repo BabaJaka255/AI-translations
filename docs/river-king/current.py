@@ -271,6 +271,7 @@ def collect(readings):
     yield from river64()
     yield from selected("CD", "script/names.tsv", lambda i, r:
                         "Catch" if r["id"] in {"guide_fish", "catch_name"} else
+                        "Enemy" if r["id"].startswith("animal_") else
                         "Place" if r["id"] == "guide_area" else ranges(i, CD))
     rk3_ids = {f"ui{n:03d}": k for k, numbers in RK3.items() for n in numbers}
     yield from selected("RK3", "script/ui.tsv", lambda i, r: rk3_ids.get(r["id"]))

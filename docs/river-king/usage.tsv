@@ -28,7 +28,10 @@ CD	Place	下流	*	Low		Four-letter CD map.
 CD	Place	河口	*	Bay		Four-letter CD map.
 CD	Command	命令	*	Menu		Keep the existing template heading.
 CD	Status	お金	*	Yen		Label for a currency amount.
-CD	Tool	びく	*	Bag		Short inventory slot. Use creel in running text.
+CD	Catch	モロコ（川）	*	Slender Gudgeon		Catch slot 17 shares its counter with the guide entry イトモロコ.
+CD	Catch	メゴチ	*	Flathead		The Bay card shows a 45 cm fish with a broad, flattened head. There is no competing flathead entry.
+CD	Cooking	フライ	*	Breaded & Fried		Keep the breading in the 16-letter guide note.
+CD	Cooking	みそ汁絶品	*	Great Miso Soup		Keep the dish and the praise within 16 letters.
 HL	Place	山上湖	*	Alpine		Use the established short map label in route hints.
 TI	Place	防波堤	*	Jetty		The local map also has Reef and Coast.
 TI	Place	沿岸	*	Coast		Match the existing map name.

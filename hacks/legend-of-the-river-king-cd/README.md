@@ -1,61 +1,113 @@
 # Legend of the River King CD
-An English translation of *Kawa no Nushi Tsuri: Shizen-ha* (PC Engine CD-ROM2, 1992, Pack-In-Video), the CD remake of the Famicom original. Fish down the river from the mountain glen to the bay, fight off the wildlife and hunt for the River King. The patch translates all dialogue, the opening story, battle messages and the ending; all menus and windows; animal and fish names; the title menu; the fish guide; the backup memory messages; and the village signs (drawn as pictures). The title logo reads "Legend of the River King CD". Names follow the series glossary.
 
-## Base game
-- Platform: PC Engine CD-ROM2 / TurboGrafx-CD. **Needs the Super System Card 3.0** (or a Duo / Super CD-ROM2): the English font is kept in Super CD-ROM2 RAM, so System Cards 1.0 and 2.0 will not work.
-- Required file: `Kawa no Nushitsuri - Shizen-ha (Japan) (Track 02).bin` from the Redump-style BIN/CUE set (30 tracks; only the data track 02 is patched)
-- Size / header: 7,832,160 bytes, no header
-- CRC32: `269CFEAF` / SHA-1: `660c5950bf93a35a095b53116379b760875d07f3`
-- Patched result: 7,832,160 bytes. CRC32: `8424E350` / SHA-1: `2153309718d59f085c9953adadc9e253da4e8265`
+An English translation of *Kawa no Nushi Tsuri: Shizen-ha* (川のぬし釣り 自然派,
+Pack-In-Video, 1992) for PC Engine CD-ROM². In this remake of the Famicom RPG,
+a boy sets out to catch the River King and cure his little sister Kyoko.
+The translation covers the story, shops, menus, battles, village signs, guide,
+backup memory messages and ending.
 
-## How to apply
-1. Back up the whole game folder.
-2. Patch `(Track 02).bin` with **one** of:
-   - `patches/KawaNoNushiTsuriShizenha_EN_v0.9.7.xdelta` (xdelta3, Delta Patcher or Rom Patcher JS)
-   - `patches/KawaNoNushiTsuriShizenha_EN_v0.9.7.ips` (Flips or Lunar IPS)
-3. Give the patched file the original name so the .cue still finds it. The .cue and the 29 audio tracks stay as they are.
+![Glen and its English signs](docs/images/v1_glen.png)
+![Bait and quantities](docs/images/v1_bait.png)
 
-The patch also rewrites the sector EDC/ECC, so the image stays valid for burning or CHD conversion. Load from a fresh boot, not an old save state.
+## Applying v1.0
 
-## Status and testing
+1. Back up your original 30-track BIN/CUE set and any backup memory saves.
+2. Apply **one** patch to a clean Japanese **Track 02**. Use the
+   [xdelta patch](patches/KawaNoNushiTsuriShizenha_EN_v1.0.xdelta) with xdelta3
+   or Delta Patcher, or the [IPS patch](patches/KawaNoNushiTsuriShizenha_EN_v1.0.ips)
+   with an IPS patcher. Both produce identical data. Start from the original
+   even if you already have v0.9.7.
+3. In a copy of the disc folder, give the patched BIN the original Track 02
+   filename so the CUE still finds it. Leave the CUE and all 29 audio tracks
+   unchanged. Load the CUE from a cold boot. Choose **Resume** for an existing
+   backup save. Old emulator states can retain old code and graphics.
 
-**Audit update, 2026-12-23.** The escape message was checked in a temporary dialogue scene with Mouse and Brown Bear. Natural battle escapes still need testing.
+| Track 02 | Bytes | CRC32 | SHA-1 |
+|---|---:|---|---|
+| `Kawa no Nushitsuri - Shizen-ha (Japan) (Track 02).bin` | 7,832,160 | `269CFEAF` | `660c5950bf93a35a095b53116379b760875d07f3` |
+| English v1.0 | 7,832,160 | `D1B68B43` | `6d2ca1cb221b2b2db9fb1427dd460097eea5d48c` |
 
-Version 0.9.7 (test release).
+The input is a raw Mode 1 track with 2,352-byte sectors and its original
+pregap. The patch repairs the EDC and ECC of every changed sector. Verify the
+output before burning or converting to CHD.
 
-- **Emulator:** tested with the Super System Card 3.0 (Beetle PCE in the build environment, and the tester's own emulator). The tester playtested earlier versions and reported fixes up to v0.9.5.
-- **v0.9.6** renames fish, animals and cooking notes to match the series glossary. It has **not been fully playtested** since that change.
-- **Not verified:** the ending has not been seen running.
-- **Not tested on real hardware.**
+## What changed
 
-Known issues:
-- Each Japanese character cell holds two English letters, so text uses a narrow 8x16 font. Some menu words are short because the slots are tiny (Item window 6 letters, food window 4).
-- Save states from older versions keep old graphics in memory.
+- **Items and food work again.** The game identifies an item by the first
+  tile in its name. Earlier English menus lost that information. The Key, Tub,
+  Fireworks and Axe now trigger their intended actions. Choosing Bread consumes
+  Bread and restores 5 HP. The inn and buyer display only the two choices
+  you can actually select.
+- **Names agree across the game.** The guide and catch messages have room
+  for **Threespine Stickleback** and **Ninespine Stickleback**. Quest hints
+  distinguish them. The command and shop labels now use names such as
+  Compass, Creel and Paste Bait. The four-column food list shortens Rice
+  Cake to Cake.
+- **More of the screen is translated.** The Bay has its own inn sign and
+  shaved-ice flag. Both are now covered. Long opponent names wrap with their
+  messages. The backup error screen displays both lines if a save is damaged.
+- **The font fits in standard CD RAM.** The English patch no longer loads
+  an extra font into Super CD-ROM² expansion RAM. The original boot code is
+  intact.
 
-## Build on this
-For new translation work, see the [shared River King glossary](../../docs/river-king/README.md) (CD). The guide separates current patch labels from recommendations.
+![Buying fish in Glen](docs/images/v1_buyer.png)
+![Threespine Stickleback card with a test catch count](docs/images/v1_guide.png)
 
-- [src/BUILD.md](src/BUILD.md): how to rebuild the patch from your own copy of the game. The build was verified byte for byte against the published patches.
-- [docs/ENGINE_NOTES.md](docs/ENGINE_NOTES.md): how the game stores its text, fonts and graphics, with addresses and hooks.
-- `src/script/` (`script.tsv`, `names.tsv`): the whole script, Japanese next to English, one row per string.
-- [DEVLOG.md](DEVLOG.md): how the patch was made, what was tested, and what went wrong along the way.
+### Fixes to the Japanese game
 
-## About AI use
-This project was made with substantial help from Claude (Anthropic). Claude did the reverse engineering of the HuC6280 code and text format, all of the hacking code (font in CD RAM, sector checksum repair, sign and logo graphics), and the whole translation.
+- Sculpin, Ricefish and Threespine Stickleback earn quest credit even if
+  the catch fills the last free slot in the creel.
+- Fishing and battle EXP use the full original table from 5 to 110 max HP.
+  Going from 57 to 58 max HP takes **4,654 total EXP**. The original lookup
+  wrapped at 56 HP and required 50,001 EXP for that next step.
+- On the title menu, a fresh Up or Down press moves the cursor on the next
+  poll. Holding the button still repeats every 16 frames.
 
-The human tester directed the project, chose the names and English titles, playtested the builds in emulators and reported bugs with screenshots, and designed the title logo.
+## Testing and limitations
 
-## License
-Code, tools and docs made for this project: MIT. Translation text and new art: CC BY 4.0. Extracted game material (the Japanese script dumps, tables and graphics in `src/`) remains the property of its rights holders and is included for research and modding.
+A new game reached **THE END** in Beetle PCE on the Japanese Super System
+Card 3.0. The [controller replay](src/tests/playthrough.txt) starts with empty
+backup RAM. All 94 video checkpoints matched a cold run of the final IPS on a
+silent disc with the original track lengths. Both runs used the same core.
 
-## Credits
-- Testing, direction and title logo design: the project's tester
-- Translation and hacking: Claude (Anthropic)
-- Font: based on the X11 `koi8x16` font (public domain)
-- Original game: *Kawa no Nushi Tsuri: Shizen-ha* © 1992 Pack-In-Video. This is an unofficial fan translation. Please distribute the patch, not patched images.
-- Tools: Beetle PCE (libretro) for testing; xdelta3
+The guide has 52 cards for 59 catch slots. Five bonus creatures, the River
+Prawn and the River King have no card in the original. All 52 cards and ten
+index pages were checked with controlled catch counts. A separate
+[guide replay](src/tests/guide.txt) uses empty backup RAM. All 65 checkpoints
+matched on Japanese 3.0 and US System Card 2.0 in both Beetle PCE and Beetle
+SuperGrafx. A Japanese save loaded in English and returned to Japanese with
+all 2,048 bytes intact.
+
+**Physical hardware and System Card 1.0 remain untested.** The emulator can
+expose extra RAM even with an older BIOS. The checks cover known text
+references and graphics, one complete playthrough, and additional controlled
+scenes. A rare scene outside that route could still reveal an issue.
+
+## Translation and development
+
+- [Rebuild and run the tests](src/BUILD.md)
+- [Bilingual script](src/script/script.tsv) and [name tables](src/script/names.tsv)
+- [Shared River King glossary](../../docs/river-king/README.md) and [sources](../../docs/river-king/SOURCES.md)
+- [Engine notes](docs/ENGINE_NOTES.md) and [development history](DEVLOG.md)
+
+The project's tester directed the translation, chose the English titles,
+designed the logo and playtested earlier builds. Claude (Anthropic) created
+the original translation and tools. OpenAI Codex revised the text, engine,
+patches and tests for v1.0. The font is based on the public-domain X11
+`koi8x16` font. Testing used Beetle PCE via libretro.
+
+This is an unofficial fan translation. The game belongs to its rights
+holders. Distribute the patches only. Project code, tools and documentation
+are MIT licensed. Translation text and new art use CC BY 4.0. Original game
+material in the research files remains the property of its rights holders.
 
 ## Changelog
+
+- **1.0** (2026-12-27) — Restored item and food selection, corrected quest
+  credit and EXP indexing, revised dialogue and names, widened the guide,
+  translated the remaining known signs and removed the expansion RAM
+  requirement. Fixed dropped title-menu inputs. Added controller replays
+  and release checks.
 - **0.9.7** (2026-12-23) — Keep the escape message on one line for all 25 animal names. Use Brown Bear for ひぐま, clarify the rod hint and enforce the five-cell name limit.
 - **0.9.6:** Names follow the Super Legend of the River King glossary (v1.3): Masu Trout, Redspot Trout, Stone Moroko, Itomoroko and others in Title Case; Tanuki; cooking notes Arai, Kabayaki, Bottarga; paste bait.
 - **0.9.5:** English fish names; village signs redrawn; dango banner.

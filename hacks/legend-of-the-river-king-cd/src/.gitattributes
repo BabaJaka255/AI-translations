@@ -1,0 +1,5 @@
+# Preserve the shell interpreter line on Windows and keep generated files reproducible.
+build.sh text eol=lf
+out/script.json text eol=lf
+out/script_dump.txt text eol=lf
+script/*.tsv text eol=lf

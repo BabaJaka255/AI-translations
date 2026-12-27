@@ -10,6 +10,8 @@ The table and initial checks below record the patches at `c572bf0`. They preserv
 
 Among the nine River King and Sea King projects, **128 of 238 distinct primary catch names** have a matching Japanese key in at least one of the four reference tables. The DS contributes 66, including 24 missing from the three older tables. The prototype contributes an independent English reading for 67 catches that also occur in R2. A matching name can still hide a different species, stage or gameplay use.
 
+**PC Engine CD v1.0 follow-up.** The original 12 review flags are resolved. The live check now includes all 25 battle animals, bringing the CD total to 172 labels. Of the 59 catch slots, 52 have guide cards. モロコ shares the イトモロコ counter. River Prawn is measured and sold but has no guide card. See the [CD engine notes](../../hacks/legend-of-the-river-king-cd/docs/ENGINE_NOTES.md).
+
 Counts under R1, R2, SEA and DS are overlaps with each reference's catch table. The columns overlap with each other. “Names” counts distinct primary glossary keys within a game, excluding separate aliases. “Labels” includes all selected categories, repeated slots and alternate fields. “Review” is the number of those labels that differ from the proposed name and alternatives. It includes terminology choices, screen constraints and possible errors.
 
 | Code | Project | Names | R1 | R2 | SEA | DS | Labels | Review |
@@ -37,7 +39,7 @@ Paths below start in the game's `src/` directory. Use the project's `BUILD.md` a
 | Project | Where to start | Check in play |
 |---|---|---|
 | FC | `tools/knt_names.py` and `tools/knt_windows.py` | Distinguish the two sticklebacks and the gudgeons. Check the tiny menus before changing abbreviations. |
-| CD | `tools/fish_guide.py`, `catch_names.py`, `tr_menus.py` and `tr_main.py` | The two Magnet labels correspond to a directional needle in messages 51–54. Review cave hint 83 and messages 153 and 223 before changing the menu to Compass or a compact form. Keep Glen, High, Mid, Low and Bay. |
+| CD | `tools/fish_guide.py`, `catch_names.py`, `tr_menus.py` and `tr_main.py` | Both inventory and shop now say Compass. Messages 51–54 describe its needle. The cave hint and both duplicate-item warnings name the compass. Glen, High, Mid, Low and Bay match the guide. |
 | SR | `build/user_edits.py` via `build/script_io.py`, plus `build/map_labels.py` and `build/fishery.py` | The imported workbook overrides `zones_en.py`. Check Ayu, both rods, the decoy, tournament text and the village signs together. Look up the separate map and fishery names. |
 | AC3 | `tools/tr_g3_*.py`, `menus.py` and `g3*.py` | Test the axe exchange, the sister's quest, both lakes, the container-full prompt and the complete Raise Mode flow. |
 | AC4 | `tools/tr_g4_*.py`, `g4win.py` and `g4memo.py` | Test the Slender Gudgeon request, both attractants, the three legendary catches, and the map sequence. Preserve the existing Blackfish and Eagle fixes. |
