@@ -156,8 +156,20 @@ class GlossaryTest(unittest.TestCase):
         for k, (filename, var) in files.items():
             labels = {a["japanese"] for a in self.game("CD") if a["location"].split()[0] == k}
             lookups[k] = assignments("CD", f"tools/{filename}.py", var, labels)
-        for a in self.game("CD"):
-            data = lookups[a["location"].split()[0]]
+        actual = self.game("CD")
+        enemies = constants("CD", "tools/tr_main.py", {"ANIMALS"})["ANIMALS"]
+        script = json.loads(path_for("CD", "out/script.json").read_text(encoding="utf-8"))
+        self.assertEqual(len(enemies), 25)
+        self.assertEqual(sum(a["group"] == "Enemy" for a in actual), 25)
+        for a in actual:
+            key = a["location"].split()[0]
+            if key.startswith("animal_"):
+                i = int(key[7:])
+                self.assertEqual(a["english"], enemies[i])
+                self.assertEqual(a["japanese"], script[300+i]["jp"])
+                self.assertEqual(a["japanese"], script[6+i]["jp"])
+                continue
+            data = lookups[key]
             self.assertEqual(data[a["japanese"]].strip(), a["english"], a["location"])
 
     def test_comparison_sources(self):

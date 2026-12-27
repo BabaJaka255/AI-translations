@@ -380,7 +380,7 @@ Catch	グレイトブラウン	Great Brown			-	DS
 Catch	アイナメ	Greenling			-	AC4
 Catch	マハタ	Grouper			-	SS
 Catch	イサキ	Grunt			-	AC4
-Catch	モロコ（川）	Gudgeon			CD freshwater catch. Search モロコ for the saltwater usage too.	Guide
+Catch	モロコ（川）	Gudgeon			The CD counter identifies this catch as イトモロコ. Check the local list before applying that reading elsewhere.	Guide
 Catch	グッピー	Guppy			-	DS
 Catch	ホウボウ	Gurnard			-	SS
 Catch	サヨリ	Halfbeak			The prototype supplies the full Halfbeak label. Reserve Needlefish for ダツ.	Guide

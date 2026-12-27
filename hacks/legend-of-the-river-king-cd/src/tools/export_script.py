@@ -1,34 +1,57 @@
-"""Export the script as script/*.tsv: one row per string, Japanese next to English.
-Run from src/ after tools/dump_script.py: python3 tools/export_script.py
-  script/script.tsv  every dumped string (out/script.json) with its English from tools/tr_main.py DIALOGUE
-  script/names.tsv   menu labels, fish guide and catch names, animals (tr_menus, fish_guide, catch_names, tr_main)
-The build reads the tools/tr_*.py tables, not these files."""
-import os, sys, json, csv
-HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
-os.chdir(os.path.dirname(HERE))
-import tr_main, tr_menus, fish_guide, catch_names
-os.makedirs('script', exist_ok=True)
+"""Export the editable Python translation tables to review copies in script/."""
+import csv
+
+from catch_names import EXTRA
+from check_tr import records, check
+from fish_guide import FISH, USES, LABELS, AREAS, W, USE_W
+from text_slots import ROOT, ANIMAL_TABLES
+from tr_main import FIXED
+from tr_menus import LABELS as MENUS
+
+
 def write(name, rows):
-    with open('script/' + name, 'w', encoding='utf-8', newline='') as f:
+    path = ROOT / 'script' / name
+    path.parent.mkdir(exist_ok=True)
+    with path.open('w', encoding='utf8', newline='') as f:
         w = csv.writer(f, delimiter='\t', lineterminator='\n')
         w.writerow(['id', 'location', 'japanese', 'english', 'limit', 'notes'])
-        for r in rows: w.writerow([str(c).replace('\n', '\\n') for c in r])
+        for row in rows:
+            w.writerow([str(c).replace('\n', '\\n').rstrip(' ') for c in row])
     print(len(rows), 'rows -> script/' + name)
-rows = []
-for it in json.load(open('out/script.json', encoding='utf-8')):
-    en = tr_main.DIALOGUE.get(it['jp'])
-    note = '' if en is not None else 'kept in Japanese (unused, a menu template, or drawn elsewhere)'
-    rows.append([it['id'], 'sector %d +%04X (file offset %06X)' % (it['sector'], it['off'] % 2048, it['off']), it['jp'],
-                 en or '', '%d bytes; 24 letters x 2 lines per page' % it['size'], note])
-for off, (size, en) in tr_main.FIXED.items():
-    rows.append(['fixed_%06X' % off, 'file offset %06X' % off, '', en, '%d bytes' % size, 'fixed-size string'])
-write('script.tsv', rows)
-rows = []
-for jp, en in tr_menus.LABELS.items(): rows.append(['menu', 'window templates', jp, en, 'template width', '_ = blank cell'])
-for jp, en in fish_guide.FISH.items(): rows.append(['guide_fish', 'fish guide pool', jp, en, '18 letters', ''])
-for jp, en in fish_guide.USES.items(): rows.append(['guide_use', 'fish guide pool', jp, en, '10 letters', ''])
-for jp, en in fish_guide.LABELS.items(): rows.append(['guide_label', 'fish guide pool', jp, en, '18 letters', ''])
-for jp, en in fish_guide.AREAS.items(): rows.append(['guide_area', 'fish guide pool', jp, en, '', 'used in "(Glen fish 1)"'])
-for jp, en in catch_names.EXTRA.items(): rows.append(['catch_name', 'sector %d' % catch_names.SECTOR, jp, en, '', 'plus the fish guide names'])
-for n, en in enumerate(tr_main.ANIMALS): rows.append(['animal_%02d' % n, 'main $C89F', '', en, '5 cells (10 letters)', '{B1} insert; Japanese in the ROM table'])
-write('names.tsv', rows)
+
+
+def export():
+    check()
+    rows, animals = [], []
+    for it, kind, en, limit, note in records():
+        p = it['off']
+        location = f"sector {it['sector']} +{p % 2048:04X} (file offset {p:06X})"
+        rows.append((it['id'], location, it['jp'], en, limit, ' / '.join(filter(None, (kind, note)))))
+        if kind == 'animal' and p >= ANIMAL_TABLES[1]:
+            animals.append((f'animal_{len(animals):02d}', 'main $C89F', it['jp'], en,
+                            'shared table', 'Name inserted by {B1}'))
+    for p, (size, en) in FIXED.items():
+        jp = 'に　逃げられた。' if en else '　' * 12
+        note = 'Fish-name suffix' if en else 'Separate blank line around THE END'
+        rows.append((f'fixed_{p:06X}', f'file offset {p:06X}', jp, en, f'{size} bytes', note))
+    write('script.tsv', rows)
+
+    names = []
+    for jp, en in MENUS.items():
+        names.append(('menu', 'window templates', jp, en, 'template width', '_ = blank cell'))
+    for jp, en in FISH.items():
+        names.append(('guide_fish', 'fish guide pool', jp, en, f'{W} letters', 'Guide name'))
+    for jp, en in USES.items():
+        names.append(('guide_use', 'fish guide pool', jp, en, f'{USE_W} letters', 'Guide note'))
+    for jp, en in LABELS.items():
+        names.append(('guide_label', 'fish guide pool', jp, en, f'{W} letters', 'Guide label'))
+    for jp, en in AREAS.items():
+        names.append(('guide_area', 'fish guide pool', jp, en, '', 'Area heading'))
+    for jp, en in EXTRA.items():
+        names.append(('catch_name', 'sector 990', jp, en, '', 'Also uses the guide names'))
+    assert len(animals) == 25
+    write('names.tsv', names + animals)
+
+
+if __name__ == '__main__':
+    export()

@@ -1,0 +1,198 @@
+# Legend of the River King CD v1.0 | Beetle PCE | Empty backup memory
+# Controller input in frames. A = I, B = II, S = Run, U D L R = directions.
+# A number with no button is neutral. @ = total frames, display hash, scene.
+
+300 S8 797 D10 12 D10 12 A12 132
+@ 1293 0b1d319ed89dceba Guide page 1
+
+A7 70
+@ 1370 a3a1083062abad35 Char
+
+B7 54 D4 5 A7 70
+@ 1517 9cf32110d2c4a954 Masu Trout
+
+B7 54 D4 5 A7 70
+@ 1664 c2cefd91cd7ba2ab Sculpin
+
+B7 54 D4 5 A7 70
+@ 1811 41d6f314c7186bb1 Rainbow Trout
+
+B7 54 D4 5 A7 70
+@ 1958 86a46c8f6e6145a3 Red-Spotted Trout
+
+B7 54 D4 5 A7 70
+@ 2105 58cf6ebf8a6d8130 Kokanee
+
+B7 54 D4 5 A7 99 U2 5 U5 5 U5 5 U5 5 U5 8
+@ 2331 9b3a483afcb51c2f Guide page 2
+
+A7 70
+@ 2408 2e6566e3b7e62007 Brown Trout
+
+B7 54 D3 5 A7 70
+@ 2554 34a08065ec4d71ae Brook Trout
+
+B7 54 D3 5 A7 70
+@ 2700 8ed7d180a22a5f6d Pond Smelt
+
+B7 54 D3 5 A7 70
+@ 2846 3e379cdfff60fda6 Black Bass
+
+B7 54 D3 5 A7 70
+@ 2992 becbe8290f6946ed Dace
+
+B7 54 D3 5 A7 99 U3 5 U5 5 U4 5 U5 5 U5 5 U5 8
+@ 3227 3b700a794c015808 Guide page 3
+
+A7 70
+@ 3304 ac4b49f73dc01713 Carp
+
+B7 54 D4 5 A7 70
+@ 3451 7a691c3dfade0b1c Dark Sleeper
+
+B7 54 D4 5 A7 70
+@ 3598 b812e97c0e3f5680 Pale Chub
+
+B7 54 D4 5 A7 70
+@ 3745 d882dd74dbb37aff Topmouth Gudgeon
+
+B7 54 D4 5 A7 70
+@ 3892 f5f6a0233a28d8f0 Slender Gudgeon
+
+B7 54 D4 5 A7 70
+@ 4039 c71cfbbf05b6e0d9 Bagrid Catfish
+
+B7 54 D4 5 A7 99 U2 5 U5 5 U5 5 U4 5 U5 8
+@ 4264 eb8f397bfafa8ded Guide page 4
+
+A7 70
+@ 4341 75ccc8d3e7960540 Masu Salmon
+
+B7 54 D3 5 A7 70
+@ 4487 6c399d37461ba9de Bighead Carp
+
+B7 54 D3 5 A7 70
+@ 4633 324905b03b9cf9e9 Silver Carp
+
+B7 54 D3 5 A7 70
+@ 4779 af7b18b0be6e6d34 Striped Shiner
+
+B7 54 D3 5 A7 70
+@ 4925 ad1689a4c7a1981e Willow Gudgeon
+
+B7 54 D3 5 A7 99 U3 5 U5 5 U5 5 U5 5 U5 5 U4 8
+@ 5160 f0b6eb71b75ad827 Guide page 5
+
+A7 70
+@ 5237 e6a5d0090be5a3a0 Roughskin Sculpin
+
+B7 54 D4 5 A7 70
+@ 5384 664431854b3a5a8b Loach
+
+B7 54 D4 5 A7 70
+@ 5531 bf0067598ae64f45 Field Gudgeon
+
+B7 54 D4 5 A7 70
+@ 5678 e4f7648cb3a7725b Dark Chub
+
+B7 54 D4 5 A7 70
+@ 5825 325f1608f2e98782 Gold Crucian Carp
+
+B7 54 D4 5 A7 70
+@ 5972 5dee4a654634fabb Crucian Carp
+
+B7 54 D4 5 A7 99 U2 5 U5 5 U5 5 U5 8
+@ 6188 b0c98973c56f757d Guide page 6
+
+A7 70
+@ 6265 2997c7907c73c434 Torrent Catfish
+
+B7 54 D3 5 A7 70
+@ 6411 ea693b6a761d5170 Ricefish
+
+B7 54 D3 5 A7 70
+@ 6557 5dd92fd61b7f985b Bluegill
+
+B7 54 D3 5 A7 70
+@ 6703 cc67137a87d71fbc Aucha Perch
+
+B7 54 D3 5 A7 70
+@ 6849 eef7ad9f8e6454a3 Threespine Stickleback
+
+B7 54 D3 5 A7 99 U2 5 U5 5 U5 5 U4 5 U5 8
+@ 7073 588c66b00b7c4a0b Guide page 7
+
+A7 70
+@ 7150 0b48865abf2e7188 Ninespine Stickleback
+
+B7 54 D3 5 A7 70
+@ 7296 ea39bf64ab63c4b6 Taiwan Snakehead
+
+B7 54 D3 5 A7 70
+@ 7442 73470d78ba95b90f White Crucian Carp
+
+B7 54 D3 5 A7 70
+@ 7588 63d6f405ad5552ce Catfish
+
+B7 54 D3 5 A7 70
+@ 7734 e99dd8c0672e9458 Halfbeak
+
+B7 54 D3 5 A7 99 U2 5 U5 5 U5 5 U5 5 U5 8
+@ 7959 97752060fdd9e355 Guide page 8
+
+A7 70
+@ 8036 bb0bac4c8fe76461 Three-lips
+
+B7 54 D3 5 A7 70
+@ 8182 4e098fd88295b93d Lakeweed Chub
+
+B7 54 D3 5 A7 70
+@ 8328 a157b5cf1e5c1182 Pike Gudgeon
+
+B7 54 D3 5 A7 70
+@ 8474 aebda009ceb3bf94 False Gudgeon
+
+B7 54 D3 5 A7 70
+@ 8620 e84b9b4b392bcf6a Spined Loach
+
+B7 54 D3 5 A7 99 U2 5 U5 5 U5 5 U4 5 U5 8
+@ 8844 42da063ad4508154 Guide page 9
+
+A7 70
+@ 8921 70dece96caa5f893 Northern Snakehead
+
+B7 54 D3 5 A7 70
+@ 9067 ac6623a291130e18 Higai
+
+B7 54 D3 5 A7 70
+@ 9213 221dc20ddeb9dd2b Grass Carp
+
+B7 54 D3 5 A7 70
+@ 9359 b03e4d4790c821fa Barbel Steed
+
+B7 54 D3 5 A7 70
+@ 9505 6332a32397991a4d Flathead
+
+B7 54 D3 5 A7 95 U5 5 U5 5 U5 5 U5 8
+@ 9719 921da7891dc9822a Guide page 10
+
+A7 70
+@ 9796 a286e032abd5be05 Pacific Redfin
+
+B7 54 D2 5 A7 70
+@ 9941 c36e3651dd0cd2b6 Goby
+
+B7 54 D2 5 A7 70
+@ 10086 46c41ca8f8c13b0c Mullet
+
+B7 54 D2 5 A7 70
+@ 10231 f20b34f68246bef8 Sea Bass
+
+B7 54 D2 5 A7 179
+@ 10485 b9391a9b13d94d6f Back to the title
+
+A8 332
+@ 10825 eb56bebb7d120327 Start a new game after leaving the guide
+
+A8 195 A8 195 A8 195 A8 195 A8 195 B8 95 B8 37 D170 140 A8 17 D8 17 A8 55
+@ 12411 71098a18f46dd2c9 Gear menu in Glen

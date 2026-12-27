@@ -3,7 +3,7 @@ import re
 W = 24
 CODES = {'A0': 0xA0, 'B0': 0xB0, 'B1': 0xB1, 'B2': 0xB2, 'B3': 0xB3, 'V0': 0xC0, 'V1': 0xC1, 'V2': 0xC2,
          'V3': 0xC3, 'V5': 0xC5, 'V6': 0xC6, 'NUM': 0xF0, 'NAME': 0xD0}
-CODE_W = {'A0': 4, 'B0': 2, 'B1': 10, 'B2': 4, 'B3': 4, 'V0': 4, 'V1': 4, 'V2': 4, 'V3': 8, 'V5': 4, 'NUM': 6}
+CODE_W = {'A0': 4, 'B0': 2, 'B1': 10, 'B2': 6, 'B3': 6, 'V0': 6, 'V1': 6, 'V2': 6, 'V3': 10, 'V5': 6, 'NUM': 6}
 TOK = re.compile(r'(\{\w+\})')
 def wrap(text, width=W):
     """Word-wrap to lines of `width` columns. Control codes count as their estimated printed width."""
@@ -31,7 +31,10 @@ def encode(text, reflow=True, width=W):
         m = TOK.fullmatch(part)
         if m:
             if len(out) % 2: out += b' '
-            c = CODES[part[1:-1]]; out += bytes([c, c])
+            if part == '{ZERO}':
+                out += b'\x4f\x82'  # the same full-width 0 as the inn's variable tens digit
+            else:
+                c = CODES[part[1:-1]]; out += bytes([c, c])
         else:
             out += part.encode('ascii')
     if len(out) % 2: out += b' '

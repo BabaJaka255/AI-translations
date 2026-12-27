@@ -1,8 +1,8 @@
 id	location	japanese	english	limit	notes
 menu	window templates	命令	Menu	template width	_ = blank cell
 menu	window templates	えさ_弁当	Bait Food	template width	_ = blank cell
-menu	window templates	釣具_びく	Gear Fish	template width	_ = blank cell
-menu	window templates	道具	Item	template width	_ = blank cell
+menu	window templates	釣具_びく	Gear Creel	template width	_ = blank cell
+menu	window templates	道具	Items	template width	_ = blank cell
 menu	window templates	はい	Yes	template width	_ = blank cell
 menu	window templates	いいえ	No	template width	_ = blank cell
 menu	window templates	体力	HP	template width	_ = blank cell
@@ -13,169 +13,169 @@ menu	window templates	上流	High	template width	_ = blank cell
 menu	window templates	中流	Mid	template width	_ = blank cell
 menu	window templates	下流	Low	template width	_ = blank cell
 menu	window templates	河口	Bay	template width	_ = blank cell
-menu	window templates	川__虫	Caddis	template width	_ = blank cell
-menu	window templates	ねりえ	Paste	template width	_ = blank cell
-menu	window templates	赤__虫	Midge	template width	_ = blank cell
+menu	window templates	川__虫	Stream Bug	template width	_ = blank cell
+menu	window templates	ねりえ	Paste Bait	template width	_ = blank cell
+menu	window templates	赤__虫	Bloodworm	template width	_ = blank cell
 menu	window templates	さ__し	Maggot	template width	_ = blank cell
-menu	window templates	みみず	Worms	template width	_ = blank cell
+menu	window templates	みみず	Earthworm	template width	_ = blank cell
 menu	window templates	針	Hook	template width	_ = blank cell
 menu	window templates	寄せえ	Chum	template width	_ = blank cell
-menu	window templates	ぬし針	K.Hook	template width	_ = blank cell
-menu	window templates	ぬしえ	K.Bait	template width	_ = blank cell
+menu	window templates	ぬし針	King Hook	template width	_ = blank cell
+menu	window templates	ぬしえ	King Bait	template width	_ = blank cell
 menu	window templates	容量	Size	template width	_ = blank cell
-menu	window templates	びく	Bag	template width	_ = blank cell
-menu	window templates	磁__石	Magnet	template width	_ = blank cell
-menu	window templates	ぱ__ん	Bun	template width	_ = blank cell
+menu	window templates	びく	Creel	template width	_ = blank cell
+menu	window templates	磁__石	Compass	template width	_ = blank cell
+menu	window templates	ぱ__ん	Bread	template width	_ = blank cell
 menu	window templates	鍵	Key	template width	_ = blank cell
-menu	window templates	も__ち	Cake	template width	_ = blank cell
-menu	window templates	花__火	Sparks	template width	_ = blank cell
-menu	window templates	い__も	Spud	template width	_ = blank cell
+menu	window templates	も__ち	Rice Cake	template width	_ = blank cell
+menu	window templates	花__火	Fireworks	template width	_ = blank cell
+menu	window templates	い__も	Potato	template width	_ = blank cell
 menu	window templates	斧	Axe	template width	_ = blank cell
 menu	window templates	牛__乳	Milk	template width	_ = blank cell
-menu	window templates	ぬし竿	K.Rod	template width	_ = blank cell
-menu	window templates	あ__め	Mint	template width	_ = blank cell
-menu	window templates	竹__竿	Bamboo	template width	_ = blank cell
-menu	window templates	リール竿	Reel rod	template width	_ = blank cell
-menu	window templates	ぱん	Bun	template width	_ = blank cell
+menu	window templates	ぬし竿	King Rod	template width	_ = blank cell
+menu	window templates	あ__め	Candy	template width	_ = blank cell
+menu	window templates	竹__竿	Bamboo Rod	template width	_ = blank cell
+menu	window templates	リール竿	Reel Rod	template width	_ = blank cell
+menu	window templates	ぱん	Bread	template width	_ = blank cell
 menu	window templates	もち	Cake	template width	_ = blank cell
-menu	window templates	いも	Spud	template width	_ = blank cell
+menu	window templates	いも	Potato	template width	_ = blank cell
 menu	window templates	牛乳	Milk	template width	_ = blank cell
-menu	window templates	あめ	Mint	template width	_ = blank cell
-menu	window templates	めがね	Specs	template width	_ = blank cell
-menu	window templates	磁石	Magnet	template width	_ = blank cell
+menu	window templates	あめ	Candy	template width	_ = blank cell
+menu	window templates	めがね	Glasses	template width	_ = blank cell
+menu	window templates	磁石	Compass	template width	_ = blank cell
 menu	window templates	たらい	Tub	template width	_ = blank cell
-menu	window templates	花火	Sparks	template width	_ = blank cell
+menu	window templates	花火	Fireworks	template width	_ = blank cell
 menu	window templates	リんご	Apple	template width	_ = blank cell
 menu	window templates	花__が	Fight	template width	_ = blank cell
 menu	window templates	ね__斧	Eat	template width	_ = blank cell
 menu	window templates	ね斧たら	Eat	template width	_ = blank cell
 menu	window templates	竹ルら	Run	template width	_ = blank cell
-guide_fish	fish guide pool	イワナ	Char	18 letters	
-guide_fish	fish guide pool	ヤマメ	Masu Trout	18 letters	
-guide_fish	fish guide pool	カジカ	Sculpin	18 letters	
-guide_fish	fish guide pool	ニジマス	Rainbow Trout	18 letters	
-guide_fish	fish guide pool	アマゴ	Redspot Trout	18 letters	
-guide_fish	fish guide pool	ヒメマス	Kokanee	18 letters	
-guide_fish	fish guide pool	ブラウントラウト	Brown Trout	18 letters	
-guide_fish	fish guide pool	カワマス	Brook Trout	18 letters	
-guide_fish	fish guide pool	ワカサギ	Pond Smelt	18 letters	
-guide_fish	fish guide pool	ブラックバス	Black Bass	18 letters	
-guide_fish	fish guide pool	ウグイ	Dace	18 letters	
-guide_fish	fish guide pool	コイ	Carp	18 letters	
-guide_fish	fish guide pool	ドンコ	Dark Sleeper	18 letters	
-guide_fish	fish guide pool	オイカワ	Pale Chub	18 letters	
-guide_fish	fish guide pool	モツゴ	Stone Moroko	18 letters	
-guide_fish	fish guide pool	イトモロコ	Itomoroko	18 letters	
-guide_fish	fish guide pool	ギギ	Bagrid Catfish	18 letters	
-guide_fish	fish guide pool	サクラマス	Masu Salmon	18 letters	
-guide_fish	fish guide pool	コクレン	Bighead Carp	18 letters	
-guide_fish	fish guide pool	ハクレン	Silver Carp	18 letters	
-guide_fish	fish guide pool	ムギツク	Mugitsuku	18 letters	
-guide_fish	fish guide pool	ホンモロコ	Biwa Gudgeon	18 letters	
-guide_fish	fish guide pool	ヤマノカミ	Rough Sculpin	18 letters	
-guide_fish	fish guide pool	ドジョウ	Loach	18 letters	
-guide_fish	fish guide pool	タモロコ	Tamoroko	18 letters	
-guide_fish	fish guide pool	カワムツ	Dark Chub	18 letters	
-guide_fish	fish guide pool	キンブナ	Gold Crucian	18 letters	
-guide_fish	fish guide pool	フナ	Crucian Carp	18 letters	
-guide_fish	fish guide pool	アカザ	Torrent Catfish	18 letters	
-guide_fish	fish guide pool	メダカ	Ricefish	18 letters	
-guide_fish	fish guide pool	ブルーギル	Bluegill	18 letters	
-guide_fish	fish guide pool	オヤニラミ	Aucha Perch	18 letters	
-guide_fish	fish guide pool	ハリヨ	Stickleback	18 letters	
-guide_fish	fish guide pool	トミヨ	Ninespine	18 letters	
-guide_fish	fish guide pool	タイワンドジョウ	Taiwan Snakehead	18 letters	
-guide_fish	fish guide pool	ヘラブナ	White Crucian	18 letters	
-guide_fish	fish guide pool	ナマズ	Catfish	18 letters	
-guide_fish	fish guide pool	サヨリ	Halfbeak	18 letters	
-guide_fish	fish guide pool	ハス	Three-lips	18 letters	
-guide_fish	fish guide pool	ワタカ	Wataka	18 letters	
-guide_fish	fish guide pool	カマツカ	Pike Gudgeon	18 letters	
-guide_fish	fish guide pool	ツチフキ	False Gudgeon	18 letters	
-guide_fish	fish guide pool	シマドジョウ	Spined Loach	18 letters	
-guide_fish	fish guide pool	カムルチー	Amur Snakehead	18 letters	
-guide_fish	fish guide pool	ヒガイ	Higai	18 letters	
-guide_fish	fish guide pool	ソウギョ	Grass Carp	18 letters	
-guide_fish	fish guide pool	ニゴイ	Barbel Steed	18 letters	
-guide_fish	fish guide pool	メゴチ	Flathead	18 letters	
-guide_fish	fish guide pool	マルタ	Pacific Redfin	18 letters	
-guide_fish	fish guide pool	ハゼ	Goby	18 letters	
-guide_fish	fish guide pool	ボラ	Mullet	18 letters	
-guide_fish	fish guide pool	スズキ	Sea Bass	18 letters	
-guide_use	fish guide pool	塩焼き	Salt-grill	10 letters	
-guide_use	fish guide pool	美味	Tasty	10 letters	
-guide_use	fish guide pool	鑑賞用	Ornamental	10 letters	
-guide_use	fish guide pool	みそ汁絶品	Great soup	10 letters	
-guide_use	fish guide pool	まずい	Tastes bad	10 letters	
-guide_use	fish guide pool	刺身	Sashimi	10 letters	
-guide_use	fish guide pool	バター焼き	Butter fry	10 letters	
-guide_use	fish guide pool	フライ	Fried	10 letters	
-guide_use	fish guide pool	スポーツ用	For sport	10 letters	
-guide_use	fish guide pool	味噌田楽	Dengaku	10 letters	
-guide_use	fish guide pool	コイこく	Carp soup	10 letters	
-guide_use	fish guide pool	甘煮つけ	Sweet stew	10 letters	
-guide_use	fish guide pool	白焼き	Grilled	10 letters	
-guide_use	fish guide pool	つくだに	Tsukudani	10 letters	
-guide_use	fish guide pool	煮つけ	Simmered	10 letters	
-guide_use	fish guide pool	つけやき	Tsukeyaki	10 letters	
-guide_use	fish guide pool	みそ汁	Miso soup	10 letters	
-guide_use	fish guide pool	からあげ	Fried	10 letters	
-guide_use	fish guide pool	煮びたし	Nibitashi	10 letters	
-guide_use	fish guide pool	食べない	Not eaten	10 letters	
-guide_use	fish guide pool	あらい	Arai	10 letters	
-guide_use	fish guide pool	蒲焼き	Kabayaki	10 letters	
-guide_use	fish guide pool	吸物	Soup	10 letters	
-guide_use	fish guide pool	なれずし	Narezushi	10 letters	
-guide_use	fish guide pool	産卵期美味	Spawn-good	10 letters	
-guide_use	fish guide pool	天ぷら	Tempura	10 letters	
-guide_use	fish guide pool	カラスミ	Bottarga	10 letters	
-guide_use	fish guide pool	夏のあらい	Arai	10 letters	
-guide_use	fish guide pool	極めて美味	Delicious!	10 letters	
-guide_use	fish guide pool	くんせい	Smoked	10 letters	
-guide_use	fish guide pool	すし	Sushi	10 letters	
-guide_use	fish guide pool	甘露煮	Candied	10 letters	
-guide_use	fish guide pool	酢のもの	Vinegared	10 letters	
-guide_label	fish guide pool	長　さ　　　　Ｃｍ	Length        cm	18 letters	
-guide_label	fish guide pool	釣　果　　　　　匹	Got               	18 letters	
-guide_label	fish guide pool	利　用	Use	18 letters	
-guide_label	fish guide pool	戻る	Back	18 letters	
-guide_label	fish guide pool	続く	Next	18 letters	
-guide_label	fish guide pool	終り	End	18 letters	
-guide_area	fish guide pool	渓流	Glen		"used in ""(Glen fish 1)"""
-guide_area	fish guide pool	上流	High		"used in ""(Glen fish 1)"""
-guide_area	fish guide pool	中流	Mid		"used in ""(Glen fish 1)"""
-guide_area	fish guide pool	下流	Low		"used in ""(Glen fish 1)"""
-guide_area	fish guide pool	河口	Bay		"used in ""(Glen fish 1)"""
-catch_name	sector 990	イモリ	Newt		plus the fish guide names
-catch_name	sector 990	カエル	Frog		plus the fish guide names
-catch_name	sector 990	モロコ	Gudgeon		plus the fish guide names
-catch_name	sector 990	カナヘビ	Lizard		plus the fish guide names
-catch_name	sector 990	カメ	Turtle		plus the fish guide names
-catch_name	sector 990	テナガエビ	River Prawn		plus the fish guide names
-catch_name	sector 990	ヘビ	Snake		plus the fish guide names
-catch_name	sector 990	カワノヌシ	River King		plus the fish guide names
-animal_00	main $C89F		Mouse	5 cells (10 letters)	{B1} insert; Japanese in the ROM table
-animal_01	main $C89F		Hare	5 cells (10 letters)	{B1} insert; Japanese in the ROM table
-animal_02	main $C89F		Mole	5 cells (10 letters)	{B1} insert; Japanese in the ROM table
-animal_03	main $C89F		Mt. Bat	5 cells (10 letters)	{B1} insert; Japanese in the ROM table
-animal_04	main $C89F		Owl	5 cells (10 letters)	{B1} insert; Japanese in the ROM table
-animal_05	main $C89F		Marten	5 cells (10 letters)	{B1} insert; Japanese in the ROM table
-animal_06	main $C89F		Crow	5 cells (10 letters)	{B1} insert; Japanese in the ROM table
-animal_07	main $C89F		Fox	5 cells (10 letters)	{B1} insert; Japanese in the ROM table
-animal_08	main $C89F		Squirrel	5 cells (10 letters)	{B1} insert; Japanese in the ROM table
-animal_09	main $C89F		Tanuki	5 cells (10 letters)	{B1} insert; Japanese in the ROM table
-animal_10	main $C89F		Weasel	5 cells (10 letters)	{B1} insert; Japanese in the ROM table
-animal_11	main $C89F		Eagle	5 cells (10 letters)	{B1} insert; Japanese in the ROM table
-animal_12	main $C89F		Rat Snake	5 cells (10 letters)	{B1} insert; Japanese in the ROM table
-animal_13	main $C89F		Snake	5 cells (10 letters)	{B1} insert; Japanese in the ROM table
-animal_14	main $C89F		Serow	5 cells (10 letters)	{B1} insert; Japanese in the ROM table
-animal_15	main $C89F		Viper	5 cells (10 letters)	{B1} insert; Japanese in the ROM table
-animal_16	main $C89F		Deer	5 cells (10 letters)	{B1} insert; Japanese in the ROM table
-animal_17	main $C89F		Macaque	5 cells (10 letters)	{B1} insert; Japanese in the ROM table
-animal_18	main $C89F		Wildcat	5 cells (10 letters)	{B1} insert; Japanese in the ROM table
-animal_19	main $C89F		Badger	5 cells (10 letters)	{B1} insert; Japanese in the ROM table
-animal_20	main $C89F		Boar	5 cells (10 letters)	{B1} insert; Japanese in the ROM table
-animal_21	main $C89F		Brown Bear	5 cells (10 letters)	{B1} insert; Japanese in the ROM table
-animal_22	main $C89F		Scorpion	5 cells (10 letters)	{B1} insert; Japanese in the ROM table
-animal_23	main $C89F		Moon Bear	5 cells (10 letters)	{B1} insert; Japanese in the ROM table
-animal_24	main $C89F		Spider	5 cells (10 letters)	{B1} insert; Japanese in the ROM table
+guide_fish	fish guide pool	イワナ	Char	22 letters	Guide name
+guide_fish	fish guide pool	ヤマメ	Masu Trout	22 letters	Guide name
+guide_fish	fish guide pool	カジカ	Sculpin	22 letters	Guide name
+guide_fish	fish guide pool	ニジマス	Rainbow Trout	22 letters	Guide name
+guide_fish	fish guide pool	アマゴ	Red-Spotted Trout	22 letters	Guide name
+guide_fish	fish guide pool	ヒメマス	Kokanee	22 letters	Guide name
+guide_fish	fish guide pool	ブラウントラウト	Brown Trout	22 letters	Guide name
+guide_fish	fish guide pool	カワマス	Brook Trout	22 letters	Guide name
+guide_fish	fish guide pool	ワカサギ	Pond Smelt	22 letters	Guide name
+guide_fish	fish guide pool	ブラックバス	Black Bass	22 letters	Guide name
+guide_fish	fish guide pool	ウグイ	Dace	22 letters	Guide name
+guide_fish	fish guide pool	コイ	Carp	22 letters	Guide name
+guide_fish	fish guide pool	ドンコ	Dark Sleeper	22 letters	Guide name
+guide_fish	fish guide pool	オイカワ	Pale Chub	22 letters	Guide name
+guide_fish	fish guide pool	モツゴ	Topmouth Gudgeon	22 letters	Guide name
+guide_fish	fish guide pool	イトモロコ	Slender Gudgeon	22 letters	Guide name
+guide_fish	fish guide pool	ギギ	Bagrid Catfish	22 letters	Guide name
+guide_fish	fish guide pool	サクラマス	Masu Salmon	22 letters	Guide name
+guide_fish	fish guide pool	コクレン	Bighead Carp	22 letters	Guide name
+guide_fish	fish guide pool	ハクレン	Silver Carp	22 letters	Guide name
+guide_fish	fish guide pool	ムギツク	Striped Shiner	22 letters	Guide name
+guide_fish	fish guide pool	ホンモロコ	Willow Gudgeon	22 letters	Guide name
+guide_fish	fish guide pool	ヤマノカミ	Roughskin Sculpin	22 letters	Guide name
+guide_fish	fish guide pool	ドジョウ	Loach	22 letters	Guide name
+guide_fish	fish guide pool	タモロコ	Field Gudgeon	22 letters	Guide name
+guide_fish	fish guide pool	カワムツ	Dark Chub	22 letters	Guide name
+guide_fish	fish guide pool	キンブナ	Gold Crucian Carp	22 letters	Guide name
+guide_fish	fish guide pool	フナ	Crucian Carp	22 letters	Guide name
+guide_fish	fish guide pool	アカザ	Torrent Catfish	22 letters	Guide name
+guide_fish	fish guide pool	メダカ	Ricefish	22 letters	Guide name
+guide_fish	fish guide pool	ブルーギル	Bluegill	22 letters	Guide name
+guide_fish	fish guide pool	オヤニラミ	Aucha Perch	22 letters	Guide name
+guide_fish	fish guide pool	ハリヨ	Threespine Stickleback	22 letters	Guide name
+guide_fish	fish guide pool	トミヨ	Ninespine Stickleback	22 letters	Guide name
+guide_fish	fish guide pool	タイワンドジョウ	Taiwan Snakehead	22 letters	Guide name
+guide_fish	fish guide pool	ヘラブナ	White Crucian Carp	22 letters	Guide name
+guide_fish	fish guide pool	ナマズ	Catfish	22 letters	Guide name
+guide_fish	fish guide pool	サヨリ	Halfbeak	22 letters	Guide name
+guide_fish	fish guide pool	ハス	Three-lips	22 letters	Guide name
+guide_fish	fish guide pool	ワタカ	Lakeweed Chub	22 letters	Guide name
+guide_fish	fish guide pool	カマツカ	Pike Gudgeon	22 letters	Guide name
+guide_fish	fish guide pool	ツチフキ	False Gudgeon	22 letters	Guide name
+guide_fish	fish guide pool	シマドジョウ	Spined Loach	22 letters	Guide name
+guide_fish	fish guide pool	カムルチー	Northern Snakehead	22 letters	Guide name
+guide_fish	fish guide pool	ヒガイ	Higai	22 letters	Guide name
+guide_fish	fish guide pool	ソウギョ	Grass Carp	22 letters	Guide name
+guide_fish	fish guide pool	ニゴイ	Barbel Steed	22 letters	Guide name
+guide_fish	fish guide pool	メゴチ	Flathead	22 letters	Guide name
+guide_fish	fish guide pool	マルタ	Pacific Redfin	22 letters	Guide name
+guide_fish	fish guide pool	ハゼ	Goby	22 letters	Guide name
+guide_fish	fish guide pool	ボラ	Mullet	22 letters	Guide name
+guide_fish	fish guide pool	スズキ	Sea Bass	22 letters	Guide name
+guide_use	fish guide pool	塩焼き	Salt-grilled	16 letters	Guide note
+guide_use	fish guide pool	美味	Tasty	16 letters	Guide note
+guide_use	fish guide pool	鑑賞用	Ornamental	16 letters	Guide note
+guide_use	fish guide pool	みそ汁絶品	Great miso soup	16 letters	Guide note
+guide_use	fish guide pool	まずい	Tastes bad	16 letters	Guide note
+guide_use	fish guide pool	刺身	Sashimi	16 letters	Guide note
+guide_use	fish guide pool	バター焼き	Butter-fried	16 letters	Guide note
+guide_use	fish guide pool	フライ	Breaded & fried	16 letters	Guide note
+guide_use	fish guide pool	スポーツ用	For sport	16 letters	Guide note
+guide_use	fish guide pool	味噌田楽	Miso dengaku	16 letters	Guide note
+guide_use	fish guide pool	コイこく	Carp soup	16 letters	Guide note
+guide_use	fish guide pool	甘煮つけ	Sweet stew	16 letters	Guide note
+guide_use	fish guide pool	白焼き	Plain-grilled	16 letters	Guide note
+guide_use	fish guide pool	つくだに	Tsukudani	16 letters	Guide note
+guide_use	fish guide pool	煮つけ	Simmered	16 letters	Guide note
+guide_use	fish guide pool	つけやき	Tsukeyaki	16 letters	Guide note
+guide_use	fish guide pool	みそ汁	Miso soup	16 letters	Guide note
+guide_use	fish guide pool	からあげ	Fried	16 letters	Guide note
+guide_use	fish guide pool	煮びたし	Nibitashi	16 letters	Guide note
+guide_use	fish guide pool	食べない	Not eaten	16 letters	Guide note
+guide_use	fish guide pool	あらい	Arai	16 letters	Guide note
+guide_use	fish guide pool	蒲焼き	Kabayaki	16 letters	Guide note
+guide_use	fish guide pool	吸物	Soup	16 letters	Guide note
+guide_use	fish guide pool	なれずし	Narezushi	16 letters	Guide note
+guide_use	fish guide pool	産卵期美味	Best at spawning	16 letters	Guide note
+guide_use	fish guide pool	天ぷら	Tempura	16 letters	Guide note
+guide_use	fish guide pool	カラスミ	Bottarga	16 letters	Guide note
+guide_use	fish guide pool	夏のあらい	Summer arai	16 letters	Guide note
+guide_use	fish guide pool	極めて美味	Delicious!	16 letters	Guide note
+guide_use	fish guide pool	くんせい	Smoked	16 letters	Guide note
+guide_use	fish guide pool	すし	Sushi	16 letters	Guide note
+guide_use	fish guide pool	甘露煮	Candied	16 letters	Guide note
+guide_use	fish guide pool	酢のもの	Vinegared	16 letters	Guide note
+guide_label	fish guide pool	長　さ　　　　Ｃｍ	Length            cm	22 letters	Guide label
+guide_label	fish guide pool	釣　果　　　　　匹	Caught	22 letters	Guide label
+guide_label	fish guide pool	利　用	Use	22 letters	Guide label
+guide_label	fish guide pool	戻る	Back	22 letters	Guide label
+guide_label	fish guide pool	続く	Next	22 letters	Guide label
+guide_label	fish guide pool	終り	End	22 letters	Guide label
+guide_area	fish guide pool	渓流	Glen		Area heading
+guide_area	fish guide pool	上流	High		Area heading
+guide_area	fish guide pool	中流	Mid		Area heading
+guide_area	fish guide pool	下流	Low		Area heading
+guide_area	fish guide pool	河口	Bay		Area heading
+catch_name	sector 990	イモリ	Newt		Also uses the guide names
+catch_name	sector 990	カエル	Frog		Also uses the guide names
+catch_name	sector 990	モロコ	Slender Gudgeon		Also uses the guide names
+catch_name	sector 990	カナヘビ	Grass Lizard		Also uses the guide names
+catch_name	sector 990	カメ	Turtle		Also uses the guide names
+catch_name	sector 990	テナガエビ	River Prawn		Also uses the guide names
+catch_name	sector 990	ヘビ	Snake		Also uses the guide names
+catch_name	sector 990	カワノヌシ	River King		Also uses the guide names
+animal_00	main $C89F	あかねずみ	Field Mouse	shared table	Name inserted by {B1}
+animal_01	main $C89F	のうさぎ	Hare	shared table	Name inserted by {B1}
+animal_02	main $C89F	もぐら	Mole	shared table	Name inserted by {B1}
+animal_03	main $C89F	やまこうもり	Mountain Bat	shared table	Name inserted by {B1}
+animal_04	main $C89F	ふくろう	Owl	shared table	Name inserted by {B1}
+animal_05	main $C89F	てん	Marten	shared table	Name inserted by {B1}
+animal_06	main $C89F	からす	Crow	shared table	Name inserted by {B1}
+animal_07	main $C89F	きつね	Fox	shared table	Name inserted by {B1}
+animal_08	main $C89F	ももんが	Flying Squirrel	shared table	Name inserted by {B1}
+animal_09	main $C89F	たぬき	Tanuki	shared table	Name inserted by {B1}
+animal_10	main $C89F	いたち	Weasel	shared table	Name inserted by {B1}
+animal_11	main $C89F	わし	Eagle	shared table	Name inserted by {B1}
+animal_12	main $C89F	あおだいしょう	Rat Snake	shared table	Name inserted by {B1}
+animal_13	main $C89F	しまへび	Striped Snake	shared table	Name inserted by {B1}
+animal_14	main $C89F	かもしか	Serow	shared table	Name inserted by {B1}
+animal_15	main $C89F	まむし	Viper	shared table	Name inserted by {B1}
+animal_16	main $C89F	おおじか	Deer	shared table	Name inserted by {B1}
+animal_17	main $C89F	やまざる	Macaque	shared table	Name inserted by {B1}
+animal_18	main $C89F	やまねこ	Wildcat	shared table	Name inserted by {B1}
+animal_19	main $C89F	あなぐま	Badger	shared table	Name inserted by {B1}
+animal_20	main $C89F	いのしし	Boar	shared table	Name inserted by {B1}
+animal_21	main $C89F	ひぐま	Brown Bear	shared table	Name inserted by {B1}
+animal_22	main $C89F	さそり	Scorpion	shared table	Name inserted by {B1}
+animal_23	main $C89F	つきのわぐま	Moon Bear	shared table	Name inserted by {B1}
+animal_24	main $C89F	どくぐも	Venomous Spider	shared table	Name inserted by {B1}

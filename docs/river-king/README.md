@@ -27,9 +27,9 @@ In the viewer, search for a Japanese name, English name or source ID. Open a res
 | ヤマメ / サクラマス | **Masu Trout / Masu Salmon** | Keep the resident and sea-run entries distinguishable. Likewise アマゴ / サツキマス are Red-Spotted Trout / Red-Spotted Salmon. |
 | ヤマノカミ / 山の神 | **Roughskin Sculpin / Mountain God** | The same sounds name a catch and a speaker. Check the category. |
 | メジナ / グレ | **Largescale Blackfish / Blackfish Hook** | Use Blackfish in a tight slot. Search for Opaleye in the hint, catch, map and hook together. |
-| モロコ | **Gudgeon** in the CD river, **Longtooth Grouper** at sea | The two sea games link the latter to クエ in an alternate-name field. Keep the alternate name **Kue** there. |
+| モロコ | **Slender Gudgeon** in the CD river, **Longtooth Grouper** at sea | The CD guide records it under イトモロコ. The two sea games link it to クエ in an alternate-name field. Keep the alternate name **Kue** there. |
 | 川のぬし | **River King**, except **Guardian** in the Kawa 3 quest | The first game's manual also uses Guardian Fish. Kawa 4 has River King, Sea King and King of Kings. Preserve the published title. |
-| びく / クーラー | **Creel / Cooler** | The first English game uses Pail. The CD menu needs Bag. |
+| びく / クーラー | **Creel / Cooler** | The first English game uses Pail. The CD menu now fits Creel. |
 | つりメモ / 釣りノート | **Fishing Memo / Fishing Note** | Short labels may use Fish Memo and Fish Note. Match the screen title, help and completion text. |
 | うおっち | **Raise Mode** | Revisit the old Uocchi logo, menu, options and exit prompt together. |
 | 寄せエサ / コマセ | **Ground Bait / Scatter Bait** in Kawa 4 | The second English game sells both. The standalone attractant in other games can be Chum. |
