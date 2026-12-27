@@ -1,5 +1,14 @@
-# English table for the patched ROM (font from tools/knt_font.py). FE = space, FF = end of line,
-# 1A inside an English line = row break.
+; English dialogue and menu tiles. 1A advances to the second row.
+; Multi-byte words in menus must be matched before single letters.
+5A5B5C5D5E5F=Stream Bug
+646566515253=Paste Bait
+67686A575859=Earthworm
+6B6C6D575859=Bloodworm
+5455566E6F74=King Hook
+545556515253=King Bait
+1E767778797A7B7C7D=Sweet Potato
+0D387E7F=Creel
+0A=*
 00=0
 01=1
 02=2
@@ -79,6 +88,20 @@
 4F=≤
 50=+
 1A=<row>
-FF=<end>
 75=¥
 FE= 
+A0=<A0>
+B0=<B0>
+B1=<B1>
+B2=<B2>
+B3=<B3>
+C0=<C0>
+C1=<C1>
+C2=<C2>
+C3=<C3>
+C5=<C5>
+F0=<F0>
+F1=<F1>
+F2=<F2>
+F3=<F3>
+/FF=<end>

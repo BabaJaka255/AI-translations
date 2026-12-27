@@ -94,31 +94,40 @@ def _run_len(data: bytes, i: int) -> int:
 MIRROR = 16  # past the end of the source, runs this long that repeat the source become SourceCopy
 
 
-def _mirror_len(src: bytes, dst: bytes, i: int) -> int:
-    """Length of dst[i:] matching src at i mod len(src) (only past the end of src)."""
-    L = len(src)
-    if i < L or not L:
+def _copy_len(src: bytes, dst: bytes, i: int, shift: int) -> int:
+    """Length of an in-bounds source match at target offset i."""
+    if i < shift or not src:
         return 0
     j = i
-    while j < len(dst) and dst[j] == src[j % L]:
+    while j < min(len(dst), shift + len(src)) and dst[j] == src[j - shift]:
         j += 1
     return j - i
 
 
-def bps_create(src: bytes, dst: bytes, metadata: str = "") -> bytes:
+def bps_create(src: bytes, dst: bytes, metadata: str = "", *, source_shift: int | None = None) -> bytes:
     """Linear BPS: SourceRead where bytes match in place, TargetRead otherwise,
     TargetCopy for long runs of one byte, and SourceCopy where an expanded ROM's
     new space repeats the source (mirror copies). Good for translations, where
-    most data stays put, and for expanded ROMs."""
+    most data stays put, and for expanded ROMs. Set source_shift to the
+    number of inserted bytes when an original region moves in the target."""
+    if source_shift is not None and source_shift <= 0:
+        raise ValueError("source_shift must be positive")
+
+    def shift_at(i):
+        if source_shift is not None:
+            return source_shift
+        return max(1, i // len(src)) * len(src) if src else 0
+
     meta = metadata.encode()
     out = bytearray(b"BPS1") + _vlq(len(src)) + _vlq(len(dst)) + _vlq(len(meta)) + meta
     i, n = 0, len(dst)
     dst_rel = src_rel = 0
     while i < n:
         start = i
-        m = _mirror_len(src, dst, i)
+        shift = shift_at(i)
+        m = _copy_len(src, dst, i, shift)
         if m >= MIRROR:
-            sp = i % len(src)
+            sp = i - shift
             d = sp - src_rel
             out += _vlq(((m - 1) << 2) | 2) + _vlq((abs(d) << 1) | (d < 0))  # SourceCopy
             src_rel = sp + m
@@ -134,7 +143,7 @@ def bps_create(src: bytes, dst: bytes, metadata: str = "") -> bytes:
             while i < n:
                 if i < len(src) and src[i:i + 4] == dst[i:i + 4] and i + 4 <= min(n, len(src)):
                     break
-                if i >= len(src) and _mirror_len(src, dst, i) >= MIRROR:
+                if _copy_len(src, dst, i, shift_at(i)) >= MIRROR:
                     break
                 run = _run_len(dst, i)
                 if run >= RUN and not (i < len(src) and src[i] == dst[i]):

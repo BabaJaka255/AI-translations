@@ -1,11 +1,11 @@
 ; Kawa no Nushi Tsuri (FC) English menus, bank 13 ($A000 window), free space at $B985.
 ;
 ; The food and item windows become one-column lists (one name per row, rows 1-10,
-; 9 letters each), so the shared menu cursor steps 8 px there and ignores left/right.
+; 9 tiles each), so the shared menu cursor steps 8 px there and ignores left/right.
 ; Shop windows put each name on the upper row of its pair with the price below it,
 ; so the shop cursor starts one row higher.  Everything else keeps the original logic.
 
-MODE    = $079E          ; command index: 0 bait, 1 gear, 2 talk, $10 eat, $11 bag, $12 items
+MODE    = $079E          ; command index: 0 bait, 1 gear, 2 talk, $10 eat, $11 creel, $12 items
 BATEAT  = $0757          ; nonzero while eating in battle (food window)
 TALKTO  = $07A4          ; $0C = shopkeeper
 IDX     = $07BE
@@ -155,3 +155,12 @@ LISTSLOT: .byte $0E, $1A, $26, $32, $3E, $4A, $56, $62, $6E, $7A, $7A
 NAMES:  .res 13*9, $FE     ; filled by knt_build.py
 RODS:   .res 4*10, $72     ; filled by knt_build.py
 ITEMTITLE: .res 6, $72     ; title cols 3-8 of the item window
+
+; The HP sprites now remain visible with the food list open. Refresh them
+; after the game stores the healed HP, before printing the recovery text.
+HEALED:
+        jsr $C085
+        jmp $A4B9
+FULL_HP:
+        jsr $C085
+        jmp $A4DC

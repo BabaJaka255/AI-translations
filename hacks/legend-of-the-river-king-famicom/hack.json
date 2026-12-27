@@ -3,13 +3,13 @@
   "name": "Legend of the River King (Famicom)",
   "platform": "Famicom",
   "type": "translation",
-  "version": "1.0.1",
-  "summary": "Complete English translation of the first River King game, Kawa no Nushi Tsuri, with two-row text, rebuilt menus and a new title logo.",
+  "version": "1.1",
+  "summary": "English translation of the first River King game, with two-row dialogue, expanded tackle names, a new title logo and fixes for quest catches and high-level EXP.",
   "base": {"name": "Kawa no Nushi Tsuri (Japan).nes", "size": 262160, "crc32": "4F5C3D34", "sha1": "8ad15b4d26610d164f19754e15f9afb8c1804796", "header": true},
-  "patches": [{"file": "patches/KawaNoNushiTsuri_FC_EN_v1.0.1.bps", "format": "bps", "result_crc32": "2F987893", "result_sha1": "e8d9d7f1e2ad2baed218ec7b4eb83bec6286d4ee"}],
+  "patches": [{"file": "patches/KawaNoNushiTsuri_FC_EN_v1.1.bps", "format": "bps", "result_crc32": "ADDB1A97", "result_sha1": "2b71f2c865926ca2ce2b4a6238124aa81b61bb92"}],
   "tested_on": "emulator",
   "source": "verified",
   "devlog": true,
   "ai_assisted": true,
-  "updated": "2026-12-23"
+  "updated": "2026-12-27"
 }

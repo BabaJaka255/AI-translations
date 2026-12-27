@@ -2,7 +2,9 @@
 
 [Shared glossary](README.md) · [Evidence](SOURCES.md) · [Game rules](usage.tsv) · [Map abbreviations](map_names.tsv)
 
-The starting point is the set of patches at `c572bf0`. This snapshot records terminology proposals and one separate map-rendering defect. No translation, graphics, patch, or version has been changed.
+The table and initial checks below record the patches at `c572bf0`. They preserve the original terminology proposals and one separate map-rendering defect. Regenerate the review TSV to see the current state.
+
+**Famicom v1.1 follow-up.** All 59 catches and 22 opponents now use the preferred terms. The six FC review flags in the initial table are resolved. See the [Famicom glossary](../../hacks/legend-of-the-river-king-famicom/docs/glossary.md) for the two sticklebacks, the coastal メゴチ and the short menu labels.
 
 ## What the reference games cover
 
