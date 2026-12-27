@@ -31,6 +31,8 @@ Known issues:
 - The staff roll names written in kanji only have best-guess readings (listed in DEVLOG.md).
 
 ## Build on this
+For new translation work, see the [shared River King glossary](../../docs/river-king/README.md) (TI). The guide separates current patch labels from recommendations.
+
 - [src/BUILD.md](src/BUILD.md): how to rebuild the patch from your own copy of the game. A fresh copy of this folder plus the original disc rebuilt the published patch **byte for byte**.
 - [docs/ENGINE_NOTES.md](docs/ENGINE_NOTES.md): how the game stores its text, fonts and graphics, with addresses, every hook and the RAM variables found.
 - [src/script/script.tsv](src/script/script.tsv): the whole script, Japanese next to English, one row per string.

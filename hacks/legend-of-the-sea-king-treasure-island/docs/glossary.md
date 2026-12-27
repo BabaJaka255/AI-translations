@@ -1,5 +1,7 @@
 # Umi no Nushi Tsuri: Takarajima ni Mukatte (PS1) - glossary
 
+This file records the local release choices. For new work, compare the [shared glossary](../../../docs/river-king/README.md) and [game rules](../../../docs/river-king/usage.tsv).
+
 Follows the series glossary (series_glossary.md). Fish, bait, gear, food, item and creature names come
 from our Super Legend of the Sea King (SFC) patch (`../../super-legend-of-the-sea-king/src/script/`): same developer, same data.
 Title Case in menus and lists, lower case in running text. Money in yen. Counters 尾 匹 才 本 dropped.

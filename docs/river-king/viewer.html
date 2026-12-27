@@ -1,0 +1,379 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>River King glossary</title>
+<style>
+:root{--ink:#153832;--muted:#546967;--line:#d5dfd8;--paper:#fffef9;--sea:#075e56;--deep:#0b3936;--amber:#914016;--pale:#e1f1e8}
+*{box-sizing:border-box}
+body{font:15px/1.48 "Segoe UI","Yu Gothic UI",system-ui,sans-serif;color:var(--ink);background:#f3f4ee;margin:0}
+.wrap{width:min(1220px,92%);margin:0 auto}
+header{background:var(--deep);color:#fffdf2}
+header .wrap{position:relative;padding:28px 0 34px;isolation:isolate}
+h1,h2,p{margin:0}
+h1{font:normal clamp(35px,4.6vw,60px)/1.13 Georgia,serif;letter-spacing:-.035em;margin:6px 0 10px}
+.kicker{font-weight:650;font-size:11px;line-height:1.4;letter-spacing:.18em;text-transform:uppercase;color:#b6d6bd}
+.totals{color:#e0e9de;font-size:15px;font-variant-numeric:tabular-nums}
+.fish{position:absolute;top:8%;right:0;width:min(36%,410px);height:84%;z-index:-1;color:#a5d3bd}
+button,select,input{font:inherit;color:inherit;min-width:0}
+button,select,summary{cursor:pointer}
+button,input,select,.box{background:var(--paper);border:1px solid #a9bdb4;border-radius:7px}
+input,select{padding:9px 11px;min-height:45px;width:100%}
+button{padding:6px 12px}
+button:hover,select:hover{border-color:#32776d;background:#f3f9f2}
+button:disabled{opacity:.42;cursor:default}
+button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid #d18431;outline-offset:3px}
+.toolbar{margin-top:-12px;position:relative;border-color:#d3ded5;padding:18px 21px 16px;box-shadow:0 4px 14px #153b3510}
+.filters{display:grid;gap:16px;grid-template-columns:1.6fr 1fr .8fr .82fr}
+label span,.small,.heads{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+label span{display:block;margin:0 0 5px}
+.query{position:relative}
+.query input{padding-left:40px;background:#f5f8f3}
+.query svg{position:absolute;bottom:12px;left:13px}
+.suggest{display:flex;align-items:center;gap:8px;margin-top:13px;flex-wrap:wrap;font-size:13px;color:var(--muted)}
+.suggest button{padding:3px 11px;border:1px solid #d1e1d7;color:var(--sea);background:#f3f8f1;border-radius:19px}
+.suggest button:hover{border-color:var(--sea)}
+#reset{margin-left:auto;background:transparent;border-color:transparent;text-decoration:underline;text-underline-offset:3px}
+#reset:hover{color:var(--ink)}
+.help{margin:15px 0 0;color:var(--muted);font-size:14px}
+.help summary{width:fit-content;color:var(--sea);font-weight:600}
+.help[open]{background:#e7efe6;border-radius:8px;padding:14px 18px}
+.help p{margin-top:7px;max-width:100ch}
+.help strong{color:var(--ink)}
+.controls,.pages{display:flex;align-items:center;justify-content:space-between;gap:11px;flex-wrap:wrap}
+.controls{margin:18px 0 13px}
+.controls p{font-size:14px;color:var(--muted)}
+#count{font-weight:700;font-size:17px;color:var(--ink)}
+#order{font-size:13px;min-height:32px;width:auto;padding-block:4px}
+#notice{margin:8px 0;font-size:14px;color:#704318}
+#notice:empty{display:none}
+.heads,.row{display:grid;grid-template-columns:1fr 1.25fr 1fr 18px;gap:19px;align-items:start}
+.heads{padding:0 20px 7px}
+article,.term{min-width:0}
+.entry{background:var(--paper);border:1px solid var(--line);border-radius:10px;overflow:hidden;margin-bottom:10px}
+.entry[open]{border-color:#75a194;box-shadow:0 5px 16px #153b350d}
+.row{list-style:none;padding:16px 20px}
+.row::-webkit-details-marker{display:none}
+.row:hover{background:#fafcf6}
+.row:focus-visible{outline-offset:-4px}
+[open]>.row{background:#f5f9f1}
+.caret{display:block;margin:11px 0 0 2px;width:9px;height:9px;border-right:2px solid #47756c;border-bottom:2px solid #47756c;transform:rotate(-45deg)}
+[open]>.row .caret{transform:rotate(45deg)}
+.title{display:block;font:600 22px/1.22 Georgia,serif;letter-spacing:-.02em;overflow-wrap:anywhere}
+.jp{font-weight:500;font-size:16px;letter-spacing:.03em;margin-right:8px}
+.meta{display:flex;gap:7px;flex-wrap:wrap;align-items:center;margin-top:6px}
+.tag,.code,.state{display:inline-block;white-space:nowrap;font-size:11px;line-height:1.6;padding:1px 7px;border-radius:4px;letter-spacing:.02em;font-weight:600}
+.tag{color:var(--sea);background:var(--pale)}
+.source,.here{display:flex;gap:6px 7px;flex-wrap:wrap;align-items:baseline;margin:2px 0 4px;font-size:14px;overflow-wrap:anywhere}
+.code{background:#e4eeea;color:#295e54}
+.code.proto{background:#eee6f5;color:#694080}
+.code.book{background:#f8ecd5;color:#705927}
+.orig{font-weight:600}
+.here{font-size:14px}
+.here .codes{color:var(--muted);font-size:12px}
+.state.preferred,.state.alternative{background:#e3f1e5;color:#28633f}
+.state.alternative{background:#e8eef8;color:#425778}
+.state.review{background:#fbe8d7;color:var(--amber)}
+.muted,.origin,.alt{font-size:13px;color:var(--muted)}
+.alt{display:block;margin-top:6px}
+.cut{font-size:12px;color:var(--sea);font-weight:600}
+.detail{padding:0 20px 17px;border-top:1px solid var(--line)}
+.detail>p{max-width:100ch;margin-top:14px}
+.guide{padding:10px 13px;border-left:3px solid #4a9084;background:#edf4ec}
+.detail h2{font-size:13px;text-transform:uppercase;letter-spacing:.09em;margin:21px 0 7px;color:var(--sea)}
+.detail li{margin:.3em 0}
+.detail ul{margin:0;padding-left:20px}
+.evidence{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.evidence>div{min-width:0}
+.fact{border-top:1px solid var(--line);padding:9px 0;overflow-wrap:anywhere;font-size:14px}
+.fact .muted{display:block;margin-top:4px}
+.fact .state{margin-left:5px}
+code{font:12px/1.45 Consolas,monospace;color:#516763;overflow-wrap:anywhere}
+#empty{margin:15px 0;padding:28px}
+#empty p{margin-top:5px}
+.pages{font-size:14px;margin-top:18px}
+footer{border-top:1px solid var(--line);margin:25px 0 35px;padding-top:14px;color:var(--muted);font-size:13px}
+@media(max-width:980px){
+.filters{grid-template-columns:1fr 1fr;gap:12px}
+.row,.heads{gap:10px;grid-template-columns:1fr 1fr .9fr 13px}
+.fish{width:31%}
+}
+@media(max-width:710px){
+.fish{display:none}
+.wrap{width:93%}
+h1{font-size:39px}
+.kicker{font-size:10px}
+.totals{font-size:13px}
+.toolbar{padding:14px 12px}
+.query,.game{grid-column:1/-1}
+.suggest{gap:6px}
+.suggest button{font-size:12px;padding-inline:8px}
+.heads{display:none}
+.row{grid-template-columns:minmax(0,1fr) 16px;padding:14px}
+.row .term,.row .refs,.row .uses{grid-column:1}
+.caret{grid-area:1 / 2}
+.refs,.uses{border-top:1px solid var(--line);padding-top:6px}
+.refs::before,.uses::before{display:block;color:var(--muted);font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;margin-bottom:4px}
+.refs::before{content:"English sources"}
+.uses::before{content:"Patch text"}
+.evidence{display:block}
+.detail{padding-inline:14px}
+.controls{gap:6px}
+#order{font-size:12px;max-width:155px}
+}
+@media(max-width:440px){.suggest [data-query="Opaleye"]{display:none}}
+@media(max-width:390px){.filters{grid-template-columns:100%}.suggest>span{display:none}.pages{gap:4px}.pages button{padding-inline:8px}}
+@media print{header{background:transparent;color:#000}header .totals{color:#444}.toolbar,.pages,.help,.fish,.kicker,#order{display:none}.entry{break-inside:avoid}.wrap{width:100%}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<div class="kicker">Nushi Tsuri &nbsp; / &nbsp; English localization</div>
+<h1>River King glossary</h1>
+<p class="totals" id="totals"></p>
+<svg class="fish" viewBox="0 0 410 140" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+ <g opacity=".35"><path d="M4 98q22-7 60-5m-23 16q33-7 97-2t124 0m-156 13q58 4 138-1t146-5M222 91q56 11 159 3M27 34q40 6 80 0m186 4q60-4 94 0M8 74q37-4 71-1"/><ellipse cx="66" cy="42" rx="49" ry="6"/><ellipse cx="66" cy="42" rx="25" ry="3"/></g>
+ <g stroke-width="1.9" transform="rotate(-8 222 73)">
+ <path d="M79 69Q120 38 196 42Q241 44 299 66Q323 73 360 41Q353 57 346 73Q354 90 356 102Q326 81 301 82Q226 99 172 98Q117 99 83 79L99 75L79 69Z"/>
+ <path d="M156 44Q184 26 213 25L217 44M239 94Q258 107 265 104L257 90M194 97Q204 109 213 111L207 97M124 54Q143 73 124 93M132 79L167 76Q150 94 132 83M145 68Q236 55 303 74M107 75L116 74"/>
+ <path d="M161 43L181 34M181 41L197 29M195 42L209 30M332 71L351 53M335 75L345 75M333 78L350 94" stroke-width="1"/>
+ <circle cx="107" cy="63" r="4"/><circle cx="107" cy="63" r="1" fill="currentColor"/>
+ <g fill="currentColor" stroke="none"><circle cx="145" cy="57" r="2"/><circle cx="164" cy="51" r="2"/><circle cx="172" cy="60" r="2.2"/><circle cx="191" cy="53" r="2.7"/><circle cx="210" cy="57" r="2"/><circle cx="230" cy="56" r="2"/><circle cx="248" cy="61" r="1.7"/><circle cx="266" cy="66" r="1.6"/><circle cx="179" cy="73" r="2"/><circle cx="203" cy="78" r="1.7"/><circle cx="225" cy="72" r="1.8"/><circle cx="243" cy="79" r="1.4"/><circle cx="271" cy="76" r="1.4"/></g>
+ </g>
+</svg>
+</div></header>
+<main class="wrap">
+<div class="box toolbar" role="search">
+<div class="filters">
+<label class="query"><span>Search the glossary</span><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><circle cx="8" cy="8" r="6" stroke="#40756a" stroke-width="1.8" fill="none"/><path d="M12.5 12.5l5 5" stroke="#40756a" stroke-width="2"/></svg><input id="q" type="search" placeholder="Japanese, English or string ID" autocomplete="off" spellcheck="false"></label>
+<label class="game"><span>Project</span><select id="game"><option value="">All projects</option></select></label>
+<label><span>Category</span><select id="group"><option value="">All categories</option></select></label>
+<label><span>Show</span><select id="view">
+<option value="">All entries</option><option value="review">For review</option><option value="local">Game rules</option><option value="multiple">Multiple sources</option><option value="maps">Map labels</option><option value="changed">Changed map tags</option><option value="R1">GBC 1</option><option value="R2">GBC 2</option><option value="SEA">Sea prototype</option><option value="DS">Mystic Valley</option><option value="GB">GB manual</option><option value="unpaired">No English source</option>
+</select></label>
+</div>
+<div class="suggest"><span>Try</span>
+<button data-query="アユ" lang="ja">アユ</button><button data-query="Guardian">Guardian</button><button data-query="B.Trout">B.Trout</button><button data-query="モロコ" lang="ja">モロコ</button><button data-query="Opaleye">Opaleye</button><button id="reset">Reset</button>
+</div>
+</div>
+<details class="help"><summary>How to read the glossary</summary>
+<p><strong>Open a row</strong> to see the source labels, file offsets and individual patch locations. Choose a project to show its local wording first. A game rule takes priority over the series default. Aliases and short slots have separate roles.</p>
+<p><strong>GBC 1</strong> is Legend of the River King GBC (Kawa 3). <strong>GBC 2</strong> is Legend of the River King 2 (Kawa 4). <strong>Mystic Valley</strong> is the US Nintendo DS game. The <strong>Sea King prototype</strong> is unreleased. The <strong>GB manual</strong> is the first US Game Boy booklet.</p>
+<p>Handheld table labels are paired by slot. DS labels are paired by record ID, image name and data. English message excerpts and manual labels use editorial Japanese keys. File offsets are hexadecimal. DS offsets point to the 56-byte records. All slots start at zero.</p>
+<p><strong>For review</strong> means the current label differs from the preferred form and its alternatives. Check the local meaning and the actual game font before editing. Width, art, quest text and gameplay need separate checks. A match checks wording only.</p>
+<p>Map labels show the existing tag and a proposed replacement. Cell counts apply to the two Super Famicom games. River King 64 counts pixels and omits the Big prefix. A width check covers only that map font.</p>
+<p>Entries carried over from one project are marked in the details. Tsuri Tarou, Fune Tarou and Iso Tsuri are included for comparison. Their local style takes priority.</p>
+</details>
+<div class="controls" id="results">
+<p aria-live="polite"><span id="count"></span> <span id="range"></span></p>
+<select id="order" aria-label="Sort results"><option value="rank">Highlights first</option><option value="en">English A–Z</option><option value="ja">Japanese order</option><option value="count">Most occurrences</option></select>
+</div>
+<p id="notice"></p>
+<div class="heads" aria-hidden="true"><span>Recommended wording</span><span>English sources</span><span>Current patch text</span></div>
+<section id="list" aria-label="Matching terms"></section>
+<noscript>Enable local JavaScript to search these entries, or read the TSV files in the repository.</noscript>
+<div class="box" id="empty" hidden><strong>No entries match those filters.</strong><p>Check the spelling or reset to search every project.</p></div>
+<nav class="pages" aria-label="Results pages"><button id="prev">← Previous</button><span id="page"></span><button id="next">Next →</button></nav>
+<footer>Offline edition &nbsp;·&nbsp; Covers selected name and menu tables. All data is embedded in this file. No game files are needed.</footer>
+</main>
+<script type="application/json" id="data">@@CATALOG@@</script>
+<script>
+"use strict";
+const $ = id => document.getElementById(id);
+const {terms,projects,related,sources,groups} = JSON.parse($("data").textContent);
+const html = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const fold = s => s.normalize("NFKC").toLowerCase().replace(/\s/g,"").replace(/[ぁ-ゖ]/g,c=>String.fromCharCode(c.charCodeAt(0)+96));
+const unique = xs => [...new Set(xs)];
+const number = n => n.toLocaleString("en-US");
+const chip = (txt,css="code") => '<span class="'+css+'">'+html(txt)+'</span>';
+const lang = jp => '<span lang="ja">'+html(jp)+'</span>';
+const line = (text,cls="muted") => '<span class="'+cls+'">'+text+'</span>';
+const desc = {Catch:"Catches",Enemy:"Wildlife",Place:"Places",Record:"Records",Tool:"Tools",Command:"Commands",Tank:"Fish tank",Bug:"Bugs",Shore:"Shore finds",Rod:"Rods",Fly:"Flies",Flower:"Plants",Hook:"Hooks",Style:"Fishing styles",Lure:"Lures",Speaker:"Speakers"};
+const state = {preferred:"Match",alternative:"Alternative",review:"Review"};
+const role = {label:"Label",alias:"Alias",map_short:"Map",fishery_short:"Fishery"};
+const highlights = ["アユ","川のぬし","メジナ","ハス","ホンモロコ","カワマス","イトモロコ","ニジマス","メゴチ","モロコ（海）","モロコ（川）","テナガエビ"];
+const priority = {R1:1,R2:2,SEA:3,DS:4};
+const order = Object.keys(projects).sort((a,b)=>projects[a].localeCompare(projects[b],"en"));
+const comparison = key => related.includes(key) ? " · advisory" : "";
+const projectTitle = g => projects[g] || sources[g] || g;
+for(const key of order) $("game").add(new Option(projects[key]+comparison(key),key));
+for(const key of groups) $("group").add(new Option(desc[key] || key,key));
+for(const t of terms){
+  t.words = unique([t.japanese,...t.aliases,t.preferred,...t.alternatives,
+    ...t.usage.flatMap(u=>[u.preferred,...u.alternatives]),
+    ...t.maps.flatMap(m=>[m.current,m.proposed,m.field,m.fishery]),
+    ...t.readings.concat(t.booklet).flatMap(r=>[r.label,r.japanese]),
+    ...t.occurrences.flatMap(a=>[a.english,a.japanese,a.location])].map(fold));
+  t.pin = t.group==="Catch" ? highlights.indexOf(t.japanese) : -1;
+  t.occurrences.sort((a,b)=>order.indexOf(a.game)-order.indexOf(b.game));
+  t.readings.sort((a,b)=>priority[a.source]-priority[b.source]);
+  t.refs = unique(t.readings.map(r=>r.source));
+  t.games = unique(t.occurrences.concat(t.usage).map(a=>a.game));
+}
+$("totals").textContent = number(terms.length)+" terms  ·  "+number(terms.filter(t=>t.group==="Catch").length)+" catch names  ·  "+number(terms.reduce((n,t)=>n+t.readings.length,0))+" game readings";
+let page=0, game="", filtered=[], perPage=18;
+const en = new Intl.Collator("en",{numeric:true,sensitivity:"base"});
+const ja = new Intl.Collator("ja",{numeric:true,sensitivity:"base"});
+function active(t){
+  return game ? t.occurrences.filter(a=>a.game===game) : t.occurrences;
+}
+function local(t,g,kind){
+  if(kind==="fishery_short") return {preferred:t.maps.find(m=>m.game===g).fishery};
+  if(kind==="map_short") return {preferred:t.maps.find(m=>m.game===g).proposed};
+  return t.usage.find(u=>u.game===g&&u.role===kind) || t.usage.find(u=>u.game===g&&u.role==="*") || t;
+}
+function effective(t){
+  if(!game) return t;
+  const uses=active(t);
+  return local(t,game,uses.length && uses.every(a=>a.role==="alias") ? "alias" : "label");
+}
+function keep(t,mode){
+  if(!mode) return true;
+  if(mode==="review") return active(t).some(a=>a.status==="review");
+  if(mode==="local") return t.usage.some(u=>!game||game===u.game);
+  if(mode==="maps"||mode==="changed") return t.maps.some(m=>(!game||m.game===game)&&(mode==="maps"||m.changed));
+  if(mode==="multiple") return t.refs.length>1;
+  if(mode==="GB") return t.booklet.length>0;
+  if(mode==="unpaired") return !t.refs.length && !t.booklet.length;
+  return t.refs.includes(mode);
+}
+function refresh(){
+  const q=fold($("q").value), group=$("group").value, view=$("view").value, sort=$("order").value;
+  game=$("game").value;
+  filtered = terms.filter(t=>(!game||t.games.includes(game)) && (!group||t.group===group) && keep(t,view)
+      && (!q||t.words.some(w=>w.includes(q))));
+  const rank = t => {
+    if(q) return (t.words.includes(q) ? 0 : t.words.some(w=>w.startsWith(q)) ? 100 : 200)+groups.indexOf(t.group);
+    return t.pin<0 ? 100+groups.indexOf(t.group) : t.pin;
+  };
+  filtered.sort((a,b)=>{
+    if(sort==="ja") return ja.compare(a.japanese,b.japanese);
+    if(sort==="rank"&&rank(a)!==rank(b)) return rank(a)-rank(b);
+    if(sort==="count"&&active(a).length!==active(b).length) return active(b).length-active(a).length;
+    return en.compare(effective(a).preferred,effective(b).preferred);
+  });
+  $("notice").textContent = [comparison(game) ? "Comparison only. This game keeps its own style." : "",
+    view==="review" ? "A difference is a review prompt. Check context and screen width before changing it." : "",
+    game && view!=="review" ? "Showing indexed labels and local rules for this project. Clear the project filter to search the entire glossary." : ""].filter(Boolean).join(" ");
+  page=0;
+  show();
+}
+function refs(t){
+  let result=[];
+  for(const key of t.refs){
+    const vals=[...new Map(t.readings.filter(r=>r.source===key).slice().reverse().map(r=>[fold(r.label),r.label])).values()].reverse();
+    result.push(line(chip(sources[key],key==="SEA"?"code proto":"code")+html(vals.join(" / ")),"source"));
+  }
+  if(t.booklet.length) result.push(line(chip("GB manual","code book")+html(unique(t.booklet.map(r=>r.label)).join(" / ")),"source"));
+  return result.join("") || line("No English reference indexed");
+}
+function uses(t){
+  const labels=new Map();
+  for(const a of active(t)){
+    const k=a.status+"|"+a.english;
+    if(!labels.has(k)) labels.set(k,{text:a.english,status:a.status,ids:[]});
+    labels.get(k).ids.push(a.game);
+  }
+  const current=[...labels.values()];
+  if(!current.length) return line("No patch label indexed");
+  let out=current.slice(0,4).map(item=>
+    line(line(html(item.text),"orig")+chip(state[item.status],"state "+item.status)+
+         line(html(unique(item.ids).join(" · ")+(item.ids.length>1?"  ×"+item.ids.length:"")),"codes"),"here")).join("");
+  if(current.length>4) out+=line("+"+(current.length-4)+" more labels","cut");
+  return out;
+}
+function entry(t,i){
+  const u=effective(t);
+  const badges=chip(desc[t.group]||t.group,"tag") +
+    (u!==t?chip(game+" rule","code book"):t.usage.length?chip("Local rules","code book"):"");
+  const alt=u.alternatives.length ? line("Also "+html(u.alternatives.join(" / ")),"alt") : "";
+  const mode=$("view").value;
+  const mapline = ["maps","changed"].includes(mode) ? t.maps.filter(m=>(!game||game===m.game)&&(mode==="maps"||m.changed)).map(m=>
+      line(m.game+" map · "+(m.changed?html(m.current)+" → ":"")+html(m.proposed)+" · "+m.width+"/"+m.limit+" "+m.unit,"alt")).join("") : "";
+  return '<article><details class="entry" data-index="'+i+'"><summary class="row">'+
+    line(line(html(u.preferred),"title")+line(line(lang(t.japanese),"jp")+badges,"meta")+alt+mapline,"term")+
+    line(refs(t),"refs")+line(uses(t),"uses")+'<span class="caret" aria-hidden="true"></span>'+
+    '</summary><div class="detail"></div></details></article>';
+}
+function facts(t){
+  let out="";
+  if(t.guidance) out+='<p class="guide">'+html(t.guidance)+'</p>';
+  const basis=t.basis==="Guide"?"Editorial decision":"Carried over from "+projectTitle(t.basis);
+  out+='<p class="origin">'+html(basis)+' · Series default <b>'+html(t.preferred)+'</b>';
+  if(t.aliases.length) out+=' · Also written '+t.aliases.map(lang).join(", ");
+  out+='</p>';
+  const rules=t.usage.filter(u=>!game||game===u.game);
+  if(rules.length) out+='<h2>Game rules</h2><ul>'+rules.map(u=>
+    '<li><b>'+html(projectTitle(u.game))+(u.role==="*"?"":" · "+html(role[u.role]))+
+    ' — '+html(u.preferred)+'</b>'+(u.alternatives.length ? ' ('+html(u.alternatives.join(" / "))+')':'')+
+    '. '+html(u.reason)+'</li>').join("")+'</ul>';
+  const maps=t.maps.filter(m=>!game||game===m.game);
+  if(maps.length) out+='<h2>Fishing Note map labels</h2><ul>'+maps.map(m=>
+    '<li>'+html(projectTitle(m.game))+' · '+(m.changed?html(m.current)+' → ':'')+'<b>'+html(m.proposed)+'</b> · '+m.width+'/'+m.limit+' '+html(m.unit)+
+    (m.field_limit?line('Name · '+html(m.field)+' ('+m.field.length+'/'+m.field_limit+' cells)'+(m.fishery?' · Fishery · '+html(m.fishery)+' ('+m.fishery.length+'/13 cells)':'')):"")+'</li>').join("")+'</ul>';
+  out+='<div class="evidence"><div><h2>English evidence</h2>';
+  for(const r of t.readings){
+    const message=r.table==="message";
+    const detail=message ? "Message excerpt · English 0x"+r.en_hex+" · JP key supplied by editor" :
+       r.table+" · slot "+r.slot+" · JP 0x"+r.jp_hex+" / EN 0x"+r.en_hex+(r.source==="DS"?" · record":"");
+    out+='<div class="fact">'+chip(sources[r.source],r.source==="SEA"?"code proto":"code")+
+      ' '+lang(r.japanese)+' → <b>'+html(r.label)+'</b>'+line(html(detail))+'</div>';
+  }
+  for(const b of t.booklet){
+    out+='<div class="fact">'+chip("GB manual","code book")+' <b>'+html(b.label)+'</b>'+
+      line('Printed page '+html(b.page)+' · JP key supplied by editor')+'</div>';
+  }
+  if(!t.readings.length&&!t.booklet.length) out+=line("No matched English release or manual term in this selection.");
+  out+='</div><div><h2>Patch locations</h2>';
+  const data=active(t);
+  for(const a of data){
+    const u=local(t,a.game,a.role);
+    out+='<div class="fact">'+chip(a.game)+' '+html(projectTitle(a.game))+html(comparison(a.game))+
+      ' · '+html(role[a.role])+'<br>'+lang(a.japanese)+' → <b>'+html(a.english)+'</b>'+
+      chip(state[a.status],"state "+a.status)+
+      (a.status==="review"?line("Check against "+html(u.preferred)):"")+
+      '<code>src/'+html(a.path)+' · '+html(a.location)+'</code></div>';
+  }
+  if(!data.length) out+=line("No direct source occurrence indexed. Check the game’s script or artwork.");
+  return out+'</div></div>';
+}
+function show(){
+  const start=page*perPage, end=Math.min(start+perPage,filtered.length);
+  $("count").textContent=number(filtered.length)+(filtered.length===1?" term":" terms");
+  $("range").textContent=filtered.length?" · Showing "+number(start+1)+"–"+number(end):"";
+  $("list").innerHTML=filtered.slice(start,end).map((t,i)=>entry(t,start+i)).join("");
+  $("empty").hidden=filtered.length!==0;
+  $("prev").disabled=!page;
+  $("next").disabled=end>=filtered.length;
+  $("page").textContent=filtered.length?"Page "+(page+1)+" of "+Math.ceil(filtered.length/perPage):"";
+  for(const item of $("list").querySelectorAll("details")){
+    item.addEventListener("toggle",()=>{
+      if(item.open&&!item.lastElementChild.hasChildNodes()) item.lastElementChild.innerHTML=facts(filtered[+item.dataset.index]);
+    });
+  }
+}
+function move(step){
+  page+=step;
+  show();
+  $("results").scrollIntoView({block:"start"});
+  $("list").querySelector("summary")?.focus({preventScroll:true});
+}
+$("prev").onclick=()=>move(-1);
+$("next").onclick=()=>move(1);
+$("q").addEventListener("input",refresh);
+for(const id of ["game","group","view","order"]) $(id).addEventListener("change",refresh);
+function reset(q){
+  for(const id of ["game","group","view","order"]) $(id).selectedIndex=0;
+  $("q").value=q;
+  refresh();
+  $("q").focus();
+}
+$("reset").onclick=()=>reset("");
+for(const btn of document.querySelectorAll("[data-query]")) btn.onclick=()=>reset(btn.dataset.query);
+refresh();
+</script>
+</body>
+</html>

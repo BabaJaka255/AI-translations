@@ -29,6 +29,8 @@ Known issues:
 - The records screen draws the fish name with a very short screen blank. A one-frame flicker there is possible.
 
 ## Build on this
+For comparison with the fishing series, see the [shared River King glossary](../../docs/river-king/README.md) (TT). This game keeps its own terminology.
+
 - [src/BUILD.md](src/BUILD.md): how to rebuild the patch from your own copy of the game. The build was verified byte for byte against the published patch.
 - [docs/ENGINE_NOTES.md](docs/ENGINE_NOTES.md): how the game stores its text, fonts and graphics, with addresses and hooks.
 - `src/script/script.tsv`: the whole script, Japanese next to English, one row per string.

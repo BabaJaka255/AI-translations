@@ -29,6 +29,8 @@ Known issues:
 - None known. Game 4 has rumble-setting graphics (しんどう ON/OFF) that never appear on screen and are left alone.
 
 ## Build on this
+For new translation work, see the [shared River King glossary](../../docs/river-king/README.md) (AC3 and AC4). The guide separates current patch labels from recommendations.
+
 - [src/BUILD.md](src/BUILD.md): how to rebuild the patch from your own copy of the game. The build was verified byte for byte against the published patches.
 - [docs/ENGINE_NOTES.md](docs/ENGINE_NOTES.md): how the game stores its text, fonts and graphics, with addresses and hooks.
 - `src/script/` (`kawa3.tsv`, `kawa4.tsv`): the whole script, Japanese next to English, one row per string.

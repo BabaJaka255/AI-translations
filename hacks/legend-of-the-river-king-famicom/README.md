@@ -32,6 +32,8 @@ and their messages, casting, the reeling window and the catch messages. To see t
 quickly, a test copy of the ROM was made to bite at once; a normal bite was not waited out. Two original strings at PRG offsets 0x14CBC and 0x1512E lack known direct references. Both have English equivalents elsewhere. Their reachability remains unresolved.
 
 ## Build on this
+For new translation work, see the [shared River King glossary](../../docs/river-king/README.md) (FC). The guide separates current patch labels from recommendations.
+
 `src/BUILD.md` rebuilds the patch from your ROM with one command (Python, Pillow, cc65); the build was checked
 byte for byte against the published BPS. `docs/ENGINE_NOTES.md` has the ROM map, text engine, hooks and RAM used,
 `src/script/script.tsv` has every line in Japanese and English, and `DEVLOG.md` tells how it was made.

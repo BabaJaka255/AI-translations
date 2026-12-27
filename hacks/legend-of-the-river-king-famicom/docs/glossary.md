@@ -1,5 +1,7 @@
 # Glossary: Kawa no Nushi Tsuri (Famicom, 1990)
 
+This file records the local release choices. For new work, compare the [shared glossary](../../../docs/river-king/README.md) and [game rules](../../../docs/river-king/usage.tsv).
+
 Settled 2026-11-22 against the ROM (names checked in the ROM tables; ソ/ン read as ン where the ROM tile is shared).
 Follows the series glossary used by the River King patches in this repo (master: the SFC
 "Super Legend of the River King" glossary in `hacks/super-legend-of-the-river-king/docs/`). Window widths: command 4 letters, bait/gear rows 6,

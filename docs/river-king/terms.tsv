@@ -1,0 +1,1645 @@
+group	japanese	preferred	alternatives	aliases	guidance	basis
+Bait	人工ワーム	Artificial Worm	Fake Worm		-	Guide
+Bait	人工ワーム　房掛け	Artificial Worm Bunch	Artificial Worm, Bunch|Fake Worm Bunch		-	Guide
+Bait	エサ	Bait		餌	For a bait category or inventory heading.	Guide
+Bait	カブトムシ　バッタ	Beetle / Grasshopper			-	64
+Bait	大きな魚	Big Fish			-	64
+Bait	大きな魚　切り身	Big Fish, Cut			-	64
+Bait	オニチョロ	Big Nymph			-	64
+Bait	大粒アカアミ	Big Red Krill			-	64
+Bait	大粒アカアミ　房掛け	Big Red Krill, Bunch	Red Krill Bunch		-	Guide
+Bait	クロアワビ	Black Abalone	Abalone		-	Guide
+Bait	クロカワムシ	Black Stream Bug			-	64
+Bait	アカムシ	Bloodworm	Midge	赤虫	Keep distinct from the artificial Midge fly.	Guide
+Bait	アカムシ　房掛け	Bloodworm, Bunch			-	64
+Bait	アオイソメ	Blue Ragworm			The sea patches and 64 use Sandworm for different baits. Keep this blue form distinct from ジャリメ.	Guide
+Bait	アオイソメ　房掛け	Blue Ragworm Bunch	Blue Ragworm, Bunch		-	Guide
+Bait	ウシガエル	Bullfrog			-	64
+Bait	タカベの切り身	Butterfish Fillet	Butterfish Strip		-	Guide
+Bait	トビケラ	Caddis			-	SR
+Bait	コイネリ	Carp Paste			-	SR
+Bait	まきエサ	Chum		撒き餌	Loose attractant. Look for separate items before combining terms in a shop.	Guide
+Bait	寄せエサ	Chum		よせえさ|寄せ餌|寄せえ	R2 has Ground Bait and the prototype has Chum. Distinguish コマセ if both are for sale.	Guide
+Bait	コマセ、一杯	Chum, Full			Quantity remaining in the sea games.	Guide
+Bait	コマセ、半分	Chum, Half			-	Guide
+Bait	コマセ、少し	Chum, Low			-	Guide
+Bait	アサリ	Clam			-	64
+Bait	カニのツメ	Crab Claw			-	SS
+Bait	カニの爪	Crab Claw			-	64
+Bait	ザリガニ	Crayfish			-	64
+Bait	人工ワーム・カット	Cut Artificial Worm	Artificial Worm, cut|Fake Worm, cut	人工ワーム　カット	-	Guide
+Bait	アオイソメ・カット	Cut Blue Ragworm	Blue Ragworm, cut	アオイソメ　カット	-	Guide
+Bait	エラコ・カット	Cut Fan Worm	Fan Worm, cut|Tubeworm, cut	エラコ　カット	-	Guide
+Bait	フクロイソメ・カット	Cut Lugworm	Lugworm, cut	フクロイソメ　カット	-	Guide
+Bait	ゴカイ・カット	Cut Ragworm	Ragworm, cut	ゴカイ　カット	-	Guide
+Bait	イワイソメ・カット	Cut Rockworm	Rockworm, cut|Rock Worm, cut	イワイソメ　カット	-	Guide
+Bait	ジャリメ・カット	Cut Sandworm	Sandworm, cut	ジャリメ　カット	-	Guide
+Bait	おとりアユ	Decoy Ayu		友鮎	Use the fish name from the catch list even where the older text says Decoy Sweetfish.	Guide
+Bait	トンボ　チョウ	Dragonfly / Butterfly			-	64
+Bait	ミミズ	Earthworm	Worm|Worms		R2 bait. The Worm lure and a real worm are separate shop entries.	Guide
+Bait	エラコ	Fan Worm	Tubeworm		-	Guide
+Bait	エラコ　房掛け	Fan Worm Bunch	Fan Worm, Bunch|Tubeworm Bunch		-	Guide
+Bait	小魚	Fingerling	Fry	こざかな	R2 shop label. Use small fish when a description gives no age.	Guide
+Bait	魚	Fish			-	64
+Bait	魚　切り身	Fish, Cut			-	64
+Bait	トビウオ	Flying Fish			-	AC4
+Bait	カエル	Frog			-	SR
+Bait	ブドウムシ	Grape Grub			-	SR
+Bait	ブドウムシ　房掛け	Grape Grub, Bunch			-	64
+Bait	モエビ	Grass Shrimp			-	64
+Bait	青ノリ	Green Laver			-	64
+Bait	ハバノリ	Haba Laver	Habanori		-	Guide
+Bait	ヤドカリ	Hermit Crab			-	64
+Bait	アジ	Horse Mackerel	H.Mackerel		The prototype supplies the full bait name. Keep サバ as Mackerel.	Guide
+Bait	アジの切り身	Horse Mackerel Fillet	Horse Mackerel Strip|H.M.Fillet	アジのきりみ	Keep the identifier for horse mackerel. Mackerel alone suggests サバ.	Guide
+Bait	昆虫	Insect	Insects	こんちゅう	Generic bait. Bug is the collection category.	Guide
+Bait	ぬしえ	King Bait	K.Bait		-	Guide
+Bait	オキアミ	Krill			-	Guide
+Bait	オキアミ　2尾掛け	Krill x2	Krill, double		-	Guide
+Bait	生きエサ	Live Bait		活き餌	-	Guide
+Bait	ドジョウ	Loach			-	SR
+Bait	フクロイソメ	Lugworm			House shop name paired with Ragworm. Check both cut and bunch variants.	Guide
+Bait	フクロイソメ　房掛け	Lugworm Bunch	Lugworm, Bunch		-	Guide
+Bait	サバ	Mackerel			-	AC4
+Bait	サバの切り身	Mackerel Fillet	Mackerel Strip|Mackerel, Cut		-	Guide
+Bait	サシ	Maggot	Maggots		Use a singular label. A supply of maggots is plural in running text.	Guide
+Bait	サシ　房掛け	Maggots, Bunch			-	64
+Bait	シャコ	Mantis Shrimp			-	64
+Bait	ピンチョロ	Mayfly Nymph			-	64
+Bait	ピンチョロ　2尾掛け	Mayfly Nymph x2			-	64
+Bait	イガイ	Mussel			-	AC4
+Bait	イガイ・ムキ身	Mussel Meat			-	SS
+Bait	ドバミミズ	Nightcrawler			-	SR
+Bait	ドバミミズ　房掛け	Nightcrawler, Bunch			-	64
+Bait	ドバミミズ　カット	Nightcrawler, Cut			-	64
+Bait	ネリエ	Paste Bait	Paste	ねりえさ|練り餌	-	Guide
+Bait	マメガニ	Pea Crab			-	64
+Bait	豆ガニ	Pea Crab			-	SS
+Bait	イモ	Potato			-	SR
+Bait	極上イクラ	Prime Salmon Roe			-	64
+Bait	極上イクラ二つ掛け	Prime Salmon Roe x2			-	64
+Bait	ゴカイ	Ragworm			The older English labels use Lugworm. Keep the established sea shop pair so ゴカイ and フクロイソメ never swap.	Guide
+Bait	ゴカイ　房掛け	Ragworm Bunch	Ragworm, Bunch		-	Guide
+Bait	ラッキョ	Rakkyo			-	64
+Bait	紅サシ	Red Maggots			-	64
+Bait	紅ザシ	Red Maggots			-	SR
+Bait	紅サシ　房掛け	Red Maggots, Bunch			-	64
+Bait	おかゆネリ	Rice Paste			-	SR
+Bait	イワイソメ	Rockworm	Rock Worm		-	Guide
+Bait	イワイソメ　房掛け	Rockworm Bunch	Rockworm, Bunch|Rock Worm Bunch		-	Guide
+Bait	ムロアジ	Round Scad			-	64
+Bait	ムロアジの切り身	Round Scad Fillet	Round Scad Strip|Round Scad, Cut		-	Guide
+Bait	イクラ	Salmon Roe			-	SR
+Bait	イクラ　2個掛け	Salmon Roe x2			-	64
+Bait	ジャリメ	Sandworm			Keep distinct from アオイソメ. In the two sea patches this was Pileworm.	Guide
+Bait	ジャリメ　房掛け	Sandworm Bunch	Sandworm, Bunch		-	Guide
+Bait	イワシ	Sardine			-	64
+Bait	イワシの切り身	Sardine Fillet	Sardine Strip|Sardine, Cut		-	Guide
+Bait	ホンダワラ	Sargassum			-	64
+Bait	コマセ	Scatter Bait	Komase		R2 lists Scatter Bait alongside Ground Bait. The sea games track the remaining chum as full, half or low.	Guide
+Bait	フナムシ	Sea Slater			-	64
+Bait	ウニ	Sea Urchin			-	64
+Bait	貝のむきみ	Shellfish			-	SR
+Bait	貝のむき身	Shellfish			-	64
+Bait	貝のむき身重ね掛け	Shellfish, Stacked			-	64
+Bait	イソガニ	Shore Crab			Reserve Rock Crab for イワガニ where the two crabs appear together.	Guide
+Bait	エビ	Shrimp			-	SR
+Bait	クロアワビのむき身	Shucked Abalone			-	64
+Bait	アサリのむき身	Shucked Clam			-	64
+Bait	イガイのむき身	Shucked Mussel			-	64
+Bait	トコブシのむき身	Shucked Small Abalone			-	64
+Bait	ササエのむき身	Shucked Turban			-	64
+Bait	サナギ	Silkworm Pupa			-	64
+Bait	トコブシ	Small Abalone			-	64
+Bait	小さな魚	Small Fish			-	64
+Bait	小さな魚　切り身	Small Fish, Cut			-	64
+Bait	ほうれん草	Spinach			-	64
+Bait	イセエビ	Spiny Lobster			-	64
+Bait	イセエビ　切り身	Spiny Lobster, Cut			-	64
+Bait	イカ	Squid			-	AC4
+Bait	イカの切り身	Squid Fillet	Squid Strip|Squid, Cut		-	Guide
+Bait	カワムシ	Stream Bug	Caddis	川虫	Caddis is a legacy tight menu choice only where トビケラ is absent.	Guide
+Bait	タンクガニ	Tank Crab	Tiny Crab		-	Guide
+Bait	サザエ	Turban Shell			-	64
+Bait	ハチの子	Wasp Larvae			-	SR
+Bait	ハチの子　房掛け	Wasp Larvae, Bunch			-	64
+Bait	スイカ	Watermelon			-	64
+Bait	ヘラネリ	White Crucian Paste	W.Crucian Paste		-	Guide
+Bait	キジ	Worms			-	64
+Bait	キジ　房掛け	Worms, Bunch			-	64
+Bait	キジ　カット	Worms, Cut			-	64
+Bait	タカベ	Yellowstriped Butterfish	Butterfish		-	Guide
+Bait	サイマキ	Young Prawn	Prawn		-	Guide
+Bait	サイマキ　尾掛け	Young Prawn, Tail-Hooked	Prawn, tail		-	Guide
+Bug	ナナホシテントウムシ	7-Spot Ladybug			-	64
+Bug	ミヤマカラスアゲハ	Alpine Swallowtail			-	64
+Bug	アナクシビアモルフォ	Anaxibia Morpho			-	AC4
+Bug	アリ	Ant			-	Guide
+Bug	ウスバカゲロウ	Antlion			-	AC4
+Bug	ナミテントウムシ	Asian Ladybug			-	64
+Bug	オオミノガ	Bagworm Moth			-	64
+Bug	クマゼミ	Bear Cicada			-	AC4
+Bug	スズムシ	Bell Cricket			-	AC4
+Bug	クロアゲハ	Black Swallowtail			-	AC4
+Bug	クロアゲハチョウ	Black Swallowtail			-	64
+Bug	アブラゼミ	Brown Cicada	Large Brown Cicada		-	Guide
+Bug	チョウトンボ	Butterfly Dragonfly			-	64
+Bug	チョウ　タマゴ	Butterfly Egg			-	64
+Bug	モンシロチョウ	Cabbage White			-	AC4
+Bug	モンシロチョウ　ヨウチュウ	Cabbage White Larva			-	64
+Bug	クマバチ	Carpenter Bee			-	AC4
+Bug	ムカデ	Centipede			-	64
+Bug	コガネムシ	Chafer	Chafer Beetle		-	Guide
+Bug	アサギマダラ	Chestnut Tiger			-	64
+Bug	ウスバシロチョウ	Clouded Apollo			-	64
+Bug	モンキチョウ	Clouded Yellow			-	AC4
+Bug	ゴキブリ	Cockroach			-	64
+Bug	アオスジアゲハチョウ	Common Bluebottle			-	64
+Bug	カワトンボ	Damselfly			-	64
+Bug	ゲンゴロウ	Diving Beetle			-	64
+Bug	ヘビトンボ	Dobsonfly			-	64
+Bug	ヤゴ	Dragonfly Nymph			-	64
+Bug	フンコロガシ	Dung Beetle			-	AC4
+Bug	ハサミムシ	Earwig			-	64
+Bug	ヒグラシ	Evening Cicada			-	AC4
+Bug	エゾゼミ	Ezo Cicada			-	64
+Bug	アメリカシロヒトリ	Fall Webworm Moth			-	64
+Bug	エンマコオロギ	Field Cricket			-	AC4
+Bug	ホタル	Firefly			Generic. Retain Genji and Heike when both are listed.	Guide
+Bug	ヒラタクワガタ	Flat Stag Beetle			-	AC4
+Bug	ハエ	Fly			-	64
+Bug	サワガニ	Freshwater Crab			-	64
+Bug	カエルトビ	Frog Jumping			-	64
+Bug	ゲンジボタル	Genji Firefly			-	AC4
+Bug	オニヤンマ	Giant Dragonfly	Golden-Ringed Dragonfly		-	Guide
+Bug	オオカマキリ	Giant Mantis			R2 has Gr.L-Btl here. The adjacent beetle abbreviations are unsafe as a guide.	Guide
+Bug	オオクワガタ	Giant Stag Beetle			-	AC4
+Bug	タガメ	Giant Water Bug			-	64
+Bug	ギフチョウ	Gifu Butterfly			-	64
+Bug	ジョロウグモ	Golden Silk Spider			-	64
+Bug	オウゴンオニクワガタ	Golden Stag Beetle			-	AC4
+Bug	ギンヤンマ	Green Darner	Emperor Dragonfly		-	Guide
+Bug	ミドリシジミ	Green Hairstreak			-	AC4
+Bug	ゴマダラチョウ	Hamadryad			-	64
+Bug	ヘイケボタル	Heike Firefly			-	AC4
+Bug	ヘルクレスオオカブトムシ	Hercules Beetle			-	AC4
+Bug	ミツバチ	Honeybee			-	AC4
+Bug	スズメバチ	Hornet			-	AC4
+Bug	アブ	Horsefly			-	64
+Bug	オオスカシバ	Hummingbird Moth			-	64
+Bug	ニホンアカガエル	Japanese Brown Frog			-	64
+Bug	ニホントカゲ	Japanese Skink			-	64
+Bug	タマムシ	Jewel Beetle			-	AC4
+Bug	ニイニイゼミ	Kaempfer Cicada			-	64
+Bug	キリギリス	Katydid			-	AC4
+Bug	ナナホシテントウ	Ladybug			-	Guide
+Bug	ショウリョウバッタ	Long-Headed Grasshopper	Longhead Hopper		Retain the distinguishing feature. R2 has L.Locust. Do not swap this label with イナゴ.	Guide
+Bug	モンカゲロウ	Mayfly			-	64
+Bug	トノサマバッタ	Migratory Locust			-	AC4
+Bug	ミンミンゼミ	Minmin Cicada	Robust Cicada		-	Guide
+Bug	ミヤマクワガタ	Miyama Stag Beetle			-	AC4
+Bug	オケラ	Mole Cricket			-	64
+Bug	ヤブカ	Mosquito			-	64
+Bug	クワカミキリ	Mulberry Longhorn			-	AC4
+Bug	コガネグモ	Orb Weaver			-	64
+Bug	アシナガバチ	Paper Wasp	Wasp		-	Guide
+Bug	マツムシ	Pine Cricket			-	AC4
+Bug	オンブバッタ	Pointed Grasshopper			-	64
+Bug	トノサマガエル	Pond Frog			-	64
+Bug	オオイチモンジ	Poplar Admiral			-	64
+Bug	カマキリ	Praying Mantis	Mantis		-	Guide
+Bug	オオムラサキ	Purple Emperor	Great Purple Emperor		-	Guide
+Bug	ヒシバッタ	Pygmy Grasshopper			-	AC4
+Bug	アカトンボ	Red Dragonfly			-	AC4
+Bug	ベニホンヤドカリ	Red Hermit Crab			-	64
+Bug	ミドリガメ	Red-Eared Slider			-	64
+Bug	クサガメ	Reeves' Turtle			-	64
+Bug	ムカシトンボ	Relict Dragonfly			-	64
+Bug	カブトムシ	Rhino Beetle			-	AC4
+Bug	カブトムシ　メス	Rhino Beetle (F)			-	64
+Bug	カブトムシ　オス	Rhino Beetle (M)			-	64
+Bug	カブトムシ　タマゴ	Rhino Beetle Egg			-	64
+Bug	カブトムシ　ヨウチュウ	Rhino Beetle Larva			-	64
+Bug	カブトムシ　サナギ	Rhino Beetle Pupa			-	64
+Bug	イナゴ	Rice Grasshopper	Rice Locust		-	Guide
+Bug	イチモンジセセリ	Rice Skipper			-	64
+Bug	サンショウウオ	Salamander			-	64
+Bug	ノコギリクワガタ	Saw Stag Beetle			-	AC4
+Bug	フナムシ	Sea Slater			-	64
+Bug	イソガニ	Shore Crab			-	64
+Bug	ウラギンヒョウモン	Silver Fritillary			-	64
+Bug	ミヤマシジミ	Silver-Studded Blue			-	64
+Bug	シオカラトンボ	Skimmer			-	AC4
+Bug	イラガ	Slug Moth			-	64
+Bug	カタツムリ	Snail			-	64
+Bug	マイマイカブリ	Snail-Eater Beetle			-	64
+Bug	スッポン	Softshell Turtle			-	64
+Bug	ゴマダラカミキリ	Spotted Longhorn	Citrus Longhorn		-	Guide
+Bug	クワガタ　メス	Stag Beetle (F)			-	64
+Bug	カメムシ	Stink Bug			-	64
+Bug	シロスジカミキリ	Striped Longhorn	White-Striped Longhorn		-	Guide
+Bug	アゲハチョウ	Swallowtail			-	AC4
+Bug	アゲハ　ヨウチュウ	Swallowtail Larva			-	64
+Bug	アゲハ　サナギ	Swallowtail Pupa			-	64
+Bug	ドクグモ	Tarantula			-	64
+Bug	シロアリ	Termite			-	64
+Bug	ハンミョウ	Tiger Beetle			-	64
+Bug	ヒキガエル	Toad			-	64
+Bug	カメノコテントウ	Tortoise Ladybug			-	64
+Bug	アマガエル	Tree Frog			-	64
+Bug	ツクツクボウシ	Tsukutsuku Cicada			-	AC4
+Bug	ナガコガネグモ	Wasp Spider			-	64
+Bug	ミズカマキリ	Water Stick Insect			-	64
+Bug	アメンボ	Water Strider			-	64
+Bug	オオミズスマシ	Whirligig Beetle			-	64
+Bug	キアゲハ	Yellow Swallowtail			-	64
+Bug	キアゲハ　ヨウチュウ	Yellow Swallowtail Larva			-	64
+Bug	キアゲハ　サナギ	Yellow Swallowtail Pupa			-	64
+Catch	キハダ	Ahi			Alternate name slot. Use Yellowfin Tuna for the primary キハダマグロ catch.	Guide
+Catch	スケトウダラ	Alaska Pollock	Pollock		The prototype has Al.Plck. Use Pollock in constrained labels.	Guide
+Catch	ビンナガ	Albacore			-	SS
+Catch	キンメダイ	Alfonsino			-	AC4
+Catch	アリゲーターガー	Alligator Gar		アリゲーター・ガー	-	Guide
+Catch	カンパチ	Amberjack			Use the same label in the record book and boat quest.	Guide
+Catch	カタクチイワシ	Anchovy			-	SS
+Catch	アンコウ	Anglerfish			-	SS
+Catch	ピラルクー	Arapaima			-	RK3
+Catch	アークティックチャー	Arctic Char			-	RK3
+Catch	アロワナ	Arowana			Use the established spelling. R2 has Alowana.	Guide
+Catch	アジア・アロワナ	Asian Arowana			-	DS
+Catch	カンダイ	Asian Sheepshead Wrasse	Sheepshead Wrasse|Kandai		Keep the alias field separate. The guide links this wrasse to コブダイ.	Guide
+Catch	オヤニラミ	Aucha Perch	Perch|Aucha		Prefer the specific house label when there is another perch.	Guide
+Catch	アユ	Ayu		鮎	All four game sources agree on Ayu. Sweetfish is a legitimate common name. Update the bait, rods, sushi and quest text together.	Guide
+Catch	ギギ	Bagrid Catfish	Bagrid|Bagrid C.fish		Keep the local guide term until the identity behind the DS label is resolved.	Guide
+Catch	ニゴイ	Barbel Steed	Barbel		The DS gives the full name. R1 calls this Rudd and R2 uses the ambiguous G.Carp.	Guide
+Catch	アカカマス	Barracuda			-	SS
+Catch	カマス	Barracuda			-	FT
+Catch	バラマンディ	Barramundi			-	RK3
+Catch	メダイ	Barrelfish			-	SS
+Catch	マゴチ	Bartail Flathead			Keep the named flathead distinct in a mixed catch list.	Guide
+Catch	大ブラックバス	Big Black Bass			-	64
+Catch	大ブラウントラウト	Big Brown Trout			-	64
+Catch	大コイ	Big Carp		大鯉	-	64
+Catch	大ナマズ	Big Catfish			-	64
+Catch	大イワナ	Big Char		大岩魚	-	64
+Catch	大オショロコマ	Big Dolly Varden			-	64
+Catch	大ソウギョ	Big Grass Carp			-	64
+Catch	大アカメ	Big Japanese Lates			-	64
+Catch	大ヒメマス	Big Kokanee			-	64
+Catch	大サクラマス	Big Masu Salmon			River King 64 uses Big for a quest variant.	Guide
+Catch	大ニジマス	Big Rainbow Trout			-	64
+Catch	大アメマス	Big Sea-run Char			-	64
+Catch	大ハクレン	Big Silver Carp			-	64
+Catch	大ライギョ	Big Snakehead			-	64
+Catch	大ヘラブナ	Big White Crucian Carp	Big White Crucian		-	Guide
+Catch	メイチダイ	Bigeye Bream			One spelling for the guide and catch.	Guide
+Catch	メバチ	Bigeye Tuna			-	SS
+Catch	コクレン	Bighead Carp	Bighead		Keep distinct from ハクレン Silver Carp and アオウオ Black Carp.	Guide
+Catch	タナゴ	Bitterling	Bitterlng		R1 shortens Bitterling. R2 calls this Bream, which would collide with unrelated sea fish. The DS supplies the full name.	Guide
+Catch	ブラック・アロワナ	Black Arowana			-	DS
+Catch	ブラックバス	Black Bass	Bl.Bass|Bl. Bass		Use the same noun in contest titles and catches. R1 dialogue gives the full name.	Guide
+Catch	アオウオ	Black Carp	BlackCarp		-	SR
+Catch	クロシビカマス	Black Gemfish			-	SS
+Catch	クロダイ	Black Porgy	Porgy	チヌ|黒鯛	Keep the regional チヌ hook name tied to this catch.	Guide
+Catch	ソイ	Black Rockfish			-	SS
+Catch	カッポレ	Black Trevally	Black Jack		Keep one name across related saltwater games.	Guide
+Catch	ヒラスズキ	Blackfin Bass			-	FT
+Catch	クチグロ	Blackmouth			Adult form of イシダイ. Preserve the link between the growth stage and the alias.	Guide
+Catch	ブルーアロワナ	Blue Arowana			-	RK3
+Catch	クロカジキ	Blue Marlin			Keep the matching fly separate from マカジキ.	Guide
+Catch	アオブダイ	Blue Parrotfish			-	FT
+Catch	ウメイロ	Blue Snapper			-	SS
+Catch	クロマグロ	Bluefin Tuna			-	AC4
+Catch	ブルーギル	Bluegill			-	SR
+Catch	カツオ	Bonito			-	AC4
+Catch	アミア	Bowfin		アミア・カルヴァ	Use the established name for both spellings.	Guide
+Catch	ハコフグ	Boxfish			-	SS
+Catch	イスズミ	Brassy Chub		イズスミ	Preserve the variant spelling for lookup. The Iso Tsuri identification also agrees with Marinepia.	Guide
+Catch	カワマス	Brook Trout	Brook Tr.		R2 uses B.Trout here. In R1 that means Brown Trout. Use Brook Tr. on the map.	Guide
+Catch	マガレイ	Brown Sole			-	SS
+Catch	ブラウントラウト	Brown Trout	Br.Trout|Brown Tr.		R1 calls this B.Trout. R2 reuses that for Brook Trout. Use Brown Tr. on the map.	Guide
+Catch	ネコザメ	Bullhead Shark			-	AC4
+Catch	イシガキフグ	Burrfish			-	FT
+Catch	バタフライフィッシュ	Butterfly Fish			-	DS
+Catch	コイ	Carp		鯉	R1 uses C.Carp here and Carp for ヘラブナ. Keep the three carp entries distinct.	Guide
+Catch	ナマズ	Catfish		鯰	-	SR
+Catch	イワナ	Char		岩魚	R1 and DS agree. Keep Dolly Varden for オショロコマ when the two appear together.	Guide
+Catch	タカハヤ	Chinese Minnow			-	DS
+Catch	シーラカンス	Coelacanth			-	DS
+Catch	アナゴ	Conger Eel			-	AC4
+Catch	カニ	Crab			-	SR
+Catch	ザリガニ	Crayfish			-	SR
+Catch	チダイ	Crimson Bream			-	SS
+Catch	イシモチ	Croaker			-	SS
+Catch	マブナ	Crucian Carp	Crucian	フナ|鮒|真鮒	Map generic フナ here only when the game has no separate genus-level entry.	Guide
+Catch	マンファリ	Cuban Gar			-	DS
+Catch	タチウオ	Cutlassfish			-	SS
+Catch	コウイカ	Cuttlefish			-	AC4
+Catch	ウグイ	Dace			R1 precedent. Reserve Dark Chub for カワムツ even though R2 calls that Dace.	Guide
+Catch	カワムツ	Dark Chub	D.Chub		The DS name expands the R1 label.	Guide
+Catch	ドンコ	Dark Sleeper	Sleeper		The DS uses the full name. R1 and R2 use Darter. Check the setting before applying this to a marine fish.	Guide
+Catch	オニオコゼ	Devil Stinger			-	SS
+Catch	イソマグロ	Dogtooth Tuna			-	AC4
+Catch	オショロコマ	Dolly Varden			Keep separate from Char.	Guide
+Catch	ドラド	Dorado			-	RK3
+Catch	メゴチ	Dragonet			Use when the fish is the small bottom feeder, especially with a separate flathead. Check the local description before changing a legacy Flathead.	Guide
+Catch	百貫イワナ	Duke Char			-	DS
+Catch	ウナギ	Eel		鰻	-	SR
+Catch	デンキウナギ	Electric Eel			-	DS
+Catch	フエフキダイ	Emperor Bream	Emperor		-	Guide
+Catch	ツチフキ	False Gudgeon	False Gdg.|F.Gudgeon		Keep the established short name and avoid the DS spelling Ludgeon.	Guide
+Catch	タモロコ	Field Gudgeon	Field Gdg.		Correct DS Ludgeon. Kamo Aquarium gives Field Gudgeon. Formerly Tamoroko.	Guide
+Catch	カワハギ	Filefish			-	AC4
+Catch	カレイ	Flatfish			-	64
+Catch	コチ	Flathead			Keep separate from メゴチ. The prototype distinguishes neither in English.	Guide
+Catch	ヒラメ	Flounder			-	AC4
+Catch	スルメイカ	Flying Squid			-	SS
+Catch	キツネメバル	Fox Rockfish			-	SS
+Catch	淡水エイ	Freshwater Stingray	Fw. Stingray		-	Guide
+Catch	カエル	Frog			-	Guide
+Catch	ガーパイク	Garpike			-	DS
+Catch	ガーパイク（白）	Garpike (White)			-	DS
+Catch	大コクレン	Giant Bighead Carp			64 quest variant. Preserve the identifying part of the regular fish name.	Guide
+Catch	大頭レンギョ	Giant Bighead Carp			DS special variant. Expand the abbreviation using the base fish.	Guide
+Catch	オオヘラブナ	Giant Crucian Carp			-	DS
+Catch	オオウナギ	Giant Eel			-	SR
+Catch	イシナギ	Giant Sea Bass			-	SS
+Catch	スネークヘッド	Giant Snakehead			-	DS
+Catch	コノシロ	Gizzard Shad			-	64
+Catch	ムツ	Gnomefish			-	SS
+Catch	ハゼ	Goby			-	SR
+Catch	キンブナ	Gold Crucian Carp	Gold Crucian|G.Crucian		Retain the color in short fields.	Guide
+Catch	キアマダイ	Gold Tilefish			-	SS
+Catch	ゴールデンアロワナ	Golden Arowana			-	RK3
+Catch	スミイカ	Golden Cuttle			-	SS
+Catch	ソウギョ	Grass Carp	GrassCarp		-	SR
+Catch	カナヘビ	Grass Lizard	Lizard		-	Guide
+Catch	クサフグ	Grass Puffer			Keep the specific name when other puffers are also listed.	Guide
+Catch	グレイリング	Grayling			-	RK3
+Catch	グレイトブラウン	Great Brown			-	DS
+Catch	アイナメ	Greenling			-	AC4
+Catch	マハタ	Grouper			-	SS
+Catch	イサキ	Grunt			-	AC4
+Catch	モロコ（川）	Gudgeon			CD freshwater catch. Search モロコ for the saltwater usage too.	Guide
+Catch	グッピー	Guppy			-	DS
+Catch	ホウボウ	Gurnard			-	SS
+Catch	サヨリ	Halfbeak			The prototype supplies the full Halfbeak label. Reserve Needlefish for ダツ.	Guide
+Catch	ヒガイ	Higai			DS has Oily Gudgeon. Check the species described by the individual game before narrowing the name.	Guide
+Catch	キツネダイ	Hogfish			-	SS
+Catch	ウマヅラハギ	Horse Filefish			-	SS
+Catch	アジ	Horse Mackerel	H.Mackerel	鯵	The prototype spells out this name in the bait list. Use the same root for bait, strips and catches.	Guide
+Catch	デカウナギ	Huge Eel			-	DS
+Catch	バショウカジキ	Indo-Pacific Sailfish	Sailfish		When a guide shows both fields, keep the species-specific name and the Sailfish alias distinguishable.	Guide
+Catch	イトウ	Japanese Huchen	Taimen		Both names are in use. DS supplies the long form.	Guide
+Catch	マアジ	Japanese Jack Mackerel	Jack Mackerel		Check the primary アジ and its alternate name together. Keep サバ distinct.	Guide
+Catch	アカメ	Japanese Lates	J. Lates|Jpn. Lates		-	Guide
+Catch	アブラハヤ	Japanese Minnow	Minnow		Use the full form where a Minnow lure is also listed.	Guide
+Catch	シロギス	Japanese Whiting	Whiting		Use the specific wording where キス appears separately.	Guide
+Catch	ヒメダイ	Jobfish			-	SS
+Catch	大王ゴイ	King Carp			-	DS
+Catch	大イトウ（白）	King Huchen (White)			-	DS
+Catch	キングアカメ	King Lates			-	DS
+Catch	ぬしの王	King of Kings	Fsh King		The final target in AC4. Prefer the full catch message over the short inventory label.	Guide
+Catch	キングサーモン	King Salmon			-	AC4
+Catch	大王ハクレン	King Silver Carp			-	DS
+Catch	キッシング・グラミー	Kissing Gourami			-	RK3
+Catch	ナイフフィッシュ	Knifefish			-	RK3
+Catch	コブダイ	Kobudai			Regional name in the alias field for カンダイ. Use the English species name on the primary line.	Guide
+Catch	ヒメマス	Kokanee			The landlocked form. Keep separate from ベニザケ and the distinct DS Queen Trout.	Guide
+Catch	ワタカ	Lakeweed Chub	Wataka		Use the DS full name when space allows.	Guide
+Catch	ラージレインボー	Large Rainbow			-	DS
+Catch	メジナ	Largescale Blackfish	Blackfish	グレ	Use Blackfish in compact labels and the same root in hints and on the グレ hook. R2 and the prototype both call it Opaleye. See identification notes.	Guide
+Catch	ミノカサゴ	Lionfish			-	AC4
+Catch	オキエソ	Lizardfish			-	64
+Catch	ドジョウ	Loach			Matches R1 and DS.	Guide
+Catch	チカメキントキ	Longfin Bigeye			-	SS
+Catch	クエ	Longtooth Grouper	Longtooth		Also called モロコ at sea. Use one primary label per fish and preserve the alternate-name function. Reserve Grouper for マハタ in the same list.	Guide
+Catch	モロコ（海）	Longtooth Grouper	Longtooth		The sea games link this reef fish to the alternate name クエ. Keep the CD freshwater モロコ separate.	Guide
+Catch	サバ	Mackerel		鯖	-	AC4
+Catch	マサバ	Mackerel			-	FT
+Catch	シイラ	Mahi-mahi			Use a clear fish name. Reserve Dorado for ドラド where that separate entry exists.	Guide
+Catch	ニシキテグリ	Mandarinfish			-	64
+Catch	シャコ	Mantis Shrimp			-	AC4
+Catch	マコガレイ	Marbled Sole			-	SS
+Catch	ブルーマーリン	Marlin			-	SS
+Catch	サクラマス	Masu Salmon	M. Salmon	桜鱒	Partner of ヤマメ. The DS label Cherry Salmon is an alternative for this form.	Guide
+Catch	ヤマメ	Masu Trout	Masu Tr.	山女魚|山女	House name for the resident form. Pair with Masu Salmon when both are listed. DS calls it Seema.	Guide
+Catch	ワラサ	Medium Yellowtail	Warasa|Md. Yellowtail		Between イナダ and ブリ. In 64 the map drops an initial Big, so Big Yellowtail appears under the same tag as Yellowtail.	Guide
+Catch	モンスターバス	Monster Bass			-	DS
+Catch	モンスターナマズ	Monster Catfish			-	DS
+Catch	ウツボ	Moray Eel			-	AC4
+Catch	タカノハダイ	Morwong			-	FT
+Catch	ボラ	Mullet			Mullet as primary. Use Gray Mullet in the separate sea-game alias field.	Guide
+Catch	マスキー	Muskie			-	RK3
+Catch	ダツ	Needlefish			-	FT
+Catch	ペヘレイ	Neotropical Silverside			-	DS
+Catch	イモリ	Newt			-	SR
+Catch	ニベ	Nibe Croaker			-	SS
+Catch	ナイルパーチ	Nile Perch			-	RK3
+Catch	トミヨ	Ninespine Stickleback	Ninespine Stk.|Ninespine|N.Stklbk		R1 supplies the full name in a quest. Keep distinct from ハリヨ.	Guide
+Catch	ノーザンパイク	Northern Pike			-	RK3
+Catch	カムルチー	Northern Snakehead	N. Snakehead		The DS wording agrees with Marinepia. Keep distinct from ライギョ and タイワンドジョウ.	Guide
+Catch	リュウグウノツカイ	Oarfish			-	TI
+Catch	マダコ	Octopus			-	AC4
+Catch	マルタ	Pacific Redfin	Redfin|Pac. Redfin		-	Guide
+Catch	オイカワ	Pale Chub	P.Chub		The DS name expands the R1 label.	Guide
+Catch	パンガシウス	Pangasius			-	RK3
+Catch	トウギョ	Paradise Fish			Check the game description before switching to the generic DS Fighting Fish.	Guide
+Catch	ブダイ	Parrotfish			-	AC4
+Catch	ペーシュ・カショーロ	Payara			-	RK3
+Catch	カマツカ	Pike Gudgeon	P.Gudgeon		Correct DS Pudgeon against the Kamo Aquarium entry.	Guide
+Catch	カラフトマス	Pink Salmon			-	DS
+Catch	ピラニア	Piranha			-	RK3
+Catch	シマガツオ	Pomfret			-	SS
+Catch	ワカサギ	Pond Smelt	Smelt	公魚	The established full name keeps the fish specific. Smelt is both the R1 and DS label.	Guide
+Catch	ヒイラギ	Ponyfish			-	AC4
+Catch	ハリセンボン	Porcupinefish			-	AC4
+Catch	フグ	Puffer		河豚	-	FT
+Catch	マフグ	Purple Puffer			-	SS
+Catch	女王マス	Queen Trout			-	DS
+Catch	アイゴ	Rabbitfish			-	SS
+Catch	ツムブリ	Rainbow Runner			-	SS
+Catch	ニジマス	Rainbow Trout	R.Trout|Rainbow	レインボートラウト|虹鱒	Both handheld labels expand to the name used in R1 dialogue and DS.	Guide
+Catch	ニジマス（白）	Rainbow Trout (White)			Capitalize the variant consistently.	Guide
+Catch	キュウセン	Rainbow Wrasse			-	SS
+Catch	テンス	Razorfish			-	64
+Catch	レッドアロワナ	Red Arowana			-	RK3
+Catch	マダイ	Red Sea Bream	Red Bream	真鯛	-	Guide
+Catch	アカアマダイ	Red Tilefish			-	SS
+Catch	サツキマス	Red-Spotted Salmon	Redspot Salmon|Redspot Salm.		House counterpart of アマゴ. Preserve both entries in games that list them.	Guide
+Catch	アマゴ	Red-Spotted Trout	Redspot Trout|Redspot		DS supplies a clear name. The R1 quest says Cutthroat Trout. Keep the quest and catch together, distinct from サツキマス.	Guide
+Catch	イイダコ	Rice Octopus			-	64
+Catch	メダカ	Ricefish			The DS gives Ricefish. Use the same base name for the white variant.	Guide
+Catch	メダカ（白）	Ricefish (White)			-	DS
+Catch	川のぬし	River King		かわのぬし|川の主	Default river title. AC3 uses Guardian in the sister’s quest. AC4 calls it River King in catch messages even though the inventory says W.Catfsh.	Guide
+Catch	テナガエビ	River Prawn	Prawn		The sea prototype uses Prawn. Keep distinct from generic shrimp bait.	Guide
+Catch	メバル	Rockfish			Keep distinct from カサゴ, called RockFish in the Sea King prototype.	Guide
+Catch	アコウダイ	Rosefish			-	SS
+Catch	ヤマノカミ	Roughskin Sculpin	Rough Sculpin|R.Sculpin		Use the DS full form. The R2 trout label conflicts with the Japanese entry.	Guide
+Catch	ムロアジ	Round Scad			-	SS
+Catch	ロイヤルナイフフィッシュ	Royal Knife Fish			-	DS
+Catch	ハマダイ	Ruby Snapper			-	SS
+Catch	セイルフィッシュ	Sailfish			Alternate name. Check the primary バショウカジキ entry when both labels appear.	Guide
+Catch	サケ	Salmon		鮭	-	DS
+Catch	イワシ	Sardine			-	AC4
+Catch	サッパ	Sardinella			-	64
+Catch	カサゴ	Scorpionfish			Keep distinct from メバル. The prototype uses RockFish here.	Guide
+Catch	カジカ	Sculpin			-	SR
+Catch	スズキ	Sea Bass		鱸	-	SR
+Catch	ハナダイ	Sea Bream			-	SS
+Catch	海のぬし	Sea King		うみのぬし|海の主	Use for the sea ruler. A bare ぬし takes its meaning from the quest.	Guide
+Catch	アナハゼ	Sea Sculpin			-	64
+Catch	アメマス	Sea-run Char	Sea Char		Keep the river and sea forms distinct in guides that also list イワナ.	Guide
+Catch	シルバーアロワナ	Silver Arowana		シルバー・アロワナ	Keep the Japanese color. The DS label says Alligator Arowana.	Guide
+Catch	ハクレン	Silver Carp	Silver C.		-	SR
+Catch	ギンブナ	Silver Crucian Carp			-	DS
+Catch	シルバーシャーク	Silver Shark			-	RK3
+Catch	ガンギエイ	Skate			-	AC4
+Catch	イトモロコ	Slender Gudgeon	Slender Gdg.|S.Gdgon		R1 spells this out in the axe quest. Use alongside Willow Gudgeon. Itomoroko is also a valid legacy name.	Guide
+Catch	ヘビ	Snake			-	FC
+Catch	ライギョ	Snakehead			-	SR
+Catch	ベニザケ	Sockeye Salmon		レッドサーモン	DS full name. Check the RK3 map and record entry together.	Guide
+Catch	スッポン	Softshell Turtle	Softshell		-	Guide
+Catch	サワラ	Spanish Mackerel	Seerfish		Reserve Wahoo for オキザワラ in lists with both fish.	Guide
+Catch	ヤリイカ	Spear Squid			-	SS
+Catch	シマドジョウ	Spined Loach	S.Loach		-	Guide
+Catch	スポッテッドガー	Spotted Gar			-	RK3
+Catch	イシガキダイ	Spotted Knifejaw	Spot Knifejaw		Keep the spotted qualifier. Legacy Spot Beakfish.	Guide
+Catch	ヌマガレイ	Starry Flounder	Star Flounder		-	Guide
+Catch	スチールヘッド	Steelhead			-	RK3
+Catch	オニカサゴ	Stingfish			-	FT
+Catch	エイ	Stingray			-	FT
+Catch	イシガレイ	Stone Flounder	S.Flnder		The prototype abbreviation is useful. Reserve Rockfish for メバル.	Guide
+Catch	シマアジ	Striped Jack			-	SS
+Catch	オオクチイシナギ	Striped Jewfish			Kamo Aquarium name. The sea games use this as the alternate name of the giant sea bass.	Guide
+Catch	イシダイ	Striped Knifejaw	Knifejaw		Keep separate from the spotted form and from the hook named after this fish. Legacy Beakfish.	Guide
+Catch	ムギツク	Striped Shiner	St. Shiner		The Okayama freshwater aquarium gives this spelling. DS has Shinner.	Guide
+Catch	カゴカキダイ	Stripey			-	FT
+Catch	コチョウザメ	Sturgeon			-	DS
+Catch	チョウザメ	Sturgeon			-	RK3
+Catch	マンボウ	Sunfish			-	SS
+Catch	アカイサキ	Sunrise Perch			-	SS
+Catch	オオザクラ	Super Cherry			-	DS
+Catch	グラスカープ	Super Grass Carp			-	DS
+Catch	ウミタナゴ	Surfperch			-	64
+Catch	ニザダイ	Surgeonfish			-	FT
+Catch	ワタリガニ	Swimming Crab			-	SS
+Catch	タイワンドジョウ	Taiwan Snakehead			-	FC
+Catch	テラナマズ	Tera Catfish			-	DS
+Catch	テキサスシクリッド	Texas Cichlid			-	RK3
+Catch	イトヨリダイ	Threadfin			-	SS
+Catch	ハス	Three-lips	Threelips		The DS uses Lotus, a different sense of the same Japanese word. The NIES fish entry gives Three-lips.	Guide
+Catch	イトヨ	Three-Spined Stickleback			-	DS
+Catch	ハリヨ	Threespine Stickleback	Threespine Stk.|Threespine|Hariyo|T.Stklbk		R1 spells out the longer name. Keep Hariyo distinct from イトヨ when both occur, and from the ninespine トミヨ.	Guide
+Catch	ティラピア	Tilapia		テラピア	-	Guide
+Catch	アマダイ	Tilefish			-	SS
+Catch	キタマクラ	Toby Puffer			-	SS
+Catch	ウミノシタ	Tongue Sole			-	SS
+Catch	モツゴ	Topmouth Gudgeon	Topmouth Gdg.|Stone Moroko		NIES gives both names. Prefer the DS wording. Do not abbreviate to just Moroko.	Guide
+Catch	アカザ	Torrent Catfish	T.Catfish|Torrent Catf.		Distinct from ギギ and ナマズ. The official labels do not agree.	Guide
+Catch	タライロン	Trairao			-	RK3
+Catch	カイワリ	Trevally			-	AC4
+Catch	トゥクナレ	Tucunare			-	RK3
+Catch	カメ	Turtle			-	SR
+Catch	ショウサイフグ	Vermiculated Puffer	Puffer		Use the short form only when there is no second puffer in the same display.	Guide
+Catch	オキザワラ	Wahoo			-	SS
+Catch	ハオコゼ	Waspfish			-	SS
+Catch	コクレン（白）	White Bighead Carp			Retain the variant.	Guide
+Catch	ヘラブナ	White Crucian Carp	White Crucian|W.Crucian		DS confirms the long name. Always retain the color or initial.	Guide
+Catch	ヤマメ（白）	White Masu Trout			Keep the white variant distinct.	Guide
+Catch	シロアマダイ	White Tilefish			-	AC4
+Catch	ゴギ	White-Spotted Char			-	DS
+Catch	クチジロ	Whitemouth			Adult form of イシガキダイ. Preserve the link between the growth stage and the alias.	Guide
+Catch	キス	Whiting			-	FT
+Catch	ホンモロコ	Willow Gudgeon	Willow Gdg.|W.Gdgon		Willow Gudgeon and Slender Gudgeon occur in the same R1 quest. The DS uses Willow Minnow here. Reserve Loach for ドジョウ.	Guide
+Catch	すごイトウ	Wonder Huchen			-	DS
+Catch	ベラ	Wrasse			-	AC4
+Catch	キダイ	Yellow Bream			-	SS
+Catch	イエローパーチ	Yellow Perch			-	AC4
+Catch	キハダマグロ	Yellowfin Tuna	Y.Tuna	キワダマグロ	Both spellings occur in the source tables.	Guide
+Catch	タカベ	Yellowstriped Butterfish	Butterfish		Use Butterfish in short menus and keep the bait, fillet and catch consistent.	Guide
+Catch	ブリ	Yellowtail			Adult label. Use the same root across growth stages.	Guide
+Catch	ヒラマサ	Yellowtail Amberjack	Kingfish|Y.Amberjack		Keep distinct from カンパチ and the stages of ブリ.	Guide
+Catch	ワカシ	Yellowtail Fry			Growth stage. Compare the four yellowtail entries together.	Guide
+Catch	メジマグロ	Young Bluefin			-	SS
+Catch	イナ	Young Mullet			Keep the growth stage visible alongside ボラ.	Guide
+Catch	イナダ	Young Yellowtail	Inada|Jr. Yellowtail		Growth stage. The prototype distinguishes it from ワラサ and ブリ.	Guide
+Command	戻る	Back		もどる	-	Guide
+Command	買う	Buy		かう	-	Guide
+Command	キャンセル	Cancel			-	Guide
+Command	投げる	Cast		なげる	-	Guide
+Command	通信販売	Catalog		つうはん	-	Guide
+Command	命令	Command	Cmd	めいれい	-	Guide
+Command	続きから	Continue		つづきから	-	Guide
+Command	距離	Distance	Dist	きょり	-	Guide
+Command	食べる	Eat	Meal	たべる|食事	Use Eat for the action, Meal for the GB command.	Guide
+Command	終り	End		おわり	-	Guide
+Command	装備	Equip		そうび	-	Guide
+Command	記録を消す	Erase Data	Erase	データをけす	Keep distinct from deleting a single record or returning to the title.	Guide
+Command	戦う	Fight		たたかう	-	Guide
+Command	ファイル	File			-	Guide
+Command	釣り	Fish		つり	Start fishing. The noun fish uses a separate entry.	Guide
+Command	釣る	Fish		つる	-	Guide
+Command	食べ物	Food		たべもの	-	Guide
+Command	何かあげる	Give Gift			-	Guide
+Command	挨拶する	Greet			-	Guide
+Command	殴る	Hit			-	Guide
+Command	無視する	Ignore			-	Guide
+Command	道具	Items	Item|Tool|Tools	どうぐ	Use Tools if these are distinct from inventory items.	Guide
+Command	ロード	Load			-	Guide
+Command	モノラル	Mono			-	SS
+Command	移動	Move	Go	いどう	Return to walking in the field. Do not use for fast travel without checking.	Guide
+Command	名前	Name		なまえ	-	Guide
+Command	最初から始める	New Game		はじめから	-	Guide
+Command	続く	Next		つづく	-	Guide
+Command	いいえ	No			-	Guide
+Command	けってい	OK		決定	-	Guide
+Command	オプション	Options			-	RK3
+Command	価格	Price		ねだん|ねたん|値段	-	Guide
+Command	引き寄せる	Reel In	Reel	ひきよせる	-	Guide
+Command	逃がす	Release	Let Go	にがす	Use for returning a catch to the water. Keep separate from Escape.	Guide
+Command	外す	Remove		はずす	-	Guide
+Command	逃げる	Run	Escape	にげる	Use for leaving a battle.	Guide
+Command	セーブ	Save			-	Guide
+Command	売る	Sell		うる	-	Guide
+Command	はじめる	Start		始める	-	Guide
+Command	ステレオ	Stereo			-	SS
+Command	話す	Talk		はなす	-	Guide
+Command	合計	Total		ごうけい|こうけい	-	Guide
+Command	はい	Yes			-	Guide
+Cooking	あらい	Arai		洗い	-	Guide
+Cooking	産卵期美味	Best at Spawning	In Spawn		The CD guide describes when the fish tastes best. Check available space.	Guide
+Cooking	カラスミ	Bottarga			-	Guide
+Cooking	フライ	Breaded and Fried	Fried		Cooking method. Keep separate from fly fishing.	Guide
+Cooking	バター焼き	Butter-Fried	Butter Fry		-	Guide
+Cooking	甘露煮	Candied			-	Guide
+Cooking	コイこく	Carp Soup			-	Guide
+Cooking	極めて美味	Delicious	Delicious!		-	Guide
+Cooking	田楽	Dengaku		でんがく	-	Guide
+Cooking	みそ汁絶品	Excellent Miso Soup	Great Soup		-	Guide
+Cooking	スポーツ用	For Sport			-	Guide
+Cooking	唐揚げ	Fried		から揚げ|からあげ	-	Guide
+Cooking	蒲焼き	Kabayaki		かばやき	-	Guide
+Cooking	味噌田楽	Miso Dengaku	Dengaku		-	Guide
+Cooking	みそ汁	Miso Soup			-	Guide
+Cooking	なれずし	Narezushi			-	Guide
+Cooking	煮びたし	Nibitashi			-	Guide
+Cooking	食べない	Not Eaten			-	Guide
+Cooking	鑑賞用	Ornamental			-	Guide
+Cooking	白焼き	Plain-Grilled	Grilled		-	Guide
+Cooking	塩焼き	Salt-Grilled	Salt-Grill		-	Guide
+Cooking	刺身	Sashimi		刺し身	-	Guide
+Cooking	煮付け	Simmered		煮つけ	-	Guide
+Cooking	くんせい	Smoked			-	Guide
+Cooking	吸物	Soup		吸い物	-	Guide
+Cooking	夏のあらい	Summer Arai	Arai		-	Guide
+Cooking	すし	Sushi			-	Guide
+Cooking	甘煮つけ	Sweet Stew			-	Guide
+Cooking	まずい	Tastes Bad			-	Guide
+Cooking	美味	Tasty			-	Guide
+Cooking	天ぷら	Tempura		テンプラ	-	Guide
+Cooking	つけやき	Tsukeyaki		つけ焼き	-	Guide
+Cooking	つくだ煮	Tsukudani		つくだに	-	Guide
+Cooking	酢のもの	Vinegared			-	Guide
+Enemy	アホウドリ	Albatross			Restore the final s omitted in R2.	Guide
+Enemy	あなぐま	Badger			-	SR
+Enemy	こうもり	Bat			-	AC3
+Enemy	オオナミ	Big Wave			-	SS
+Enemy	トビ	Black Kite	Kite		-	Guide
+Enemy	ウミネコ	Black-tailed Gull	Black-tail Gull		-	Guide
+Enemy	いのしし	Boar	Wild Boar		-	Guide
+Enemy	カツオドリ	Booby			-	SS
+Enemy	ぼすざる	Boss Monkey			-	AC3
+Enemy	ひぐま	Brown Bear	Br.Bear		-	Guide
+Enemy	くまんばち	Bumblebee	Bee		-	Guide
+Enemy	ウグイス	Bush Warbler			-	64
+Enemy	ミケネコ	Calico Cat			-	Guide
+Enemy	むかで	Centipede			-	SR
+Enemy	トキ	Crested Ibis			-	64
+Enemy	ヤマセミ	Crested Kingfisher			-	64
+Enemy	からす	Crow			-	SR
+Enemy	おおじか	Deer			-	SR
+Enemy	イヌ	Dog			-	HL
+Enemy	イルカ	Dolphin			-	SS
+Enemy	ハマシギ	Dunlin			-	64
+Enemy	わし	Eagle		鷲	R1 is clear. R2 has Cow in the corresponding slot.	Guide
+Enemy	はやぶさ	Falcon	Peregrine Falcon		-	Guide
+Enemy	あかねずみ	Field Mouse			-	SR
+Enemy	ヒライソガニ	Flat Crab			-	SS
+Enemy	ももんが	Flying Squirrel			-	SR
+Enemy	きつね	Fox			-	SR
+Enemy	オットセイ	Fur Seal			-	AC4
+Enemy	ムササビ	Giant Flying Squirrel			-	64
+Enemy	イヌワシ	Golden Eagle			-	64
+Enemy	ホオジロザメ	Great White Shark	Great White		The prototype has a typo in the first word.	Guide
+Enemy	イカル	Grosbeak			-	64
+Enemy	シュモクザメ	Hammerhead Shark	Hammerhead		-	Guide
+Enemy	のうさぎ	Hare	Japanese Hare		-	Guide
+Enemy	ヤドカリ	Hermit Crab			-	Guide
+Enemy	すずめばち	Hornet			Keep insect and battle names in step.	Guide
+Enemy	イエコウモリ	House Bat			-	64
+Enemy	ザトウクジラ	Humpback Whale			-	SS
+Enemy	ニホンザル	Japanese Macaque			-	64
+Enemy	ニホンカモシカ	Japanese Serow			-	64
+Enemy	ニホンオオカミ	Japanese Wolf			-	64
+Enemy	クラゲ	Jellyfish			-	SS
+Enemy	かっぱ	Kappa			-	HL
+Enemy	カワセミ	Kingfisher			-	64
+Enemy	コサギ	Little Egret			-	64
+Enemy	やまざる	Macaque	Monkey		-	Guide
+Enemy	マガモ	Mallard			-	64
+Enemy	オシドリ	Mandarin Duck			-	64
+Enemy	てん	Marten			-	SR
+Enemy	ミナチュウ	Minachu			-	TI
+Enemy	もぐら	Mole			-	SR
+Enemy	サル	Monkey			-	HL
+Enemy	つきのわぐま	Moon Bear	Asian Black Bear		Keep separate from Brown Bear in the same area.	Guide
+Enemy	やまこうもり	Mountain Bat	Mt. Bat|Noctule Bat		-	Guide
+Enemy	ネズミ	Mouse			-	64
+Enemy	ウミスズメ	Murrelet			-	AC4
+Enemy	コウノトリ	Oriental Stork			-	64
+Enemy	ミサゴ	Osprey			-	64
+Enemy	カワウソ	Otter			-	SS
+Enemy	ふくろう	Owl			-	SR
+Enemy	キジ	Pheasant			-	HL
+Enemy	あおだいしょう	Rat Snake	Snake|Japanese Rat Snake		-	Guide
+Enemy	イワガニ	Rock Crab			-	SS
+Enemy	シギ	Sandpiper			Check the species before narrowing to Snipe.	Guide
+Enemy	コノハズク	Scops Owl			-	64
+Enemy	さそり	Scorpion			-	SR
+Enemy	イソギンチャク	Sea Anemone			-	SS
+Enemy	ウミウ	Sea Cormorant	Cormorant		-	Guide
+Enemy	ナマコ	Sea Cucumber			-	SS
+Enemy	フナムシ	Sea Slater			-	SS
+Enemy	ウミウシ	Sea Slug			-	SS
+Enemy	ウミヘビ	Sea Snake			-	AC4
+Enemy	うみがめ	Sea Turtle			-	HL
+Enemy	ウニ	Sea Urchin			-	SS
+Enemy	カモメ	Seagull	Gull|Common Gull		-	Guide
+Enemy	アザラシ	Seal			-	AC4
+Enemy	かもしか	Serow			-	SR
+Enemy	ミズナギドリ	Shearwater			-	SS
+Enemy	スッポン	Softshell Turtle			-	64
+Enemy	スズメ	Sparrow			-	64
+Enemy	マッコウクジラ	Sperm Whale			-	SS
+Enemy	くも	Spider			-	AC3
+Enemy	りす	Squirrel			-	SR
+Enemy	ヒトデ	Starfish			-	64
+Enemy	オオワシ	Steller's Sea Eagle			-	64
+Enemy	おこじょ	Stoat			-	SR
+Enemy	のらねこ	Stray Cat			R1 uses Demoncat. Avoid applying that name to every stray cat.	Guide
+Enemy	ノライヌ	Stray Dog			-	64
+Enemy	しまへび	Striped Snake	Snake		-	Guide
+Enemy	ヤツデヒトデ	Sunstar			-	SS
+Enemy	ツバメ	Swallow			-	64
+Enemy	たぬき	Tanuki			-	SR
+Enemy	アジサシ	Tern			Use the same name in battle and hints.	Guide
+Enemy	ヤマカガシ	Tiger Keelback			-	64
+Enemy	ちすいこうもり	Vampire Bat	V.Bat		-	Guide
+Enemy	どくぐも	Venomous Spider	P.Spider		Reserve Spider for くも in a shared enemy list.	Guide
+Enemy	まむし	Viper	Mamushi Viper		-	Guide
+Enemy	いたち	Weasel			-	SR
+Enemy	オジロワシ	White-tailed Eagle	Sea Eagle		-	Guide
+Enemy	やまねこ	Wildcat	Lynx		Use a precise species only if the game identifies it.	Guide
+Flower	フクジュソウ	Amur Adonis			-	AC4
+Flower	タラノキ	Angelica Tree			-	64
+Flower	ハマヒルガオ	Beach Glory	Beach Morning Glory		-	Guide
+Flower	ハマナス	Beach Rose			-	AC4
+Flower	ワラビ	Bracken			-	64
+Flower	フキ	Butterbur			-	64
+Flower	カモミール	Chamomile			Use the same spelling for both copies of this entry.	Guide
+Flower	ハコベ	Chickweed			-	AC4
+Flower	オギョウ	Cudweed			-	AC4
+Flower	スイセン	Daffodil			R2 has Narcisus.	Guide
+Flower	スズシロ	Daikon	Radish		-	Guide
+Flower	タンポポ	Dandelion			-	AC4
+Flower	ドクツルタケ	Destroying Angel			-	64
+Flower	カタクリ	Dogtooth Violet			-	64
+Flower	ドクダミ	Fish Mint	Dokudami		Keep distinct from a negative description of its smell.	Guide
+Flower	ナデシコ	Fringed Pink			-	AC4
+Flower	リンドウ	Gentian			-	AC4
+Flower	ホトケノザ	Henbit			-	AC4
+Flower	スギナ	Horsetail			-	64
+Flower	ヒアシンス	Hyacinth			-	AC4
+Flower	アヤメ	Iris			-	AC4
+Flower	アゼムシロ	Lobelia			-	64
+Flower	マツタケ	Matsutake			-	64
+Flower	レンゲソウ	Milk Vetch	Chinese Milk Vetch		-	Guide
+Flower	ヘビイチゴ	Mock Strawberry			-	64
+Flower	ヤマユリ	Mountain Lily	Golden-Rayed Lily		-	Guide
+Flower	パンジー	Pansy			-	AC4
+Flower	オオバコ	Plantain			-	64
+Flower	ナノハナ	Rapeseed Flower			-	64
+Flower	バラ	Rose			-	AC4
+Flower	ローズマリー	Rosemary			-	AC4
+Flower	ゼンマイ	Royal Fern			-	64
+Flower	サフラン	Saffron			-	AC4
+Flower	セージ	Sage			-	AC4
+Flower	ルリハコベ	Scarlet Pimpernel			-	64
+Flower	ナズナ	Shepherd's Purse			-	Guide
+Flower	シイタケ	Shiitake			-	64
+Flower	ソナレムグラ	Sonare-mugura			-	64
+Flower	ヒガンバナ	Spider Lily	Red Spider Lily		-	Guide
+Flower	ヒマワリ	Sunflower			-	AC4
+Flower	センブリ	Swertia			-	AC4
+Flower	オニユリ	Tiger Lily			-	AC4
+Flower	チューリップ	Tulip			-	AC4
+Flower	スズナ	Turnip			-	AC4
+Flower	スミレ	Violet			-	AC4
+Flower	セリ	Water Parsley			-	AC4
+Flower	シロツメグサ	White Clover			-	AC4
+Flower	アキノノゲシ	Wild Lettuce			-	64
+Flower	ハマダイコン	Wild Radish			-	64
+Fly	アント	Ant			-	SR
+Fly	ビートル	Beetle			-	SR
+Fly	カグラ・クロカジキ	Blue Marlin Fly	Blue M. Fly		Use the same marlin names as the catch list.	Guide
+Fly	カグラ・カツオ	Bonito Fly			-	Guide
+Fly	カディス	Caddis			-	Guide
+Fly	カディス（ドライ）	Caddis (Dry)			-	AC4
+Fly	カディス（ウエット）	Caddis (Wet)			-	AC4
+Fly	カディス　ケース	Caddis: Case			-	64
+Fly	カディス　ドライ	Caddis: Dry			-	64
+Fly	カディス　ウェット	Caddis: Wet			-	64
+Fly	ケース	Case			-	SR
+Fly	ディプテラ　ドライ	Diptera: Dry			-	64
+Fly	ディプテラ　ウェット	Diptera: Wet			-	64
+Fly	ドライ	Dry			-	SR
+Fly	ホッパー	Hopper			-	SR
+Fly	リーチ	Leech			-	SR
+Fly	カグラ・シイラ	Mahi-mahi Fly	Mahi Fly		-	Guide
+Fly	メイフライ	Mayfly			-	Guide
+Fly	メイフライ（ドライ）	Mayfly (Dry)			-	AC4
+Fly	メイフライ（ウエット）	Mayfly (Wet)			-	AC4
+Fly	メイフライ　ドライ	Mayfly: Dry			-	64
+Fly	メイフライ　ウェット	Mayfly: Wet			-	64
+Fly	ディプテラ	Midge			R2 fly name. Diptera is a broader technical term.	Guide
+Fly	ディプテラ（ドライ）	Midge (Dry)	Midge(D)		-	Guide
+Fly	ディプテラ（ウエット）	Midge (Wet)	Midge(W)	ディプテラ（ウェット）	-	Guide
+Fly	ユスリカ　ウェット	Midge: Wet			-	64
+Fly	つけない	None			-	SR
+Fly	カグラ・サワラ	Spanish Mackerel Fly	Seerfish Fly		-	Guide
+Fly	スパイダー	Spider			-	SR
+Fly	ストーンフライ	Stonefly			-	Guide
+Fly	ストーンフライ（ドライ）	Stonefly (Dry)			-	AC4
+Fly	ストーンフライ（ウエット）	Stonefly (Wet)			-	AC4
+Fly	ストーンフライ　ドライ	Stonefly: Dry			-	64
+Fly	ストーンフライ　ウェット	Stonefly: Wet			-	64
+Fly	カグラ・マカジキ	Striped Marlin Fly	Striped M. Fly		Keep distinct from the blue marlin fly.	Guide
+Fly	テンカラ毛バリ	Tenkara Fly			-	64
+Fly	テレストリアル	Terrestrial			-	Guide
+Fly	ウェット	Wet			-	SR
+Fly	ワーム	Worm			-	SR
+Fly	カグラ・メジ	Young Tuna Fly			-	Guide
+Fly	カグラ・イナダ	Young Yellowtail Fly	Inada Fly		-	Guide
+Food	どんぐり	Acorn			-	HL
+Food	甘酒	Amazake			-	64
+Food	りんご	Apple			-	RK3
+Food	鮎寿司	Ayu Sushi			-	Guide
+Food	焼きイモ	Baked Yam			-	TI
+Food	バナナ	Banana			-	SR
+Food	豆	Beans			-	64
+Food	Ｂバス弁当	Black Bass Bento			-	64
+Food	弁当	Box Lunch	Lunch	べんとう	R2 uses both. Keep specific bento names distinct.	Guide
+Food	パン	Bread	Bun		-	Guide
+Food	食パン	Bread			-	64
+Food	パンの耳	Bread Crusts			-	64
+Food	きゃべつ	Cabbage			-	RK3
+Food	あめ	Candy			-	Guide
+Food	ニンジン	Carrot			-	64
+Food	ナマズ丼	Catfish Rice Bowl			-	64
+Food	釣った魚	Caught Fish			-	SR
+Food	チーズ	Cheese			-	RK3
+Food	くり	Chestnut			-	HL
+Food	唐辛子せんべい	Chili Cracker			-	HL
+Food	チマキ	Chimaki			-	64
+Food	コーヒー	Coffee			-	RK3
+Food	トウモロコシ	Corn			-	64
+Food	キュウリ	Cucumber			-	64
+Food	ダイコン	Daikon	Radish	大根	-	Guide
+Food	だんご	Dango	Dumpling	団子	-	Guide
+Food	魚の干物	Dried Fish			-	RK3
+Food	干し柿	Dried Persimmon			-	64
+Food	煮干し	Dried Sardines			-	64
+Food	高級チョコ	Fancy Chocolate			-	TI
+Food	ビクの魚	Fish in Creel			-	64
+Food	あぶらあげ	Fried Tofu			-	HL
+Food	ゴギョウ	Gogyo			-	64
+Food	ブドウ	Grapes			-	SR
+Food	お茶	Green Tea	Tea		-	Guide
+Food	ハコベ	Hakobe			-	64
+Food	ハンバーガー	Hamburger			-	HL
+Food	薬草	Herb			-	RK3
+Food	薬草？	Herb?			-	RK3
+Food	日の丸弁当	Hinomaru Bento	Plum Bento		Established short form in sea games.	Guide
+Food	ハチミツ	Honey			-	64
+Food	ホトケノザ	Hotokenoza			-	64
+Food	いそべ焼き	Isobe Mochi			-	64
+Food	干し肉	Jerky			-	64
+Food	ジュース	Juice			-	AC4
+Food	から揚げ弁当	Karaage Bento			-	TI
+Food	キビダンゴ	Kibi Dango			-	HL
+Food	肉	Meat			-	RK3
+Food	肉まん	Meat Bun			-	RK3
+Food	牛乳	Milk			-	RK3
+Food	きのこ	Mushroom			-	SR
+Food	きのこ？	Mushroom?			-	RK3
+Food	七草粥	Nanakusa Porridge			-	64
+Food	ナズナ	Nazuna			-	64
+Food	木の実	Nuts			-	RK3
+Food	ウーロン茶	Oolong Tea			-	RK3
+Food	ミカン	Orange			Both retail games and the prototype use Orange. The old patches use Mandarin.	Guide
+Food	もも	Peach			-	RK3
+Food	パイナップル	Pineapple			-	64
+Food	花カゴの植物	Plants in Basket			-	64
+Food	いも	Potato	Spud		-	Guide
+Food	ニジマス弁当	Rainbow Trout Bento			-	64
+Food	アマゴ押し寿司	Redspot Pressed Sushi			-	64
+Food	お米	Rice			-	64
+Food	おにぎり	Rice Ball		おむすび	One spelling across dialogue, food and healing menus.	Guide
+Food	もち	Rice Cake	Cake		-	Guide
+Food	シャケ弁当	Salmon Bento		シャケ弁	-	Guide
+Food	サンドイッチ	Sandwich		サンドウィッチ	-	Guide
+Food	ウニ	Sea Urchin			-	TI
+Food	セリ	Seri			-	64
+Food	トコブシ	Small Abalone			-	SS
+Food	小魚	Small Fish			-	64
+Food	たんさん	Soda			-	TI
+Food	岩清水	Spring Water			-	64
+Food	ステーキ	Steak			-	HL
+Food	寿司	Sushi			-	HL
+Food	スズナ	Suzuna			-	64
+Food	スズシロ	Suzushiro			-	64
+Food	さつまいも	Sweet Potato			-	HL
+Food	とん汁	Tonjiru			-	TI
+Food	サザエ	Turban Shell			-	SS
+Food	水	Water			-	RK3
+Food	やきそば	Yakisoba			-	64
+Food	柳川弁当	Yanagawa Bento			-	64
+Gear	三徳テンビン	3-Way Boom			-	64
+Gear	4本バリ	4-hook Rig			-	SS
+Gear	どんぐりウキ	Acorn Float			-	SR
+Gear	テンビンオモリ	Arm Sinker			-	SS
+Gear	エサ用釣り糸	Bait Line			-	RK3
+Gear	エサ・ルアー	Bait/Lure			-	RK3
+Gear	球型オモリ	Ball Sinker			-	64
+Gear	ナス型オモリ大	Bell Sinker L			-	64
+Gear	ナス型オモリ小	Bell Sinker S			-	64
+Gear	ブラクリ型	Burakuri Rig			-	SS
+Gear	ブラクリオモリ	Burakuri Sinker			-	64
+Gear	カゴ	Cage			-	Guide
+Gear	鋳込みテンビン	Cast Lead Boom			-	64
+Gear	飛ばしウキ	Casting Float			-	64
+Gear	トウガラシウキ	Chili Float			-	SR
+Gear	円錐ウキ	Cone Float			-	64
+Gear	タコ掛カニ付き	Crab Octo Rig			-	SS
+Gear	瀬ウキ	Current Float			-	64
+Gear	ナツメウキ	Date Float			Describes the shape, like the Date Sinker.	Guide
+Gear	ナツメ型	Date Sinker	Date		-	Guide
+Gear	ナツメ型おもり	Date Sinker			-	SR
+Gear	胴突き型+片テンビン	Dropper + Arm			-	SS
+Gear	胴突型テンビン	Dropper Boom			-	64
+Gear	胴つき仕掛け	Dropper Rig			-	SS
+Gear	胴突き型オモリ	Dropper Sinker			-	64
+Gear	ナス型大	Egg Sinker L			-	SS
+Gear	ナス型小	Egg Sinker S			-	SS
+Gear	環付き立ウキ	Eyed Float		環付き立ちウキ	-	Guide
+Gear	ビシ	Feeder			-	Guide
+Gear	フィネスリール	Finesse Reel			-	RK3
+Gear	反転カゴ	Flip Cage			-	Guide
+Gear	ウキ	Float		浮き|浮子	-	Guide
+Gear	フロートテンビン	Float Boom			-	64
+Gear	ウキ・オモリ	Floats & Sinkers	Float/Sinker|Floats/Sinkers		Keep both categories in a combined shop header where possible.	Guide
+Gear	ギジバリ	Fly			AC4 fly category. Treasure Island uses this as a decoy hook.	Guide
+Gear	毛バリ	Fly		ケバリ	A piece of artificial tackle. Fly fishing is the style.	Guide
+Gear	発泡円錐ウキ	Foam Cone Float			-	64
+Gear	ケミホタル用発泡ウキ	Glow Float	Foam Glow Float		-	Guide
+Gear	ケミホタル	Glow Stick	Glowstick		-	Guide
+Gear	ハリ	Hook	Hooks	針|釣り針|釣針|つりばり	Singular equipment slot. Plural shop heading.	Guide
+Gear	ジェットテンビン	Jet Arm			-	Guide
+Gear	磯アミ	Keep Net			-	Guide
+Gear	伝説の釣り糸	Legendary Line			-	RK3
+Gear	伝説のリール	Legendary Reel			-	RK3
+Gear	電気ウキ	Lighted Float	Electric Float		-	Guide
+Gear	糸	Line		釣り糸|ライン|釣糸|つりいと	-	Guide
+Gear	遠投ウキ	Long-Cast Float			-	64
+Gear	ルアー	Lure			-	Guide
+Gear	ルアー用釣り糸　太	Lure Line L			-	RK3
+Gear	ルアー用釣り糸　中	Lure Line M			-	RK3
+Gear	ルアー用釣り糸　細	Lure Line S			-	RK3
+Gear	ルアー用釣り糸極太	Lure Line XL			-	RK3
+Gear	目印	Marker			-	SR
+Gear	アミカゴ	Mesh Cage			-	Guide
+Gear	中オモリ	Mid Sinker			-	64
+Gear	つけない	None			Use Remove as a command to unequip an item.	Guide
+Gear	無し	None		なし	An empty slot. Avoid showing a dash if the menu expects an explicit choice.	Guide
+Gear	ノーマルリール	Normal Reel			-	RK3
+Gear	小田原型	Odawara Sinker		小田原型オモリ	-	Guide
+Gear	小判型	Oval Sinker	Oval		-	Guide
+Gear	小判型おもり	Oval Sinker			-	SR
+Gear	ブダイウキ	Parrotfish Float	Parrot Float		-	Guide
+Gear	プラスチックカゴ	Plastic Cage			-	Guide
+Gear	プラスチックビシ	Plastic Feeder			-	64
+Gear	セル目印	Plastic Marker			-	64
+Gear	偏光グラス	Polarized Glasses			-	Guide
+Gear	パワーリール	Power Reel			-	RK3
+Gear	リール	Reel			-	Guide
+Gear	仕掛け	Rig		シカケ	-	Guide
+Gear	サオ	Rod	Rods	竿|釣り竿|釣竿|釣りざお|つりざお	Singular equipment slot. Plural shop heading.	Guide
+Gear	玉ウキ	Round Float	Ball Float	たまウキ	R2 name. Use the same shape term in the tutorial.	Guide
+Gear	丸型シモリ	Round Shimori			-	SR
+Gear	王家の釣り糸	Royal Line			-	RK3
+Gear	王家のリール	Royal Reel			-	RK3
+Gear	中通しオモリ	Running Sinker			-	64
+Gear	サビキ仕掛け	Sabiki Rig			-	SS
+Gear	板オモリ	Sheet Sinker			-	64
+Gear	シモリウキ	Shimori Float			-	64
+Gear	片テンビン	Single Boom			-	64
+Gear	オモリ	Sinker		錘|重り	-	Guide
+Gear	おもり大	Sinker L			-	AC4
+Gear	おもり小	Sinker S			-	AC4
+Gear	水中円錐ウキ	Sinking Cone Float	Sunk Cone Float		-	Guide
+Gear	流線シモリ	Slim Shimori	Teardrop Shimori		-	Guide
+Gear	スパイクテンビン	Spike Arm			-	Guide
+Gear	割りビシ	Split Lead			-	64
+Gear	カミツブシ	Split Shot			-	SS
+Gear	ガン玉	Split Shot			-	64
+Gear	松葉テンビン	Spreader Rig	Pine-Needle Boom		-	Guide
+Gear	イカ仕掛け・串角	Squid Jig Rig			-	SS
+Gear	イカ仕掛け・スッテ	Squid Sutte Rig			-	SS
+Gear	立ちウキ	Standing Float			-	SS
+Gear	ステンレス缶	Steel Can			-	SS
+Gear	ステンレス缶ビシ	Steel Can Feeder			-	64
+Gear	柄付き玉ウキ	Stemmed Round Float			-	Guide
+Gear	棒ウキ	Stick Float		ぼうウキ	Keep the shape distinct from the line length.	Guide
+Gear	短冊オモリ	Strip Sinker			-	64
+Gear	釣り具	Tackle	Tckl|Gear	つりぐ|釣具	First GB manual uses Tckl in the command window and Tackle in prose.	Guide
+Gear	釣鐘型オモリ	Temple-Bell Sinker			-	64
+Gear	中通しシモリウキ	Through Shimori Float			-	64
+Gear	2本バリ	Twin Hook			-	SS
+Gear	海草テンビン	Weed Boom			-	64
+Gear	ヘラウキ	White Crucian Float	W.Crucian Float		-	Guide
+Gear	金網カゴ	Wire Cage			-	Guide
+Gear	金網ビシ	Wire Feeder			-	64
+Gear	糸ウキ	Yarn Float			-	64
+Gear	糸目印	Yarn Marker			-	64
+Hook	2本バリ	2-Hook Rig			-	64
+Hook	三本錨	3-Point Anchor			-	64
+Hook	四本錨	4-Point Anchor			-	64
+Hook	秋田袖	Akita Sode			-	64
+Hook	ヘラスレ	Barbless Crucian Hook	Herabuna Barbless|W.Crucian Hook		-	Guide
+Hook	大型ムツ	Big Mutsu Hook	Big Mutsu		-	Guide
+Hook	タナゴバリ	Bitterling Hook			-	SR
+Hook	チヌ	Black Porgy Hook	Black Porgy|Porgy Hook		-	Guide
+Hook	グレ	Blackfish Hook	Blackfish		Same fish as メジナ. Replace Opaleye consistently in hints, hooks and quests.	Guide
+Hook	ブラクリ型	Burakuri			-	64
+Hook	コイスレ	Carp Barbless			-	64
+Hook	コイバリ	Carp Hook			-	SR
+Hook	イワナバリ	Char Hook			-	SR
+Hook	フナバリ	Crucian Hook			-	64
+Hook	ハヤ　ヤマベ	Dace / Chub			-	64
+Hook	ハヤ・ヤマベ	Dace/Chub Hook			-	SR
+Hook	友鮎	Decoy Ayu			The rig and bait should match the catch name.	Guide
+Hook	友鮎ルアー	Decoy Ayu Lure			-	Guide
+Hook	胴突き深海	Deep Dropper			-	SS
+Hook	深海バリ	Deep-Sea Hook			-	64
+Hook	フカセ1本	Drift Rig, 1 Hook			-	64
+Hook	フカセ2本	Drift Rig, 2 Hooks			-	64
+Hook	胴突流線	Dropper Streamline			-	64
+Hook	ウナギバリ	Eel Hook			-	SR
+Hook	極小	Extra Small			-	64
+Hook	カワハギバリ	Filefish Hook			-	64
+Hook	カレイ船釣	Flatfish Boat Rig			-	64
+Hook	カレイ	Flatfish Hook	Flatfish		-	Guide
+Hook	ハゼ	Goby Hook	Goby		-	Guide
+Hook	アイナメバリ	Greenling Hook			-	64
+Hook	サヨリ	Halfbeak Hook	Halfbeak		-	Guide
+Hook	袖ヒガイ	Higai Hook			-	SR
+Hook	ハリ	Hook			-	SR
+Hook	ハリ大	Hook L			-	AC4
+Hook	ハリ中	Hook M			-	AC4
+Hook	ハリ小	Hook S			-	AC4
+Hook	伊勢尼	Iseama Hook	Iseama		-	Guide
+Hook	カッタクリ　ナマズ	Jig: Catfish			-	64
+Hook	カッタクリ　ハモ	Jig: Pike Conger			-	64
+Hook	カッタクリ　バラフグ	Jig: Puffer			-	64
+Hook	海津	Kaizu			-	64
+Hook	カイズ	Kaizu Hook			-	SS
+Hook	カッツケ	Kattsuke			-	64
+Hook	ぬし針	King Hook	K.Hook		-	Guide
+Hook	狐両掛	Kitsune Double			-	64
+Hook	イシダイ	Knifejaw Hook	Knifejaw		See the catch Striped Knifejaw.	Guide
+Hook	クエ	Longtooth Hook	Longtooth		Keep the hook consistent with クエ and the saltwater モロコ. Use the shorter label if the menu already says Hook.	Guide
+Hook	ヤマメバリ	Masu Trout Hook	Masu Hook		-	Guide
+Hook	ボラ掛	Mullet Snag			-	64
+Hook	ムロネムリ	Muro Circle			-	64
+Hook	ムツ	Mutsu Hook	Mutsu		-	Guide
+Hook	ハナカン	Nose Ring		鼻カン	-	Guide
+Hook	タコ仕掛	Octopus Rig			-	64
+Hook	タコ仕掛　ソフトカニ付き	Octopus Rig + Soft Crab			-	64
+Hook	練り餌バリ	Paste Bait Hook			-	Guide
+Hook	ワカサギ仕掛け	Pond Smelt Rig			-	64
+Hook	エビバリ	Prawn Hook			-	64
+Hook	ニジマスバリ	Rainbow Hook			-	64
+Hook	マダイ	Red Sea Bream Hook	Red Sea Bream|Sea Bream Hook		-	Guide
+Hook	アマゴバリ	Red-Spotted Trout Hook	Redspot Hook		-	Guide
+Hook	メバル	Rockfish Hook	Rockfish		-	Guide
+Hook	丸海津	Round Kaizu			-	64
+Hook	ムロアジ	Round Scad Hook	Scad Hook|Round Scad		-	Guide
+Hook	丸セイゴ	Round Seigo Hook	Seigo Hook		Keep the qualifier where plain セイゴ is also sold.	Guide
+Hook	流線	Ryusen Hook			-	SS
+Hook	サビキ　船胴突	Sabiki: Boat Dropper			-	64
+Hook	サビキ　カレイ投げ釣り	Sabiki: Flatfish Surf			-	64
+Hook	サビキ　ワーム夜光	Sabiki: Glow Worm			-	64
+Hook	サビキ　アイナメ投げ釣り	Sabiki: Greenling Surf			-	64
+Hook	サビキ　胴突伊勢尼	Sabiki: Iseama Dropper			-	64
+Hook	サビキ　サバ皮	Sabiki: Mackerel Skin			-	64
+Hook	サビキ　キス投げ釣り	Sabiki: Whiting Surf			-	64
+Hook	サビキ　ワーム	Sabiki: Worm			-	64
+Hook	スズキ	Sea Bass Hook			A shop item. The catch is Sea Bass.	Guide
+Hook	スズキバリ	Sea Bass Hook			-	64
+Hook	サワラ	Seerfish			-	64
+Hook	セイゴ2本仕掛	Seigo 2-Hook Rig			-	64
+Hook	せいごバリ	Seigo Hook			Check other named hooks before shortening. Keep a separate Sea Bass Hook for スズキ.	Guide
+Hook	フカ	Shark			-	64
+Hook	シビ	Shibi			-	SR
+Hook	磯バリ	Shore Hook			-	64
+Hook	袖	Sode Hook	Sode		-	Guide
+Hook	ツノバリ	Squid Jig	Tsuno Jig		Verify the rig in the fishing tutorial before using the prototype label.	Guide
+Hook	イカ仕掛　串角	Squid Rig: Kushizuno			-	64
+Hook	イカ仕掛　スッテ	Squid Rig: Sutte			-	64
+Hook	渓流バリ	Stream Hook			-	64
+Hook	シマアジ	Striped Jack			-	64
+Hook	吸い込み仕掛け	Suikomi Rig			-	64
+Hook	投げ胴突仕掛	Surf Dropper Rig			-	64
+Hook	海タナゴ	Surfperch Hook	Surfperch		-	Guide
+Hook	マスバリ	Trout Hook			-	SR
+Hook	キス船釣	Whiting Boat Rig			-	64
+Hook	キス	Whiting Hook	Whiting		-	Guide
+Hook	ヒラマサ	Yellowtail Amberjack Hook	Kingfish Hook|Kingfish		Keep the same stem as the catch label.	Guide
+Lure	ブラッドフィンチ	Blood Finch			-	64
+Lure	バズベイト	Buzzbait			-	64
+Lure	クロー	Claw			-	64
+Lure	カッパー	Copper			-	64
+Lure	クランク	Crank			-	64
+Lure	クランクベイト	Crankbait			-	Guide
+Lure	ディープ	Deep			-	SR
+Lure	ディープクランク	Deep Crank			-	64
+Lure	ディープダイバー	Deep Diver			-	RK3
+Lure	ディープバイブレーション	Deep Vibration			-	64
+Lure	擬餌針	Fake-Bait Hook			-	64
+Lure	フローティングミノー	Floating Minnow		ミノー・フローティング|ミノー・F	-	Guide
+Lure	ミノー・フローティング（大）	Floating Minnow L			-	TI
+Lure	トビウオ	Flying Fish			-	64
+Lure	フロッグ	Frog Lure	Frog		Keep the qualifier in a mixed inventory.	Guide
+Lure	グラブ	Grub			-	64
+Lure	グラブ＋ジグヘッド	Grub + Jig Head			-	64
+Lure	ハムスタールアー	Hamster Lure			-	64
+Lure	ハニワルアー	Haniwa Lure			-	64
+Lure	ジグ	Jig			-	SR
+Lure	ジグスピナー	Jig Spinner			-	RK3
+Lure	御地蔵ルアー	Jizo Lure			-	64
+Lure	カグラ　クロカジキ	Kagura: Blue Marlin			-	64
+Lure	カグラ　カツオ	Kagura: Bonito			-	64
+Lure	カグラ　イナダ	Kagura: Jr. Yellowtail			-	64
+Lure	カグラ　シイラ	Kagura: Mahi-mahi			-	64
+Lure	カグラ　サワラ	Kagura: Seerfish			-	64
+Lure	カグラ　マカジキ	Kagura: Striped Marlin			-	64
+Lure	カグラ　メジ	Kagura: Young Tuna			-	64
+Lure	伝説のルアー	Legendary Lure			-	RK3
+Lure	ミノー	Minnow			Artificial lure. The fish has its own catch entry.	Guide
+Lure	ミノージグ	Minnow Jig			-	64
+Lure	ミラールアー	Mirror Lure			-	64
+Lure	マウス	Mouse			-	64
+Lure	ノイジー	Noisy			-	64
+Lure	タコ	Octopus			-	64
+Lure	タコちゃんルアー	Octopus Lure			-	64
+Lure	エンピツ	Pencil			-	64
+Lure	ペンシルベイト	Pencil Bait			-	64
+Lure	ポッパー	Popper			-	AC4
+Lure	王家のルアー	Royal Lure			-	RK3
+Lure	ラバージグ	Rubber Jig			-	RK3
+Lure	ワーム	Rubber Worm			Use Rubber to distinguish the soft lure from live bait.	Guide
+Lure	シャロークランク	Shallow Crank			-	64
+Lure	シャローフローティングミノー	Shallow Floating Minnow			-	64
+Lure	シャローライナー	Shallow Liner			-	SR
+Lure	シャローサスペンドミノー	Shallow Suspend Minnow			-	64
+Lure	シャローバイブレーション	Shallow Vibration			-	64
+Lure	シュリンプ	Shrimp			-	64
+Lure	シンキング	Sinking			-	SR
+Lure	シンキングミノー	Sinking Minnow		ミノー・シンキング|ミノー・S	-	Guide
+Lure	シンキングバイブ	Sinking Vibe			-	SR
+Lure	ソフト・クロー	Soft Craw			-	SR
+Lure	ソフト・カエル	Soft Frog			-	SR
+Lure	ソフトルアー	Soft Lure			-	RK3
+Lure	ソフト・ネズミ	Soft Mouse			-	SR
+Lure	ソフト・赤ガエル	Soft Red Frog			-	SR
+Lure	ソフト・ワーム	Soft Worm			-	SR
+Lure	ヤリイカ	Spear Squid			-	64
+Lure	スピナー	Spinner			-	SR
+Lure	スピナーベイト	Spinnerbait			R2 spells this as two words. Use one form on the box and in hints.	Guide
+Lure	スプーン	Spoon			-	SR
+Lure	イカ	Squid			-	64
+Lure	餌木	Squid Jig	Egi Squid Jig		-	Guide
+Lure	サスペンドミノー	Suspend Minnow			-	64
+Lure	スイッシャー	Swisher			-	64
+Lure	トップウォータ	Topwater			-	SR
+Lure	バイブレーション	Vibration			-	AC4
+Lure	ワーム＋ジグヘッド	Worm + Jig Head			-	64
+Lure	弓角ステン針毛付	Yumizuno Hook, Feathered			-	64
+Lure	弓角ステン針	Yumizuno Steel Hook			-	64
+Place	山上湖	Alpine Lake	Alpine	さんじょうこ	-	Guide
+Place	東京都 南青山	Aoyama, Tokyo			SR name. Check the local map.	Guide
+Place	清瀬川 鮎の里	Ayu Hamlet			The SR town was Sweetfish Hamlet. Check the art, map, signs and directions together.	Guide
+Place	砂浜	Beach		すなはま	-	Guide
+Place	防波堤	Breakwater		ぼうはてい	-	Guide
+Place	駄菓子屋	Candy Store			-	Guide
+Place	岬	Cape			-	Guide
+Place	芦の湖 鯉の町	Carp Town			SR name. Check the local map.	Guide
+Place	洞窟	Cave			-	Guide
+Place	河口	Coast		かこう	Named SR area. In ordinary prose use the river mouth.	Guide
+Place	清流	Creek		せいりゅう	Change together with 渓流. The two Advance games use Stream here.	Guide
+Place	だんご屋	Dango Shop		団子屋	-	Guide
+Place	さかなや	Fish Shop		魚屋	The first GB manual calls the market Fish Market. A fish icon serves on a tiny plaque.	Guide
+Place	釣り堀	Fishing Pond	Pond	つりぼり	-	Guide
+Place	岩魚沢 魚止め滝	Fishstop Falls			SR name. Check the local map.	Guide
+Place	岩魚沢 魚止め村	Fishstop Village			SR name. Check the local map.	Guide
+Place	よろずや	General Store	Store	よろず屋	-	Guide
+Place	幽霊船	Ghost Ship			-	Guide
+Place	秘境	Hidden Lands	Secret	ひきょう	Hidden Lands title and short status label.	Guide
+Place	自宅	Home		じたく	-	Guide
+Place	宿屋	Inn		やどや|宿	Keep the inn sign in capitals.	Guide
+Place	離島	Island		りとう	-	Guide
+Place	湖	Lake		みずうみ	-	Guide
+Place	灯台	Lighthouse			-	Guide
+Place	海の口 愛の浜	Love Beach			SR name. Check the local map.	Guide
+Place	海の口 愛の岬	Love Cape			SR name. Check the local map.	Guide
+Place	下流湖	Lower Lake		かりゅうこ	-	Guide
+Place	沼	Marsh		ぬま	-	Guide
+Place	中流	Midstream		ちゅうりゅう	-	Guide
+Place	まぼろしこ	Mirage Lake			-	Guide
+Place	外洋	Ocean		がいよう	-	Guide
+Place	沖島	Oki Island		おきしま	R2 location. Preserve the distinctions among sea areas in Treasure Island.	Guide
+Place	大蓮沼 田の村	Paddy Village			SR name. Check the local map.	Guide
+Place	下流	Plains		かりゅう	Named SR area. In ordinary prose use downstream or the lower river.	Guide
+Place	池	Pond		いけ	-	Guide
+Place	磯場	Reef			-	Guide
+Place	磯	Rocky Shore		いそ	-	Guide
+Place	沿岸	Shore		えんがん	Use Coast where a game already calls 磯 Shore.	Guide
+Place	神社	Shrine		じんじゃ	-	Guide
+Place	山奥湖 六つ墓村	Sixgrave Village			SR name. Check the local map.	Guide
+Place	土産屋	Souvenir Shop			-	Guide
+Place	渓流	Stream		けいりゅう	House map for SR and related games. Use the complete map set for each Advance story.	Guide
+Place	つりぐや	Tackle Shop	Tackle	釣具屋|釣具店	A hook icon serves on a tiny plaque.	Guide
+Place	宝島	Treasure Island			-	Guide
+Place	上流湖	Upper Lake		じょうりゅうこ	-	Guide
+Place	上流	Upstream		じょうりゅう	-	Guide
+Record	平均	Average	Avg.		-	Guide
+Record	最長	Best		最高	Longest or highest record according to the column.	Guide
+Record	大物	Big One			Record stamp. Separate from a named Big variant in 64.	Guide
+Record	虫メモ	Bug Memo			-	Guide
+Record	外道	Bycatch			-	Guide
+Record	容量	Capacity	Size		-	Guide
+Record	釣果	Caught	Got	ちょうか	A count of catches. Match the column and any explanatory dialogue.	Guide
+Record	大会	Contest			-	Guide
+Record	参加料	Entry Fee			-	Guide
+Record	魚名	Fish Name	Fish		-	Guide
+Record	つりメモ	Fishing Memo	Fish Memo	釣りメモ	R2 and the prototype agree.	Guide
+Record	釣りノート	Fishing Note	Fish Note	つりノート	Keep the house book title for ノート. For つりメモ use Fishing Memo.	Guide
+Record	釣り大会	Fishing Tournament	Tournament		-	Guide
+Record	花メモ	Flower Memo			-	Guide
+Record	生活	Habitat	Info		A guide can also include life cycle and behavior.	Guide
+Record	長さ	Length	Size	ながさ	-	Guide
+Record	賞金	Prize Money			-	Guide
+Record	育成	Raised			Record stamp. For the activity use Raise.	Guide
+Record	ランク	Rank			-	Guide
+Record	順位	Rank			-	Guide
+Record	珍魚同好会	Rare Fish Club			-	Guide
+Record	釣率	Rate			-	Guide
+Record	記録	Records	Best	きろく	Use Best only for one record value.	Guide
+Record	かいメモ	Shellfish Memo	Shell Memo	貝メモ	-	Guide
+Record	種	Species		種類	-	Guide
+Record	早釣り	Speed Fishing			-	Guide
+Record	基本	Standard Size	Size		The AC4 reference length is not the AC3 average.	Guide
+Record	総数	Total			-	Guide
+Record	利用	Use			Includes non-food uses.	Guide
+Record	価値	Value			-	Guide
+Record	計測	Weigh-in			For a length contest, use Measure.	Guide
+Record	重さ	Weight			-	Guide
+Record	優勝	Win			-	Guide
+Record	若魚	Young Fish			-	Guide
+Rod	万能リール竿	All-Round Reel Rod			-	64
+Rod	万能竿	All-Round Rod			-	64
+Rod	アユ竿カーボン10m	Ayu Carbon Rod 10m			-	Guide
+Rod	アユ竿6本継7m	Ayu Rod 6pc 7m	Ayu Rod 6-pc 7m		-	Guide
+Rod	エサ用釣り竿	Bait Rod			-	Guide
+Rod	エサ用釣り竿　大	Bait Rod L			-	RK3
+Rod	エサ用釣り竿　中	Bait Rod M			-	RK3
+Rod	エサ用釣り竿　小	Bait Rod S			-	RK3
+Rod	ベイトキャストルアーロッド12Ｆ	Baitcasting Rod 12ft			-	64
+Rod	ベイトキャストルアーロッド6Ｆ	Baitcasting Rod 6ft			-	64
+Rod	ベイトキャストルアーロッド9Ｆ	Baitcasting Rod 9ft			-	64
+Rod	竹延べ竿	Bamboo Pole			-	64
+Rod	竹竿	Bamboo Rod	Bamboo		-	Guide
+Rod	テンカラ竹竿3.5ｍ	Bamboo Tenkara Rod 3.5m			-	64
+Rod	イシダイ竿5.2ｍ	Beakfish Rod 5.2m			-	64
+Rod	船大型電動リール3.2ｍ	Big Electric-Reel Rod 3.2m			-	64
+Rod	船大物用2.7ｍ	Big-Game Boat Rod 2.7m	Boat Big 2.7m		-	Guide
+Rod	大物用ルアーロッド	Big-Game Lure Rod			-	SR
+Rod	大物用ルアーロッド12フィート	Big-Game Lure Rod 12ft			-	64
+Rod	タナゴ竿10本継2m	Bitterling Rod 10pc 2m	Bitterling Rod 10-pc 2m		-	Guide
+Rod	チヌ竿	Black Porgy Rod			-	64
+Rod	船先調子2.5m	Boat Fast 2.5m			-	SS
+Rod	船中小物用2.5m	Boat Light 2.5m			-	SS
+Rod	船中型リール2.5m	Boat Reel 2.5m			-	SS
+Rod	船竿	Boat Rod		ふねづりざお	-	Guide
+Rod	船付き電動リール3ｍ	Boat Rod + E-Reel 3m			-	64
+Rod	ふねづりざお大モノ	Boat Rod L			-	AC4
+Rod	ふねづりざお小モノ	Boat Rod S			-	AC4
+Rod	源流竿カーボン6ｍ	Carbon Headwater Rod 6m			-	64
+Rod	ヘラ竿カーボン2.5ｍ	Carbon Herabuna Rod 2.5m			-	64
+Rod	ヘラ竿カーボン7ｍ	Carbon Herabuna Rod 7m			-	64
+Rod	本流竿カーボン8ｍ	Carbon Main River Rod 8m			-	64
+Rod	渓流竿カーボン5ｍ	Carbon Stream Rod 5m			-	64
+Rod	テンカラロッドカーボン4ｍ	Carbon Tenkara Rod 4m			-	64
+Rod	コイ竿8本継5m	Carp Rod 8pc 5m	Carp Rod 8-pc 5m		-	Guide
+Rod	投げ竿	Casting Rod		なげざお	Use Surf Rod for sea tackle or AC4.	Guide
+Rod	なげざお大	Casting Rod L	Surf Rod L		-	Guide
+Rod	投げ竿中	Casting Rod M			-	SR
+Rod	なげざお小	Casting Rod S	Surf Rod S	投げ竿小	-	Guide
+Rod	ヤマベ竿6本継3.9m	Chub Rod 6pc 3.9m	Chub Rod 6-pc 3.9m		-	Guide
+Rod	船コマセ釣り用3.6ｍ	Chum Boat Rod 3.6m	Boat Chum 3.6m		-	Guide
+Rod	清流カーボン竿5.3m	Creek Carbon Rod 5.3m			-	SR
+Rod	清流竿	Creek Rod			-	64
+Rod	マブナ竿9本継3.3m	Crucian Rod 9pc 3.3m	Crucian Rod 9-pc 3.3m		-	Guide
+Rod	船深海用2.3ｍ	Deep-Sea Boat Rod 2.3m	Boat Deep 2.3m		-	Guide
+Rod	落とし込みザオ3m	Drop Rod 3m			-	SS
+Rod	船電動リール2.5ｍ	Electric-Reel Boat Rod 2.5m	Boat E-reel 2.5m		-	Guide
+Rod	ウキ竿	Float Rod			-	Guide
+Rod	フライロッド	Fly Rod			-	Guide
+Rod	フライロッド11ft	Fly Rod 11ft		フライロッド11フィート	-	Guide
+Rod	フライロッド5ft	Fly Rod 5ft		フライロッド5フィート	-	Guide
+Rod	フライロッド7ft	Fly Rod 7ft		フライロッド7フィート	-	Guide
+Rod	フライロッド大	Fly Rod L			-	SR
+Rod	フライロッド中	Fly Rod M			-	SR
+Rod	フライロッド小	Fly Rod S			-	SR
+Rod	前打ち竿5ｍ	Front-Cast Rod 5m			-	64
+Rod	重量級80ポンド	Heavy 80lb			-	SS
+Rod	仙人の竿	Hermit's Rod			-	HL
+Rod	穴釣り竿	Ice-Hole Rod			-	64
+Rod	ぬし竿	King Rod	K.Rod		-	Guide
+Rod	イシダイザオ5.2m	Knifejaw Rod 5.2m			-	Guide
+Rod	伝説の釣り竿	Legendary Rod			-	RK3
+Rod	軽量級30ポンド	Light 30lb			-	SS
+Rod	船小物先調子2.5ｍ	Light Boat Rod Fast 2.5m			-	64
+Rod	船小物胴調子2.5ｍ	Light Boat Rod Slow 2.5m			-	64
+Rod	小物ザオ5m	Light Rod 5m			-	SS
+Rod	船泳がせ2.4ｍ	Live-Bait Boat Rod 2.4m	Boat Live 2.4m		-	Guide
+Rod	長尺ハヤ竿5ｍ	Long Dace Rod 5m			-	64
+Rod	モロコザオ	Longtooth Rod	Grouper Rod		Saltwater usage. Check the associated catch.	Guide
+Rod	モロコザオ5m	Longtooth Rod 5m	Grouper Rod 5m	モロコ竿5m	-	Guide
+Rod	ルアーロッド	Lure Rod			-	Guide
+Rod	ルアーロッド10ft	Lure Rod 10ft		ルアーロッド10フィート	-	Guide
+Rod	ルアーロッド14ft	Lure Rod 14ft		ルアーロッド14フィート	-	Guide
+Rod	ルアーロッド6ft	Lure Rod 6ft			-	AC4
+Rod	ルアーロッド8ft	Lure Rod 8ft		ルアーロッド8フィート	-	Guide
+Rod	ルアーロッド大	Lure Rod L		ルアー用釣り竿　大	-	Guide
+Rod	ルアーロッド中	Lure Rod M		ルアー用釣り竿　中	-	Guide
+Rod	ルアーロッド小	Lure Rod S		ルアー用釣り竿　小	-	Guide
+Rod	ヤマメ竿8本継4.5m	Masu Rod 8pc 4.5m	Masu Rod 8-pc 4.5m		-	Guide
+Rod	中量級50ポンド	Medium 50lb			-	SS
+Rod	船中物3.2ｍ	Medium Boat Rod 3.2m			-	64
+Rod	磯ザオ1号5.3m	Reef Rod #1 5.3m			-	SS
+Rod	磯ザオ3号5.3m	Reef Rod #3 5.3m			-	SS
+Rod	磯ザオ5号5.3m	Reef Rod #5 5.3m			-	SS
+Rod	リール竿	Reel Rod			-	Guide
+Rod	リールサオ1ゴウ	Reel Rod #1			-	SEA
+Rod	リールサオ5ゴウ	Reel Rod #5			-	SEA
+Rod	王家の釣り竿	Royal Rod			-	RK3
+Rod	磯底物竿1号5.3ｍ	Shore Bottom Rod #1 5.3m			-	64
+Rod	磯底物竿3号5.3ｍ	Shore Bottom Rod #3 5.3m			-	64
+Rod	磯底物竿5号5.3ｍ	Shore Bottom Rod #5 5.3m			-	64
+Rod	両手投げ竿	Shore Casting Rod			-	HL
+Rod	岡手投げ竿	Shore Casting Rod			-	SR
+Rod	磯上物竿1号5.3ｍ	Shore Float Rod #1 5.3m			-	64
+Rod	磯上物竿3号5.3ｍ	Shore Float Rod #3 5.3m			-	64
+Rod	磯上物竿5号5.3ｍ	Shore Float Rod #5 5.3m			-	64
+Rod	磯竿	Shore Rod	Reef Rod	磯ザオ	-	Guide
+Rod	小物竿5ｍ	Small-Fish Rod 5m			-	64
+Rod	銛　基本	Spear: Basic			-	64
+Rod	銛　三叉	Spear: Trident			-	64
+Rod	銛　二股	Spear: Two-Prong			-	64
+Rod	スピニングルアーロッド12Ｆ	Spinning Rod 12ft			-	64
+Rod	スピニングルアーロッド6Ｆ	Spinning Rod 6ft			-	64
+Rod	スピニングルアーロッド9Ｆ	Spinning Rod 9ft			-	64
+Rod	船イカ釣り用2.4ｍ	Squid Boat Rod 2.4m	Boat Squid 2.4m		-	Guide
+Rod	渓流カーボン竿6m	Stream Carbon Rod 6m			-	SR
+Rod	渓流竿6本継5ｍ	Stream Rod 6-pc 5m			-	64
+Rod	投げ竿2.7ｍ	Surf Rod 2.7m			-	64
+Rod	投げ竿3.5ｍ	Surf Rod 3.5m			-	64
+Rod	投げザオ4m	Surf Rod 4m			-	SS
+Rod	投げ竿マスター	Surf Rod Master			-	64
+Rod	ふりだしざお	Telescopic Rod	Pole	振出竿	T.Rod is the R2 abbreviation. Telescopic is an editorial expansion of the Japanese.	Guide
+Rod	ふりだしざお大	Telescopic Rod L	Pole L|T.Rod(L)		-	Guide
+Rod	ふりだしざお小	Telescopic Rod S	Pole S|T.Rod(S)		-	Guide
+Rod	トローリングロッド	Trolling Rod			-	Guide
+Rod	トローリングロッド130lb	Trolling Rod 130lb			-	AC4
+Rod	トローリングロッド30lb	Trolling Rod 30lb			-	AC4
+Rod	トローリングロッド80lb	Trolling Rod 80lb			-	AC4
+Rod	トローリングロッド重量級80ポンド	Trolling Rod Heavy 80 lb			-	64
+Rod	トローリングロッド軽量級30ポンド	Trolling Rod Light 30 lb			-	64
+Rod	トローリングロッド中量級50ポンド	Trolling Rod Medium 50 lb			-	64
+Rod	トローリングロッド超重量級130ポンド	Trolling Rod X-Heavy 130 lb			-	64
+Rod	両手投げ竿4.5ｍ	Two-Hand Surf Rod 4.5m			-	64
+Rod	ヘラ竿カーボン6.5m	W.Crucian Carbon 6.5m			-	SR
+Rod	ヘラ竿3本継3m	W.Crucian Rod 3pc 3m	W.Crucian Rod 3-pc 3m		-	Guide
+Rod	前打ちザオ5m	Wall Rod 5m			-	SS
+Rod	落とし込み竿3ｍ	Wall-Drop Rod 3m			-	64
+Rod	超重量級130ポンド	X-heavy 130lb			-	SS
+Shore	アワビ	Abalone			R2 short name drops a vowel.	Guide
+Shore	オニサザエ	Asian Murex	Murex		-	Guide
+Shore	クロチョウガイ	Black-lip Oyster			-	AC4
+Shore	カズラガイ	Bonnet Shell			-	AC4
+Shore	サクラガイ	Cherry Shell			-	AC4
+Shore	トリガイ	Cockle			-	AC4
+Shore	ミルガイ	Gaper Clam			-	AC4
+Shore	ハマグリ	Hard Clam			-	AC4
+Shore	ツキヒガイ	Moon Scallop			-	AC4
+Shore	カキ	Oyster			-	AC4
+Shore	アコヤガイ	Pearl Oyster	P.Oyster		-	Guide
+Shore	ベニガイ	Pink Tellin			-	AC4
+Shore	ホタテガイ	Scallop			-	AC4
+Shore	イソギンチャク	Sea Anemone			-	Guide
+Shore	ナマコ	Sea Cucumber			-	AC4
+Shore	イソバナ	Sea Fan			-	AC4
+Shore	アメフラシ	Sea Hare			Keep distinct from the rainmaking item.	Guide
+Shore	ウニ	Sea Urchin			-	AC4
+Shore	トコブシ	Small Abalone			-	AC4
+Shore	ヒトデ	Starfish			Match the enemy name.	Guide
+Shore	バカガイ	Surf Clam			-	AC4
+Shore	ホラガイ	Triton Shell	Triton		The short label C.Shell is reused for サクラガイ.	Guide
+Shore	サザエ	Turban Shell			-	AC4
+Shore	ウラシマガイ	Urashima Shell			-	AC4
+Speaker	つりびと	Angler		釣り人	Use for a generic speaker.	Guide
+Speaker	名人のでし	Apprentice			-	AC3
+Speaker	作者	Author			SR name. Confirm the reading for other characters.	Guide
+Speaker	おとこの子	Boy			-	AC3
+Speaker	カヌー名人	Canoe Master	Boat Master		-	Guide
+Speaker	せんちょう	Captain			-	AC4
+Speaker	忠治	Chuji			SR name. Confirm the reading for other characters.	Guide
+Speaker	しょくにん	Craftsman			-	AC4
+Speaker	とうちゃん	Dad			R2 and the prototype agree.	Guide
+Speaker	大五郎	Daigoro			SR name. Confirm the reading for other characters.	Guide
+Speaker	団次	Danji			SR name. Confirm the reading for other characters.	Guide
+Speaker	いしゃ	Doctor			-	SEA
+Speaker	ろうじん兄	Elder Brother	Old Man's Bro		The older of the two elderly brothers. Keep this character distinct from the player’s older brother.	Guide
+Speaker	つり太郎	FishTaro			Special name. Preserve exact casing if used for a trigger.	Guide
+Speaker	きつね	Fox			-	AC4
+Speaker	富士太郎	Fujitaro			SR name. Confirm the reading for other characters.	Guide
+Speaker	ちりがくしゃ	Geographer			-	AC3
+Speaker	銀之助	Ginnosuke			SR name. Confirm the reading for other characters.	Guide
+Speaker	おんなの子	Girl			-	AC3
+Speaker	めがみさま	Goddess			-	AC4
+Speaker	花子	Hanako		はなこ	-	Guide
+Speaker	春吉	Harukichi			SR name. Confirm the reading for other characters.	Guide
+Speaker	春雄	Haruo			SR name. Confirm the reading for other characters.	Guide
+Speaker	むらの仙人	Hermit			-	AC3
+Speaker	一郎	Ichiro		いちろう	-	Guide
+Speaker	じろう	Jiro		次郎	R2 confirms the spelling for じろう.	Guide
+Speaker	寿次	Juji			SR name. Confirm the reading for other characters.	Guide
+Speaker	かっぱ	Kappa			-	AC4
+Speaker	勝洋	Katsuhiro			SR name. Confirm the reading for other characters.	Guide
+Speaker	渓太	Keita		けいた	Default player name in RK3.	Guide
+Speaker	菊次	Kikuji			SR name. Confirm the reading for other characters.	Guide
+Speaker	金太郎	Kintaro			SR name. Confirm the reading for other characters.	Guide
+Speaker	喜太郎	Kitaro			SR name. Confirm the reading for other characters.	Guide
+Speaker	小次郎	Kojiro			SR name. Confirm the reading for other characters.	Guide
+Speaker	小梅	Koume			SR name. Confirm the reading for other characters.	Guide
+Speaker	京子	Kyoko		きょうこ	-	Guide
+Speaker	おばさん	Lady			Use Aunt only for an actual relation or deliberate nickname.	Guide
+Speaker	おじさん	Man			Use Uncle only for an actual relation or deliberate nickname.	Guide
+Speaker	にんぎょ	Mermaid			R2 speaker label Doll conflicts with the story context.	Guide
+Speaker	みか	Mika			From the Sea King prototype.	Guide
+Speaker	おかあさん	Mom			-	Guide
+Speaker	はは	Mother		母	-	Guide
+Speaker	山の神	Mountain God		やまのかみ	AC4 deity. The same kana also name a fish. Check the category.	Guide
+Speaker	波介	Namisuke			SR name. Confirm the reading for other characters.	Guide
+Speaker	紀子	Noriko		のりこ	-	Guide
+Speaker	おに	Ogre	Oni	鬼	R2 speaker label. Check names and folklore before treating a proper name as a creature class.	Guide
+Speaker	おじいさん	Old Man			Use Grandpa for a relative or an established affectionate form of address.	Guide
+Speaker	ろうじん	Old Man			-	AC4
+Speaker	おばあさん	Old Woman			Use Grandma for a relative.	Guide
+Speaker	音吉	Otokichi			SR name. Confirm the reading for other characters.	Guide
+Speaker	とうげいか	Potter			-	AC3
+Speaker	おとひめさま	Princess Otohime	Otohime		Keep this distinct from a generic princess.	Guide
+Speaker	三平	Sanpei			SR name. Confirm the reading for other characters.	Guide
+Speaker	がくしゃ	Scholar			-	Guide
+Speaker	海の神	Sea God		うみのかみ	AC4 deity. Distinct from Sea King.	Guide
+Speaker	七郎	Shichiro			SR name. Confirm the reading for other characters.	Guide
+Speaker	信吉郎	Shinkichiro			SR name. Confirm the reading for other characters.	Guide
+Speaker	いもうと	Sister		妹	Use little sister where age matters.	Guide
+Speaker	天のかみ	Sky God		天の神|てんのかみ	Zeus is specific to the R2 localization.	Guide
+Speaker	聡次郎	Sojiro			SR name. Confirm the reading for other characters.	Guide
+Speaker	すししょく人	Sushi Chef	Chef		-	Guide
+Speaker	忠吉	Tadakichi			SR name. Confirm the reading for other characters.	Guide
+Speaker	拓助	Takusuke			SR name. Confirm the reading for other characters.	Guide
+Speaker	民次郎	Tamijiro			SR name. Confirm the reading for other characters.	Guide
+Speaker	たろう	Taro		太郎	R2 confirms the spelling. Keep each project’s title art, including Tsuri Tarou.	Guide
+Speaker	貞次郎	Teijiro			SR name. Confirm the reading for other characters.	Guide
+Speaker	時貞	Tokisada			SR name. Confirm the reading for other characters.	Guide
+Speaker	富蔵	Tomizo			SR name. Confirm the reading for other characters.	Guide
+Speaker	東作	Tosaku			SR name. Confirm the reading for other characters.	Guide
+Speaker	タライ名人	Tub Master			Retain the actual vessel used in this story.	Guide
+Speaker	かめ	Turtle			-	AC4
+Speaker	さぎょういん	Worker			-	AC4
+Speaker	弥吉	Yakichi			SR name. Confirm the reading for other characters.	Guide
+Speaker	安太郎	Yasutaro			SR name. Confirm the reading for other characters.	Guide
+Speaker	好江	Yoshie			SR name. Confirm the reading for other characters.	Guide
+Speaker	義平	Yoshihei			SR name. Confirm the reading for other characters.	Guide
+Speaker	ユキ	Yuki			-	Guide
+Speaker	雄三	Yuzo		ゆうぞう	-	Guide
+Status	中級	Adept			-	Guide
+Status	年齢	Age		ねんれい	-	Guide
+Status	素人	Beginner			-	Guide
+Status	夕	Evening	Eve		-	Guide
+Status	経験値	EXP	EX	けいけんち|けいけん|経験	Use EX only where matching the GB readout or a two-cell limit.	Guide
+Status	上級	Expert			-	Guide
+Status	釣った数	Fish Caught			-	Guide
+Status	釣りレベル	Fishing Level	Fishing Lv		-	Guide
+Status	集中力	Focus			-	Guide
+Status	仲良し度	Friendship			-	Guide
+Status	Ｇ	G			Preserve the RK3 currency. The original GB manual calls its own G Gold.	Guide
+Status	体力	HP		たいりょく	Health points. Use HP in hints that refer to the gauge.	Guide
+Status	神様	Legend			Rank only. Check the story separately.	Guide
+Status	レベル	Level	Lv		-	Guide
+Status	名人	Master			-	Guide
+Status	最大体力	Max HP		さいだいたいりょく	-	Guide
+Status	お金	Money	Cash	おかね|所持金	Use the game’s own currency for the amount.	Guide
+Status	朝	Morning	Morn		-	Guide
+Status	昼	Noon			-	Guide
+Status	初級	Novice			-	Guide
+Status	力	Power	Pow	ちから|パワー	-	Guide
+Status	技術	Skill	Skl	ぎじゅつ	-	Guide
+Status	次のレベルまで	To Next Level			-	Guide
+Status	円	Yen	¥		Use yen after a number in prose. Use the original one-tile sign if supported.	Guide
+Style	船釣り	Boat		ふねづり	Boat fishing in prose.	Guide
+Style	投げづり	Casting	Cast	なげづり|投げ釣り	Reserve Cast for the action or a short style slot.	Guide
+Style	釣り方	Fishing Style	Style	つりかた	-	Guide
+Style	ウキづり	Float		ウキ釣り	Float fishing in prose.	Guide
+Style	ケバリづり	Fly		毛バリ釣り|フライ	-	Guide
+Style	ルアーづり	Lure		ルアー釣り|ルアー	-	Guide
+Style	トローリング	Trolling	Troll		-	Guide
+Tank	底	Bottom			-	Guide
+Tank	そうじ	Clean Tank			-	Guide
+Tank	深い	Deep			-	Guide
+Tank	深さ	Depth		水深	-	Guide
+Tank	えさをあげる	Feed Fish	Feed		-	Guide
+Tank	魚の状態	Fish Condition	Fish Status		-	Guide
+Tank	水流	Flow		流れ	-	Guide
+Tank	満腹度	Fullness			A full gauge and an empty gauge have opposite meanings.	Guide
+Tank	空腹	Hunger			Verify the gauge direction before changing the label.	Guide
+Tank	飾り	Ornaments			-	Guide
+Tank	うおっち	Raise Mode	Raise		GB menu. Uocchi is the earlier patch name. Change title art, help and exit labels together.	Guide
+Tank	石	Rocks			Use Pebbles for small stones in the tank.	Guide
+Tank	砂	Sand			-	Guide
+Tank	浅い	Shallow			Pair with Deep.	Guide
+Tank	ストレス	Stress			-	Guide
+Tank	水槽	Tank			-	Guide
+Tank	水槽の設定	Tank Setup	Tank Set Up		-	Guide
+Tank	水質	Water Purity			-	Guide
+Tool	オノ	Axe	Ax	斧	-	Guide
+Tool	大型クーラー容量40	Big Cooler (40)			-	SS
+Tool	大きいびく	Big Creel			-	RK3
+Tool	もっと大きいびく	Bigger Creel			-	RK3
+Tool	いた	Board			-	SEA
+Tool	虫かご	Bug Cage			-	Guide
+Tool	虫かご大	Bug Cage L			-	AC4
+Tool	虫かご小	Bug Cage S			-	AC4
+Tool	虫アミ	Bug Net			-	Guide
+Tool	虫アミ大	Bug Net L			-	AC4
+Tool	虫アミ小	Bug Net S			-	AC4
+Tool	ロウソク	Candle			-	SR
+Tool	カヌー	Canoe			-	SR
+Tool	水筒	Canteen			-	SS
+Tool	おまもり	Charm		お守り	-	Guide
+Tool	雨ふらし	Cloud-Seed Slug	Rainmaker		R2 spells out its compact item name in dialogue. Distinguish the quest object from the Sea Hare collectible.	Guide
+Tool	磁石	Compass	Comp.		CD and Super Sea King describe a needle that points the way. Use Compass in hints and pickup messages. Check the menu template before replacing Magnet.	Guide
+Tool	クーラー	Cooler			Use in the sea games and AC4.	Guide
+Tool	クーラー容量20	Cooler (20)			-	SS
+Tool	クーラー大	Cooler L	Cooler(L)		-	Guide
+Tool	クーラー中	Cooler M	Cooler(M)		-	Guide
+Tool	クーラー小	Cooler S	Cooler(S)		-	Guide
+Tool	びく	Creel	Bag	魚籠	Use Pail in AC3, including quest and inventory text. A cooler is a separate item.	Guide
+Tool	びく 容量10	Creel (10)			-	SR
+Tool	びく 容量20	Creel (20)			-	SR
+Tool	びく 容量30	Creel (30)			-	SR
+Tool	キュウリ	Cucumber			-	AC4
+Tool	デッキブーツ	Deck Boots			-	SS
+Tool	地下牢の鍵	Dungeon Key			-	RK3
+Tool	空の水筒	Empty Canteen			-	SS
+Tool	目薬	Eye Drops			-	TI
+Tool	花火	Fireworks	Sparks		-	Guide
+Tool	魚を焼く道具	Fish Grill			-	RK3
+Tool	釣り新聞	Fishing Paper			-	SS
+Tool	あしヒレ	Flippers			-	AC4
+Tool	花かご	Flower Basket			-	Guide
+Tool	花かご大	Flower Basket L			-	AC4
+Tool	花かご小	Flower Basket S			-	AC4
+Tool	あぶらあげ	Fried Tofu			-	SR
+Tool	ギャフ	Gaff			-	SS
+Tool	めがね	Glasses	Specs		-	Guide
+Tool	金の鍵	Gold Key			-	TI
+Tool	金アミ	Gold Net			-	SR
+Tool	ヘッドライト	Headlamp			-	SS
+Tool	天のほうぎょく	Heaven Jewel	Jewel		R2 dialogue. Keep the full story object distinct from the individual inventory stones.	Guide
+Tool	印籠	Inro			-	TI
+Tool	磯アミ容量10	Keep Net (10)			-	SS
+Tool	カギ	Key		鍵	-	Guide
+Tool	ハシゴ	Ladder			-	TI
+Tool	タモ	Landing Net			-	SS
+Tool	ランタン	Lantern			-	TI
+Tool	皮手袋	Leather Gloves			-	SS
+Tool	救命胴衣	Life Jacket			-	SS
+Tool	富くじ	Lottery Ticket			-	SR
+Tool	虫メガネ	Magnifier			-	SR
+Tool	薬	Medicine		くすり	-	Guide
+Tool	牛乳	Milk			-	SR
+Tool	牛乳ビン	Milk Bottle			-	SR
+Tool	お金の袋	Money Bag			-	RK3
+Tool	モノラル	Mono			-	SR
+Tool	アミ	Net		網	-	Guide
+Tool	塗り薬	Ointment			-	HL
+Tool	ふるいコイン	Old Coin			-	SEA
+Tool	ペンダント	Pendant			-	TI
+Tool	ツルハシ	Pickaxe	Pick		-	Guide
+Tool	海賊の地図	Pirate Map			-	SS
+Tool	偏光グラス（深海用）	Polarized (Deep)			-	TI
+Tool	偏光グラス（中層用）	Polarized (Mid)			-	TI
+Tool	偏光グラス（浅瀬用）	Polarized (Shallow)			-	TI
+Tool	絵はがき	Postcard		絵葉書	-	Guide
+Tool	ほうぎょく	Precious Stone	Jewel	宝玉	R2 has two inventory entries. Do not deduplicate item IDs.	Guide
+Tool	きれいなかいがら	Pretty Shell			-	SEA
+Tool	いかだ	Raft		筏	-	Guide
+Tool	届いた絵はがき	Received Postcard	Postcard		Keep the incoming and outgoing status distinct.	Guide
+Tool	磯タビ	Reef Boots			-	SS
+Tool	屋上の鍵	Roof Key			-	RK3
+Tool	ザイル	Rope			-	RK3
+Tool	リュックサック	Rucksack			-	RK3
+Tool	傷薬	Salve			-	HL
+Tool	ステレオ	Stereo			-	SR
+Tool	編み笠	Straw Hat			-	HL
+Tool	わらじ	Straw Sandals			-	HL
+Tool	ぬいぐるみ	Stuffed Doll	Doll		-	Guide
+Tool	太陽の石	Sun Stone			-	RK3
+Tool	サングラス	Sunglasses			-	SS
+Tool	浮き輪	Swim Ring			-	Guide
+Tool	釣具部屋の鍵	Tackle Room Key			-	RK3
+Tool	お札	Talisman			-	HL
+Tool	湯飲み	Teacup			-	HL
+Tool	とうぞくのフエ	Thief's Whistle			-	SEA
+Tool	イルカのおもちゃ	Toy Dolphin			-	SEA
+Tool	じゅえき	Tree Sap			-	AC4
+Tool	タライ	Washtub	Tub		Keep Raft separate unless the game explicitly uses the same item.	Guide
+Tool	とけい	Watch			-	AC4
+Tool	ジョウロ	Watering Can			-	AC4
+Tool	クジラのヒゲ	Whale Baleen			-	SS
+Tool	風鈴	Wind Chime		ふうりん	-	Guide

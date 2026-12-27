@@ -39,6 +39,8 @@ Known issues:
 - Empty gear slots are blank, as in the Japanese game.
 
 ## Build on this
+For new translation work, see the [shared River King glossary](../../docs/river-king/README.md) (SS). The guide separates current patch labels from recommendations.
+
 - [src/BUILD.md](src/BUILD.md): how to rebuild the patch from your own copy of the game. The build was verified byte for byte against the published patch.
 - [docs/ENGINE_NOTES.md](docs/ENGINE_NOTES.md): how the game stores its text, fonts and graphics, with addresses and hooks.
 - `src/script/` (`script.tsv`, `names.tsv`, `fish.tsv`): the whole script, Japanese next to English, one row per string.
