@@ -1,0 +1,43 @@
+game	group	japanese	role	preferred	alternatives	reason
+AC3	Catch	川のぬし	*	Guardian	Guardian Fish	The first story calls the sister’s cure the Guardian. Keep River King in the series title.
+AC3	Catch	キンブナ	*	Golden Carp	G.Carp	The first game spells this out in a quest. Use one name in the hint and the fish list.
+AC3	Tool	びく	*	Pail		The first game uses Pail in both the catch interface and the manual. Also update the full-container message.
+AC3	Command	食べる	*	Meal		The GB field command opens a food menu.
+AC3	Command	道具	*	Tool		The GB field command opens the tools menu.
+AC3	Command	逃げる	*	Escape		The GB battle command leaves combat.
+AC3	Food	弁当	*	Lunch		Use the first game's inventory name.
+AC3	Place	渓流	*	Torrent		First area in the GB manual. Keep the full map and all route hints together.
+AC3	Place	上流湖	*	Lake 1	Lake1	Number both lakes as the GB manual does.
+AC3	Place	清流	*	Stream		The other flowing area is Torrent.
+AC3	Place	下流湖	*	Lake 2	Lake2	Number both lakes as the GB manual does.
+AC3	Place	まぼろしこ	*	Funlake		GB unlockable map. Keep the discovery message in sync.
+AC4	Place	下流湖	*	Lake		The second game gives this lake no number.
+AC4	Place	清流	*	Stream		Keep the R2 area set together in routes, hints and the map.
+AC4	Place	渓流	*	Moor		R2 map name for this specific area. Use Stream for a generic mountain stream.
+AC4	Place	山上湖	*	Summit		R2 destination. Use lake in prose when describing the water.
+AC4	Rod	なげざお小	*	Surf Rod S		The R2 sea tackle pair uses Surf Rod.
+AC4	Rod	なげざお大	*	Surf Rod L		The R2 sea tackle pair uses Surf Rod.
+AC4	Bait	寄せエサ	*	Ground Bait		R2 sells both Ground Bait and Scatter Bait. Preserve the distinction in hints.
+AC4	Speaker	天のかみ	*	Zeus		R2 names this character Zeus in the tag and in dialogue. Keep this localization within this story.
+AC4	Speaker	おじいさん	*	Grandpa		Keep the existing form of address distinct from the elderly brothers. Check who is speaking in dialogue.
+AC4	Speaker	おばあさん	*	Granny		Keep the local form of address paired with Grandpa.
+CD	Place	渓流	*	Glen		Four-letter CD map. Use the same name in directions.
+CD	Place	上流	*	High		Four-letter CD map.
+CD	Place	中流	*	Mid		Four-letter CD map.
+CD	Place	下流	*	Low		Four-letter CD map.
+CD	Place	河口	*	Bay		Four-letter CD map.
+CD	Command	命令	*	Menu		Keep the existing template heading.
+CD	Status	お金	*	Yen		Label for a currency amount.
+CD	Tool	びく	*	Bag		Short inventory slot. Use creel in running text.
+HL	Place	山上湖	*	Alpine		Use the established short map label in route hints.
+TI	Place	防波堤	*	Jetty		The local map also has Reef and Coast.
+TI	Place	沿岸	*	Coast		Match the existing map name.
+TI	Place	沖島	*	Islet		This map also has Isle. Check each island independently.
+TI	Place	離島	*	Isle		Do not swap with Islet.
+TI	Gear	ギジバリ	*	Decoy Hook	Decoy	Keep the tackle selection distinct from the fly category.
+TI	Catch	クエ	alias	Kue		Alternate name for the longtooth grouper in slot 105.
+SS	Catch	クエ	alias	Kue		Alternate name for the longtooth grouper in slot 105.
+TI	Catch	ボラ	alias	Gray Mullet		The fish guide has a separate primary field.
+SS	Catch	ボラ	alias	Gray Mullet		The fish guide has a separate primary field.
+TI	Catch	マアジ	alias	Japanese Jack Mackerel	Jack Mackerel	Secondary name alongside Horse Mackerel. Keep both fields distinct.
+SS	Catch	マアジ	alias	Japanese Jack Mackerel	Jack Mackerel	Secondary name alongside Horse Mackerel. Keep both fields distinct.

@@ -1,76 +1,181 @@
-# ROM notes: Kawa no Nushi Tsuri (FC, 1990, Pack-In-Video / Yuu Yuu)
+# Kawa no Nushi Tsuri on Famicom
 
-Source: `rom/original.nes` = "Kawa no Nushi Tsuri (Japan).nes", 262160 bytes, CRC32 4F5C3D34
-(headerless F4E5DF0E), NES 2.0 header, mapper 4 (MMC3), PRG 128K (16x8K), CHR 128K.
-The 2013 Pikachumanson v0.91 patch was looked at for reference only; nothing of it is used.
+These notes describe English v1.1 and the [clean Japanese input](../src/BUILD.md#input).
+A bank number is decimal. `$xxxx` is a CPU address. A PRG offset such as `0x14CBC`
+excludes the 16-byte header and uses the original bank order unless specified.
 
-## Banks (PRG, 8K)
-- 0-5: area map data (R6/$8000 = area number $7B, 1-5). 6 is all FF but IS mapped by $C5E5 when $DB==$1E;
-  7 is mapped when $07FC is 1/2. Don't reuse 6/7.
-- 8-13: code + text, mapped at $A000 (R7) by the $D109-$D145 helpers (bank 8..13).
-- 14/15: fixed at $C000/$E000. Jump table at $C010+ ($C037 = print one line = $F11A).
-- Free: bank 15 $FE42-$FFCF (398 bytes, used by asm/text_hook.s).
-- $C5E5 re-selects the right $8000 bank (uses $07FC, $DB, $0793, $7B). Reset at $FFD0.
+## Mapper and layout
 
-## Text encoding (tile = byte)
-Font page = CHR 0x1000-0x17FF (PPU $0000 when R0=4). Table in tools/knt_common.py.
-00-09 digits, 0A '*', kana in a gojuon grid 0B-5F, 60-63/70-73 window borders, 64 ?, 65 ボ, 66 。,
-67 ー, 68 ワ, 69 c (cm), 6A-7F katakana, 74 じ, 75 ¥, 77 グ. FE space, FF end of line.
-1A/2A = dakuten/handakuten PREFIX: printed into the row above (the line buffer has two 18-tile rows).
-Katakana ン is drawn with ソ (2E).
+MMC3, 128 KiB CHR, 128 KiB original PRG expanded to 256 KiB. Each PRG bank is 8 KiB.
 
-## Line printer $F11A
-`$12/$13` = pointer. Buffer $0650 (upper/dakuten row, 18) + $0662 (text row, 18) = 36 bytes;
-$F480 scrolls $0650 -> $0674 -> $0698 -> $06BC (3 lines in the box). $07BC = columns to reveal;
-NMI $E559 reveals one column (both rows) per tick. Control codes: F0 number, F1-F3 password rows,
-D0 continue at fixed suffix string ($074A = D1/D2/D3 -> $F4BB "got away"/$F4C5 "caught"/$F4CF "let go"),
-C0-C3,C5 numbers, A0 number, B0 raw tile $07D8, B1 enemy name ($F4EE table, offsets $F4D8 by $0756),
-B2/B3 numbers.
+| Original bank | English bank | Purpose |
+|---|---|---|
+| 0–5 | 0–5 | Area data. R6 selects the bank at `$8000`. The normal area number is `$7B`. |
+| 6–7 | 6–7 | Bank 6 looks empty but `$C5E5` selects it when `$DB = $1E`. Some `$07FC` states select 7. |
+| 8–13 | 8–13 | R7 at `$A000`. Code, text, menus and graphics data. Bank helpers at `$D109–$D145`. |
+| — | 14–17 | English text. Each bank reserves its first 256 bytes. |
+| — | 18–29 | Expansion space. |
+| 14–15 | 30–31 | Fixed `$C000` and `$E000`. Jump table at `$C010`, reset at `$FFD0`. |
 
-## Where the pointers are
-- Stubs `LDX #hi / LDY #lo / JMP common` (or fall through) per bank; commons: b8 $BE07, b9 $B134,
-  b10 $AA57 + $B242, b12 $B0DB, b13 $A573 + $B718. 284 stubs.
-- Sequential: intro bank 11 ($B15A, 17 lines, LDA #hi/STA $13 at PRG 0x1710F), ending bank 8 ($BAC8, 16 lines).
-- Fish names: bank 10 $A151: base per area ($AF6E/$AFB2/$AFED/$B02F/$B072) + byte offset from $AF33[x];
-  each name ends with D0 (so the suffix string follows).
-- Window templates (tile maps with borders, dakuten rows included): see tools/knt_windows.py (b9 $13ED3 status,
-  b13 bait/items/shop windows, b15 command/fight/yes-no windows).
+The builder copies the fixed banks and CHR 128 KiB forward and edits them in place
+in the expanded image. The BPS encodes unchanged portions as SourceCopy. The
+[assembler](../src/asm/) emits linker labels under `build/asm/`. The fixed hook
+area is `$FE42–$FFCF`. v1.1 occupies 389 of its 398 bytes, through `$FFC6`.
 
-## English hack (tools/knt_build.py, asm/text_hook.s)
-- PRG expanded to 256K: banks 0-13 unchanged, 14-29 new, original 14/15 -> 30/31.
-- English line pointer: $13 bit7 clear: bits 6-5 = text bank index (banks 14-17), bits 4-0 = addr bits 12-8
-  in the $8000 window. TXT_BEGIN (at $F127) maps it with a verify loop (byte 0 of each text bank = its number);
-  TXT_END (at $F1EB) restores via $C5E5 and lays the line out: <=18 tiles go to the lower row, longer lines
-  use both rows. So each line = up to 2x18 tiles and the box shows 6 rows.
-- RAM used: $078B, $078E, $0795, $0799 (no code references them).
-- Two-row reveal: PHASE = $07D5 (free RAM). REVEAL (NMI $E56E) writes the lower row and blanks the upper
-  while PHASE is set; REVEALEND ($E5A0) restarts the reveal on the upper row, so row 1 types out, then row 2.
-- NEWROW code $1A in an English line pads the upper row at run time (replaces `sta $0C / txa` at $F13C),
-  so variable-length B1 creature names (15 wide) don't break the layout.
-- Creature names: offset table at text-bank header +$10, names at +$30 (copy in every text bank);
-  $F3E0 -> `ldy $8010,x`, $F3E5 -> `lda $8030,y`.
-- Fish catch lines: bank 10 $A8F4 -> jsr FISHPTR (asm/fish10.s, $BD65): fish number*3 + ($074A-$D1)
-  indexes FLO/FHI, each pointing to a whole English sentence ("The char got away." etc.).
-- Menus (tools/knt_windows.py, asm/menu13.s at bank 13 $B985, asm/status9.s at bank 9 $BFAB):
-  food/items use a one-column list (LISTSLOT rows), shops put names on odd rows and prices on even rows.
-  Cursor: bank 13 $A5ED/$A60B/$A63A call LRCHK/UPCALC/DNCALC; start row from INITY ($E4DC).
-  STYLE: list = $0757<>0 or mode $10/$12; shop = mode 2 and $07A4=$0C ($0B = fish buyer, $0D = nobody).
-- Graphics: tools/knt_gfx.py (plaques INN/hook/fish in town CHR page tiles 2-7/18-23, TEA banner
-  tiles 52 53 62 63 00 01 10 58), tools/knt_logo.py (title logo, packets at file 0x177A1).
-- Free space left: bank 13 after the menu code, bank 9 $BFAB area, bank 10 after FHI.
-- Title logo source: gfx/title_logo.png (256x96, colours sky/shadow/outline/fill, nearest-colour match). Only cells inside ALLOWED in tools/knt_logo.py may be inked; at most 137 unique 8x8 tiles (98 used by the current logo). `python3 tools/knt_logo.py export out.png` redraws the text version.
+## Locating text
 
-## Fishing (bank 8 / bank 10)
-- Bank 8 $A734..$A8A0: float drift and bites. A bite starts ($07C6=1) only when the float is on a water
-  tile whose class ($078A from $C013) is $40 and $07E2 is set; the fish is $C02E's pick for the spot, and it
-  only takes the bait if $A9DF[bait $07C1] equals $AA2D[fish]. Then $07E1=1 / $07C6=2 (float under).
-- For testing, a copy of the ROM with bank 8 $A7D6 -> `4C E2 A7` and $A864 -> `4C 8C A8` bites at once.
-- The reel window's distance ("4.4m") is drawn with sprites, not window tiles.
-- Catch result: $074A = D1 got away / D2 landed / D3 let go, set in bank 10 ($A780, $A7AE, $A8CB, $A8E5).
+- `$C037` jumps to the printer at `$F11A`. Seven routines accept `LDX #hi / LDY #lo`
+  stubs. Bank 8 has `$BE07`, bank 9 `$B134`, bank 10 `$AA57` and `$B242`, bank 12
+  `$B0DB`, bank 13 `$A573` and `$B718`. Each has a final fall-through stub.
+- The 284 stubs and two consecutive blocks account for 317 script entries. The
+  opening is 17 entries at bank 11 `$B15A`. The River King scene is 16 at bank 8
+  `$BAC8`. The return home uses ordinary stubs. `11E8D` is a one-space pause.
+- The remaining caller of `$C037` handles fish. Bank 10 `$A151` originally combined
+  bases `$AF6E/$AFB2/$AFED/$B02F/$B072` with offsets from `$AF33`. `$D0` selected a
+  suffix based on `$074A`. The English dispatcher at `$A8F4` now calls
+  [FISHPTR](../src/asm/fish10.s) at `$BD65`. The index is
+  `3 × global catch ID + ($074A - $D1)`. `$D1/$D2/$D3` mean lost, landed and released.
+  The King also has a dedicated story path.
+- [verify_release.py](../src/tools/verify_release.py) checks all ten direct printer
+  calls, the entry jump, fresh extraction, translated pointers, both sequential
+  blocks, 177 catch strings and the name tables. It scans the original code banks
+  for additional kana-like runs ending in `$FF`.
 
-## Methods that worked
-- Text: relative search on kana values, then the $F11A printer and its stubs (`LDX #hi / LDY #lo / JMP`).
-- Windows: the templates are plain tile maps; they were found by searching for the border tiles 60 72 .. 62.
-- Testing: headless cynes (pip install cynes) with scripted input and save states made from boot; states
-  from an older build break when code moves, so they are always regenerated.
-- Graphics: screen blocks were matched against CHR pages to find the plaque, banner and logo tiles.
+### Remaining candidates
+
+| PRG offset | Finding |
+|---|---|
+| `0x10A2C` | Includes the bait affinity table at bank 8 `$AA2D`. |
+| `0x11F76` | Sprite layout beginning at bank 8 `$BF4A`. |
+| `0x14CBC` | Bank 10 `$ACBC`. Same Japanese as `14D96` and `1A800`, “You need a hook to attach bait.” |
+| `0x1512E` | Bank 10 `$B12E`. Same Japanese as `132A5` and `1A9B6`, “What will you do?” |
+| `0x1EC07` | Sound data starting at `$EC05`. |
+
+Neither duplicate has a known reader. The little-endian bytes for `$ACBC` in bank 9
+span the end of `JMP $BC05` and the start of `LDY $079B` at `$BBFB`. Two other hits
+in bank 1 are map data. `$B12E` has no little-endian match. Both messages have been
+seen in English. The original copies are left in place. A byte scan cannot exclude
+every computed address or text drawn as pictures.
+
+## Text buffer and typewriter
+
+The Japanese font is at CHR `0x1000–0x17FF`. Digits occupy `$00–$09`, the star
+`$0A`, space `$FE`, terminator `$FF`. Japanese `$1A/$2A` are prefixes drawn above
+the next character. The original font shares $28 (り/リ), $45 (へ/ヘ) and $2F (ン/ソ).
+Tile $5E is the m in cm. See
+[the original table](../src/tables/jp.tbl) and [the English table](../src/tables/en.tbl).
+
+The pointer is `$12/$13`. The printer writes two 18-tile rows at `$0650` and
+`$0662`. `$F480` scrolls the pairs through `$0674`, `$0698` and `$06BC`.
+`$07BC` is the column count. `$F0` and `$A0` expand numbers, `$F1–$F3` the
+password rows, `$B0` a raw tile from `$07D8`, `$B1` a creature, and
+`$B2/$B3/$C0–$C3/$C5` other numbers. See [WIDTH](../src/tools/knt_build.py)
+for the maximum sizes.
+
+- With bit 7 of `$13` clear, bits 6–5 select English bank 14–17 and bits 4–0 are
+  the high five offset bits. `TXT_BEGIN` at the `$F127` hook maps R6 and checks
+  the bank's identifying byte. `TXT_END` at `$F1EB` restores the pointer, byte
+  count and map bank through `$C5E5`. A single row sits at the bottom as in Japanese.
+- English `$1A` pads the top row at run time. `NEWROW` replaces the prefix
+  handler at `$F13C`. Creature offsets at `$8010` and names at `$8030` appear
+  in all four banks. `$0756` selects the opponent. Flying Squirrel takes 15 tiles.
+- `PHASE` at `$07D5` makes the NMI routine at `$E56E` reveal the top row first
+  while writing blank bottom tiles. The hook at `$E5A0` resets the column
+  and reveals the bottom row on the next pass.
+
+### Interrupt safety
+
+The original sound routine at `$E844` calls `$C5E5` to restore the game bank
+unless `$07C2` is set. At the end of NMI, `$ED16` writes CHR registers 5 through 0,
+leaving register 0 selected. An interrupt during an English read could switch the
+rest of the line to map data. An interrupt between the two writes of `$C5E5`
+could direct a bank number to CHR register 0. A forced interrupt reproduced
+both cases. No failure was observed in ordinary play.
+
+The `$DA8D` call now goes through `NMI_BANK` at `$FFB1`. It runs the original
+CHR update first. While `$078E` holds 6, it reselects R6. A nonzero `$0795` also
+restores the active text bank. The reader clears `$0795` before handing R6 to
+`$C5E5`, then clears `$078E` on return. `$078B` saves the pointer high byte
+and `$0799` saves Y. The routine leaves the original sound call in place.
+The CPU test injects the game's own NMI at each instruction boundary of a
+plain prompt and an opponent introduction in both sound states.
+
+## Windows and graphics
+
+- [Window templates](../src/tools/knt_windows.py) cover status at bank 9 `$BEC3`
+  (PRG `0x13EC3`), the lists and shops in bank 13 and the fixed command windows.
+  Area titles start at bank 9 `$BFAB`. Food and items use one column of nine-tile
+  rows. A shop price sits underneath the name. Menu code starts at bank 13 `$B985`.
+- Bank 13 `$A5ED/$A60B/$A63A` and fixed `$E4DC` handle cursor movement.
+  `$0757` or modes `$10/$12` select a list. Mode 2 and `$07A4 = $0C` select
+  a shop. Nearby IDs are `$0B` inn, `$0D` fish buyer, `$0E` chest and `$0F` home.
+- [Compact words](../src/tools/knt_menu_font.py) use 37 replacement tiles.
+  Sweet Potato keeps its standard S because food selection checks that tile.
+  The five star stores beginning at bank 13 `$AD32` target column 8, between
+  the six-tile name and two count digits. The Yes/No window and both cursor
+  bounds move together to leave the command heading visible.
+- `$BE19` in bank 9 and fixed `$F5D7/$F65A` align the panel and HP sprites.
+  `$F64C` preserves the middle zero in 100–109. `$C08B` still waits a frame
+  without hiding the other digits. Bank 13 `$A74C/$A75D` refresh HP before
+  both meal messages.
+- [Town graphics](../src/tools/knt_gfx.py) cover INN, the hook, the fish and TEA.
+  [The title](../src/tools/knt_logo.py) uses 98 of 137 available tiles from the
+  project lead's PNG. Title packets begin at file offset `0x177A1`.
+
+### Keeping tackle out of the first row
+
+At the Coast, the south-facing hook and bait at X = 128 can sit across the top
+of the dialogue box. The original Japanese font mostly used that row for
+voicing marks. In English it can contain an entire sentence. The recorded
+route exposed this while equipping the King Hook and King Bait.
+
+[The sprite hook](../src/asm/tackle.s) replaces the store at `$DA7B` with a
+call to `$F4D8`. The former offsets and names through `$F562` are available
+because `$F3E0` and `$F3E5` now use English bank data. The adjacent size table
+at `$F563` stays intact.
+
+Only in the pre-cast pose (`$078D = 1`) with an open message (`$07B9` nonzero)
+does the hook check for an intersection with X 48–207 and Y 144–223.
+The pair shares an X coordinate and the bait hangs four pixels below the
+hook. Each stored Y is one less than its first scanline. A hit temporarily
+sets sprite slots 30 and 31 to Y = `$F0` for the `$4014` DMA and restores
+both coordinates immediately afterward. The same slots remain available
+to battles and reeling. The CPU tests sweep each axis and check both
+the copied bytes and the restored RAM.
+
+## Catches and quest credit
+
+Bank 8 `$A734–$A8A0` handles drift and bites. The float needs a class `$40`
+water tile, `$07E2` set, and a match between `$A9DF[bait]` and `$AA2D[fish]`.
+`$07C6 = 2` means the float is under. Reel distance is drawn as sprites.
+
+Bank 10 first increments one of five length counters at `$EE–$F2`. When their
+sum reaches capacity `$97`, the Japanese code calls `$A9B2` for the full notice,
+then jumps from `$A823` to the return at `$A857`. Changing just the low byte
+at `$A824` from `$57` to `$35` rejoins the normal quest check at `$A835`.
+The notice, sale value, release and escape paths are unchanged.
+
+| Catch ID | Fish | Flag | Bank 12 conversation | Reward |
+|---:|---|---|---|---|
+| 10 | Black bass | `$07E5` | `$A923` | Map |
+| 29 | Gold crucian carp | `$E4` | `$A971` | Washtub |
+| 35 | Threespine stickleback | `$E5` | `$AA51` | Carbon Rod |
+
+## Experience
+
+Current HP is `$9D`, max HP is `$07D4` and total EXP is five decimal digits at
+`$FB–$FF`. Fishing and battles each have a 106-row table. The original routines
+multiply `max HP - 5` by five in an eight-bit register. At 56 HP the first
+digit is at offset 255 and the second wraps to zero. At 57 HP that yields
+`50001` in place of `04654`. A second wrap occurs at 107 HP.
+
+| Path | Entry | Original table | Fixed hook | Original level-up |
+|---|---|---|---|---|
+| Fishing, bank 10 | `$B1F2` | `$B29D` | `$FF60` | `$B215` |
+| Battle, bank 13 | `$B6C8` | `$B773` | `$FF6D` | `$B6EB` |
+
+`ENOUGH_XP` at `$FF7A` computes a 16-bit pointer in `$0C/$0D` and compares
+the five digits in order. Equality counts. Success returns to the appropriate
+original gain and message code. Both table copies remain byte-for-byte intact.
+The final playable increase is 109 to 110 at 17,420 total EXP. There is still
+one check per eligible event and no change to password encoding.

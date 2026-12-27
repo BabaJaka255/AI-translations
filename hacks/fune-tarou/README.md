@@ -56,6 +56,8 @@ after that review.
 No known issues.
 
 ## Build on this
+For comparison with the fishing series, see the [shared River King glossary](../../docs/river-king/README.md) (FT). This game keeps its own terminology.
+
 `src/BUILD.md` rebuilds the patch from your ROM with one command (Python 3 and Pillow). The build was checked
 byte for byte against the published BPS.
 

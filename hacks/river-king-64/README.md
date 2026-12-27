@@ -83,6 +83,8 @@ Known issues:
 - The glossary was never formally reviewed line by line by a second person.
 
 ## Build on this
+For new translation work, see the [shared River King glossary](../../docs/river-king/README.md) (64). The guide separates current patch labels from recommendations.
+
 `src/BUILD.md` rebuilds the patch from your ROM with one command (Python 3 with Pillow, NumPy and SciPy, and
 a MIPS GCC). The build was checked byte for byte against the published BPS.
 

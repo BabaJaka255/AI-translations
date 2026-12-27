@@ -8,6 +8,7 @@ In a template string: ' ' = blank (FE), '=' = top border (72), '_' = 73,
 'Y' prefix is not used; '¥' = 75 (the game's own yen tile).
 """
 import knt_font
+from knt_menu_font import WORDS
 from knt_common import HEADER
 
 BANK = 0x2000
@@ -28,10 +29,20 @@ CODES.update({" ": 0xFE, "=": 0x72, "_": 0x73, "¥": 0x75})
 
 
 def enc(s):
+    if isinstance(s, bytes):
+        return s
     try:
         return bytes(CODES[c] for c in s)
     except KeyError as e:
         raise KeyError(f"no tile for {e} in {s!r}")
+
+
+def name_tiles(name, width):
+    """Use a compact form only where the ordinary spelling won't fit."""
+    data = enc(name) if len(name) <= width else WORDS[name]
+    if len(data) > width:
+        raise ValueError(f"menu label too wide: {name!r}")
+    return data.ljust(width, b"\xfe")
 
 
 def window(w, h, title, rows):
@@ -42,9 +53,9 @@ def window(w, h, title, rows):
     title = title.ljust(iw, "=")
     out = bytearray([0x60]) + enc(title) + bytes([0x62])
     for r in range(1, h - 1):
-        t = rows.get(r, "")
+        t = enc(rows.get(r, ""))
         assert len(t) <= iw, (t, len(t), iw)
-        out += bytes([0x70]) + enc(t.ljust(iw)) + bytes([0x71])
+        out += bytes([0x70]) + t.ljust(iw, b"\xfe") + bytes([0x71])
     out += bytes([0x61]) + bytes([0x73]) * iw + bytes([0x63])
     assert len(out) == w * h
     return bytes(out)
@@ -60,8 +71,9 @@ def right(s, n=10):
 
 
 # ---- names -----------------------------------------------------------------
-BAIT = ["Caddis", "Paste", "Midge", "Maggot", "Worms"]          # カワムシ ねりえ アカムシ サシ ミミズ
-FOOD = ["Bread", "Meat Bun", "Udon", "Sw.Potato", "Rice Ball"]  # パン にくまん うどん やきいも おにぎり
+BAIT = ["Stream Bug", "Paste Bait", "Bloodworm", "Maggot", "Earthworm"]
+FOOD = ["Bread", "Meat Bun", "Udon", "Sweet Potato", "Rice Ball"]
+GEAR = ["Hooks", "Chum", "King Hook", "King Bait"]
 ITEMS = ["Glasses", "Key", "Map", "Compass", "Washtub", "Fireworks", "Hammer", "Apple"]
 RODS = ["Bamboo Rod", "Glass Rod", "Carbon Rod", "King Rod"]
 FLOATS = ["Ball", "Stick", "Chili"]                              # たまうき ぼううき とうがらしうき
@@ -70,7 +82,7 @@ SHOPS = [  # area 1-5: (name, price)
     [("Hooks", 10), ("Chum", 20), ("Creel 10", 200), ("Key", 400), ("Bread", 20)],
     [("Hooks", 10), ("Chum", 20), ("Creel 20", 250), ("Compass", 500), ("Meat Bun", 40)],
     [("Hooks", 10), ("Chum", 20), ("Creel 30", 300), ("Fireworks", 350), ("Udon", 50)],
-    [("Hooks", 10), ("Chum", 20), ("Creel 60", 600), ("Hammer", 700), ("Sw.Potato", 70)],
+    [("Hooks", 10), ("Chum", 20), ("Creel 60", 600), ("Hammer", 700), ("Sweet Potato", 70)],
     [("Hooks", 10), ("Chum", 20), ("King Hook", 50), ("King Rod", 990), ("Rice Ball", 100)],
 ]
 
@@ -78,13 +90,14 @@ SHOPS = [  # area 1-5: (name, price)
 def templates():
     T = {}
     # status (bank 9): area name is written over the top border by AREATITLE
-    T[(9, 0xBEC3, 12, 8)] = window(12, 8, "", {2: "HP", 4: "Yen", 6: "EXP"})
-    # bait
+    T[(9, 0xBEC3, 12, 8)] = window(12, 8, "", {1: "HP", 4: "Yen", 6: "EXP"})
+    # Cursor at col 1, name at 2-7, recommended bait star at 8, count at 9-10.
     T[(13, 0xAEF9, 12, 12)] = window(12, 12, center("Bait"),
-                                     {2 * i + 2: " " + n for i, n in enumerate(BAIT)})
+                                     {2 * i + 2: enc(" ") + name_tiles(n, 6) for i, n in enumerate(BAIT)})
     # gear: rod name in the top border (RODTITLE), float name on row 10 col 2
-    T[(13, 0xAF89, 12, 12)] = window(12, 12, "", {2: " Hooks", 4: " Chum", 6: " K.Hook", 8: " K.Bait",
-                                                 9: " Float:"})
+    gear = {2 * i + 2: enc(" ") + name_tiles(n, 6) for i, n in enumerate(GEAR)}
+    gear[9] = " Float:"
+    T[(13, 0xAF89, 12, 12)] = window(12, 12, "", gear)
     # food / items (items blank cols 3-8 of the title)
     T[(13, 0xB019, 12, 12)] = window(12, 12, center("Food"), {})
     # creel: capacity digits are written at title cols 8-9
@@ -94,7 +107,7 @@ def templates():
     for k, (addr, goods) in enumerate(zip([0xB139, 0xB1C9, 0xB259, 0xB2E9, 0xB379], SHOPS)):
         rows = {}
         for i, (n, p) in enumerate(goods):
-            rows[2 * i + 1] = " " + n
+            rows[2 * i + 1] = enc(" ") + name_tiles(n, 9)
             rows[2 * i + 2] = right(f"¥{p}")
         T[(13, addr, 12, 12)] = window(12, 12, center("Shop"), rows)
     # fish buyer: price per size class
@@ -103,7 +116,7 @@ def templates():
                                      {2 * i + 2: s.ljust(7) + f"¥{p}" for i, (s, p) in enumerate(fish)})
     # bank 15 (now 31)
     T[(15, 0xEEB5, 12, 8)] = window(12, 8, center("Command"),
-                                    {2: " Bait Eat", 4: " Gear Bag", 6: " Talk Item"})
+                                    {2: " Bait Eat", 4: enc(" Gear ") + name_tiles("Creel", 4), 6: " Talk Item"})
     T[(15, 0xEF15, 12, 8)] = window(12, 8, "", {1: "Dist     m", 2: "_" * 10, 4: "    Reel", 6: "    Let Go"})
     T[(15, 0xEF75, 12, 8)] = window(12, 8, "", {2: "   Fight", 4: "   Eat", 6: "   Run"})
     T[(15, 0xEFD5, 6, 6)] = window(6, 6, "", {2: " Yes", 4: " No"})
@@ -132,7 +145,7 @@ def apply(rom, m13, s9, fixed):
 
     code, L = m13
     o = off(13, 0xB985); rom[o:o + len(code)] = code
-    names = b"".join(enc(n.ljust(9)) for n in FOOD + ITEMS)
+    names = b"".join(name_tiles(n, 9) for n in FOOD + ITEMS)
     assert len(names) == 13 * 9
     o = off(13, L["NAMES"]); rom[o:o + len(names)] = names
     rods = b"".join(enc(center(r)) for r in RODS)
@@ -154,7 +167,9 @@ def apply(rom, m13, s9, fixed):
     patch(rom, 13, 0xA6FB, [0xBC, 0x68, 0xA7], [0xBC, *lohi(slots)])
     for a, old, ch in [(0xA701, 0x15, "B"), (0xA70F, 0x24, "M"), (0xA71D, 0x30, "U"), (0xA72B, 0x17, "S")]:
         patch(rom, 13, a, [0xC9, old], [0xC9, CODES[ch]])
-    # name drawing: one row of 9 letters per entry
+    patch(rom, 13, 0xA74C, [0x20, 0xB9, 0xA4], [0x20, *lohi(L["HEALED"])])
+    patch(rom, 13, 0xA75D, [0x20, 0xDC, 0xA4], [0x20, *lohi(L["FULL_HP"])])
+    # name drawing: one row of 9 tiles per entry
     patch(rom, 13, 0xADE3, [0xA9, 0x04, 0x85], [0x4C, *lohi(L["NAMEDRAW"])])
     for k in range(10):
         for base in (0xAD62, 0xAE09):
@@ -162,9 +177,13 @@ def apply(rom, m13, s9, fixed):
             o = off(13, a)
             assert rom[o] == 0xA0, hex(a)
             rom[o + 1] = S[k]
-    # counts one column further right (names get 6 letters plus a gap)
+    # counts one column further right (names get 6 tiles plus a gap)
     for a in (0xB558, 0xB55F, 0xB566, 0xB56D, 0xB574, 0xB5B3, 0xB5BA, 0xB5C2, 0xB5C9):
         o = off(13, a); assert rom[o] == 0xA2, hex(a); rom[o + 1] += 1
+    # The original star writes still targeted column 10, now the units digit.
+    for i in range(5):
+        units = 12 * (2 * i + 2) + 10
+        patch(rom, 13, 0xAD32 + 6 * i, [0x8D, units, 1], [0x8D, units - 2, 1])
     # rod name across the top border; float name table; no dakuten over the float row
     patch(rom, 13, 0xB598, [0xAD, 0xEA, 0x07, 0x0A, 0x85, 0x0C],
           [0x20, *lohi(L["RODTITLE"]), 0x4C, 0xB1, 0xB5])
@@ -186,6 +205,23 @@ def apply(rom, m13, s9, fixed):
     o = off(9, L9["AREAS"]); rom[o:o + len(areas)] = areas
     patch(rom, 9, 0xBE6E, [0xA6, 0x7B, 0xCA, 0x8A, 0x0A, 0x85],
           [0x20, *lohi(L9["AREATITLE"]), 0x4C, 0x88, 0xBE])
+
+    # Align the status panel with the submenus. HP is drawn using sprites.
+    # Leave the area and HP above the second window, including all HP digits.
+    patch(rom, 9, 0xBE19, [0xA9, 0x20], [0xA9, 0x10])
+    patch(rom, 15, 0xF5D7, [0xA9, 0x20], [0xA9, 0x17])
+    patch(rom, 15, 0xF65A, [0x60, 0x68, 0x70], [0x50, 0x58, 0x60])
+    # Skip hiding the tens digit if hundreds are present (100-109 HP).
+    patch(rom, 15, 0xF64C, [0xD0, 0x03], [0xD0, 0x0B])
+    # Keep the frame wait at $F477. $FCCC also hid hundreds and tens.
+    patch(rom, 14, 0xC08B, [0x4C, 0xCC, 0xFC], [0x4C, 0x77, 0xF4])
+
+    # The inn and fish buyer overlay Yes/No on the command window. Start
+    # two rows lower to cover the entire right column and leave its title.
+    patch(rom, 15, 0xFB36, [0xA9, 0x10], [0xA9, 0x20])  # window Y
+    patch(rom, 15, 0xE809, [0xA9, 0x20], [0xA9, 0x30])  # initial cursor Y
+    patch(rom, 15, 0xFB87, [0xC9, 0x20], [0xC9, 0x30])  # top
+    patch(rom, 15, 0xFBA3, [0xC9, 0x40], [0xC9, 0x50])  # bottom (exclusive)
 
     # fixed bank: cursor start row
     _, LF = fixed

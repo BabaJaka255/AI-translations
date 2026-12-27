@@ -1,5 +1,7 @@
 # Glossary
 
+This file records the local release choices. For new work, compare the [shared glossary](../../../docs/river-king/README.md) and [game rules](../../../docs/river-king/usage.tsv).
+
 One row per recurring term. Decide once, then use it everywhere. QA reviews against this table.
 Base: the series glossary (`hacks/*/docs/series_glossary.md`) and the River King master `glossary.csv` in BabaJaka255/AI-translations.
 Same Japanese = same English across the series. Rows marked **new** are names this game adds.

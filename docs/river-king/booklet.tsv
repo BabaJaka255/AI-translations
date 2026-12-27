@@ -1,0 +1,56 @@
+page	group	japanese	label
+2	Catch	川のぬし	Guardian Fish
+4	Command	釣り	Fish
+5	Tank	うおっち	Raise Mode
+5	Command	記録を消す	Erase Data
+6	Status	体力	HP
+6	Status	Ｇ	Gold
+6	Status	経験値	EX
+6	Place	魚屋	Fish Market
+7	Command	移動	Move
+7	Command	食べる	Meal
+7	Command	道具	Tool
+7	Bait	エサ	Bait
+7	Gear	ルアー	Lure
+7	Gear	毛バリ	Fly
+7	Bait	ミミズ	Worm
+7	Lure	スピナー	Spinner
+8	Gear	釣り具	Tackle
+8	Gear	釣り具	Tckl
+8	Gear	ウキ	Float
+8	Gear	オモリ	Sinker
+8	Gear	ハリ	Hook
+9	Tool	びく	Pail
+14	Record	つりメモ	Fishing Memo
+14	Tool	いかだ	Raft
+14	Tool	アミ	Net
+14	Bait	寄せエサ	Chum
+15	Food	みかん	Orange
+15	Food	おにぎり	Rice Ball
+15	Food	弁当	Lunch
+15	Tool	おまもり	Charm
+15	Tool	オノ	Axe
+16	Rod	ウキ竿	Float Rod
+16	Rod	投げ竿	Casting Rod
+17	Rod	ルアーロッド	Lure Rod
+17	Rod	フライロッド	Fly Rod
+18	Place	渓流	Torrent
+19	Place	上流湖	Lake 1
+20	Place	清流	Stream
+21	Place	下流湖	Lake 2
+22	Command	命令	Command
+22	Command	戦う	Fight
+23	Command	逃げる	Escape
+25	Enemy	わし	Eagle
+26	Tank	うおっち	Raise Mode
+26	Tank	深さ	Depth
+26	Tank	水流	Flow
+26	Tank	底	Bottom
+26	Tank	浅い	Shallow
+26	Tank	深い	Deep
+26	Tank	水質	Water Purity
+27	Tank	魚の状態	Fish Condition
+27	Tank	えさをあげる	Feed Fish
+27	Tank	そうじ	Clean Tank
+27	Tank	空腹	Hunger
+27	Tank	ストレス	Stress

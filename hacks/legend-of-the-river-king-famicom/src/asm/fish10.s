@@ -6,7 +6,7 @@
 ; and this routine (called instead of $A151 at $A8F4) points $12/$13 at the right one.
 .segment "FISH"
 FISHPTR:
-        jsr $C02E          ; X = fish number (area*12 + kind)
+        jsr $C02E          ; X = fish number ((area - 1)*12 + kind)
         stx $0C
         txa
         asl a

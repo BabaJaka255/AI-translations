@@ -1,0 +1,902 @@
+source	table	slot	group	japanese	label	jp_hex	en_hex
+R1	catch	0	Catch	イワナ	Char	B5CA	739E0
+R1	catch	1	Catch	ヤマメ	Trout	B5CE	739E5
+R1	catch	2	Catch	アマゴ	C.Trout	B5D2	739EB
+R1	catch	3	Catch	ニジマス	R.Trout	B5D7	739F3
+R1	catch	4	Catch	ヒメマス	L.Trout	B5DD	739FB
+R1	catch	5	Catch	サクラマス	G.Trout	B5E2	73A03
+R1	catch	6	Catch	ブラウントラウト	B.Trout	B5E8	73A0B
+R1	catch	7	Catch	ワカサギ	Smelt	B5F2	73A13
+R1	catch	8	Catch	ブラックバス	B.Bass	B5F8	73A19
+R1	catch	9	Catch	ブルーギル	B.Gill	B601	73A20
+R1	catch	10	Catch	アブラハヤ	Minnow	B609	73A27
+R1	catch	11	Catch	ハリヨ	T.Stklbk	B610	73A2E
+R1	catch	12	Catch	サツキマス	Salmon	B614	73A37
+R1	catch	13	Catch	ウグイ	Dace	B61A	73A3E
+R1	catch	14	Catch	アユ	Ayu	B61F	73A43
+R1	catch	15	Catch	オイカワ	P.Chub	B622	73A47
+R1	catch	16	Catch	ニゴイ	Rudd	B627	73A4E
+R1	catch	17	Catch	コイ	C.Carp	B62C	73A53
+R1	catch	18	Catch	タナゴ	Bit'ling	B62F	73A5A
+R1	catch	19	Catch	かわのぬし	Guardian	B634	73A63
+R1	catch	20	Catch	ライギョ	Snkhead	B63A	73A6C
+R1	catch	21	Catch	モツゴ	T.Gdgon	B640	73A74
+R1	catch	22	Catch	イトモロコ	S.Gdgon	B645	73A7C
+R1	catch	23	Catch	ホンモロコ	W.Gdgon	B64B	73A84
+R1	catch	24	Catch	ドジョウ	Loach	B651	73A8C
+R1	catch	25	Catch	キンブナ	G.Carp	B658	73A92
+R1	catch	26	Catch	マブナ	Crucian	B65E	73A99
+R1	catch	27	Catch	ヘラブナ	Carp	B663	73AA1
+R1	catch	28	Catch	メダカ	Klifish	B669	73AA6
+R1	catch	29	Catch	オヤニラミ	Perch	B66E	73AAE
+R1	catch	30	Catch	トミヨ	N.Stklbk	B674	73AB4
+R1	catch	31	Catch	ナマズ	Catfish	B678	73ABD
+R1	catch	32	Catch	カワマス	Gi.Trout	B67D	73AC5
+R1	catch	33	Catch	アカザ	Bullhead	B682	73ACE
+R1	catch	34	Catch	ドンコ	Darter	B687	73AD7
+R1	catch	35	Catch	カワムツ	D.Chub	B68C	73ADE
+R1	catch	36	Catch	カジカ	Sculpin	B691	73AE5
+R1	catch	37	Catch	ヤマノカミ	R.Sclpin	B696	73AED
+R1	catch	38	Catch	ウナギ	Eel	B69C	73AF6
+R1	catch	39	Catch	テナガエビ	Shrimp	B6A1	73AFA
+R1	gear	0	Gear	ハリ	Hook	B6A9	73B32
+R1	gear	1	Gear	ハリ	Hook	B6AC	73B37
+R1	gear	2	Gear	ルアー	Lure	B6AF	73B3C
+R1	gear	3	Gear	ケバリ	Fly	B6B3	73B41
+R1	enemy	0	Enemy	くも	Spider	B3A2	737A0
+R1	enemy	1	Enemy	こうもり	Bat	B3A5	737A7
+R1	enemy	2	Enemy	からす	Crow	B3AA	737AB
+R1	enemy	3	Enemy	あおだいしょう	Snake	B3AE	737B0
+R1	enemy	4	Enemy	どくぐも	P.Spider	B3B7	737B6
+R1	enemy	5	Enemy	やまねこ	Lynx	B3BE	737BF
+R1	enemy	6	Enemy	ちすいこうもり	Vampire	B3C3	737C4
+R1	enemy	7	Enemy	やまざる	Monkey	B3CB	737CC
+R1	enemy	8	Enemy	くまんばち	Bee	B3D1	737D3
+R1	enemy	9	Enemy	わし	Eagle	B3D8	737D7
+R1	enemy	10	Enemy	ひぐま	B.Bear	B3DB	737DD
+R1	enemy	11	Enemy	ぼすざる	B.Monkey	B3E0	737E4
+R1	enemy	12	Enemy	のらねこ	Demoncat	B3E7	737ED
+R1	enemy	13	Enemy	すずめばち	Wasp	B3EC	737F6
+R1	enemy	14	Enemy	まむし	Viper	B3F4	737FB
+R1	enemy	15	Enemy	つきのわぐま	Bear	B3F8	73801
+R1	speaker	0	Speaker	はは	Mother	B782	73C34
+R1	speaker	1	Speaker	いもうと	Sister	B78B	73C3D
+R1	speaker	2	Speaker	タライ名人	R.Mast	B794	73C46
+R1	speaker	3	Speaker	おじいさん	G.Dad	B79D	73C4F
+R1	speaker	4	Speaker	つりびと	Angler	B7A7	73C58
+R1	speaker	5	Speaker	つりびと	Angler	B7B1	73C61
+R1	speaker	6	Speaker	おとこの子	Boy	B7BB	73C6A
+R1	speaker	7	Speaker	おんなの子	Girl	B7C4	73C73
+R1	speaker	8	Speaker	おんなの子	Girl	B7CD	73C7C
+R1	speaker	9	Speaker	名人のでし	Pupil	B7D6	73C85
+R1	speaker	10	Speaker	ちりがくしゃ	Mapper	B7E0	73C8E
+R1	speaker	11	Speaker	とうげいか	Artist	B7EA	73C97
+R1	speaker	12	Speaker	おじさん	Uncle	B7F4	73CA0
+R1	speaker	13	Speaker	おばさん	Aunt	B7FE	73CA9
+R1	speaker	14	Speaker	つりびと	Angler	B808	73CB2
+R1	speaker	15	Speaker	つりびと	Angler	B812	73CBB
+R1	speaker	16	Speaker	おとこの子	Boy	B81C	73CC4
+R1	speaker	17	Speaker	おとこの子	Boy	B825	73CCD
+R1	speaker	18	Speaker	おんなの子	Girl	B82E	73CD6
+R1	speaker	19	Speaker	おんなの子	Girl	B837	73CDF
+R1	speaker	20	Speaker	おばさん	Aunt	B840	73CE8
+R1	speaker	21	Speaker	おじさん	Uncle	B84A	73CF1
+R1	speaker	22	Speaker	おんなの子	Girl	B854	73CFA
+R1	speaker	23	Speaker	むらの仙人	Wizard	B85D	73D03
+R1	speaker	24	Speaker	おじいさん	G.Dad	B866	73D0C
+R1	speaker	25	Speaker	おじさん	Uncle	B870	73D15
+R1	speaker	26	Speaker	おじさん	Uncle	B87A	73D1E
+R1	speaker	27	Speaker	つりびと	Angler	B884	73D27
+R1	speaker	28	Speaker	つりびと	Angler	B88E	73D30
+R1	speaker	29	Speaker	おとこの子	Boy	B898	73D39
+R1	speaker	30	Speaker	おとこの子	Boy	B8A1	73D42
+R1	speaker	31	Speaker	おんなの子	Girl	B8AA	73D4B
+R1	speaker	32	Speaker	おじさん	Uncle	B8B3	73D54
+R1	speaker	33	Speaker	おじさん	Uncle	B8BD	73D5D
+R1	speaker	34	Speaker	おばさん	Aunt	B8C7	73D66
+R1	speaker	35	Speaker	おじいさん	G.Dad	B8D1	73D6F
+R1	speaker	36	Speaker	おじさん	Uncle	B8DB	73D78
+R1	speaker	37	Speaker	つりびと	Angler	B8E5	73D81
+R1	speaker	38	Speaker	つりびと	Angler	B8EF	73D8A
+R1	speaker	39	Speaker	おとこの子	Boy	B8F9	73D93
+R1	speaker	40	Speaker	おとこの子	Boy	B902	73D9C
+R1	speaker	41	Speaker	おとこの子	Boy	B90B	73DA5
+R1	speaker	42	Speaker	おんなの子	Girl	B914	73DAE
+R1	speaker	43	Speaker	おんなの子	Girl	B91D	73DB7
+R1	speaker	44	Speaker	おばさん	Aunt	B926	73DC0
+R1	speaker	45	Speaker	おじさん	Uncle	B930	73DC9
+R1	speaker	46	Speaker	おじいさん	G.Dad	B93A	73DD2
+R1	map	0	Food	みかん	Orange	B944	73DDB
+R1	map	1	Food	おにぎり	Rice ball	B948	73DE2
+R1	map	2	Food	べんとう	Lunch	B94E	73DEC
+R1	map	3	Place	けいりゅう	Torrent	B954	73DF2
+R1	map	4	Place	じょうりゅうこ	Lake1	B95C	73DFA
+R1	map	5	Place	せいりゅう	Stream	B965	73E02
+R1	map	6	Place	かりゅうこ	Lake2	B96D	73E0A
+R1	map	7	Place	まぼろしこ	Funlake	B975	73E12
+R1	message	0	Catch	ニジマス	Rainbow Trout		70C10
+R1	message	1	Catch	ブラックバス	Black Bass		71BA2
+R1	message	2	Catch	アユ	Ayu		71E9E
+R1	message	3	Catch	ワカサギ	Smelt		716B6
+R1	message	4	Catch	かわのぬし	Guardian		71FC2
+R1	message	5	Tool	びく	Pail		73BEB
+R1	message	6	Catch	アマゴ	Cutthroat Trout		70D83
+R1	message	7	Catch	ハリヨ	Threespine Stickleback		717E5
+R1	message	8	Catch	アブラハヤ	Minnow		71ACC
+R1	message	9	Catch	オイカワ	Pale Chub		71C24
+R1	message	10	Catch	サツキマス	Salmon		723AC
+R1	message	11	Catch	ホンモロコ	Willow Gudgeon		7253F
+R1	message	12	Catch	イトモロコ	Slender Gudgeon		72555
+R1	message	13	Catch	トミヨ	Ninespine Stickleback		7271A
+R1	message	14	Catch	キンブナ	Golden Carp		727AC
+R1	message	15	Catch	ドジョウ	Loach		728F8
+R2	catch	0	Catch	イトモロコ	Roach	96D8	9A0B
+R2	catch	1	Catch	キンブナ	M.Carp	96DE	9A11
+R2	catch	2	Catch	ドジョウ	S.Eel	96E4	9A18
+R2	catch	3	Catch	トミヨ	Sticklbk	96EB	9A1E
+R2	catch	4	Catch	ヘラブナ	Kg.Carp	96EF	9A27
+R2	catch	5	Catch	メダカ	Kilifish	96F5	9A2F
+R2	catch	6	Catch	アユ	Ayu	96FA	9A38
+R2	catch	7	Catch	ウグイ	Barbel	96FD	9A3C
+R2	catch	8	Catch	オイカワ	B.Shiner	9702	9A43
+R2	catch	9	Catch	オヤニラミ	Rk.Bass	9707	9A4C
+R2	catch	10	Catch	カワムツ	Dace	970D	9A54
+R2	catch	11	Catch	コイ	Carp	9712	9A59
+R2	catch	12	Catch	サツキマス	A.Salmon	9715	9A5E
+R2	catch	13	Catch	テナガエビ	C.Shrimp	971B	9A67
+R2	catch	14	Catch	ニゴイ	G.Carp	9723	9A70
+R2	catch	15	Catch	マブナ	C.Carp	9728	9A77
+R2	catch	16	Catch	ヤマノカミ	L.Trout	972D	9A7E
+R2	catch	17	Catch	アカザ	G.Perch	9733	9A86
+R2	catch	18	Catch	アブラハヤ	Chub	9738	9A8E
+R2	catch	19	Catch	アマゴ	G.Trout	973F	9A93
+R2	catch	20	Catch	イワナ	D.Varden	9744	9A9B
+R2	catch	21	Catch	カジカ	Sculpin	9748	9AA4
+R2	catch	22	Catch	カワマス	B.Trout	974D	9AAC
+R2	catch	23	Catch	サクラマス	C.Salmon	9752	9AB4
+R2	catch	24	Catch	ニジマス	R.Trout	9758	9ABD
+R2	catch	25	Catch	ヤマメ	Y.Trout	975E	9AC5
+R2	catch	26	Catch	ウナギ	Eel	9762	9ACD
+R2	catch	27	Catch	タナゴ	Bream	9767	9AD1
+R2	catch	28	Catch	ドンコ	Darter	976C	9AD7
+R2	catch	29	Catch	ナマズ	Catfish	9771	9ADE
+R2	catch	30	Catch	ハリヨ	B.Stklbk	9776	9AE6
+R2	catch	31	Catch	ヒメマス	L.Salmon	977A	9AEF
+R2	catch	32	Catch	ブラウントラウト	Br.Trout	977F	9AF8
+R2	catch	33	Catch	ブラックバス	Bl.Bass	9789	9B01
+R2	catch	34	Catch	ブルーギル	Bluegill	9792	9B09
+R2	catch	35	Catch	ホンモロコ	Loach	979A	9B12
+R2	catch	36	Catch	モツゴ	L.Minnow	97A0	9B18
+R2	catch	37	Catch	ライギョ	Snkhead	97A5	9B21
+R2	catch	38	Catch	ワカサギ	S.Minnow	97AB	9B29
+R2	catch	39	Catch	かわのぬし	W.Catfsh	97B1	9B32
+R2	catch	40	Catch	イシガキダイ	S.Spdhd	97B7	9B3B
+R2	catch	41	Catch	イシダイ	Rk.Snppr	97C0	9B43
+R2	catch	42	Catch	イナダ	R.Runner	97C6	9B4C
+R2	catch	43	Catch	カサゴ	Kasago	97CB	9B55
+R2	catch	44	Catch	クサフグ	Puffer	97D0	9B5C
+R2	catch	45	Catch	クロダイ	Bl.Snppr	97D6	9B63
+R2	catch	46	Catch	コチ	Dragonet	97DC	9B6C
+R2	catch	47	Catch	スズキ	Sea Bass	97DF	9B75
+R2	catch	48	Catch	ハゼ	S.Sculpn	97E4	9B7E
+R2	catch	49	Catch	ヒラメ	Flounder	97E8	9B87
+R2	catch	50	Catch	ブダイ	Shphead	97EC	9B90
+R2	catch	51	Catch	ベラ	Prt fish	97F2	9B98
+R2	catch	52	Catch	メジナ	Opaleye	97F6	9BA1
+R2	catch	53	Catch	メゴチ	L.Drgnet	97FB	9BA9
+R2	catch	54	Catch	アイナメ	Greenlng	9800	9BB2
+R2	catch	55	Catch	アジ	Saurel	9805	9BBB
+R2	catch	56	Catch	アナゴ	Sea Eel	9809	9BC2
+R2	catch	57	Catch	イシガレイ	Rockfish	980E	9BCA
+R2	catch	58	Catch	イワシ	Sardine	9815	9BD3
+R2	catch	59	Catch	カイワリ	Barjack	9819	9BDB
+R2	catch	60	Catch	カワハギ	Filefish	981E	9BE3
+R2	catch	61	Catch	ガンギエイ	Stingray	9824	9BEC
+R2	catch	62	Catch	クロカジキ	Spearfsh	982C	9BF5
+R2	catch	63	Catch	コウイカ	Kg.Squid	9833	9BFE
+R2	catch	64	Catch	サワラ	Wahoo	9838	9C07
+R2	catch	65	Catch	サバ	Mackerel	983C	9C0D
+R2	catch	66	Catch	サヨリ	Ndle Fsh	9840	9C16
+R2	catch	67	Catch	シャコ	Squilla	9844	9C1F
+R2	catch	68	Catch	シロアマダイ	W.Shphd	9848	9C27
+R2	catch	69	Catch	シロギス	W.Darter	9850	9C2F
+R2	catch	70	Catch	ヒイラギ	Perch	9856	9C38
+R2	catch	71	Catch	マダコ	Octopus	985C	9C3E
+R2	catch	72	Catch	ミノカサゴ	ScrpnFsh	9861	9C46
+R2	catch	73	Catch	メイチダイ	Saucreye	9868	9C4F
+R2	catch	74	Catch	イサキ	S.Perch	986F	9C58
+R2	catch	75	Catch	イソマグロ	G.Ambrjk	9873	9C60
+R2	catch	76	Catch	ウツボ	Moray	987A	9C69
+R2	catch	77	Catch	カツオ	Bonito	987F	9C6F
+R2	catch	78	Catch	カッポレ	G.Trvly	9883	9C76
+R2	catch	79	Catch	カンパチ	Amberjck	9889	9C7E
+R2	catch	80	Catch	キワダマグロ	Y.Tuna	988F	9C87
+R2	catch	81	Catch	キンメダイ	Seabream	9898	9C8E
+R2	catch	82	Catch	クエ	Gropper	989F	9C97
+R2	catch	83	Catch	クチグロ	B.Snappr	98A2	9C9F
+R2	catch	84	Catch	クチジロ	W.Snappr	98A8	9CA8
+R2	catch	85	Catch	クロマグロ	B.Tuna	98AE	9CB1
+R2	catch	86	Catch	シイラ	Dolphin	98B5	9CB8
+R2	catch	87	Catch	スケトウダラ	Pollack	98B9	9CC0
+R2	catch	88	Catch	ネコザメ	H.Shark	98C1	9CC8
+R2	catch	89	Catch	バショウカジキ	Sailfish	98C7	9CD0
+R2	catch	90	Catch	ハリセンボン	Porcpn F	98D1	9CD9
+R2	catch	91	Catch	ヒラマサ	Ca.Ylwtl	98D9	9CE2
+R2	catch	92	Catch	ブリ	Yellowtl	98DE	9CEB
+R2	catch	93	Catch	マダイ	R.Seabrm	98E2	9CF4
+R2	catch	94	Catch	ワラサ	Y.Ylwtl	98E7	9CFD
+R2	catch	95	Catch	うみのぬし	Sea King	98EB	9D05
+R2	catch	96	Catch	メバル	Rock Cod	98F1	9D0E
+R2	catch	97	Catch	アミア	Amiya	98F6	9D17
+R2	catch	98	Catch	アロワナ	Alowana	98FA	9D1D
+R2	catch	99	Catch	イエローパーチ	Y.Perch	98FF	9D25
+R2	catch	100	Catch	イトウ	I.Salmon	9908	9D2D
+R2	catch	101	Catch	キングサーモン	K.Salmon	990C	9D36
+R2	catch	102	Catch	ティラピア	Tilapia	9915	9D3F
+R2	catch	103	Catch	ぬしの王	Fsh King	991C	9D47
+R2	gear	0	Gear	ハリ	Hook	9922	9D51
+R2	gear	1	Gear	ハリ	Hook	9925	9D56
+R2	gear	2	Gear	ルアー	Lure	9928	9D5B
+R2	gear	3	Gear	ケバリ	Fly	992C	9D60
+R2	gear	4	Gear	ハリ	Hook	9931	9D64
+R2	gear	5	Gear	ギジバリ	Fly	9934	9D69
+R2	enemy	0	Shore	アコヤガイ	Pearl oyster	93FF	96B4
+R2	enemy	1	Shore	イソギンチャク	Sea anemone	9406	96C1
+R2	enemy	2	Shore	ナマコ	Sea cucumber	940F	96CD
+R2	enemy	3	Shore	ヒトデ	Seastar	9413	96DA
+R2	enemy	4	Shore	ウニ	Sea urchin	9418	96E2
+R2	enemy	5	Shore	オニサザエ	Asian murex	941B	96ED
+R2	enemy	6	Shore	ホラガイ	Conch shell	9422	96F9
+R2	enemy	7	Shore	イソバナ	Soft coral	9428	9705
+R2	enemy	8	Enemy	クモ	Spider	942E	9710
+R2	enemy	9	Enemy	コウモリ	Bat	9431	9717
+R2	enemy	10	Enemy	ノラネコ	S.Cat	9436	971B
+R2	enemy	11	Enemy	アオダイショウ	B.Snake	943B	9721
+R2	enemy	12	Enemy	ドクグモ	P.Spider	9444	9729
+R2	enemy	13	Enemy	カラス	Crow	944B	9732
+R2	enemy	14	Enemy	ヤマザル	W.Monkey	944F	9737
+R2	enemy	15	Enemy	チスイコウモリ	V.Bat	9455	9740
+R2	enemy	16	Enemy	ヒグマ	Br.Bear	945D	9746
+R2	enemy	17	Enemy	ボスザル	B.Monkey	9462	974E
+R2	enemy	18	Enemy	ヤマネコ	Lynx	9469	9757
+R2	enemy	19	Enemy	ワシ	Cow	946E	975C
+R2	enemy	20	Enemy	マムシ	Viper	9471	9760
+R2	enemy	21	Enemy	ツキノワグマ	Bl.Bear	9475	9766
+R2	enemy	22	Enemy	ヤドカリ	H.Crab	947D	976E
+R2	enemy	23	Enemy	ウミウ	Umiu	9483	9775
+R2	enemy	24	Enemy	トビ	Kite	9487	977A
+R2	enemy	25	Enemy	アジサシ	Swallow	948B	977F
+R2	enemy	26	Enemy	ウミスズメ	Auk	9491	9787
+R2	enemy	27	Enemy	アホウドリ	Albatros	9498	978B
+R2	enemy	28	Enemy	シギ	Snipe	949F	9794
+R2	enemy	29	Enemy	カモメ	Seagull	94A3	979A
+R2	enemy	30	Enemy	アザラシ	Seal	94A7	97A2
+R2	enemy	31	Enemy	シュモクザメ	H.Shark	94AD	97A7
+R2	enemy	32	Enemy	オジロワシ	S.Eagle	94B5	97AF
+R2	enemy	33	Enemy	オットセイ	F.Seal	94BC	97B7
+R2	enemy	34	Enemy	ウミヘビ	S.Snake	94C2	97BE
+R2	enemy	35	Enemy	ホオジロザメ	G.Shark	94C8	97C6
+R2	speaker	0	Speaker	じろう	Jiro	9AC9	9F79
+R2	speaker	1	Speaker	たろう	Taro	9AD0	9F81
+R2	speaker	2	Speaker	ユキ	Yuki	9AD6	9F89
+R2	speaker	3	Speaker	おかあさん	Mom	9ADB	9F91
+R2	speaker	4	Speaker	とうちゃん	Dad	9AE3	9F98
+R2	speaker	5	Speaker	カヌー名人	Boat M.	9AEB	9F9F
+R2	speaker	6	Speaker	おに	Ogre	9AF3	9FAA
+R2	speaker	7	Speaker	きつね	Fox	9AF8	9FB2
+R2	speaker	8	Speaker	きつね	Fox	9AFE	9FB9
+R2	speaker	9	Speaker	きつね	Fox	9B04	9FC0
+R2	speaker	10	Speaker	さぎょういん	Worker	9B0A	9FC7
+R2	speaker	11	Speaker	おんなの子	Girl	9B14	9FD1
+R2	speaker	12	Speaker	めがみさま	Goddes	9B1C	9FD9
+R2	speaker	13	Speaker	かっぱ	Kappa	9B25	9FE3
+R2	speaker	14	Speaker	おんなの子	Girl	9B2C	9FEC
+R2	speaker	15	Speaker	カヌー名人	Boat M.	9B34	9FF4
+R2	speaker	16	Speaker	おとこの子	Boy	9B3C	9FFF
+R2	speaker	17	Speaker	ろうじん	Pappy	9B44	A006
+R2	speaker	18	Speaker	ろうじん兄	Pops	9B4C	A00F
+R2	speaker	19	Speaker	かめ	Turtle	9B55	A017
+R2	speaker	20	Speaker	おとひめさま	Prnces	9B5A	A021
+R2	speaker	21	Speaker	にんぎょ	Doll	9B63	A02B
+R2	speaker	22	Speaker	おんなの子	Girl	9B6B	A033
+R2	speaker	23	Speaker	おんなの子	Girl	9B73	A03B
+R2	speaker	24	Speaker	つりびと	Fisher	9B7B	A043
+R2	speaker	25	Speaker	おとこの子	Boy	9B83	A04D
+R2	speaker	26	Speaker	つりびと	Fisher	9B8B	A054
+R2	speaker	27	Speaker	おじいさん	Old Mn	9B93	A05E
+R2	speaker	28	Speaker	つりびと	Fisher	9B9C	A068
+R2	speaker	29	Speaker	つりびと	Fisher	9BA4	A072
+R2	speaker	30	Speaker	おばさん	Lady	9BAC	A07C
+R2	speaker	31	Speaker	おじさん	Man	9BB4	A084
+R2	speaker	32	Speaker	おじさん	Man	9BBC	A08B
+R2	speaker	33	Speaker	おんなの子	Girl	9BC4	A092
+R2	speaker	34	Speaker	おとこの子	Boy	9BCC	A09A
+R2	speaker	35	Speaker	おとこの子	Boy	9BD4	A0A1
+R2	speaker	36	Speaker	おんなの子	Girl	9BDC	A0A8
+R2	speaker	37	Speaker	せんちょう	Capt.	9BE4	A0B0
+R2	speaker	38	Speaker	おばあさん	Woman	9BEC	A0B9
+R2	speaker	39	Speaker	おじさん	Man	9BF5	A0C2
+R2	speaker	40	Speaker	おとこの子	Boy	9BFD	A0C9
+R2	speaker	41	Speaker	おとこの子	Boy	9C05	A0D0
+R2	speaker	42	Speaker	つりびと	Fisher	9C0D	A0D7
+R2	speaker	43	Speaker	さぎょういん	Worker	9C15	A0E1
+R2	speaker	44	Speaker	おばあさん	Woman	9C1F	A0EB
+R2	speaker	45	Speaker	おとこの子	Boy	9C28	A0F4
+R2	speaker	46	Speaker	つりびと	Fisher	9C30	A0FB
+R2	speaker	47	Speaker	おんなの子	Girl	9C38	A105
+R2	speaker	48	Speaker	おじいさん	Old Mn	9C40	A10D
+R2	speaker	49	Speaker	おばあさん	Woman	9C49	A117
+R2	speaker	50	Speaker	おじいさん	Old Mn	9C52	A120
+R2	speaker	51	Speaker	おんなの子	Girl	9C5B	A12A
+R2	speaker	52	Speaker	おとこの子	Boy	9C63	A132
+R2	speaker	53	Speaker	おんなの子	Girl	9C6B	A139
+R2	speaker	54	Speaker	おんなの子	Girl	9C73	A141
+R2	speaker	55	Speaker	つりびと	Fisher	9C7B	A149
+R2	speaker	56	Speaker	つりびと	Fisher	9C83	A153
+R2	speaker	57	Speaker	おばさん	Lady	9C8B	A15D
+R2	speaker	58	Speaker	おじさん	Man	9C93	A165
+R2	speaker	59	Speaker	おばさん	Lady	9C9B	A16C
+R2	speaker	60	Speaker	おとこの子	Boy	9CA3	A174
+R2	speaker	61	Speaker	きつね	Fox	9CAB	A17B
+R2	speaker	62	Speaker	にんぎょ	Doll	9CB1	A182
+R2	speaker	63	Speaker	にんぎょ	Doll	9CB9	A18A
+R2	speaker	64	Speaker	おじいさん	Old Mn	9CC1	A192
+R2	speaker	65	Speaker	おじいさん	Old Mn	9CCA	A19C
+R2	speaker	66	Speaker	おんなの子	Girl	9CD3	A1A6
+R2	speaker	67	Speaker	しょくにん	Crftmn	9CDB	A1AE
+R2	speaker	68	Speaker	天のかみ	Zeus	9CE3	A1B8
+R2	speaker	69	Speaker	ユキ	Yuki	9CEA	A1C0
+R2	map	0	Food	みかん	Orange	9D01	A1D9
+R2	map	1	Food	おにぎり	Riceball	9D05	A1E0
+R2	map	2	Food	ジュース	Juice	9D0B	A1E9
+R2	map	3	Food	べんとう	Lunch	9D11	A1EF
+R2	map	4	Place	じたく	HOME	9D17	A1F5
+R2	map	5	Place	かりゅうこ	LAKE	9D1D	A1FB
+R2	map	6	Place	せいりゅう	STREAM	9D23	A201
+R2	map	7	Place	けいりゅう	MOOR	9D29	A208
+R2	map	8	Place	さんじょうこ	SUMMIT	9D2F	A20E
+R2	map	9	Place	すなはま	BEACH	9D37	A215
+R2	map	10	Place	えんがん	SHORE	9D3D	A21B
+R2	map	11	Place	がいよう	OCEAN	9D44	A221
+R2	map	12	Place	りとう	ISLAND	9D4B	A227
+R2	supply	0	Bait	ミミズ	Earthworm	9D78	A252
+R2	supply	1	Bait	サシ	Maggot	9D7D	A25C
+R2	supply	2	Bait	こんちゅう	Insect	9D80	A263
+R2	supply	3	Bait	アカムシ	Mosquito Larvae	9D86	A26A
+R2	supply	4	Bait	カワムシ	May Fly Larvae	9D8B	A27A
+R2	supply	5	Bait	ネリエ	Paste Bait	9D90	A289
+R2	supply	6	Bait	こざかな	Fingerling	9D94	A294
+R2	supply	7	Bait	カエル	Frog	9D9A	A29F
+R2	supply	8	Bait	ゴカイ	Lugworm	9D9E	A2A4
+R2	supply	9	Bait	フクロイソメ	Marine Worm	9DA3	A2AC
+R2	supply	10	Bait	イガイ	Mussel	9DAA	A2B8
+R2	supply	11	Bait	オキアミ	Krill	9DAF	A2BF
+R2	supply	12	Bait	イソガニ	Rock Crab	9DB4	A2C5
+R2	supply	13	Bait	アジ	H.Mackerel	9DBA	A2CF
+R2	supply	14	Bait	アジのきりみ	H.M.Fillet	9DBE	A2DA
+R2	supply	15	Bait	サバ	Mackerel	9DC6	A2E5
+R2	supply	16	Lure	スピナーベイト	Spinner Bait	9DCA	A2EE
+R2	supply	17	Lure	ミノー	Minnow	9DD4	A2FB
+R2	supply	18	Lure	ポッパー	Popper	9DD8	A302
+R2	supply	19	Lure	バイブレーション	Vibration	9DDF	A309
+R2	supply	20	Lure	クランクベイト	Crank Bait	9DEA	A313
+R2	supply	21	Lure	ジグ	Jig	9DF3	A31E
+R2	supply	22	Lure	ワーム	Worm	9DF8	A322
+R2	supply	23	Lure	フロッグ	Frog	9DFC	A327
+R2	supply	24	Fly	メイフライ（ウエット）	May Fly(W)	9E02	A32C
+R2	supply	25	Fly	メイフライ（ドライ）	May Fly(D)	9E0E	A337
+R2	supply	26	Fly	カディス（ウエット）	Caddis(W)	9E1A	A342
+R2	supply	27	Fly	カディス（ドライ）	Caddis(D)	9E26	A34C
+R2	supply	28	Fly	ディプテラ（ウエット）	Midge(W)	9E32	A356
+R2	supply	29	Fly	ディプテラ（ドライ）	Midge(D)	9E40	A35F
+R2	supply	30	Fly	ストーンフライ（ウエット）	Stone Fly(W)	9E4E	A368
+R2	supply	31	Fly	ストーンフライ（ドライ）	Stone Fly(D)	9E5C	A375
+R2	supply	32	Fly	カグラ・イナダ	Yg.Yllwtl Fly	9E6A	A382
+R2	supply	33	Fly	カグラ・カツオ	Bonito Fly	9E74	A390
+R2	supply	34	Fly	カグラ・メジ	Young Tuna Fly	9E7D	A39B
+R2	supply	35	Fly	カグラ・マカジキ	B.Marlin Fly	9E86	A3AA
+R2	supply	36	Fly	カグラ・クロカジキ	Spearfish Fly	9E91	A3B7
+R2	supply	37	Hook	ツノバリ	Bone Hook	9E9D	A3C5
+R2	supply	38	Bait	イカ	Squid	9EA3	A3CF
+R2	supply	39	Bait	トビウオ	Flying Fish	9EA6	A3D5
+R2	supply	40	Rod	ふりだしざお小	T.Rod(S)	9EAC	A3E1
+R2	supply	41	Rod	ふりだしざお大	T.Rod(L)	9EB6	A3EA
+R2	supply	42	Rod	なげざお小	Surf Rod(S)	9EC0	A3F3
+R2	supply	43	Rod	なげざお大	Surf Rod(L)	9EC8	A3FF
+R2	supply	44	Rod	ルアーロッド6ft	Lure Rod 6f	9ED0	A40B
+R2	supply	45	Rod	ルアーロッド8ft	Lure Rod 8f	9EDA	A417
+R2	supply	46	Rod	ルアーロッド10ft	Lure Rod 10f	9EE4	A423
+R2	supply	47	Rod	フライロッド5ft	Fly Rod 5f	9EEF	A430
+R2	supply	48	Rod	フライロッド7ft	Fly Rod 7f	9EF9	A43B
+R2	supply	49	Rod	ふねづりざお小モノ	Boat Rod(S)	9F03	A446
+R2	supply	50	Rod	ふねづりざお大モノ	Boat Rod(L)	9F0F	A452
+R2	supply	51	Rod	トローリングロッド30lb	Trolling R.30	9F1B	A45E
+R2	supply	52	Rod	トローリングロッド80lb	Trolling R.80	9F2A	A46C
+R2	supply	53	Rod	ルアーロッド14ft	Lure Rod 14f	9F39	A47A
+R2	supply	54	Rod	フライロッド11ft	Fly Rod 11f	9F44	A487
+R2	supply	55	Rod	トローリングロッド130lb	Trolling R.130	9F4F	A493
+R2	supply	56	Hook	ハリ小	Hook(S)	9F5F	A4A2
+R2	supply	57	Hook	ハリ中	Hook(M)	9F63	A4AA
+R2	supply	58	Hook	ハリ大	Hook(L)	9F67	A4B2
+R2	supply	62	Gear	サオ	Rods	9F6F	A4BE
+R2	supply	63	Gear	ハリ	Hook	9F72	A4C3
+R2	supply	64	Gear	たまウキ	Round Float	9F75	A4C8
+R2	supply	65	Gear	ぼうウキ	Long Float	9F7A	A4D4
+R2	supply	66	Gear	おもり小	Sinker(S)	9F80	A4DF
+R2	supply	67	Gear	おもり大	Sinker(L)	9F85	A4E9
+R2	supply	70	Record	つりメモ	Fishing Memo	9F8C	A4F5
+R2	supply	71	Record	かいメモ	Shellfish Memo	9F91	A502
+R2	supply	72	Record	虫メモ	Bug Memo	9F96	A511
+R2	supply	73	Record	花メモ	Flower Memo	9F9A	A51A
+R2	supply	74	Tool	クーラー小	Cooler(S)	9F9E	A526
+R2	supply	75	Tool	クーラー中	Cooler(M)	9FA4	A530
+R2	supply	76	Tool	クーラー大	Cooler(L)	9FAA	A53A
+R2	supply	77	Tool	虫かご小	Bug Cage(S)	9FB0	A544
+R2	supply	78	Tool	虫かご大	Bug Cage(L)	9FB6	A550
+R2	supply	79	Tool	花かご小	Flower Bskt(S)	9FBC	A55C
+R2	supply	80	Tool	花かご大	Flower Bskt(L)	9FC2	A56B
+R2	supply	81	Tool	アミ	Net	9FC8	A57A
+R2	supply	82	Bait	よせえさ	Ground Bait	9FCB	A57E
+R2	supply	83	Bait	コマセ	Scatter Bait	9FD0	A58A
+R2	supply	84	Tool	カヌー	Canoe	9FD4	A597
+R2	supply	85	Tool	とけい	Watch	9FD8	A59D
+R2	supply	86	Tool	じゅえき	Tree Sap	9FDC	A5A3
+R2	supply	87	Tool	虫アミ小	Bug Net(S)	9FE2	A5AC
+R2	supply	88	Tool	虫アミ大	Bug Net(L)	9FE7	A5B7
+R2	supply	89	Tool	ジョウロ	Watering Can	9FEC	A5C2
+R2	supply	90	Tool	あしヒレ	Flippers	9FF2	A5CF
+R2	supply	91	Tool	ほうぎょく	Precious Stone	9FF7	A5D8
+R2	supply	92	Tool	ほうぎょく	Precious Stone	9FFE	A5E7
+R2	supply	93	Tool	あぶらあげ	Fried Tofu	A005	A5F6
+R2	supply	94	Tool	オノ	Ax	A00D	A601
+R2	supply	95	Tool	ツルハシ	Pick	A010	A604
+R2	supply	96	Tool	雨ふらし	Cloud-S.Slug	A015	A609
+R2	supply	97	Tool	キュウリ	Cucumber	A01A	A616
+R2	supply	98	Tool	ぬいぐるみ	Stuffed Doll	A01F	A61F
+R2	supply	100	Food	みかん	Orange	A027	A62D
+R2	supply	101	Food	おにぎり	Rice Ball	A02B	A634
+R2	supply	102	Food	ジュース	Juice	A031	A63E
+R2	supply	103	Food	べんとう	Box Lunch	A037	A644
+R2	supply	104	Tool	クーラー中	Cooler(M)	A03D	A64E
+R2	supply	105	Tool	クーラー大	Cooler(L)	A043	A658
+R2	supply	106	Tool	アミ	Net	A049	A662
+R2	supply	107	Bait	よせえさ	Ground Bait	A04C	A666
+R2	supply	108	Bait	コマセ	Scatter Bait	A051	A672
+R2	supply	109	Tool	あしヒレ	Flipper	A055	A67F
+R2	supply	111	Style	ウキづり	Float	A05B	A688
+R2	supply	112	Style	なげづり	Cast	A062	A68F
+R2	supply	113	Style	ルアーづり	Lure	A06A	A695
+R2	supply	114	Style	ケバリづり	Fly	A072	A69B
+R2	supply	115	Style	ふねづり	Boat	A07B	A6A0
+R2	supply	116	Style	トローリング	Troll	A082	A6A6
+R2	supply	117	Gear	サオ	Rods	A08A	A6AD
+R2	supply	118	Gear	ウキ・オモリ	Floats&Sinkers	A08F	A6B3
+R2	supply	119	Gear	ハリ	Hooks	A096	A6C2
+R2	memo	0	Flower	アヤメ	Iris	A174	A76B
+R2	memo	1	Flower	スイセン	Narcisus	A178	A770
+R2	memo	2	Flower	ナズナ	Shprd P.	A17D	A779
+R2	memo	3	Flower	ハコベ	Chickwd	A182	A782
+R2	memo	4	Flower	レンゲソウ	M.Vetch	A187	A78A
+R2	memo	5	Flower	オギョウ	Cttnweed	A18E	A792
+R2	memo	6	Flower	シロツメグサ	Clover	A194	A79B
+R2	memo	7	Flower	スズナ	Turnip	A19C	A7A2
+R2	memo	8	Flower	スミレ	Violet	A1A1	A7A9
+R2	memo	9	Flower	ナデシコ	Pink	A1A5	A7B0
+R2	memo	10	Flower	スズシロ	Radish	A1AB	A7B5
+R2	memo	11	Flower	セリ	Parsley	A1B1	A7BC
+R2	memo	12	Flower	センブリ	Genetian	A1B4	A7C4
+R2	memo	13	Flower	フクジュソウ	A.Adonis	A1BA	A7CD
+R2	memo	14	Flower	ヤマユリ	G.Lily	A1C2	A7D6
+R2	memo	15	Flower	オニユリ	T.Lily	A1C7	A7DD
+R2	memo	16	Flower	ドクダミ	Stinkwd	A1CC	A7E4
+R2	memo	17	Flower	ヒマワリ	Sunflwr	A1D3	A7EC
+R2	memo	18	Flower	ホトケノザ	B.Nttle	A1D8	A7F4
+R2	memo	19	Flower	リンドウ	Bell F.	A1DF	A7FC
+R2	memo	20	Flower	タンポポ	Dandeln	A1E5	A804
+R2	memo	21	Flower	ハマナス	S.Brier	A1EC	A80C
+R2	memo	22	Flower	ハマヒルガオ	S.Bells	A1F1	A814
+R2	memo	23	Flower	ヒガンバナ	Amarylis	A1F9	A81C
+R2	memo	24	Flower	チューリップ	Tulip	A201	A825
+R2	memo	25	Flower	バラ	Rose	A209	A82B
+R2	memo	26	Flower	パンジー	Pansy	A20D	A830
+R2	memo	27	Flower	ヒアシンス	Hyacinth	A214	A836
+R2	memo	28	Flower	カモミール	Camomile	A21A	A83F
+R2	memo	29	Flower	サフラン	Saffron	A220	A848
+R2	memo	30	Flower	セージ	Sage	A225	A850
+R2	memo	31	Flower	ローズマリー	Rosemary	A22A	A855
+R2	memo	32	Bug	アゲハチョウ	Swllwtl	A232	A85E
+R2	memo	33	Bug	オオムラサキ	P.Btrfly	A23A	A866
+R2	memo	34	Bug	クロアゲハ	B.Btrfly	A241	A86F
+R2	memo	35	Bug	ミドリシジミ	G.Btrfly	A248	A878
+R2	memo	36	Bug	モンキチョウ	Y.Btrfly	A251	A881
+R2	memo	37	Bug	モンシロチョウ	W.Btrfly	A258	A88A
+R2	memo	38	Bug	アナクシビアモルフォ	M.Btrfly	A260	A893
+R2	memo	39	Bug	アブラゼミ	B.Cicada	A26C	A89C
+R2	memo	40	Bug	クマゼミ	G.Cicada	A274	A8A5
+R2	memo	41	Bug	ツクツクボウシ	S.Cicada	A27A	A8AE
+R2	memo	42	Bug	ヒグラシ	E.Cicada	A283	A8B7
+R2	memo	43	Bug	ミンミンゼミ	M.Cicada	A289	A8C0
+R2	memo	44	Bug	アカトンボ	R.Drgnfy	A291	A8C9
+R2	memo	45	Bug	オニヤンマ	B.Drgnfy	A298	A8D2
+R2	memo	46	Bug	ギンヤンマ	G.Drgnfy	A29E	A8DB
+R2	memo	47	Bug	シオカラトンボ	C.Drgnfy	A2A5	A8E4
+R2	memo	48	Bug	ウスバカゲロウ	Ant-Lion	A2AE	A8ED
+R2	memo	49	Bug	オオクワガタ	Bl.S Btl	A2B8	A8F6
+R2	memo	50	Bug	ノコギリクワガタ	Br.S Btl	A2C0	A8FF
+R2	memo	51	Bug	ヒラタクワガタ	H.S Btle	A2CB	A908
+R2	memo	52	Bug	ミヤマクワガタ	M.S Btle	A2D4	A911
+R2	memo	53	Bug	オウゴンオニクワガタ	O.S Btle	A2DD	A91A
+R2	memo	54	Bug	ゲンジボタル	G.Frfly	A2EA	A923
+R2	memo	55	Bug	ヘイケボタル	H.Frfly	A2F4	A92B
+R2	memo	56	Bug	カブトムシ	A.Btle	A2FC	A933
+R2	memo	57	Bug	ヘルクレスオオカブトムシ	H.Btle	A303	A93A
+R2	memo	58	Bug	ナナホシテントウ	Ladybug	A311	A941
+R2	memo	59	Bug	ショウリョウバッタ	L.Locust	A31A	A949
+R2	memo	60	Bug	トノサマバッタ	M.Locust	A325	A952
+R2	memo	61	Bug	ヒシバッタ	B.Grshpr	A32E	A95B
+R2	memo	62	Bug	イナゴ	G.Grshpr	A335	A964
+R2	memo	63	Bug	エンマコオロギ	B.Crckt	A33A	A96D
+R2	memo	64	Bug	スズムシ	Bl.Crckt	A343	A975
+R2	memo	65	Bug	マツムシ	P.Crckt	A349	A97E
+R2	memo	66	Bug	アシナガバチ	Wasp	A34E	A986
+R2	memo	67	Bug	クマバチ	Crpntr B	A357	A98B
+R2	memo	68	Bug	スズメバチ	Hornet	A35D	A994
+R2	memo	69	Bug	ミツバチ	H.Bee	A365	A99B
+R2	memo	70	Bug	クワカミキリ	Br.L-Btl	A36B	A9A1
+R2	memo	71	Bug	ゴマダラカミキリ	Bl.L-Btl	A372	A9AA
+R2	memo	72	Bug	シロスジカミキリ	Gi.L-Btl	A37D	A9B3
+R2	memo	73	Bug	オオカマキリ	Gr.L-Btl	A387	A9BC
+R2	memo	74	Bug	カマキリ	P.Mantis	A38E	A9C5
+R2	memo	75	Bug	コガネムシ	G.Btle	A393	A9CE
+R2	memo	76	Bug	フンコロガシ	D.Btle	A39A	A9D5
+R2	memo	77	Bug	アリ	Ant	A3A2	A9DC
+R2	memo	78	Bug	キリギリス	L.Grshpr	A3A5	A9E0
+R2	memo	79	Bug	タマムシ	J.Btle	A3AC	A9E9
+R2	memo	80	Shore	アコヤガイ	P.Oyster	A3B1	A9F0
+R2	memo	81	Shore	イソギンチャク	S.Anmne	A3B8	A9F9
+R2	memo	82	Shore	カキ	Oyster	A3C1	AA01
+R2	memo	83	Shore	アメフラシ	C-S.Slug	A3C4	AA08
+R2	memo	84	Shore	サザエ	T.Shell	A3CA	AA11
+R2	memo	85	Shore	トコブシ	Ormer	A3CF	AA19
+R2	memo	86	Shore	アワビ	Albone	A3D5	AA1F
+R2	memo	87	Shore	サクラガイ	C.Shell	A3DA	AA26
+R2	memo	88	Shore	トリガイ	E.Ckle	A3E1	AA2E
+R2	memo	89	Shore	ナマコ	S.Cmbr	A3E7	AA35
+R2	memo	90	Shore	バカガイ	S.Clam	A3EB	AA3C
+R2	memo	91	Shore	ハマグリ	Clam	A3F2	AA43
+R2	memo	92	Shore	ヒトデ	Seastar	A3F8	AA48
+R2	memo	93	Shore	ミルガイ	Tr.Shell	A3FD	AA50
+R2	memo	94	Shore	ウニ	S.Urchin	A403	AA59
+R2	memo	95	Shore	ウラシマガイ	H.Shell	A406	AA62
+R2	memo	96	Shore	オニサザエ	A.Murex	A40E	AA6A
+R2	memo	97	Shore	カズラガイ	S.Bonnet	A415	AA72
+R2	memo	98	Shore	ツキヒガイ	M.Scllp	A41D	AA7B
+R2	memo	99	Shore	ベニガイ	R.Shell	A424	AA83
+R2	memo	100	Shore	ホタテガイ	Scallop	A42B	AA8B
+R2	memo	101	Shore	クロチョウガイ	B.Lip	A432	AA93
+R2	memo	102	Shore	ホラガイ	C.Shell	A43B	AA99
+R2	memo	103	Shore	イソバナ	S.Coral	A441	AAA1
+R2	message	0	Catch	ぬしの王	King of Kings		9EBA
+R2	message	1	Catch	かわのぬし	River King		9F0E
+R2	message	2	Catch	うみのぬし	Sea King		9F50
+R2	message	3	Catch	ニジマス	rainbow trout		D05A
+R2	message	4	Catch	メジナ	opaleye		12414
+R2	message	5	Tool	雨ふらし	cloud-seed slug		D6E7
+R2	message	6	Tool	天のほうぎょく	Heaven Jewel		12BDF
+R2	message	7	Speaker	やまのかみ	Mountain God		111B7
+R2	message	8	Speaker	うみのかみ	Sea God		E57D
+R2	message	9	Speaker	天のかみ	Zeus		27037
+R2	message	10	Place	おきしま	Oki Island		11B1B
+SEA	catch	0	Catch	アイナメ	F.Grnlng	B6FF	AABA
+SEA	catch	1	Catch	イシガキダイ	S.PrtFsh	B704	AAC3
+SEA	catch	2	Catch	イシダイ	Prt Fish	B70D	AACC
+SEA	catch	3	Catch	イナダ	Yg Ylwtl	B713	AAD5
+SEA	catch	4	Catch	クサフグ	Blowfish	B718	AADE
+SEA	catch	5	Catch	クロダイ	B.S.Brm	B71E	AAE7
+SEA	catch	6	Catch	スズキ	Sea Bass	B724	AAEF
+SEA	catch	7	Catch	ハゼ	Goby	B729	AAF8
+SEA	catch	8	Catch	アジ	H.Mackrl	B72D	AAFD
+SEA	catch	9	Catch	アナゴ	Conger	B731	AB06
+SEA	catch	10	Catch	イシガレイ	S.Flnder	B736	AB0D
+SEA	catch	11	Catch	イワシ	Sardine	B73D	AB16
+SEA	catch	12	Catch	コチ	Flathead	B741	AB1E
+SEA	catch	13	Catch	サバ	Mackerel	B744	AB27
+SEA	catch	14	Catch	サヨリ	Halfbeak	B748	AB30
+SEA	catch	15	Catch	シャコ	Squilla	B74C	AB39
+SEA	catch	16	Catch	シロギス	S.Whitng	B750	AB41
+SEA	catch	17	Catch	ヒラメ	Halibut	B756	AB4A
+SEA	catch	18	Catch	カンパチ	Kanpachi	B75A	AB52
+SEA	catch	19	Catch	カワハギ	Filefish	B760	AB5B
+SEA	catch	20	Catch	クチグロ	A.PrtFsh	B766	AB64
+SEA	catch	21	Catch	クチジロ	A.S.PrtF	B76C	AB6D
+SEA	catch	22	Catch	コウイカ	Cttlefsh	B772	AB76
+SEA	catch	23	Catch	サワラ	S.Mackrl	B777	AB7F
+SEA	catch	24	Catch	シロアマダイ	Tilefish	B77B	AB88
+SEA	catch	25	Catch	ヒラマサ	Ca.Ylwtl	B783	AB91
+SEA	catch	26	Catch	ミノカサゴ	Lion Fsh	B788	AB9A
+SEA	catch	27	Catch	マダコ	Octopus	B78F	ABA3
+SEA	catch	28	Catch	ワラサ	Md.Ylwtl	B794	ABAB
+SEA	catch	29	Catch	イソマグロ	Tuna	B798	ABB4
+SEA	catch	30	Catch	ウツボ	Mry Eel	B79F	ABB9
+SEA	catch	31	Catch	カツオ	Bonito	B7A4	ABC1
+SEA	catch	32	Catch	キワダマグロ	Ylwfn T.	B7A8	ABC8
+SEA	catch	33	Catch	キンメダイ	Alfnsno	B7B1	ABD1
+SEA	catch	34	Catch	クロカジキ	Sprfish	B7B8	ABD9
+SEA	catch	35	Catch	クロマグロ	Blfn T.	B7BF	ABE1
+SEA	catch	36	Catch	バショウカジキ	Sailfish	B7C6	ABE9
+SEA	catch	37	Catch	ブリ	Ylwtail	B7D0	ABF2
+SEA	catch	38	Catch	マダイ	R.S.Brm	B7D4	ABFA
+SEA	catch	39	Catch	うみのぬし	Sea King	B7D9	AC02
+SEA	catch	40	Catch	カサゴ	RockFish	B7DF	AC0B
+SEA	catch	41	Catch	ブダイ	Scarid	B7E4	AC14
+SEA	catch	42	Catch	メジナ	Opaleye	B7EA	AC1B
+SEA	catch	43	Catch	メバル	B.Rckfsh	B7EF	AC24
+SEA	catch	44	Catch	ベラ	Wrasse	B7F4	AC2D
+SEA	catch	45	Catch	メイチダイ	S.Bream	B7F8	AC34
+SEA	catch	46	Catch	メゴチ	Flathead	B7FF	AC3C
+SEA	catch	47	Catch	イサキ	Grunt	B804	AC45
+SEA	catch	48	Catch	カイワリ	B.Runner	B808	AC4B
+SEA	catch	49	Catch	ガンギエイ	Skate	B80D	AC54
+SEA	catch	50	Catch	ネコザメ	H.Shark	B815	AC5A
+SEA	catch	51	Catch	ヒイラギ	Hiragi	B81B	AC62
+SEA	catch	52	Catch	カッポレ	Crvle Jk	B821	AC69
+SEA	catch	53	Catch	クエ	Sandfish	B827	AC72
+SEA	catch	54	Catch	シイラ	Dorado	B82A	AC7B
+SEA	catch	55	Catch	スケトウダラ	Al.Plck	B82E	AC82
+SEA	catch	56	Catch	ハリセンボン	Bllnfish	B836	AC8A
+SEA	catch	57	Catch	サクラマス	Trout	B83E	AC93
+SEA	catch	58	Catch	ブラックバス	B.Bass	B844	AC99
+SEA	catch	59	Catch	ブルーギル	B.Gill	B84D	ACA0
+SEA	catch	60	Catch	アユ	Ayu	B855	ACA7
+SEA	catch	61	Catch	コイ	Carp	B858	ACAB
+SEA	catch	62	Catch	ライギョ	Sneakhd	B85B	ACB0
+SEA	catch	63	Catch	ヘラブナ	Crn Carp	B861	ACB8
+SEA	catch	64	Catch	メダカ	Klifish	B867	ACC1
+SEA	catch	65	Catch	ナマズ	Catfish	B86C	ACC9
+SEA	catch	66	Catch	テナガエビ	Prawn	B871	ACD1
+SEA	gear	0	Gear	ハリ	Hook	B87A	ACD8
+SEA	gear	1	Gear	ハリ	Hook	B87D	ACDD
+SEA	gear	2	Gear	ルアー	Lure	B880	ACE2
+SEA	gear	3	Gear	ハリ	Hook	B884	ACE7
+SEA	gear	4	Gear	ギジバリ	Fly	B887	ACEC
+SEA	enemy	0	Enemy	ウミウシ	Sea Slug	B481	A740
+SEA	enemy	1	Enemy	ヤドカリ	Hermit Crab	B486	A749
+SEA	enemy	2	Enemy	ウミウ	Sea Cormorant	B48C	A755
+SEA	enemy	3	Enemy	トビ	Black Kite	B490	A763
+SEA	enemy	4	Enemy	ミケネコ	T-Shell Cat	B494	A76E
+SEA	enemy	5	Enemy	ナマコ	Sea Cucumber	B499	A77A
+SEA	enemy	6	Enemy	ヒトデ	Starfish	B49D	A787
+SEA	enemy	7	Enemy	アジサシ	Sea Swallow	B4A2	A790
+SEA	enemy	8	Enemy	カラス	Crow	B4A8	A79C
+SEA	enemy	9	Enemy	シギ	Snipe	B4AC	A7A1
+SEA	enemy	10	Enemy	ウミスズメ	Sea Sparrow	B4B0	A7A7
+SEA	enemy	11	Enemy	カモメ	Seagull	B4B7	A7B3
+SEA	enemy	12	Enemy	オジロワシ	W-Tailed Eagle	B4BB	A7BB
+SEA	enemy	13	Enemy	アザラシ	Seal	B4C2	A7CA
+SEA	enemy	14	Enemy	シュモクザメ	Hammerhead Shark	B4C8	A7CF
+SEA	enemy	15	Enemy	ヤツデヒトデ	Sea Star	B4D0	A7E0
+SEA	enemy	16	Enemy	アホウドリ	Albatross	B4D9	A7E9
+SEA	enemy	17	Enemy	オットセイ	Fur Seal	B4E0	A7F3
+SEA	enemy	18	Enemy	ウミヘビ	Sea Snake	B4E6	A7FC
+SEA	enemy	19	Enemy	ホオジロザメ	Greet Wht Shark	B4EC	A806
+SEA	speaker	0	Speaker	とうちゃん	Dad	B9C1	AEB6
+SEA	speaker	1	Speaker	みか	Mika	B9CA	AEBD
+SEA	speaker	2	Speaker	カヌー名人	Boat M	B9D3	AEC4
+SEA	speaker	3	Speaker	つりびと	Angler	B9DC	AECB
+SEA	speaker	4	Speaker	おんなの子	Girl	B9E6	AED2
+SEA	speaker	5	Speaker	おじいさん	Oldman	B9EF	AED9
+SEA	speaker	6	Speaker	つりびと	Angler	B9F9	AEE0
+SEA	speaker	7	Speaker	おとこの子	Boy	BA03	AEE7
+SEA	speaker	8	Speaker	おんなの子	Girl	BA0C	AEEE
+SEA	speaker	9	Speaker	おじさん	Man	BA15	AEF5
+SEA	speaker	10	Speaker	おじさん	Man	BA1F	AEFC
+SEA	speaker	11	Speaker	おとこの子	Boy	BA29	AF03
+SEA	speaker	12	Speaker	おんなの子	Girl	BA32	AF0A
+SEA	speaker	13	Speaker	おんなの子	Girl	BA3B	AF11
+SEA	speaker	14	Speaker	つりびと	Angler	BA44	AF18
+SEA	speaker	15	Speaker	すししょく人	Chef	BA4E	AF1F
+SEA	speaker	16	Speaker	つりびと	Angler	BA57	AF26
+SEA	speaker	17	Speaker	おとこの子	Boy	BA61	AF2D
+SEA	speaker	18	Speaker	おばあさん	Woman	BA6A	AF34
+SEA	speaker	19	Speaker	おんなの子	Girl	BA74	AF3B
+SEA	speaker	21	Speaker	せんちょう	Capt.	BA7E	AF43
+SEA	speaker	22	Speaker	おじいさん	Oldman	BA87	AF4A
+SEA	speaker	23	Speaker	おとこの子	Boy	BA91	AF51
+SEA	speaker	24	Speaker	がくしゃ	Sage	BA9A	AF58
+SEA	speaker	25	Speaker	おばあさん	Woman	BAA4	AF5F
+SEA	speaker	26	Speaker	つりびと	Angler	BAAE	AF66
+SEA	speaker	27	Speaker	おとこの子	Boy	BAB8	AF6D
+SEA	speaker	28	Speaker	おんなの子	Girl	BAC1	AF74
+SEA	speaker	31	Speaker	おじさん	Man	BACC	AF7D
+SEA	speaker	32	Speaker	おとこの子	Boy	BAD6	AF84
+SEA	speaker	33	Speaker	おんなの子	Girl	BADF	AF8B
+SEA	speaker	34	Speaker	つりびと	Angler	BAE8	AF92
+SEA	speaker	35	Speaker	つりびと	Angler	BAF2	AF99
+SEA	speaker	36	Speaker	おじいさん	Oldman	BAFC	AFA0
+SEA	speaker	37	Speaker	おばあさん	Woman	BB06	AFA7
+SEA	speaker	38	Speaker	いしゃ	Doctor	BB10	AFAE
+SEA	speaker	39	Speaker	おばさん	Lady	BB19	AFB5
+SEA	map	0	Food	みかん	Orange	BB24	AFBD
+SEA	map	1	Food	おにぎり	Rice Ball	BB28	AFC4
+SEA	map	2	Food	ジュース	Juice	BB2E	AFCE
+SEA	map	3	Food	べんとう	Lunch	BB34	AFD4
+SEA	map	4	Place	いそ	SHORE	BB3A	AFDA
+SEA	map	5	Place	すなはま	BEACH	BB3E	AFE0
+SEA	map	6	Place	えんがん	COAST	BB43	AFE6
+SEA	map	7	Place	がいよう	OCEAN	BB49	AFEC
+SEA	map	8	Place	りとう	ISLAND	BB4F	AFF2
+SEA	supply	0	Bait	ゴカイ	Lugworm	BB74	B01D
+SEA	supply	1	Bait	フクロイソメ	Fishworm	BB79	B025
+SEA	supply	2	Bait	イガイ	Mussel	BB80	B02E
+SEA	supply	3	Bait	オキアミ	Krill	BB85	B035
+SEA	supply	4	Bait	イソガニ	Sand Crab	BB8A	B03B
+SEA	supply	5	Bait	アジ	Horse Mackerel	BB90	B045
+SEA	supply	6	Bait	アジのきりみ	HM Fillet	BB94	B054
+SEA	supply	7	Bait	サバ	Mackerel	BB9C	B05E
+SEA	supply	8	Lure	ミノー・F	Minnow F	BBA0	B067
+SEA	supply	9	Lure	ミノー・S	Minnow S	BBA6	B070
+SEA	supply	10	Lure	ポッパー	Popper	BBAC	B079
+SEA	supply	11	Lure	バイブレーション	Vibration	BBB3	B080
+SEA	supply	12	Lure	クランクベイト	Crank Bait	BBBE	B08A
+SEA	supply	13	Lure	スプーン	Spoon	BBC7	B095
+SEA	supply	14	Lure	ジグ	Jig	BBCD	B09B
+SEA	supply	15	Lure	ワーム	Worm	BBD2	B09F
+SEA	supply	16	Fly	カグラ・イナダ	Yg Ylwtail Fly	BBD6	B0A4
+SEA	supply	17	Fly	カグラ・カツオ	Bonito Fly	BBE0	B0B3
+SEA	supply	18	Fly	カグラ・メジ	Young Tuna Fly	BBE9	B0BE
+SEA	supply	19	Fly	カグラ・マカジキ	Blue Marlin Fly	BBF2	B0CD
+SEA	supply	20	Fly	カグラ・クロカジキ	Spearfish Fly	BBFD	B0DD
+SEA	supply	21	Hook	ツノバリ	Horned Fly	BC09	B0EB
+SEA	supply	22	Bait	イカ	Squid	BC0F	B0F6
+SEA	supply	23	Bait	トビウオ	Flying Fish	BC12	B0FC
+SEA	supply	24	Rod	リールサオ1ゴウ	Reel Rod #1	BC18	B108
+SEA	supply	25	Rod	リールサオ5ゴウ	Reel Rod #5	BC22	B114
+SEA	supply	26	Rod	ルアーロッド8ft	Lure Rod 8f	BC2C	B120
+SEA	supply	27	Rod	ルアーロッド10ft	Lure Rod 10f	BC36	B12C
+SEA	supply	28	Rod	ふねづりざお小もの	Small Rod	BC41	B139
+SEA	supply	29	Rod	ふねづりざお大もの	Large Rod	BC4D	B143
+SEA	supply	30	Rod	トローリングロッド30lb	Trolling Rod 30b	BC59	B14D
+SEA	supply	31	Rod	トローリングロッド80lb	Trolling Rod 80b	BC68	B15E
+SEA	supply	32	Rod	モロコザオ	Moroko Rod	BC77	B16F
+SEA	supply	33	Rod	ルアーロッド14ft	Lure Rod 14f	BC7E	B17A
+SEA	supply	34	Rod	トローリングロッド130lb	Trolling Rod130b	BC89	B187
+SEA	supply	35	Gear	タマウキ	Bubble Float	BC99	B198
+SEA	supply	36	Gear	ボウウキ	Panfish Float	BC9E	B1A5
+SEA	supply	37	Gear	おもり小	Small Sinker	BCA4	B1B3
+SEA	supply	38	Gear	おもり大	Big Sinker	BCA9	B1C0
+SEA	supply	40	Hook	ハリ小	Small Hook	BCAF	B1CC
+SEA	supply	41	Hook	ハリ中	Midsize Hook	BCB3	B1D7
+SEA	supply	42	Hook	ハリ大	Large Hook	BCB7	B1E4
+SEA	supply	46	Gear	サオ	Rod	BCBF	B1F3
+SEA	supply	47	Gear	ハリ	Hook	BCC2	B1F7
+SEA	supply	48	Food	みかん	Orange	BCC5	B1FC
+SEA	supply	49	Food	おにぎり	Rice Ball	BCC9	B203
+SEA	supply	50	Food	ジュース	Juice	BCCF	B20D
+SEA	supply	51	Food	べんとう	Lunch	BCD5	B213
+SEA	supply	56	Tool	クーラー小	Sm.Cooler	BCDF	B21D
+SEA	supply	57	Tool	クーラー中	Med.Cooler	BCE5	B227
+SEA	supply	58	Tool	クーラー大	Lg.Cooler	BCEB	B232
+SEA	supply	59	Record	つりメモ	Fishing Memo	BCF1	B23C
+SEA	supply	60	Bait	よせえさ	Chum	BCF6	B249
+SEA	supply	61	Tool	アミ	Net	BCFB	B24E
+SEA	supply	62	Tool	カヌー	Canoe	BCFE	B252
+SEA	supply	63	Tool	いた	Board	BD02	B258
+SEA	supply	64	Tool	とけい	Watch	BD05	B25E
+SEA	supply	65	Tool	きれいなかいがら	Pretty Shell	BD09	B264
+SEA	supply	66	Tool	ふるいコイン	Old Coin	BD13	B271
+SEA	supply	67	Tool	イルカのおもちゃ	Toy Dolphin	BD1A	B27A
+SEA	supply	68	Tool	とうぞくのフエ	Thief's Whistle	BD23	B286
+SEA	supply	72	Style	ウキづり	Float	BD2F	B299
+SEA	supply	73	Style	なげづり	Cast	BD36	B29F
+SEA	supply	74	Style	ルアーづり	Lure	BD3E	B2A4
+SEA	supply	75	Style	ふねづり	Boat	BD46	B2A9
+SEA	supply	76	Style	トローリング	Troll	BD4D	B2AE
+SEA	supply	77	Gear	サオ	Rod	BD55	B2B4
+SEA	supply	78	Gear	ウキ・オモリ	Float	BD5B	B2B8
+SEA	supply	79	Gear	ハリ	Hook	BD62	B2BE
+DS	catch	0	Catch	アオウオ	Black Carp	131A1C	127788
+DS	catch	1	Catch	アカザ	Bullhead	131A54	1277C0
+DS	catch	2	Catch	アカメ	Japanese Lates	131A8C	1277F8
+DS	catch	3	Catch	キングアカメ	King Lates	131AC4	127830
+DS	catch	4	Catch	アブラハヤ	Japanese Minnow	131AFC	127868
+DS	catch	5	Catch	アマゴ	Red-Spotted Trout	131B34	1278A0
+DS	catch	6	Catch	アメマス	White-Spotted Trout	131B6C	1278D8
+DS	catch	7	Catch	アユ	Ayu	131BA4	127910
+DS	catch	8	Catch	イトウ	Japanese Huchen	131BDC	127948
+DS	catch	9	Catch	すごイトウ	Wonder Huchen	131C14	127980
+DS	catch	10	Catch	大イトウ（白）	King Huchen (White)	131C4C	1279B8
+DS	catch	11	Catch	イトヨ	Three-Spined Stickleback	131C84	1279F0
+DS	catch	12	Catch	イトモロコ	Roach	131CBC	127A28
+DS	catch	13	Catch	イナ	Flathead Mullet	131CF4	127A60
+DS	catch	14	Catch	イワナ	Char	131D2C	127A98
+DS	catch	15	Catch	百貫イワナ	Duke Char	131D64	127AD0
+DS	catch	16	Catch	ウグイ	Big-Scaled Redfin	131D9C	127B08
+DS	catch	17	Catch	ウナギ	Eel	131DD4	127B40
+DS	catch	18	Catch	デカウナギ	Huge Eel	131E0C	127B78
+DS	catch	19	Catch	オイカワ	Pale Chub	131E44	127BB0
+DS	catch	20	Catch	オショロコマ	Dolly Varden	131E7C	127BE8
+DS	catch	21	Catch	オヤニラミ	Perch	131EB4	127C20
+DS	catch	22	Catch	カジカ	Sculpin	131EEC	127C58
+DS	catch	23	Catch	カマツカ	Pike Pudgeon	131F24	127C90
+DS	catch	24	Catch	カムルチー	Northern Snakehead	131F5C	127CC8
+DS	catch	25	Catch	カワマス	Brook Trout	131F94	127D00
+DS	catch	26	Catch	カワムツ	Dark Chub	131FCC	127D38
+DS	catch	27	Catch	カラフトマス	Pink Salmon	132004	127D70
+DS	catch	28	Catch	ギギ	Forktailed Bullhead	13203C	127DA8
+DS	catch	29	Catch	キンブナ	Gold Crucian Carp	132074	127DE0
+DS	catch	30	Catch	ギンブナ	Silver Crucian Carp	1320AC	127E18
+DS	catch	31	Catch	グッピー	Guppy	1320E4	127E50
+DS	catch	32	Catch	コイ	Carp	13211C	127E88
+DS	catch	33	Catch	大王ゴイ	King Carp	132154	127EC0
+DS	catch	34	Catch	ゴギ	White-Spotted Char	13218C	127EF8
+DS	catch	35	Catch	コクレン	Black Silver Carp	1321C4	127F30
+DS	catch	36	Catch	コクレン（白）	Black Silver Carp (White)	1321FC	127F68
+DS	catch	37	Catch	大頭レンギョ	Big-Headed BSC	132234	127FA0
+DS	catch	38	Catch	サクラマス	Cherry Salmon	13226C	127FD8
+DS	catch	39	Catch	オオザクラ	Super Cherry	1322A4	128010
+DS	catch	40	Catch	サケ	Salmon	1322DC	128048
+DS	catch	41	Catch	サツキマス	Ishikawa Salmon	132314	128080
+DS	catch	42	Catch	シマドジョウ	Spined Loach	13234C	1280B8
+DS	catch	43	Catch	ソウギョ	Grass Carp	132384	1280F0
+DS	catch	44	Catch	グラスカープ	Super Grass Carp	1323BC	128128
+DS	catch	45	Catch	タカハヤ	Chinese Minnow	1323F4	128160
+DS	catch	46	Catch	タナゴ	Bitterling	13242C	128198
+DS	catch	47	Catch	タモロコ	Field Ludgeon	132464	1281D0
+DS	catch	48	Catch	ツチフキ	Chinese False Ludgeon	13249C	128208
+DS	catch	49	Catch	デンキウナギ	Electric Eel	1324D4	128240
+DS	catch	50	Catch	テラピア	Tilapia	13250C	128278
+DS	catch	51	Catch	トウギョ	Fighting Fish	132544	1282B0
+DS	catch	52	Catch	ドジョウ	Loach	13257C	1282E8
+DS	catch	53	Catch	トミヨ	Stickleback	1325B4	128320
+DS	catch	54	Catch	ドンコ	Dark Sleeper	1325EC	128358
+DS	catch	55	Catch	ナマズ	Catfish	132624	128390
+DS	catch	56	Catch	テラナマズ	Tera Catfish	13265C	1283C8
+DS	catch	57	Catch	モンスターナマズ	Monster Catfish	132694	128400
+DS	catch	58	Catch	ニゴイ	Barbel Steed	1326CC	128438
+DS	catch	59	Catch	ニジマス	Rainbow Trout	132704	128470
+DS	catch	60	Catch	ニジマス（白）	Rainbow Trout (white)	13273C	1284A8
+DS	catch	61	Catch	ラージレインボー	Large Rainbow	132774	1284E0
+DS	catch	62	Catch	ハクレン	Silver Carp	1327AC	128518
+DS	catch	63	Catch	大王ハクレン	King Silver Carp	1327E4	128550
+DS	catch	64	Catch	ハス	Lotus	13281C	128588
+DS	catch	65	Catch	ハゼ	Goby	132854	1285C0
+DS	catch	66	Catch	ハリヨ	West Coast Stickleback	13288C	1285F8
+DS	catch	67	Catch	ヒガイ	Oily Gudgeon	1328C4	128630
+DS	catch	68	Catch	ヒメマス	Princess Trout	1328FC	128668
+DS	catch	69	Catch	女王マス	Queen Trout	132934	1286A0
+DS	catch	70	Catch	ブラウントラウト	Brown Trout	13296C	1286D8
+DS	catch	71	Catch	グレイトブラウン	Great Brown	1329A4	128710
+DS	catch	72	Catch	ブラックバス	Black Bass	1329DC	128748
+DS	catch	73	Catch	モンスターバス	Monster Bass	132A14	128780
+DS	catch	74	Catch	ブルーギル	Bluegill	132A4C	1287B8
+DS	catch	75	Catch	ベニザケ	Sockeye Salmon	132A84	1287F0
+DS	catch	76	Catch	ペヘレイ	Neotropical Silverside	132ABC	128828
+DS	catch	77	Catch	ヘラブナ	White Crucian Carp	132AF4	128860
+DS	catch	78	Catch	オオヘラブナ	Giant Crucian Carp	132B2C	128898
+DS	catch	79	Catch	ホンモロコ	Willow Minnow	132B64	1288D0
+DS	catch	80	Catch	マブナ	Crucian Carp	132B9C	128908
+DS	catch	81	Catch	ムギツク	Striped Shinner	132BD4	128940
+DS	catch	82	Catch	メダカ	Ricefish	132C0C	128978
+DS	catch	83	Catch	メダカ（白）	Ricefish (White)	132C44	1289B0
+DS	catch	84	Catch	モツゴ	Topmouth Gudgeon	132C7C	1289E8
+DS	catch	85	Catch	ヤマノカミ	Roughskin Sculpin	132CB4	128A20
+DS	catch	86	Catch	ヤマメ	Seema	132CEC	128A58
+DS	catch	87	Catch	ヤマメ（白）	Seema (White)	132D24	128A90
+DS	catch	88	Catch	ライギョ	Snakehead	132D5C	128AC8
+DS	catch	89	Catch	スネークヘッド	Giant Snakehead	132D94	128B00
+DS	catch	90	Catch	ワカサギ	Smelt	132DCC	128B38
+DS	catch	91	Catch	ワタカ	Lakeweed Chub	132E04	128B70
+DS	catch	92	Catch	ピラルクー	Arapaima	132E3C	128BA8
+DS	catch	93	Catch	アリゲーター・ガー	Alligator Gar	132E74	128BE0
+DS	catch	94	Catch	シルバー・アロワナ	Alligator Arowana	132EAC	128C18
+DS	catch	95	Catch	ブラック・アロワナ	Black Arowana	132EE4	128C50
+DS	catch	96	Catch	アジア・アロワナ	Asian Arowana	132F1C	128C88
+DS	catch	97	Catch	シーラカンス	Coelacanth	132F54	128CC0
+DS	catch	98	Catch	川のぬし	River King	132F8C	128CF8
+DS	catch	99	Catch	淡水エイ	Freshwater Stingray	132FC4	128D30
+DS	catch	100	Catch	コチョウザメ	Sturgeon	132FFC	128D68
+DS	catch	101	Catch	バタフライフィッシュ	Butterfly Fish	133034	128DA0
+DS	catch	102	Catch	ガーパイク	Garpike	13306C	128DD8
+DS	catch	103	Catch	ガーパイク（白）	Garpike (White)	1330A4	128E10
+DS	catch	104	Catch	ロイヤルナイフフィッシュ	Royal Knife Fish	1330DC	128E48
+DS	catch	105	Catch	マンファリ	Cuban Gar	133114	128E80

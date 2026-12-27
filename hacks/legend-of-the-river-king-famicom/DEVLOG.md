@@ -1,7 +1,7 @@
 # Development log: Legend of the River King (Famicom)
 
-All work happened on 2026-11-22 in one long session, with Claude doing the hacking and the project lead
-directing and reviewing.
+The first release was made on 2026-11-22. Claude did the hacking with the project lead
+directing and reviewing. The original notes below describe v1.0. Later audits follow at the end.
 
 ## Starting point
 The project lead wanted every River King / Nushi Tsuri game that still lacked a complete English patch
@@ -73,7 +73,98 @@ Claude wrote all tools in Python and the hooks in 6502 assembly (cc65), checked 
 original bytes before writing them, and used the build's own errors to catch lines that do not fit. It could
 not judge the art by eye the way a player would, and did not play the game end to end.
 
-## Known gaps and ideas
+## Open questions at v1.0
 - Play through to the ending on real hardware or a full emulator and check the ending text and Eat list.
 - Free space left for more changes: bank 13 after the menu code, bank 9 near $BFAB, bank 10 after the fish
   pointer table, and text banks 16-17 are empty.
+
+## v1.0.1 · 2026-12-23
+
+Codex checked the battle food list and both ending sequences in FCEUmm using
+prepared game states. Six lines were polished. The builder gained checks for
+missing, duplicate, blank and unknown IDs. One blank before THE END is intentional.
+At this stage the route from the final catch back home was still untested.
+
+## v1.1 · 2026-12-27
+
+The project lead asked for a closer pass on the Famicom game using the
+[shared glossary](../../docs/river-king/README.md). Codex reviewed the 317 entries
+against the source, revised 225 English entries and changed 13 catch names and
+two opponents. The [Famicom glossary](docs/glossary.md) records the local choices.
+The two sticklebacks have separate names everywhere the player needs them.
+Only the threespine satisfies the Carbon Rod request.
+
+### Text and menus
+
+A recommendation star could hide the units digit of a bait count. Separate
+columns now hold the name, star and two digits. A narrow alphabet packs eight
+long labels into 37 tiles, with no new rendering loop. The command and the
+shops agree on Creel. The status window preserves HP while the list is open
+and refreshes it before the message after eating. The inn and fish buyer
+prompts also keep their heading.
+
+An interrupted read was another risk. In a CPU test, firing the game's NMI
+while reading “What will you do?” left just “Wha”. An interrupt during a
+creature lookup could run beyond the name. Neither was seen during ordinary
+play. The fixed bank now restores the text mapping after the sound and graphics
+updates. Interrupts at 3,752 instruction boundaries across two lines and
+two sound states preserved the dialogue, graphics banks and return mapping.
+See [the implementation notes](docs/ENGINE_NOTES.md#interrupt-safety).
+
+For a second layout check, a diagnostic run placed each line in the opening
+room by redirecting its text pointer in emulator RAM. It compared the rendered
+pixels with the expected tiles. All 641 cases passed, including each of seven
+variable battle lines with 22 names and all 177 generated fish entries.
+
+Matching the same tiles to actual play exposed two overlaps. The hook and bait
+sprites hung in front of the King Hook and King Bait messages. The patch now
+hides the pair during sprite transfer only when it overlaps an active message
+in the pre-cast pose. The island comparison found differences solely inside the
+pair's eight-by-twelve-pixel rectangle. See [the sprite hook](docs/ENGINE_NOTES.md#keeping-tackle-out-of-the-first-row).
+
+### Original game corrections
+
+Both bugs were present in the Japanese game. The project lead opted to fix
+both in the main English patch.
+
+- The final free creel slot now gives quest credit for black bass, gold crucian
+  carp and threespine stickleback. One byte reroutes the jump after the full
+  message. A 32 cm black bass in slot five earned the map in the recorded run.
+- The two five-digit EXP readers wrapped at 56 max HP. A shared 16-bit lookup
+  uses the original tables. Prepared battles and catches stayed at 57 max HP
+  at 4,653 total EXP and advanced to 58 at 4,654. Checks include the second
+  wrap, 100 HP and the cap of 110.
+
+### Verification
+
+The [controller recording](src/tests/playthrough.txt) starts a new game,
+catches fish to pay for supplies, completes the three requests, obtains
+the island tackle and lands the River King. It continues through the return
+trip and the family reunion to THE END. It is a tool-assisted route. The
+replay never writes RAM, loads a state or changes the ROM. FCEUmm, Nestopia
+and Mesen can run it with the [included harness](src/BUILD.md#tests).
+
+A separate FCEUmm trace identified all 617 message starts on this route.
+They covered 129 of 317 distinct script entries and seven generated catch
+messages. The [event tests](src/BUILD.md#checking-every-event-message)
+revisit snapshots with prepared conditions. The game selected the other 188
+script entries in 121 cases. For example, a crow stole a fish after a
+counterattack. The tests check each English pointer and both rows of text.
+They also check for matching pixels for every nonblank entry. The same
+check caught both island overlaps in the build before the sprite fix.
+
+Separate prepared emulator tests exercised the three outcomes for every
+catch ID, all 22 introductions, the last-slot requests and high-level EXP.
+Seven sets of test passwords and two passwords from the route loaded the
+same relevant state across the Japanese game, v1.0.1 and v1.1. Real hardware
+remains untested.
+
+Both character tables now work with the bundled toolkit. Their decoding
+was checked against every script entry and name. The Japanese source index
+now comes directly from the extractor. It resolves the shared tiles in ハリヨ
+and ハンマー, uses the actual lowercase m in cm, and drops an obsolete English
+intro draft. English edits belong in `src/script/en_lines.txt`.
+
+The browser patcher and the bundled BPS reader reproduced the build. The
+BPS copies unchanged data across the PRG expansion. The file shrank from
+130,127 to 21,306 bytes.

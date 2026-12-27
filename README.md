@@ -31,6 +31,8 @@ No ROMs, disc images or patched games are hosted here. You need your own copy of
 Claude (Anthropic) did most of the original reverse engineering, code, translation and graphics work. OpenAI Codex helped with subsequent audits and developed the two-disc 7 Blades conversion. A human chose the games, supplied the dumps, tested the builds, made wording calls and reported bugs. Each hack's `DEVLOG.md` and README describe the work and testing.
 
 ## Building on this work
+The [shared River King glossary](docs/river-king/README.md) compares the fishing patches with the English handheld games. It includes an offline search tool, game-specific choices and map label checks.
+
 Fixes, improvements, retranslations and ports to related games are welcome. Start with the hack's `src/BUILD.md` to rebuild the patch, then `docs/ENGINE_NOTES.md` and `DEVLOG.md`.
 
 License, unless a hack's README says otherwise:

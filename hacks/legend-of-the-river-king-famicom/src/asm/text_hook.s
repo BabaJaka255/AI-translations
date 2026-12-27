@@ -10,8 +10,8 @@
 ; of 18 or fewer tiles is moved to the lower row, so it sits where Japanese did.
 
 SAVE13  = $078B
-ENFLAG  = $078E
-CURBANK = $0795
+ENFLAG  = $078E          ; MMC3 register 6 while the English reader owns $8000
+CURBANK = $0795          ; 14-17 while reading, 0 during the handoff to $C5E5
 TMPY    = $0799
 PHASE   = $07D5          ; 1 while the top row of a two-row line is being revealed
 
@@ -30,6 +30,7 @@ TXT_BEGIN:                 ; replaces LDX #$12 / LDY #$00 at $F127
         lda BANKTAB,x
         sta CURBANK
 @retry: lda #$06
+        sta ENFLAG         ; publish the bank before either MMC3 write
         sta $8000
         lda CURBANK
         sta $8001
@@ -39,8 +40,6 @@ TXT_BEGIN:                 ; replaces LDX #$12 / LDY #$00 at $F127
         and #$1F
         ora #$80
         sta $13
-        lda #$01
-        sta ENFLAG
         ldx #$00
         ldy #$00
         rts
@@ -64,8 +63,10 @@ TXT_END:                   ; replaces TXA/SEC/SBC #$12/STA $07BC at $F1EB
         lda SAVE13
         sta $13
         lda #$00
-        sta ENFLAG
+        sta CURBANK       ; let the game pick R6, but keep its selector live
         jsr $C5E5          ; put the game's own bank back in $8000
+        lda #$00
+        sta ENFLAG
         cpx #19
         bcs @two
         ; one row: move it down to the lower row
@@ -170,3 +171,75 @@ NEWROW: sta $0C
 @done:  jmp $F1E7
 @jp:    txa
         jmp $F13F
+
+; Japanese level checks use an 8-bit X to index five digits per max HP.
+; At 56 HP the second digit wraps to offset 0. Keep both original tables
+; in place and hand off to each bank's own HP gain and messages on success.
+FISH_XP:                   ; bank 10, $B1F2
+        ldx #<$B29D
+        ldy #>$B29D
+        jsr ENOUGH_XP
+        bcc @done
+        jmp $B215
+@done:  rts
+
+BATTLE_XP:                 ; bank 13, $B6C8
+        ldx #<$B773
+        ldy #>$B773
+        jsr ENOUGH_XP
+        bcc @done
+        jmp $B6EB
+@done:  rts
+
+; X/Y = table low/high. Return carry set if the five decimal digits in
+; $FB-$FF meet the next threshold. $0C/$0D are main-loop scratch.
+ENOUGH_XP:
+        lda $07D4
+        sec
+        sbc #5
+        bcc @return
+        cmp #105           ; 110 HP is the cap
+        bcs @cap
+        sta $0C
+        asl a              ; 0..104, so the first shift cannot carry
+        asl a
+        bcc :+
+        iny
+:       clc
+        adc $0C            ; 5 * (max HP - 5)
+        bcc :+
+        iny
+:       sta $0C
+        txa
+        clc
+        adc $0C            ; add the table base, retaining the page carry
+        bcc :+
+        iny
+:       sta $0C
+        sty $0D
+        ldy #0
+@digit: lda $FB,y
+        cmp ($0C),y
+        bne @return
+        iny
+        cpy #5             ; exact match also returns carry set
+        bne @digit
+@return:rts
+@cap:   clc
+        rts
+
+; NMI's sound update calls $C5E5 and can unmap a line or creature name
+; between bytes. The CHR update also leaves register 0 selected. Finish
+; the original CHR writes first, then restore R6 if the reader is live.
+; During the handoff, $C5E5 itself can be interrupted between its two
+; writes. In that case only re-select R6, without remapping any text.
+NMI_BANK:
+        jsr $ED16
+        lda ENFLAG
+        cmp #$06
+        bne @done
+        sta $8000
+        lda CURBANK
+        beq @done
+        sta $8001
+@done:  rts

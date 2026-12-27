@@ -1,16 +1,19 @@
 """Build the English Kawa no Nushi Tsuri (FC) ROM and BPS patch.
 
-  python3 tools/knt_build.py            # from the game folder
+  python3 tools/knt_build.py            # from src/
 
 Steps: expand PRG 128K -> 256K (original banks 0-13 stay put, the fixed
 banks 14/15 move to 30/31, banks 14-29 are new), draw the English font,
 assemble the text hooks, place every translated line in the text banks
 (14-17) and point the game's stubs at them.
 """
-import json, os, subprocess, sys, zlib
+import hashlib, json, os, re, subprocess, sys, zlib
+from pathlib import Path
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import knt_font
+import knt_extract
+import knt_menu_font
 import knt_windows
 import knt_names
 import knt_gfx
@@ -21,10 +24,12 @@ BANK = 0x2000
 NEW_PRG = 0x40000
 TEXT_BANKS = [14, 15, 16, 17]          # index 0-3 in the pointer encoding
 ROW = 18
-WIDTH = {"B1": 15, "A0": 2, "B0": 1, "C0": 3, "C1": 3, "C2": 3, "C3": 3, "C5": 3,
-         "F0": 3, "F1": 17, "F2": 17, "F3": 17, "B2": 2, "B3": 4, "D0": 0}
+# $F34E copies up to four digits and appends a zero. $F413 handles HP to 110.
+WIDTH = {"B1": knt_names.B1_WIDTH, "A0": 2, "B0": 1, "C0": 3, "C1": 3, "C2": 3, "C3": 5, "C5": 3,
+         "F0": 3, "F1": 17, "F2": 17, "F3": 16, "B2": 3, "B3": 3}
 NEWROW = 0x1A                          # row-break code inside English lines (see text_hook.s)
-TMP = os.environ.get("KNT_TMP", "/tmp/knt_build")
+TMP = os.environ.get("KNT_TMP", "build/asm")
+ORIGINAL_SHA1 = "8ad15b4d26610d164f19754e15f9afb8c1804796"
 
 
 def expand(rom):
@@ -56,7 +61,10 @@ class Encoder:
         out = []; i = 0
         while i < len(s):
             if s[i] == "<":
-                j = s.index(">", i); out.append(("code", s[i + 1:j])); i = j + 1
+                j = s.index(">", i)
+                if s[i + 1:j] not in WIDTH:
+                    raise ValueError(f"unknown control code {s[i:j+1]}")
+                out.append(("code", s[i + 1:j])); i = j + 1
             elif s[i] == "|":
                 out.append(("row", None)); i += 1
             else:
@@ -71,6 +79,8 @@ class Encoder:
         toks = self.tokens(s)
         if any(t == "row" for t, _ in toks):
             k = [t for t, _ in toks].index("row")
+            if not k or k == len(toks) - 1 or ("row", None) in toks[k + 1:]:
+                raise ValueError(f"expected two nonempty rows: {s!r}")
             return toks[:k], toks[k + 1:]
         if self.width(toks) <= ROW:
             return None, toks
@@ -145,25 +155,58 @@ def assemble(src="text_hook.s", cfg="hook.cfg"):
 
 def load_en(path):
     en = {}
-    for ln in open(path, encoding="utf-8"):
-        if ln.startswith("#") or "\t" not in ln:
+    for num, ln in enumerate(Path(path).read_text(encoding="utf-8-sig").splitlines(), 1):
+        if ln.startswith("#") or not ln.strip():
             continue
-        i, t = ln.rstrip("\n").split("\t", 1)
+        if ln.count("\t") != 1:
+            raise ValueError(f"{path}:{num}: expected ID, tab and translation")
+        i, t = ln.split("\t", 1)
         if i in en:
             raise ValueError(f"duplicate translation ID {i}")
         en[i] = t
     return en
 
 
+def check_script(original, lines, en):
+    actual = knt_extract.extract(original)
+    def fields(rows):
+        return [(r["id"], r["bank"], r["jp"], r["refs"]) for r in rows]
+    if len(actual) != 317 or fields(lines) != fields(actual):
+        raise ValueError("lines.json must match the 317 original lines and their pointers")
+    expected = {e["id"] for e in lines}
+    missing = sorted(i for i in expected if not en.get(i, "").strip()
+                     and not (i == "11E8D" and en.get(i) == " "))
+    extra = sorted(set(en) - expected)
+    if missing or extra:
+        raise ValueError(f"missing or blank translations {missing}, unknown IDs {extra}")
+    if en["11E8D"] != " ":
+        raise ValueError("11E8D is a one-space pause before THE END")
+    for row in lines:
+        key = row["id"]
+        if re.findall(r"<[^>]+>", en[key]) != re.findall(r"<[^>]+>", row["jp"]):
+            raise ValueError(f"{key}: control codes differ from Japanese")
+
+
 def main():
-    rom = expand(open("rom/original.nes", "rb").read())
+    if not __debug__:
+        raise RuntimeError("Run without -O so the original instruction checks are active")
+    original = Path("rom/original.nes").read_bytes()
+    if hashlib.sha1(original).hexdigest() != ORIGINAL_SHA1:
+        raise ValueError("Expected the clean 262,160-byte Japanese ROM including the iNES header")
+    lines = json.loads(Path("script/lines.json").read_text(encoding="utf-8"))
+    en = load_en("script/en_lines.txt")
+    check_script(original, lines, en)
+    rom = expand(original)
     # font (CHR 0x1000, after the expanded PRG)
     knt_font.apply(rom, HEADER + NEW_PRG + 0x1000)
+    knt_menu_font.apply(rom, HEADER + NEW_PRG + 0x1000)
     knt_gfx.apply(rom, HEADER + NEW_PRG)
     print("title logo tiles:", knt_logo.apply(rom, HEADER + NEW_PRG))
     # hooks
     code, lab = assemble()
     o = cpu_fixed(0xFE42); rom[o:o + len(code)] = code
+    knt_windows.patch(rom, 14, 0xDA8D, [0x20, 0x16, 0xED],
+                      [0x20, *knt_windows.lohi(lab["NMI_BANK"])])
     tb, te = lab["TXT_BEGIN"], lab["TXT_END"]
     rom[cpu_fixed(0xF127):cpu_fixed(0xF127) + 4] = bytes([0x20, tb & 0xFF, tb >> 8, 0xEA])
     rom[cpu_fixed(0xF1EB):cpu_fixed(0xF1EB) + 7] = bytes([0x20, te & 0xFF, te >> 8, 0xEA, 0xEA, 0xEA, 0xEA])
@@ -178,24 +221,11 @@ def main():
     knt_windows.apply(rom, assemble("menu13.s", "menu13.cfg"), assemble("status9.s", "status9.cfg"), (code, lab))
     # text
     enc = Encoder(); banks = TextBanks(rom)
-    lines = json.load(open("script/lines.json"))
-    en = load_en("script/en_lines.txt")
-    expected = {e["id"] for e in lines}
-    # 11E8D is a deliberate blank before THE END.
-    missing = sorted(i for i in expected if not en.get(i, "").strip()
-                     and not (i == "11E8D" and en.get(i) == " "))
-    extra = sorted(set(en) - expected)
-    if missing or extra:
-        raise ValueError(f"missing or blank translations {missing}, unknown IDs {extra}")
-    for e in lines:
-        e["en"] = en[e["id"]]
     done = 0; errors = []
     seqs = {}
     for e in lines:
-        if not e["en"]:
-            continue
         try:
-            data = enc.line(e["en"])
+            data = enc.line(en[e["id"]])
         except Exception as ex:
             errors.append(f"{e['id']}: {ex}"); continue
         ref0 = e["refs"][0]
@@ -238,6 +268,14 @@ def main():
             rom[knt_windows.off(10, fl["FLO"]) + i * 3 + v] = lo
             rom[knt_windows.off(10, fl["FHI"]) + i * 3 + v] = hi
     knt_windows.patch(rom, 10, 0xA8F4, [0x20, 0x51, 0xA1], [0x20, fl["FISHPTR"] & 0xFF, fl["FISHPTR"] >> 8])
+    # The Japanese game keeps the last fish but jumps to RTS after the
+    # full-creel notice. Rejoin the same quest check as a non-full catch.
+    knt_windows.patch(rom, 10, 0xA820, [0x20, 0xB2, 0xA9, 0x4C, 0x57, 0xA8],
+                      [0x20, 0xB2, 0xA9, 0x4C, 0x35, 0xA8])
+    # The two original experience checks share the same 8-bit index bug.
+    for bank, address, entry in ((10, 0xB1F2, "FISH_XP"), (13, 0xB6C8, "BATTLE_XP")):
+        knt_windows.patch(rom, bank, address, [0xA0, 0x00, 0xAD],
+                          [0x4C, *knt_windows.lohi(lab[entry])])
     # creature names (<B1>): copied into every text bank header, read while the line's bank is mapped
     offs = bytearray(); names = bytearray()
     for _, n in knt_names.CREATURES:
@@ -248,28 +286,37 @@ def main():
         rom[bank_off(b) + 0x30:bank_off(b) + 0x30 + len(names)] = names
     knt_windows.patch(rom, 15, 0xF3E0, [0xBC, 0xD8, 0xF4], [0xBC, 0x10, 0x80])
     knt_windows.patch(rom, 15, 0xF3E5, [0xB9, 0xEE, 0xF4], [0xB9, 0x30, 0x80])
+    # The two references above have moved. The old name table through
+    # $F562 is no longer read. Keep $F563 (catch sizes) intact.
+    dma, labels = assemble("tackle.s", "tackle.cfg")
+    at = cpu_fixed(0xF4D8)
+    assert labels["TACKLE_DMA"] == 0xF4D8 and len(dma) <= 0xF563 - 0xF4D8
+    rom[at:at + len(dma)] = dma
+    knt_windows.patch(rom, 14, 0xDA7B, [0x8D, 0x14, 0x40],
+                      [0x20, *knt_windows.lohi(labels["TACKLE_DMA"])])
     for er in errors:
         print("ERROR", er)
-    os.makedirs("build", exist_ok=True)
-    out = "build/kawa-no-nushi-tsuri-fc-en.nes"
-    open(out, "wb").write(rom)
+    if errors:
+        return 1
+    out = Path("build/kawa-no-nushi-tsuri-fc-en.nes")
+    patch = make_bps(original, bytes(rom))
+    out.parent.mkdir(exist_ok=True)
+    out.write_bytes(rom)
+    out.with_suffix(".bps").write_bytes(patch)
     print(f"{done} lines placed; text bank use:", {TEXT_BANKS[i]: hex(p) for i, p in banks.pos.items()})
     print(out, f"CRC32 {zlib.crc32(rom):08X}")
-    if not errors:
-        make_bps(out)
-    return 1 if errors else 0
+    print(out.with_suffix(".bps"), len(patch), "bytes")
+    return 0
 
 
-def make_bps(out):
-    """Write the BPS next to the ROM with the romhack toolkit (rhtk), if it can be found:
-    $RHTK, ../toolkit (published source tree) or ../../../romhack-toolkit (workspace)."""
-    for d in (os.environ.get("RHTK"), os.path.join(HERE, "..", "toolkit"),
-              os.path.join(HERE, "..", "..", "..", "romhack-toolkit")):
-        if d and os.path.exists(os.path.join(d, "rhtk.sh")):
-            bps = os.path.splitext(out)[0] + ".bps"
-            subprocess.run(["sh", os.path.join(d, "rhtk.sh"), "patch", "make", "rom/original.nes", out, bps], check=True)
-            return
-    print("rhtk toolkit not found: skipped the BPS (set RHTK to the toolkit folder)")
+def make_bps(original, target):
+    """Copy the relocated fixed banks and CHR from the player's input."""
+    sys.path.insert(0, os.environ.get("RHTK") or os.path.join(HERE, "..", "toolkit"))
+    from rhtk.patch import bps_create, bps_apply
+    patch = bps_create(original, target, source_shift=NEW_PRG - PRG_ORIG)
+    if bps_apply(original, patch) != target:
+        raise ValueError("BPS did not reproduce the built ROM")
+    return patch
 
 
 if __name__ == "__main__":

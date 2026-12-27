@@ -4,20 +4,18 @@ A line is a run of tiles ending in FF.  The game reaches each line through
 LDX #hi / LDY #lo stubs that jump to one print routine per bank (or fall into
 it), plus two sequential readers (intro, ending) that walk FF-terminated
 lines from one LDA #hi/STA $13/LDA #lo/STA $12 start.
-Run from the game folder: python3 tools/knt_extract.py
+Run from src/ with python3 tools/knt_extract.py
 """
 import json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from knt_common import JP, decode_jp, prg
+from knt_common import decode_jp, prg
 
 COMMONS = {0xBE07: 8, 0xB134: 9, 0xAA57: 10, 0xB242: 10, 0xB0DB: 12, 0xA573: 13, 0xB718: 13}
-SEQ = [  # (prg offset of LDA #hi, number of lines, name)
-    (0x117C6 - 0x10 + 0x10, 16, "ending"),
-]
 
 
-def main():
-    P = prg(open("rom/original.nes", "rb").read())
+def extract(rom):
+    """Collect the original lines and references without changing the script."""
+    P = prg(rom)
     lines = {}
 
     def add(off, ref):
@@ -57,8 +55,15 @@ def main():
                         "refs": [{"type": "seq", "at": s["at"], "index": n, "count": s["count"]}],
                         "jp": decode_jp(P, off), "en": "", "notes": ""})
     out.sort(key=lambda e: int(e["id"], 16))
+    return out
+
+
+def main():
+    with open("rom/original.nes", "rb") as game:
+        out = extract(game.read())
     os.makedirs("script", exist_ok=True)
-    json.dump(out, open("script/lines.json", "w"), ensure_ascii=False, indent=1)
+    with open("script/lines.json", "w", encoding="utf-8") as f:
+        json.dump(out, f, ensure_ascii=False, indent=1)
     print(len(out), "lines")
 
 

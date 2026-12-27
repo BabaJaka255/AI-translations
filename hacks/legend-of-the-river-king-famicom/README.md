@@ -1,59 +1,88 @@
 # Legend of the River King (Famicom)
-English translation of *Kawa no Nushi Tsuri* (川のぬし釣り, Pack-In-Video, 1990), the first game of the Nushi Tsuri /
-River King fishing RPG series. The English patch covers all dialogue, the opening story and the
-ending, every menu, the shops and fish buyer, all 59 fish and 22 creatures, the town signs and a new title logo.
-English lines use both rows of the text box, so most sentences read in one go.
 
-![Title screen](docs/images/title_en.png) ![Town](docs/images/town.png)
+English translation of *Kawa no Nushi Tsuri* (川のぬし釣り, Pack-In-Video, 1990), the first
+River King fishing RPG. It covers the story, menus, town signs, shops, 59 catches and
+22 battle opponents. The dialogue can use both rows of the original text box.
 
-## Base game
-- Platform: Famicom (NES), mapper 4 (MMC3)
-- Required file: `Kawa no Nushi Tsuri (Japan).nes`
-- Size / header: 262,160 bytes with the 16-byte iNES header (the patch expects the header)
-- CRC32: `4F5C3D34` / SHA-1: `8ad15b4d26610d164f19754e15f9afb8c1804796`
-  (without the header: CRC32 `F4E5DF0E`, the No-Intro checksum)
-- Patched result CRC32: `2F987893` / SHA-1: `e8d9d7f1e2ad2baed218ec7b4eb83bec6286d4ee` (393,232 bytes)
+![Title screen](docs/images/title_en.png) ![First town](docs/images/town.png)
 
-## How to apply
-Apply `patches/KawaNoNushiTsuri_FC_EN_v1.0.1.bps` with Floating IPS (Flips), beat or Rom Patcher JS. If your ROM
-has no iNES header (16 bytes smaller, CRC32 `F4E5DF0E`), add one first; BPS checks the input and refuses a wrong
-file. The patched ROM is 384 KiB (program ROM expanded from 128 to 256 KiB, still MMC3), which any current NES
-emulator or flash cart that supports MMC3 runs.
+## Applying v1.1
 
-Passwords use only digits and `*`, so passwords from the Japanese game work in the English one and back.
+Apply [KawaNoNushiTsuri_FC_EN_v1.1.bps](patches/KawaNoNushiTsuri_FC_EN_v1.1.bps)
+to a **clean Japanese dump** with Rom Patcher JS, Floating IPS or beat. Start the
+result in a mapper 4 (MMC3) emulator. To continue a previous game, use your password.
+Save states depend on the exact ROM version.
 
-## Status and testing
+| File | Bytes | CRC32 | SHA-1 |
+|---|---:|---|---|
+| `Kawa no Nushi Tsuri (Japan).nes` with its 16-byte header | 262,160 | `4F5C3D34` | `8ad15b4d26610d164f19754e15f9afb8c1804796` |
+| English v1.1 | 393,232 | `ADDB1A97` | `2b71f2c865926ca2ce2b4a6238124aa81b61bb92` |
 
-**Audit update, 2026-12-23.** The battle food list and both ending sequences were inspected using emulator state changes in FCEUmm. The normal ending transition remains unverified.
+A headerless dump with CRC32 `F4E5DF0E` needs the [matching header](src/BUILD.md#input)
+before patching. Applying v1.1 on top of another translation will fail the source check.
 
-Version 1.0.1. The original release was tested in cynes. Hardware testing remains open. Screens checked in cynes include
-title screen, intro, town and signs, every command window, eating, buying in a shop, the fish buyer, battles
-and their messages, casting, the reeling window and the catch messages. To see the reeling and catch screens
-quickly, a test copy of the ROM was made to bite at once; a normal bite was not waited out. Two original strings at PRG offsets 0x14CBC and 0x1512E lack known direct references. Both have English equivalents elsewhere. Their reachability remains unresolved.
+## What's changed
 
-## Build on this
-`src/BUILD.md` rebuilds the patch from your ROM with one command (Python, Pillow, cc65); the build was checked
-byte for byte against the published BPS. `docs/ENGINE_NOTES.md` has the ROM map, text engine, hooks and RAM used,
-`src/script/script.tsv` has every line in Japanese and English, and `DEVLOG.md` tells how it was made.
+- Reworked the dialogue, including quest hints, shop transactions and the ending.
+  The [local glossary](docs/glossary.md) lists the names used for all 81 catches and opponents.
+  The villager wants a **threespine stickleback**. A ninespine stickleback is a different catch.
+- The bait list leaves room for a star and both digits of the quantity. Compact lettering
+  fits names such as **Stream Bug**, **King Hook**, **King Bait** and **Sweet Potato**.
+  **Creel** is consistent across the command, shop and dialogue.
+- Fixed the HP display after eating and at 100–109 HP. Moved the inn and fish buyer's
+  Yes/No prompt below the command heading.
+- The dangling hook and bait no longer cover the first line of a message when
+  you face south on the island.
+- Protected the English text reader if a video interrupt switches banks partway
+  through a message or an opponent's name.
 
-## About AI use
-This project was made with substantial help from Claude (Anthropic): Claude reverse-engineered the text and
-menu engine, wrote the English script, the build tools and 6502 hooks, drew the font, signs and the first title
-logo, and tested everything in an emulator. The project lead chose the game, set the direction and the series
-naming rules, reviewed the result and supplied the final title logo.
+![Bait recommendations and counts](docs/images/bait.png) ![Reeling in a trout](docs/images/reel.png)
 
-## License
-Code, tools and docs made for this project: MIT. Translation text and new art: CC BY 4.0. Extracted game material
-remains the property of its rights holders and is included for research and modding.
+Two bugs from the Japanese game are also fixed in this patch.
 
-## Credits
-- Translation, ROM hacking and tools: Claude (Anthropic), with the project lead
-- Title logo: the project lead
-- Earlier translations of this game, with thanks: Disconnected Translations v0.15 (1999, menus) and
-  Pikachumanson v0.91 (2013). This patch is a new translation and does not use their files.
-- Tools: cc65 (ca65/ld65), Pillow, cynes (testing), the included rhtk toolkit (BPS)
-- Original game © 1990 Pack-In-Video. Unofficial fan translation.
+- **Last creel slot.** Black bass, gold crucian carp and threespine stickleback now count
+  toward their quests even when the catch fills the creel. The fish and the full notice remain.
+- **Experience above 55 max HP.** Both fishing and battles now read the original EXP tables
+  correctly all the way to 110 HP. For example, 57 to 58 max HP takes **4,654 total EXP**.
+  The patch leaves the rewards, thresholds, cap and password format intact.
 
-## Changelog
-- **1.0.1** (2026-12-23) — Polish six ending lines and reject missing, duplicate, blank or unknown translation IDs. Preserve the intentional pause before THE END.
-- 1.0 (2026-11-22): first release.
+![A black bass fills the fifth slot](docs/images/last_slot.png) ![Selling the catch](docs/images/fish_buyer.png)
+
+## Testing
+
+A [recorded controller run](src/tests/playthrough.txt) goes from power-on through all
+five areas, lands the River King and returns home for the ending. It includes a black
+bass in the last slot and the subsequent map reward. It reached THE END in FCEUmm,
+Nestopia and Mesen. The replay needs no save states, RAM edits or
+modified encounters. See the [test instructions](src/BUILD.md#tests)
+for the cores and checkpoints. **Hardware testing is still open.**
+
+The run reached 129 of the 317 script entries. The [optional FCEUmm checks](src/BUILD.md#checking-every-event-message)
+cover the other 188 with prepared scenarios. They check the printed text and
+the pixels on screen. They also exercise all 22 opponents and all 177 fishing
+outcomes. Separate tests checked high-level rewards and password compatibility
+between the Japanese game, v1.0.1 and v1.1. Two Japanese strings without known readers remain
+in the original data. Both duplicate messages seen in English. The
+[engine notes](docs/ENGINE_NOTES.md) identify the offsets and limits of the search.
+
+## Source and credits
+
+- [Build and tests](src/BUILD.md) · [Bilingual script](src/script/script.tsv) · [Development log](DEVLOG.md)
+- [Famicom names](docs/glossary.md) · [Shared River King glossary](../../docs/river-king/README.md)
+- The project lead directed the translation, supplied the final title logo and chose to
+  include both gameplay corrections. Claude (Anthropic) built the original translation,
+  engine hooks, font, signs and tools. Codex (OpenAI) assisted with the v1.0.1 and v1.1
+  reviews, script revision, fixes and tests.
+- Thanks to Disconnected Translations (v0.15, 1999) and Pikachumanson (v0.91, 2013).
+  This independent translation uses none of their files.
+- Code, tools and documentation created for this project are MIT licensed.
+  Translation text and new art are CC BY 4.0. Original game © 1990 Pack-In-Video.
+  Extracted game material belongs to its rights holders. This is an unofficial fan translation.
+
+## History
+
+- **1.1** (2026-12-27) — Revised script, names and menus, two original-game fixes,
+  controller replay and a smaller BPS.
+- **1.0.1** (2026-12-23) — Polished six ending lines, checked translation IDs and
+  preserved the pause before THE END.
+- **1.0** (2026-11-22) — First release.

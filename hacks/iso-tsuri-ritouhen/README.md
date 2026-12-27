@@ -43,6 +43,8 @@ Fishing tip: hold A longer to cast farther and steer with Left/Right while the r
 the water are fish, and the rig has to land near one to get a bite.
 
 ## Build on this
+For comparison with the fishing series, see the [shared River King glossary](../../docs/river-king/README.md) (ISO). This game keeps its own terminology.
+
 - `src/BUILD.md`: one-command rebuild from a clean ROM. Verified byte for byte against the published patch.
 - `docs/ENGINE_NOTES.md`: text engine, control codes, fonts, LZ format, title screen, records, fishing variables,
   and every hook with its address.

@@ -44,6 +44,8 @@ Snes9x reached Gear and showed ROD and SINKER. The dialogue simulator checked 52
 - One hook keeps its Japanese name ("Shibi"), and the 〒 postal mark stays on postcards.
 
 ## Build on this
+For new translation work, see the [shared River King glossary](../../docs/river-king/README.md) (SR). The guide separates current patch labels from recommendations.
+
 - **[`src/BUILD.md`](src/BUILD.md)** rebuilds this exact patch from a clean ROM with one command (`python3 build/build_patch2.py`). The build was **verified byte for byte** against the published IPS from a fresh copy of this folder.
 - **[`src/script/`](src/script/)** has the whole script as plain CSV/JSON: one row per string, with location, Japanese, English, limits and notes. It also has the name list, the Fishing Note text, and the spreadsheet round-trip tool.
 - **[`docs/ENGINE_NOTES.md`](docs/ENGINE_NOTES.md)** covers the ROM map, text encoding, LZSS format, every hook and free-space address, the RAM variables, where each graphic lives, and the methods that worked for finding things.
