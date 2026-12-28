@@ -195,12 +195,12 @@ The 426 addresses reduce to 281 category and Japanese-text pairs in [names.csv](
 ### 3.5 Screen-specific changes in v1.4
 
 - **Family roles.** `$81:A409` loads a 512-byte block for BRO, SIS, PA and MA at VRAM word `$2E00` on both selection panels. The eight cells for each name remain intact.
-- **Cave status.** Area 13 skipped the location transfer at `$82:8238`, exposing the stock 山上湖 after closing the guide. The two lookups at `$82:823F` and `$82:8257` now call `$82:FB00`. The cave uses six cells at `$07:9FE0` with a second row at `$07:A0A0`. The shared location table is intact.
+- **Cave status.** Area 13 skipped the location transfer at `$82:8238`, exposing the stock 山上湖 after closing the guide. The two lookups at `$82:823F` and `$82:8257` now call `$82:FB00`. The cave uses six cells at `$07:9FE0` with a second row at `$07:A0A0`. The shared location table is intact. Each 8-pixel cell contributes the top scanline of the frame. The six spare cells for Cave originally lacked it. Copy that scanline from the Stream heading and preserve it in the window font at tiles `$160`–`$16F`.
 - **Fishing Note.** The old centering routine counted Japanese glyphs. `$81:D212` now selects a 128×16 strip by species ID. `$81:D257` retains the new source for the original DMA and page flip. The red 大物 stamp in `$20:9B9E` is a separate compressed graphic. `note_stamp.py` keeps its red frame and checks the entire decoded block after changing the lettering.
 - **Guide maps.** `$81:D143` calls the map lookup. Use byte writes with one terminating zero at `$0534`. The placement hook at `$81:D15B` moves grid columns 2 and 12 to 1 and 11, and caps the right column at 21. This leaves room for nine letters before the border while keeping the stored coordinates and cursor logic intact.
-- **Catch result.** The tilemap loaded at `$81:8F24` puts the box at y=160–207 on priority BG3. `$81:9686` and `$81:96EA` adjust the drawn Y of the line and catch together for species with maxima above 40 and 70 cm. The decision routine at `$81:85B9` still uses the original `$1EA3`. The release splash hides the text layer at `$81:928A` and `$81:92D1` until the game restores it at `$81:9330`.
+- **Catch result.** The original routine at `$81:8F24` loads the map at `$21:D97D`. The transparent window occupies scanlines 16–63. The line swings in front of its border and letters. The release keeps the original map and the code from `$81:8F24` through `$81:96FF`, including the fish and line positions and splash. The test reads the BG3 text directly from video memory to avoid treating the moving line as a broken letter.
 - **Rankings.** Title selection at `$81:D8D5` reads six addresses in bank `$34`. Both compressed board maps omit the repeated suffix after each rank. The name transfers now handle eleven characters, including the blank entry. Sorting, lengths, scores and prizes stay in the original code.
-- **Postcards.** `$81:F90C` orders ten address slots with nine unique texts. Line one uses a compact district font beside the postal code. Line two goes through the normal translation table. `$81:E597`, `$81:E0DA` and `$81:F4CA` update the two addresses. The pencil and sender positions use `$81:E739`, `$81:F5E3` and `$81:F68B`. Check the two untouched 128-byte rows at ROM `0x3AC80` and `0x3AD80` against the Japanese image to protect the maker's mark.
+- **Postcards.** `$81:F90C` orders ten address slots with nine unique texts. Line one uses a compact district font beside the postal code. Line two goes through the normal translation table. `$81:E597`, `$81:E0DA` and `$81:F4CA` update the two addresses. The pencil and sender positions use `$81:E739`, `$81:F5E3` and `$81:F68B`. Check the two untouched 128-byte rows at ROM `0x3AC80` and `0x3AD80` against the Japanese image to protect the maker's mark. The hook at `$81:F814` sends only fixed key labels. The 2,048-byte illustration map from `$20:CDE8` stays in video memory across the three keyboard modes.
 
 ### 3.6 Other facts
 * **Secret name:** `$81:B077` compares 8 bytes of the brother's name with **ROM `0xB0F0`** (originally つり太郎). It unlocks a fully stocked tackle box. The patch sets it to `FishTaro`.
@@ -227,11 +227,10 @@ The 426 addresses reduce to 281 category and Japanese-text pairs in [names.csv](
 | `$38:CD00` / `CE80` | fishery short names / code |
 | `$38:CF80` | map ASCII→slot table |
 | `$38:D000` | character-select tilemap |
-| `$38:E300` / `E600` / `E700` | postcard keyboard backing, fixed keys and upload routine |
-| `$38:E800` / `EA00` / `EA40` | catch tilemap, vertical draw helper and splash layer control |
+| `$38:E600` / `E700` | fixed postcard keys and upload routine |
 | `$39:8000` | title graphics (literal LZSS) |
 | `$3B:8000` | map label font |
-| `$3B:8800`–`$3E:9286` | recompressed field tilesets |
+| `$3B:8800`–`$3E:9293` | recompressed field tilesets |
 | `$3F:8000` | map-only short names |
 | `$82:F882`–`FA73` | text trampolines (`xl`, `t1`–`t6`, `cp1`, `cp3`) |
 | `$82:FB00` / `FB40` | cave location dispatch and map label positioning |

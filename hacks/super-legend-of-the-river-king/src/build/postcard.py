@@ -67,9 +67,8 @@ def apply(rom,orig,glyph):
 
 
 def keyboard(rom,orig,hk):
-    """Make all four hidden keys useful. Leave the artwork on delivered cards alone."""
+    """Install the four fixed keys over the original illustrated card."""
     import labels
-    from lzss import decompress
 
     # The first six punctuation keys now share the game's five-line guard.
     hk(0xED7E,'c90300','c90500')
@@ -82,13 +81,8 @@ def keyboard(rom,orig,hk):
         assert orig[addr:addr+9] == bytes.fromhex('af3a2c7fc90200f0')+bytes([old])
         rom[addr:addr+len(copy)] = copy
 
-    # While typing, the white keyboard is added to the picture behind the
-    # paper, often making the keys almost invisible. Extend the wood pattern
-    # from rows 22..27 upwards under the keys. Rows 0..11 hold all five lines.
-    # Only the editor calls $F814. It runs before the display is enabled.
-    bg,_ = decompress(orig,lo(0x20,0xCDE8))
-    assert len(bg)==2048
-    wood = b''.join(bg[r*64:(r+1)*64] for r in (24,25,26,27,22,23,24,25,26,27))
+    # The editor shares some tiles with other screens. Upload only its
+    # fixed key labels, keeping the original picture beneath the keyboard.
     keys = bytearray(256)
     for i, label in enumerate(("'", '"', 'Bk', 'Sp')):
         labels.write_px(keys,0,8,i*2,2,labels.render(label,16))
@@ -97,14 +91,12 @@ def keyboard(rom,orig,hk):
         for reg, val in ((0x46,dst), (0x42,source), (0x44,BANK), (0x3E,size)):
             code.extend((0xA9,val&255,val>>8,0x85,reg))
         code.extend(bytes.fromhex('2252da00'))
-    upload(0x0180,0xE300,len(wood))
-    # Shared font and name-entry tiles cannot be changed globally.
     for top, pos in ((0x2360,0),(0x2150,64)):
         upload(top,0xE600+pos,64)
         upload(top+0x80,0xE680+pos,64)
     code.extend(bytes.fromhex('e2209c0c426b'))  # displaced SEP and STZ, RTL
     assert len(code)<=0x100
-    for a, data in ((0xE300,wood),(0xE600,keys),(0xE700,code)):
+    for a, data in ((0xE600,keys),(0xE700,code)):
         off = lo(BANK,a)
         assert set(rom[off:off+len(data)]) == {0xff}
         rom[off:off+len(data)] = data

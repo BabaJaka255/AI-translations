@@ -37,7 +37,7 @@ def read_line(im, x, y, columns, dark=False):
                    for i in range(0, 8*columns, 8)).rstrip()
 
 
-def entries(g, states):
+def entries(g, states, original):
     g.load(states['nameEntry'])
     g.play('4*B:3:7')
     clear = g.save()
@@ -77,11 +77,14 @@ def entries(g, states):
     def card():
         return bytes(g.ram[0x12B90:0x12C30]).split(b'\0')[0]
 
+    picture, _ = decompress(original, lo(0x20, 0xCDE8))
+    assert len(picture) == 0x800
     for z, rows in enumerate(MODES):
         g.load(states['edit'])
         for _ in range(z):
             press('SELECT')
         assert g.read(0x12C3A) == z
+        assert bytes(g.vram[:0x800]) == picture, f'Postcard illustration lost in mode {z}'
         for row, chars in enumerate(rows, 2):
             for x, ch in enumerate(chars):
                 move(x, row)
@@ -145,6 +148,15 @@ def legacy(core_path, original, rom, out):
         jp.play('A 75 A 100 302*A:12:3 2*B 35 DOWN:101:160 DOWN:27:125 3*A:4:103')
         saved = bytes(jp.sram)
         assert saved[0x10:0x13] == bytes([1, 8, 184])
+
+        # Independent reference for the original catch presentation. Start
+        # with empty SRAM and land a 23 cm trout at Stream with the pad alone.
+        jp.restart()
+        jp.play('540 START 210 A 45 A 75 A 100 302*A:12:3 2*B 35 DOWN:101:160 '
+                'LEFT:42:18 B 161 A 82 B:30 272 B 74 B:62 24 B:58 8 B:45 285')
+        assert jp.read(0x11E8) == 3 and jp.read(0x1EB1) == 23
+        shot(jp, out, 'jp-trout')
+        catch_swing(jp, original)
     finally:
         jp.close()
 
@@ -349,7 +361,10 @@ def cave(g, states, out):
             ('B 42 UP:160:148 A 70', 6, 'Coast', 'leave')):
         g.play(action)
         assert g.read(0x85A) == area
-        pixels = g.screen().crop((48, 8, 96, 23)).convert('L').tobytes()
+        screen = g.screen()
+        border = screen.getpixel((26, 7))
+        assert min(border) > 220 and all(screen.getpixel((x, 7)) == border for x in range(26, 118)), key
+        pixels = screen.crop((48, 8, 96, 23)).convert('L').tobytes()
         expected = labels.render(text, 48)[1:]
         assert bytes(p > 180 for p in pixels) == bytes(v == 3 for row in expected for v in row)
         shot(g, out, 'cave-' + key)
@@ -430,23 +445,55 @@ def land(g, states, number, slot, length, character=1, flags=0):
     g.advance(278)
 
 
+def catch_swing(g, original):
+    """The line crosses the top border of the transparent window as the fish swings."""
+    layout, _ = decompress(original, lo(0x21, 0xD97D))
+    assert bytes(g.vram[0x2000:0x2800]) == layout
+    positions = set()
+    for _ in range(65):
+        screen = g.screen()
+        line = [x for x in range(26, 230) if screen.getpixel((x, 16)) != (255, 255, 255)]
+        assert len(line) == 1, line
+        x = line[0]
+        assert screen.getpixel((x, 16)) == (65, 64, 65)
+        assert screen.getpixel((30, 17)) == (98, 190, 255)
+        positions.add(x)
+        g.advance(1)
+    assert len(positions) > 1
+
+
+def catch_line(g, row):
+    """Read the actual BG3 glyphs before the swinging line covers some of the ink."""
+    data = bytes(g.vram)
+    text = []
+    for col in range(4, 27):
+        plane = b''
+        for y in (row, row+1):
+            tile = struct.unpack_from('<H', data, 0x2000 + 64*y + 2*col)[0] & 0x3FF
+            addr = 0x2000 + 16*tile
+            plane += data[addr+1:addr+16:2]
+        text.append(FONT.get(plane, '�'))
+    return ''.join(text).rstrip()
+
+
 def catches(g, states, original, names, out):
     all_slots = struct.unpack_from('<1536H', original, 0x64800)
     for i, name in names.items():
         slot = all_slots.index(i)
         size = original[0x28018+(i-1)*23+1]
         land(g, states, i, slot, size, 2 if slot == 1280 else 1)
-        assert read_line(g.screen(), 32, 184, 23).rstrip('!') == name, (i, name)
+        assert catch_line(g, 5).rstrip('!') == name, (i, name, catch_line(g, 5))
         shot(g, out, f'catch-{i}')
-        # Check the four rows immediately above the box over a full swing cycle.
-        for _ in range(65):
-            assert g.screen().crop((36, 156, 220, 160)).getcolors(1), (i, 'fish hits window')
-            g.advance(1)
+        if i in (19, 34, 55):
+            catch_swing(g, original)
+        else:
+            g.advance(65)
         if i <= 66:
             g.play('A 83')
-            assert read_line(g.screen(), 32, 168, 23).rstrip('!') == name, i
+            assert catch_line(g, 3).rstrip('!') == name, i
+            assert catch_line(g, 5).startswith('Length: '), i
             shot(g, out, f'size-{i}')
-    print('72 catch windows at maximum size and 66 length screens OK', flush=True)
+    print('Native swing, 72 catch windows at maximum size and 66 length screens OK', flush=True)
 
 
 def signs(g, states, out):
@@ -476,7 +523,7 @@ def signs(g, states, out):
             ink = 13
             image = field_signs.pixels(data, field_signs.COAST, 1)
         # Use the actual screen colour at the centre of the top dumpling
-        # or the centre of the red crystal and check the full silhouette.
+        # or a red stroke of the original Coast flag. Check the full silhouette.
         screen = g.screen()
         color = screen.getpixel((x+8, y+6) if area < 5 else (x+3, y+8))
         assert color[0] >= 180 and (color[1] >= 180 if area < 5 else color[1] < 50)
@@ -671,7 +718,7 @@ def exercise(g, states, original, out):
     meals(g, states, out)
     route_notes(g, states, out)
     openings(g, out)
-    entries(g, states)
+    entries(g, states, original)
     mail(g, states, out)
     equipment(g, states, out)
     gifts(g, states, out)

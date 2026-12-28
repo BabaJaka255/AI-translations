@@ -18,6 +18,7 @@ import note_stamp
 import paths
 import postcard_regions
 import text_rules as rules
+import ui_font
 import user_edits as u
 
 
@@ -150,15 +151,13 @@ def verify_fields(rom, original):
             widths = [0]*3 + [1, 3, 5, 5, 5, 3]*3 + [1]*4 + [0]*7
             assert [row.bit_count() for row in rows] == widths, f'Dango banner {area+1}'
             assert all(not row or (row + (row & -row)) & row == 0 for row in rows)
+            allowed.update(tiles)
         else:
-            tiles = field_signs.COAST
-            flag = field_signs.pixels(data, tiles, 1)
-            assert field_signs.mask(flag, {13}) == (0,)*5 + (16, 84, 56, 254, 56, 84, 16) + (0,)*4
-            old_flag = field_signs.pixels(old, tiles, 1)
-            assert flag[:5] + flag[12:] == old_flag[:5] + old_flag[12:]
-        allowed.update(tiles)
+            for tile in field_signs.COAST:
+                start = tile * 32
+                assert data[start:start+32] == old[start:start+32], 'Coast flag changed'
         changed = {i for i in range(832) if data[i*32:i*32+32] != old[i*32:i*32+32]}
-        assert changed <= allowed and len(changed) == (19 if area < 5 else 14), area
+        assert changed <= allowed and len(changed) == (19 if area < 5 else 12), area
     print('18 plaques, five dango banners, Coast flag and unchanged field scenery verified.')
 
 
@@ -172,9 +171,23 @@ def verify_graphics(rom, original):
     assert rom[0x7FE0:0x8000] == original[0x7FE0:0x8000], 'Interrupt vectors changed'
     assert rom[0x28000:0x30000] == original[0x28000:0x30000], 'Source bank changed'
 
+    # Preserve the native catch animation, including the line over the window.
+    assert rom[0x8F24:0x9700] == original[0x8F24:0x9700], 'Catch routines changed'
+    for pos in (lo(0x21, 0xD97D), lo(0x20, 0xCDE8)):
+        _, size = decompress(original, pos)
+        assert rom[pos:pos+size] == original[pos:pos+size], f'Tilemap changed at {pos:#x}'
+
+    # Six regular areas and the extra Cave label all supply part of the top edge.
+    for pos in (0x38000, 0x38060, 0x38180, 0x381E0, 0x38300, 0x38360, 0x39FE0):
+        for p in range(pos, pos+96, 16):
+            assert rom[p:p+2] == b'\xff\xff', f'Location frame gap at {p:#x}'
+    font, _ = decompress(rom, lo(*ui_font.DST))
+    for tile in range(0x160, 0x170):
+        assert ui_font.get_px(font, tile)[0] == [3]*8, f'Window frame gap at tile {tile:#x}'
+
     for p, pattern in {
-        0x8F24: 'a900e8853ea93800', 0x9686: '2200ea38ea', 0x96EA: '2200ea38ea',
-        0x928A: '2240ea38eaea', 0xA409: 'a9002e8546a900c4', 0xA664: 'a900d0853ea93800',
+        0xF814: '2200e738ea',
+        0xA409: 'a9002e8546a900c4', 0xA664: 'a900d0853ea93800',
         0xD143: '2280fd82', 0xD15B: '2240fb82', 0xD212: 'ade8113a293f00eb',
         0xD8D5: 'bf00c234', 0xE597: '22009e34', 0xE0DA: '22609e34', 0xF4CA: '22a09e34',
         0xE739: '22009f34', 0xF5E3: 'a926008516', 0xF68B: 'a926008516',
@@ -196,6 +209,7 @@ def verify_graphics(rom, original):
         assert all(0xC0 <= t < 0xC0+len(chars) for t in codes)
         region = ''.join(chars[t-0xC0] for t in codes)
         assert region == u.EN_USER[index].split('\n')[0].ljust(16)
+    print('Original catch routines, catch and postcard maps and continuous location frames verified.')
     print('Hooks, role tags, record stamp, postcard districts and original maker’s mark verified.')
 
 

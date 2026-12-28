@@ -24,8 +24,8 @@ Original Japanese cartridge
 
 English v1.4
   Bytes    2,097,152
-  CRC32    2A822F41
-  SHA-1    2f268545a66b2309609f5e1bee9e592dbb9da6bf
+  CRC32    092AF924
+  SHA-1    7fc7097bc7e9694389093fd4b08310573de196f0
 
 
 WHAT CHANGED
@@ -36,13 +36,14 @@ WHAT CHANGED
 * The Fishing Note now shows full catch names, revised descriptions
   and uses, a BIG! record stamp and cleaner regional maps. Long names
   have distinct short forms in the map, price and creel windows.
-* The catch box sits below the fish. Competition boards show the full
-  headings, names and places. Opening the Fishing Note in a cave and
-  returning to the menu keeps the correct area label.
+* Competition boards show the full headings, names and places.
+  The Cave label and border stay intact after you close the Fishing
+  Note. The fishing line still swings across the transparent catch
+  window, just as it does in the Japanese game.
 * Postcards include the district and the rest of the address. Use
   Select to cycle the keyboard, Bk to erase and Sp for a space.
-  Messages can fill five rows of 28 characters. The original postal
-  symbol and the little maker's postmark above YOU are intentional.
+  Messages can fill five rows of 28 characters. The illustrated card,
+  postal symbol and little maker's postmark above YOU are intentional.
 * The English keyboard accepts eight characters. The game recognizes
   the four original Japanese default names and the special name when
   it displays old saves. Some custom names share byte values with

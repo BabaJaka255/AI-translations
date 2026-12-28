@@ -257,8 +257,6 @@ print('fishery short names',fishery.apply(rom,orig,fnames))
 cs_names.apply(rom,orig)
 import rankings
 rankings.apply(rom,orig,EN)
-import catch_window
-catch_window.apply(rom,orig)
 import map_labels, field_signs
 map_labels.apply(rom,orig,L['xl'],fnames)
 print('signs',field_signs.apply(rom,orig))

@@ -15,14 +15,14 @@ Choose a member of a fishing family and follow the river from the mountain strea
 | File | Bytes | CRC32 | SHA-1 |
 |---|---:|---|---|
 | Original Japanese | 1,572,864 | `716D3EFF` | `c2103dd94e2a1a65a495fc02adc2e7d040f31212` |
-| English v1.4 | 2,097,152 | `2A822F41` | `2f268545a66b2309609f5e1bee9e592dbb9da6bf` |
+| English v1.4 | 2,097,152 | `092AF924` | `7fc7097bc7e9694389093fd4b08310573de196f0` |
 
 ## What's new in v1.4
 
 - **Story.** Sanpei says goodbye before his trip. Nana remembers the fish her mother gave her to keep her healthy. The English speaker labels and personalities remain. The character screen shows the four family roles again.
 - **Fishing Note.** Full headings fit, the red record stamp reads **BIG!**, and revised entries cover fish behavior, habitat and uses. The map labels, shop names and quest clues follow the [shared River King glossary](../../docs/river-king/README.md). Narrow windows use distinct short names.
-- **Gameplay screens.** A swinging fish no longer covers the catch message. The creel leaves room for three-digit lengths. The competition boards have room for the names, positions and all six headings. The cave menu still reads **Cave** after returning from the Fishing Note. Five shop banners show skewers of dango, including the one at Lake. The Coast flag keeps its blue waves with an ice crystal above them.
-- **Mail.** Postcards include the district, locality and complete sender name. Both quote keys and the fifth row work. The Japanese postal symbol 〒 and the tiny 遊 above YOU on the original postmark were kept deliberately.
+- **Gameplay screens.** The creel leaves room for three-digit lengths. The competition boards show names, places and all six headings. The cave menu keeps its **Cave** label and complete border after returning from the Fishing Note. Five shop banners show skewers of dango, including the one at Lake. The Coast flag and the line swinging across the transparent catch window look as they do in the Japanese game.
+- **Mail.** Postcards include the district, locality and complete sender name. Both quote keys and the fifth row work over the original postcard illustration. The Japanese postal symbol 〒 and the tiny 遊 above YOU on the original postmark were kept deliberately.
 - **Names and saves.** The editor protects the equipped rod at the end of the eight-byte name. The English game recognizes the four default Japanese names and the secret name on old saves. Custom Japanese names can share byte values with English letters. Clear a custom name before switching alphabets. Existing player-written mail is not translated.
 
 <details>

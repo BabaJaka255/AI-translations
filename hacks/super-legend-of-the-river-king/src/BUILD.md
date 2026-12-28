@@ -30,10 +30,10 @@ python3 tools/verify_release.py ../patches/KawaNoNushiTsuri2_EN_v1.4.ips --compa
 | File | Bytes | CRC32 | SHA-1 |
 |---|---:|---|---|
 | Unheadered Japanese ROM | 1,572,864 | `716D3EFF` | `c2103dd94e2a1a65a495fc02adc2e7d040f31212` |
-| `out/knt2_en.sfc` | 2,097,152 | `2A822F41` | `2f268545a66b2309609f5e1bee9e592dbb9da6bf` |
-| `out/knt2_en.ips` | 265,692 | `2DD95CD7` | `417c17dfd0d0fbf93734ef93b03563c3acaf197f` |
+| `out/knt2_en.sfc` | 2,097,152 | `092AF924` | `7fc7097bc7e9694389093fd4b08310573de196f0` |
+| `out/knt2_en.ips` | 264,440 | `0A8DD6C0` | `8775c64b7ea82f6d168a7bfed136e0189115b81f` |
 
-The internal cartridge checksum is `3583`. A file of 1,573,376 bytes has a 512-byte copier header. Remove it before building. The builder checks the exact source size, CRC32 and SHA-1. The verifier applies the patch with a separate IPS reader, checks the checksum and compares the resulting text, addresses, graphics and hooks with the current sources.
+The internal cartridge checksum is `24A8`. A file of 1,573,376 bytes has a 512-byte copier header. Remove it before building. The builder checks the exact source size, CRC32 and SHA-1. The verifier applies the patch with a separate IPS reader, checks the checksum and compares the resulting text, addresses, graphics and hooks with the current sources.
 
 The release was rebuilt on Windows with Python 3.14 and Pillow 13.0.0 and on Linux with Python 3.14 and Pillow 12.3.0. Both used openpyxl 3.1.5. The IPS and ROM matched byte for byte.
 
@@ -74,7 +74,7 @@ Supply your own mainline Snes9x libretro library for your OS and Python architec
 python3 tests/playtest.py --core /path/to/snes9x_libretro.so --suite full --screens out/screens
 ```
 
-The default input is `out/knt2_en.ips`. Use `--patch ../patches/KawaNoNushiTsuri2_EN_v1.4.ips` to test the release instead. The `quest` and `postcard` suites use only controller inputs. The default `both` runs those two. The `full` suite also produces a Japanese save and branches from local snapshots for the checks in [tests/staged.py](tests/staged.py). See the [audit](../docs/AUDIT.md) for the coverage and limits.
+The default input is `out/knt2_en.ips`. Use `--patch ../patches/KawaNoNushiTsuri2_EN_v1.4.ips` to test the release instead. The `quest` and `postcard` suites use only controller inputs. The default `both` runs those two. The `full` suite also produces a Japanese save, lands a trout in the Japanese game and branches from local snapshots for the checks in [tests/staged.py](tests/staged.py). See the [audit](../docs/AUDIT.md) for the coverage and limits.
 
 To compare v1.3.1, obtain its IPS from the previous revision and set `KNT2_REG_IPS` to that file. The regression simulator compares the first two rendered lines of each distinct entry. The upgrade test sends a postcard under v1.3.1 and opens both saves under the new patch.
 

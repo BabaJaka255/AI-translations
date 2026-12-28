@@ -1,7 +1,7 @@
-"""Redraw the three town plaques and the small shop flag in each outdoor set.
+"""Redraw the town plaques and the five dango banners.
 
 The first five use a 16 x 32 dango banner. Coast uses a different 8 x 16
-seaside pennant. Tile positions below are in BG character order, starting
+seaside pennant that stays untouched. Tile positions below are in BG character order, starting
 at byte 0x4400 of VRAM. The actual BG tilemap numbers are 32 higher.
 """
 import struct
@@ -150,19 +150,6 @@ def banner(data, area):
     write(data, tiles, image)
 
 
-def pennant(data):
-    rows = pixels(data, COAST, 1)
-    if mask(rows[5:12], (10, 13)) != (0, 24, 126, 126, 28, 62, 40):
-        raise ValueError('Unexpected Coast flag')
-    # A small ice crystal. Preserve the white field, blue waves, black
-    # border and the surrounding scenery in the same tiles.
-    for row, bits in zip(rows[5:12], (0x10, 0x54, 0x38, 0xFE, 0x38, 0x54, 0x10)):
-        for x, v in enumerate(row):
-            if v != 14:
-                row[x] = 13 if bits & (128 >> x) else 15
-    write(data, COAST, rows, 1)
-
-
 def apply(rom, orig):
     pos = DST
     report = []
@@ -172,9 +159,7 @@ def apply(rom, orig):
         if len(data) != 832*32:
             raise ValueError(f'Unexpected field tileset length in area {area+1}')
         plaques(data, area)
-        if area == 5:
-            pennant(data)
-        else:
+        if area < 5:
             banner(data, area)
         blob = compress(bytes(data))
         end = pos + len(blob)
@@ -184,6 +169,6 @@ def apply(rom, orig):
             raise ValueError(f'Field graphics failed LZSS round trip in area {area+1}')
         rom[pos:end] = blob
         struct.pack_into('<HH', rom, entry, 0x8000 | (pos & 0x7FFF), pos >> 15)
-        report.append((f'{bank:02X}:{addr:04X}', '3 plaques', 'pennant' if area == 5 else 'dango'))
+        report.append((f'{bank:02X}:{addr:04X}', '3 plaques', 'original flag' if area == 5 else 'dango'))
         pos = end
     return report, hex(pos)

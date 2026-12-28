@@ -39,6 +39,14 @@ def cave_label(rom, orig):
         assert orig[p:p+96] == b'\xff\x00' * 48
     assert orig[0x10238:0x1023D] == bytes.fromhex('c9 0d 00 f0 36')
     rom[0x10238:0x1023D] = b'\xea' * 5
+    # Each area label supplies 48 pixels of the status window's top edge.
+    # The new slot was blank. Borrow the first scanline of Stream, exactly
+    # as stored in the original Japanese heading, without changing "No".
+    for col in range(6):
+        src = 0x38000 + col*16
+        dst = 0x39FE0 + col*16
+        assert orig[src:src+2] == b'\xff\xff'
+        rom[dst:dst+2] = orig[src:src+2]
     # Keep the shared $00:83E4 table and character-select callers intact.
     for p in (0x1023F, 0x10257):
         assert orig[p:p+3] == bytes.fromhex('bd e4 83')
@@ -58,18 +66,17 @@ def apply(rom,orig):
     # status labels: 4 columns each at $144/$148/$14C
     for i,t in enumerate(('HP','Yen','EXP')):
         put_strip(d,0x144+4*i,left_label(t,32))
-    # command window title at $166 (keeps the window's top border row)
-    old=[get_px(d,0x166+c) for c in range(4)]
-    img=labels.render('Cmd',32,1)
-    img[0]=[old[c][0][x] for c in range(4) for x in range(8)]
-    put_strip(d,0x166,img)
     put_strip(d,0x10F,[[1]*8 for _ in range(16)])                       # 尾 counter -> blank
     put_strip(d,0x10C,[[3 if ch=='#' else 1 for ch in r] for r in YEN])  # 円 -> ¥
-    # Ordinary menus DMA live labels over these four stock placeholders.
-    # Localize the fallbacks too, without changing the slot boundaries.
-    for tile, cols, text in ((0x160, 6, 'Alpine'), (0x16A, 6, '10 Fish'),
+    # The first row of these location, command and creel labels is also
+    # the window border. Preserve it even before the live label transfer.
+    for tile, cols, text in ((0x160, 6, 'Alpine'), (0x166, 4, 'Cmd'), (0x16A, 6, '10 Fish'),
                              (0x180, 4, 'Total'), (0x188, 8, 'Bait')):
-        put_strip(d, tile, labels.render(text, 8*cols))
+        image = labels.render(text, 8*cols)
+        if tile < 0x170:
+            image[0] = [pixel for t in range(tile, tile+cols) for pixel in get_px(d, t)[0]]
+            assert image[0] == [3]*(8*cols)
+        put_strip(d, tile, image)
     blob=compress_literal(bytes(d))
     o=lo(*DST); assert all(b==0xFF for b in rom[o:o+len(blob)])
     rom[o:o+len(blob)]=blob

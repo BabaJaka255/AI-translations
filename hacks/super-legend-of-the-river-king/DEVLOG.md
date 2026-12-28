@@ -268,4 +268,6 @@ Among the missed graphics, two were tied to the Fishing Note. One was the large-
 
 Playing with Kyoko's ordinary starting kit exposed a third omission. The dango banner at Lake used a single shade for its lettering, defeating a search that assumed two. The build checks the pixel pattern in all five towns that use the banner, plus the smaller flag at Coast.
 
+During review the project owner spotted a gap above Cave. Each label supplies part of the window frame, and the previously unused cells lacked the white top row. The fix copies that row from Stream and protects the other shared headings. The owner also asked to retain the Coast flag and illustrated postcard. A catch in the unmodified Japanese game confirmed that its fishing line crosses the transparent window. The release keeps that layout and animation.
+
 A controller replay now takes Taro all the way to his successful return, using the original bonus name. A second replay sends a full postcard across restarts. Branches from those sessions exercise the other family endings, the final delivery and the competition rules. The [v1.4 audit](docs/AUDIT.md) records where these tests used staged conditions and which questions remain open. Physical hardware and four independent playthroughs remain untested.
