@@ -31,7 +31,29 @@ def left_label(text,w):
     sh=min(cols)-1 if cols else 0
     return [[r[y][x+sh] if x+sh<w else 1 for x in range(w)] for y in range(16)]
 YEN=["........","........","........","........",".#...#..",".#...#..","..#.#...","...#....",".#####..","...#....",".#####..","...#....","...#....","...#....","........","........"]
+def cave_label(rom, orig):
+    # $82:8238 used to skip the location DMA in area 13. This left the
+    # previous area or, after exiting the Fishing Note, the stock 山上湖.
+    # The six unused cells after "No" have the same 12-tile row stride.
+    for p in (0x39FE0, 0x3A0A0):
+        assert orig[p:p+96] == b'\xff\x00' * 48
+    assert orig[0x10238:0x1023D] == bytes.fromhex('c9 0d 00 f0 36')
+    rom[0x10238:0x1023D] = b'\xea' * 5
+    # Keep the shared $00:83E4 table and character-select callers intact.
+    for p in (0x1023F, 0x10257):
+        assert orig[p:p+3] == bytes.fromhex('bd e4 83')
+        rom[p:p+3] = bytes.fromhex('20 00 fb')
+    code = bytes.fromhex(
+        'e0 1a 00 f0 04 '  # CPX #2*13 / BEQ cave
+        'bd e4 83 60 '     # LDA $83E4,X / RTS
+        'a9 e0 9f 60')     # cave: LDA #$9FE0 / RTS
+    at = lo(2, 0xFB00)
+    assert rom[at:at+len(code)] == b'\xff' * len(code)
+    rom[at:at+len(code)] = code
+
+
 def apply(rom,orig):
+    cave_label(rom, orig)
     d=bytearray(decompress(orig,lo(*SRC))[0])
     # status labels: 4 columns each at $144/$148/$14C
     for i,t in enumerate(('HP','Yen','EXP')):
@@ -43,8 +65,13 @@ def apply(rom,orig):
     put_strip(d,0x166,img)
     put_strip(d,0x10F,[[1]*8 for _ in range(16)])                       # 尾 counter -> blank
     put_strip(d,0x10C,[[3 if ch=='#' else 1 for ch in r] for r in YEN])  # 円 -> ¥
+    # Ordinary menus DMA live labels over these four stock placeholders.
+    # Localize the fallbacks too, without changing the slot boundaries.
+    for tile, cols, text in ((0x160, 6, 'Alpine'), (0x16A, 6, '10 Fish'),
+                             (0x180, 4, 'Total'), (0x188, 8, 'Bait')):
+        put_strip(d, tile, labels.render(text, 8*cols))
     blob=compress_literal(bytes(d))
-    o=lo(*DST); assert all(b==0xFF for b in rom[o:o+len(blob)]) or True
+    o=lo(*DST); assert all(b==0xFF for b in rom[o:o+len(blob)])
     rom[o:o+len(blob)]=blob
     for a in LOADERS:
         assert orig[a:a+10]==bytes([0xA9,0x00,0xF8,0x85,0x3E,0xA9,0x0C,0x00,0x85,0x40]),hex(a)

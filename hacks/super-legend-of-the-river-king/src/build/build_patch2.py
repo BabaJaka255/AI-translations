@@ -1,30 +1,20 @@
 import paths as P
-import sys,re,json,struct
+import sys,struct
 sys.path.insert(0,P.BUILD)
 from asm import assemble
-from PIL import ImageFont
-P.check_rom(); ROMP=P.ROM
-rom=bytearray(open(ROMP,'rb').read()); orig=bytes(rom)
+orig=P.check_rom()
+rom=bytearray(orig)
 rom+=b'\xFF'*(0x200000-len(rom))
-import translations, tr_batch2
-import tr_batch3
-EN=dict(translations.EN); EN.update(tr_batch2.EN2); EN.update(tr_batch3.EN3)
-try:
-    import user_edits      # edits imported from the script workbook (script_io.py)
-except ImportError:
-    user_edits=None
-if user_edits: EN.update(user_edits.EN_USER)
-script={x['id']:x for x in json.load(open(P.b('script.json')))}
-# Exclude the relation labels, keyboard grids and insert-only strings.
-special = {3, 10, 11, 13, 14, 15, 16, 136, 137, 138, 139, 140, 141, 142, 144}
-missing = sorted(i for i in script if i not in special and not EN.get(i))
-if missing:
-    raise ValueError(f"Missing English dialogue IDs: {missing}")
-MAXCOL=23
-WID={'CD':8,'DA':6,'D4':6}
+import text_rules as rules
+import user_edits as u
+
+EN, Z, FD = u.EN_USER, u.Z_USER, u.FD_USER
+sources = rules.sources(orig)
+script, locations, descriptions, fish_records = sources
+rules.validate(sources, EN, Z, FD, u.FISHERY_SHORT_USER, u.MAP_SHORT_USER)
 def w(off,data): rom[off:off+len(data)]=data
-# --- font (bank $30 @ $9000), 95 glyphs ASCII 0x20.. ---
-from PIL import PcfFontFile, Image
+# --- font (bank $30 @ $A000), 95 glyphs ASCII 0x20.. ---
+from PIL import PcfFontFile
 pcf=PcfFontFile.PcfFontFile(open(P.font('koi8x16.pcf'),'rb'))
 FONT=0x180000+0x2000
 for g in range(95):
@@ -39,68 +29,32 @@ for g in range(95):
         # right halves already 0 (+8..15, +0x88..0x8F) but ensure
     for y in range(8): rom[base+8+y]=0; rom[base+0x88+y]=0
 # --- strings ---
-ERR=[]
-WIDE={289,297,53}
-POSTCARD={527,528,531,534}   # copied into the postcard buffer: 5 lines x 28 columns, max 159 bytes
-NODF={6,7,8,9}   # drawn by the wide (32-column) layout routine
-def enc(s,MAXCOL=MAXCOL):
-    out=bytearray([0xDF]); 
-    for line in s.split('\n'):
-        cols=0; i=0
-        while i<len(line):
-            m=re.match(r'\{([0-9A-Fa-f]{2})\}',line[i:])
-            if m: out.append(int(m.group(1),16)); cols+=WID.get(m.group(1).upper(),12); i+=m.end(); continue
-            c=ord(line[i]); assert 0x20<=c<0x7F,(line,line[i]); out.append(c); cols+=1; i+=1
-        if cols>MAXCOL: ERR.append((cols,line))
-        out.append(0xCC)
-    out[-1]=0  # last line break -> terminator
-    return bytes(out)
+def encode(text, marker=True):
+    text=rules.TOKEN.sub(lambda m: chr(int(m[1],16)), text)
+    return (b'\xdf' if marker else b'') + text.replace('\n','\xcc').encode('latin-1') + b'\0'
 
-import pickle
-from knt2lib import load_single,load_kanji,decode
-from zones_en import Z
-if user_edits: Z.update(user_edits.Z_USER)
-single=load_single(); kanji=load_kanji()
-zones=pickle.load(open(P.data('zones.pkl'),'rb'))
-entries={}   # old ptr -> bytes
-for sid,txt in sorted(EN.items()):
-    assert script[sid]['snes'].startswith('05:')
-    e_=enc(txt,48 if sid==53 else (32 if sid in WIDE else (28 if sid in POSTCARD else MAXCOL)))
-    if sid in POSTCARD: assert txt.count('\n')<=4 and len(e_)<=0xA0,(sid,'postcard text: max 5 lines / 159 bytes')
-    if sid in NODF: e_=e_[1:]   # copied into the name buffer; names are always drawn in English mode
-    entries[int(script[sid]['snes'].split(':')[-1],16)]=e_
-zones['bait']=list(zones['bait'])+[(0x29FE7,0x29FEA)]
-zones['lure']=list(zones['lure'])+[(0x2A5EC+8*k,0x2A5EC+8*k+7) for k in range(13)]
-nz=0
-for zn,L in zones.items():
-    for s,e in L:
-        jp=decode(orig,s,e,single,kanji)
-        if jp in Z:
-            entries[0x8000+(s-0x28000)]=enc(Z[jp]); nz+=1
-from fish_desc_en import D as FD
-if user_edits: FD=dict(FD); FD.update(user_edits.FD_USER)
-def wrap(t):
-    words=t.split(); lines=[]; cur=''; wd_=22
-    for wd in words:
-        if len(cur)+len(wd)+(1 if cur else 0)<=wd_: cur=(cur+' '+wd) if cur else wd
-        else: lines.append(cur); cur=wd; wd_=27
-    lines.append(cur); assert len(lines)<=4,t
-    return '\n'.join(lines)
-for k,t in FD.items():
-    o=0x28018+k*23
-    dp=struct.unpack('<H',orig[o+0x13:o+0x15])[0]
-    entries[dp]=enc(wrap(t),27)
-if ERR:
-    for e_ in ERR: print('TOO LONG',e_)
-    raise SystemExit(1)
+entries={}
+for i, text in EN.items():
+    value=encode(rules.dialogue(i, text), marker=i not in rules.PLAYERS)
+    if i in rules.POSTCARD:
+        # $81:DEDC..E00E copy exactly 160 bytes. Never copy the following
+        # string into a saved postcard, or read across a LoROM bank edge.
+        value=value.ljust(160, b'\0')
+    entries[int(script[i]['rom'],16)-0x20000]=value
+for addr, (group, name) in locations.items():
+    entries[addr-0x20000]=encode(Z[name])
+for i, addr in enumerate(descriptions):
+    entries[addr-0x20000]=encode(rules.wrap_note(FD[i]))
+assert len(entries)==1003
 # lay out strings in banks $31,$32
 bank=0x31; pos=0; table=[]
 def baseoff(b): return (b-0x30)*0x8000+0x180000
 for old in sorted(entries):
     e=entries[old]
     if pos+len(e)>0x8000: bank+=1; pos=0
+    assert bank<=0x32 and len(e)<=0x8000
     w(baseoff(bank)+pos,e); table.append((old,0x8000+pos,bank)); pos+=len(e)
-print('banks used up to',hex(bank),'pos',hex(pos),'zone strings',nz)
+print('banks used up to',hex(bank),'pos',hex(pos),'zone strings',len(locations))
 # index + table in bank $30: index @8000 (256B), entries @8200 (6 bytes each, sorted, FFFF terminated)
 table.sort()
 idx=[0]*128
@@ -284,26 +238,28 @@ import ui_font, creel_hook, content_page
 ui_font.apply(rom,orig)
 content_page.apply(rom,orig)
 assert cur<0xFD00
-creel_hook.apply(rom,orig,lo,L['xl'])
 import name_entry
 def kglyph(ch):
     im=pcf.glyph[ord(ch)][3].convert('1'); px=im.load()
     return [sum(0x80>>x for x in range(8) if px[x,y]) for y in range(16)]
-name_entry.apply(rom,orig,kglyph)
+name_entry.apply(rom,orig,kglyph,[u.EN_USER[i] for i in range(6,10)])
 name_entry.secret_name(rom,orig)
 import postcard, fishery, cs_names
-if user_edits: fishery.SHORT.update(user_edits.FISHERY_SHORT_USER)
 postcard.apply(rom,orig,kglyph)
-fnames={}
-for i_ in range(73):
-    o_=0x28018+i_*23; p_=struct.unpack('<H',orig[o_+0x11:o_+0x13])[0]
-    e_=orig.index(b'\0',0x28000+p_-0x8000)
-    jp_=decode(orig,0x28000+p_-0x8000,e_,single,kanji)
-    if jp_ in Z: fnames[p_]=Z[jp_]
+import postcard_regions
+postcard_regions.apply(rom,orig,kglyph,EN)
+fnames={a-0x20000: Z[locations[a][1]] for a in fish_records if a in locations}
+ordered_names=[fnames.get(a-0x20000) for a in fish_records]
+import note_headings
+note_headings.apply(rom,orig,ordered_names)
+creel_hook.apply(rom,orig,lo,L['xl'],fnames)
 print('fishery short names',fishery.apply(rom,orig,fnames))
 cs_names.apply(rom,orig)
+import rankings
+rankings.apply(rom,orig,EN)
+import catch_window
+catch_window.apply(rom,orig)
 import map_labels, field_signs
-if user_edits: map_labels.SHORT.update(user_edits.MAP_SHORT_USER)
 map_labels.apply(rom,orig,L['xl'],fnames)
 print('signs',field_signs.apply(rom,orig))
 import title_logo, item_icons
@@ -311,33 +267,17 @@ item_icons.apply(rom,orig)
 import gear_placeholders
 gear_placeholders.apply(rom,orig)
 title_logo.apply(rom,orig)
+import note_stamp
+note_stamp.apply(rom,orig)
 # checksum
 rom[0x7FDC:0x7FE0]=b'\xff\xff\0\0'  # checksum + complement contribute 510
+assert len(rom)==0x200000
 s=sum(rom)&0xFFFF
 rom[0x7FDC:0x7FDE]=struct.pack('<H',s^0xFFFF); rom[0x7FDE:0x7FE0]=struct.pack('<H',s)
 assert sum(rom) & 0xFFFF == s
 OUT=P.out('knt2_en.sfc')
 open(OUT,'wb').write(rom)
 # IPS
-def ips(a,b):
-    out=bytearray(b'PATCH'); i=0; n=len(b)
-    a=a+b'\x00'*0  # extension handled as diff vs missing
-    while i<n:
-        if i<len(a) and a[i]==b[i]: i+=1; continue
-        j=i
-        while j<n and (j>=len(a) or a[j]!=b[j]) and j-i<0xFFFF: 
-            j+=1
-        # merge small gaps
-        while True:
-            k=j; 
-            while k<n and k-j<8 and (k<len(a) and a[k]==b[k]): k+=1
-            if k<n and k-j<8 and (k>=len(a) or a[k]!=b[k]) and j-i<0xF000: 
-                j=k
-                while j<n and (j>=len(a) or a[j]!=b[j]) and j-i<0xF000: j+=1
-            else: break
-        if i==0x454F46: i-=1  # avoid 'EOF' offset
-        chunk=b[i:j]
-        out+=struct.pack('>I',i)[1:]+struct.pack('>H',len(chunk))+chunk; i=j
-    out+=b'EOF'; return bytes(out)
+from make_ips import ips
 p=ips(orig,bytes(rom)); open(P.out('knt2_en.ips'),'wb').write(p)
 print('ok strings',len(table),'ips',len(p))

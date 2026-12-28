@@ -2,7 +2,8 @@
 Rows are 12 tiles wide (0x38000-0x3A3FF, 0x180 bytes per 16px line) or 16 tiles wide (0x3A400+, 0x200 bytes)."""
 import paths as P
 from PIL import PcfFontFile, Image
-pcf=PcfFontFile.PcfFontFile(open(P.font('koi8x16.pcf'),'rb'))
+with open(P.font('koi8x16.pcf'),'rb') as source:
+    pcf=PcfFontFile.PcfFontFile(source)
 def glyph(ch):
     im=pcf.glyph[ord(ch)][3].convert('1'); px=im.load()
     on={(x,y) for x in range(8) for y in range(16) if px[x,y]}
@@ -57,7 +58,7 @@ LABELS=[
  (0x39b00,L12,0,4,'Buy'),(0x39b00,L12,4,4,'Sell'),(0x39b00,L12,8,4,'Rods'),
  (0x39c80,L12,0,4,'Fight'),(0x39c80,L12,6,6,'Feed'),
  (0x39e00,L12,0,6,'Run'),(0x39e00,L12,6,6,'Yes'),
- (0x39f80,L12,0,6,'No'),
+ (0x39f80,L12,0,6,'No'),(0x39f80,L12,6,6,'Cave'),
  (0x3a100,L12,0,6,'Float'),(0x3a100,L12,6,6,'Casting'),
  (0x3a280,L12,0,6,'Lure'),(0x3a280,L12,6,6,'Fly'),
  (0x3a400,L16,0,8,'Mayfly'),(0x3a400,L16,8,8,'Caddis'),

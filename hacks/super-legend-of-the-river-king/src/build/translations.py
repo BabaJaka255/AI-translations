@@ -1,3 +1,4 @@
+# Historical draft. Edit user_edits.py or use script_io.py for the current translation.
 # id -> English text. \n = line break (CC). {CD} etc. = inline codes (name inserts, drawn in kana).
 EN={
 17:"""Deep in the mountains,

@@ -1,3 +1,4 @@
+# Historical draft. Edit user_edits.py or use script_io.py for the current translation.
 # fish index -> English description (auto-wrapped: first line 22 cols, others 27, max 4 lines)
 D={
 0:"Lives in calm, shallow pools and riffles. Eats fallen insects, small fish and snakes.",

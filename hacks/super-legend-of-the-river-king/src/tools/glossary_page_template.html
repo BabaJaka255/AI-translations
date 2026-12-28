@@ -1,7 +1,8 @@
-<title>River King Glossary</title>
-<meta name="claude:viewport-fit-sides" content="cover">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=IBM+Plex+Mono:wght@400;500&family=Zen+Kaku+Gothic+New:wght@400;700&family=Zen+Old+Mincho:wght@600;900&display=swap">
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Super Legend of the River King · English glossary</title>
 <style>
 /* Layout: a field-guide reference. Narrow intro column, then a full-width searchable table grouped by category. */
 :root{
@@ -64,20 +65,42 @@ mark{background:var(--river-soft);color:inherit;border-radius:2px}
 footer{margin-top:48px;font-size:13.5px;color:var(--muted);max-width:75ch;display:grid;gap:6px}
 footer p{margin:0}
 @media (prefers-reduced-motion:no-preference){.chip{transition:background .12s,color .12s}}
+
+#reset{background:transparent;border:1px solid var(--line);border-radius:8px;color:var(--river);font:600 14px var(--body);padding:10px 14px;cursor:pointer}
+#reset:hover,#reset:focus-visible{background:var(--surface);outline:2px solid var(--river)}
+@media(max-width:720px){
+  .wrap{padding-block:24px 40px}
+  .tools{margin-top:16px}
+  .chips{flex-wrap:nowrap;overflow:auto;padding:4px;scrollbar-width:thin}
+  .chip{white-space:nowrap;min-height:36px}
+  #count{order:3;flex-basis:100%}
+  .searchrow{gap:8px}
+  #q{flex-basis:160px}
+  .tbl table,.tbl tbody{display:block;min-width:0}
+  .tbl thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  .tbl tr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:5px 10px;padding:14px 16px;border-bottom:1px solid var(--line)}
+  .tbl tr:last-child{border-bottom:none}
+  .tbl td{white-space:normal;padding:0;min-width:0;border:0;overflow-wrap:anywhere}
+  .tbl .en{grid-row:1;grid-column:1 / -1;font-size:17px;color:var(--river)}
+  .tbl .ro{text-align:right}
+  .tbl .sh,.tbl .sci,.tbl .note{grid-column:1 / -1}
+  .tbl td:empty{display:none}
+}
+@media(max-height:480px){.tools{position:static}}
 </style>
 
 <div class="wrap">
   <header>
-    <div class="eyebrow">Translation glossary · patch v1.3</div>
+    <div class="eyebrow">Translation glossary · patch v1.4</div>
     <h1>River King Glossary<span class="jp">川のぬし釣り２ 用語集</span></h1>
-    <p class="lede">Every fish, creature, item, place, character and game term in <i>Super Legend of the River King</i>, next to the original Japanese. Use it to keep names consistent across other fishing-game translations.</p>
+    <p class="lede">Compare 72 catches, gear, places, characters and menu terms from <i>Super Legend of the River King</i>, next to the original Japanese. Search a short map name to find the full Fishing Note heading.</p>
   </header>
 
   <div class="rules">
     <div class="rule"><h2>The River King</h2><p><span class="jpi">ぬし</span> is always <b>River King</b>, after the Game Boy <i>Legend of the River King</i> games.</p></div>
-    <div class="rule"><h2>Fish names</h2><p>Common English names. Where none exists, the Japanese name is kept: <b>Itomoroko, Mugitsuku, Tamoroko, Wataka, Higai</b>.</p></div>
-    <div class="rule"><h2>River and sea-run forms</h2><p>River forms are <b>Trout</b>, sea-run forms <b>Salmon</b>: <span class="jpi">ヤマメ</span> Masu Trout / <span class="jpi">サクラマス</span> Masu Salmon; <span class="jpi">アマゴ</span> Redspot Trout / <span class="jpi">サツキマス</span> Redspot Salmon.</p></div>
-    <div class="rule"><h2>Short forms</h2><p>Map labels fit <b>9</b> characters and the fishery window <b>13</b>. <span class="jpi">ヘラブナ</span> becomes <b>W.Crucian</b> wherever space is tight.</p></div>
+    <div class="rule"><h2>Fish names</h2><p>The shared guide compares English releases and the unreleased sea translation. Try <b>Ayu</b>, <b>Slender Gudgeon</b> or <b>Lakeweed Chub</b>.</p></div>
+    <div class="rule"><h2>River and sea-run forms</h2><p>Compare <span class="jpi">ヤマメ</span> Masu Trout / <span class="jpi">サクラマス</span> Masu Salmon and <span class="jpi">アマゴ</span> Red-Spotted Trout / <span class="jpi">サツキマス</span> Red-Spotted Salmon.</p></div>
+    <div class="rule"><h2>Short forms</h2><p>Map labels fit <b>9</b> characters and the fishery window <b>13</b>. The creel uses the fishery label when a full name exceeds <b>16</b> letters.</p></div>
     <div class="rule"><h2>Gear</h2><p><span class="jpi">サオ</span> Rod, <span class="jpi">ウキ</span> Float, <span class="jpi">オモリ</span> Sinker, <span class="jpi">ハリ</span> Hook. The fishing styles are Float, Casting, Lure and Fly.</p></div>
     <div class="rule"><h2>Money and counters</h2><p>Money is shown in <b>yen</b>. Japanese counters such as <span class="jpi">尾</span>, <span class="jpi">匹</span> and <span class="jpi">才</span> are dropped.</p></div>
   </div>
@@ -85,7 +108,8 @@ footer p{margin:0}
   <div class="tools">
     <div class="searchrow">
       <input id="q" type="search" placeholder="Search Japanese, romaji or English…" aria-label="Search the glossary" autocomplete="off">
-      <span id="count"></span>
+      <span id="count" aria-live="polite"></span>
+      <button type="button" id="reset">Reset</button>
     </div>
     <div class="chips" id="chips" role="group" aria-label="Filter by category"></div>
   </div>
@@ -93,8 +117,8 @@ footer p{margin:0}
   <div id="out"></div>
 
   <footer>
-    <p>The Japanese was read from the game's own font and checked by hand. Misread kanji were corrected (for example <span class="jpi">昆虫</span>, <span class="jpi">型</span>, <span class="jpi">産卵</span>). One cooking note is marked as unverified.</p>
-    <p>Romaji is Hepburn. Macrons appear only for katakana long marks (ー) and hand-written readings. Scientific names are included for reference only and don't appear in the game.</p>
+    <p>The Japanese was read from the game's own font and checked by hand. Misread kanji were corrected (for example <span class="jpi">昆虫</span>, <span class="jpi">型</span>, <span class="jpi">産卵</span>). The original <span class="jpi">遊</span> above YOU survives as a maker’s mark on the postmark.</p>
+    <p>Romanized character names follow the English script. Earlier editions supplied the scientific names for reference. They do not appear in the game.</p>
   </footer>
 </div>
 
@@ -103,9 +127,9 @@ const ROWS=__DATA__;
 const NOTES={
  'Terms':'Interface words, fishing vocabulary and labels. Several were image-based in the original and were redrawn in English.',
  'Fish':'The 65 fish in the Fishing Note. "Map label" and "Fishery label" appear only when the full name is too long for that screen.',
- 'Other catch':'Non-fish that can be caught and recorded.',
+ 'Other catch':'The River Prawn has its own Fishing Note entry. Six other incidental catches have no page.',
  'Creatures':'Animals met on the river bank (battles).',
- 'Fishing Note: how to eat':'The "Use" line of each Fishing Note entry.',
+ 'Fishing Note: uses':'Search a catch name here to see its Uses line, or search a preparation to find the catches that share it.',
  'Places':'Areas, villages and other named places.',
  'Characters':'The family, villagers and other named characters.'
 };
@@ -113,8 +137,8 @@ const cats=[...new Set(ROWS.map(r=>r.cat))];
 let active=new Set();
 const chips=document.getElementById('chips'), out=document.getElementById('out'), q=document.getElementById('q'), count=document.getElementById('count');
 const esc=s=>(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-function hl(s,t){s=esc(s); if(!t) return s; const i=s.toLowerCase().indexOf(t.toLowerCase()); return i<0?s:s.slice(0,i)+'<mark>'+s.slice(i,i+t.length)+'</mark>'+s.slice(i+t.length);}
-function norm(s){return (s||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');}
+function hl(s,t){if(!s||!t) return esc(s); const i=norm(s).indexOf(norm(t)); return i<0?esc(s):esc(s.slice(0,i))+'<mark>'+esc(s.slice(i,i+t.length))+'</mark>'+esc(s.slice(i+t.length));}
+function norm(s){return (s||'').normalize('NFKC').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').normalize('NFC');}
 cats.forEach(c=>{
   const b=document.createElement('button'); b.className='chip'; b.type='button'; b.id='chip-'+cats.indexOf(c);
   b.setAttribute('aria-pressed','false'); b.innerHTML=esc(c)+'<span>'+ROWS.filter(r=>r.cat===c).length+'</span>';
@@ -129,13 +153,12 @@ function render(){
   let html='';
   cats.forEach(c=>{
     const rs=hits.filter(r=>r.cat===c); if(!rs.length) return;
-    const fish=c==='Fish';
     const hasShort=rs.some(r=>r.map||r.fishery), hasSci=rs.some(r=>r.sci), hasNote=rs.some(r=>r.note);
     html+='<section class="cat"><h3>'+esc(c)+'<small>'+rs.length+'</small></h3>'+(NOTES[c]?'<p class="catnote">'+esc(NOTES[c])+'</p>':'');
     html+='<div class="tbl"><table><thead><tr><th>Japanese</th><th>Romaji</th><th>English</th>'+(hasShort?'<th>Short forms</th>':'')+(hasSci?'<th>Scientific name</th>':'')+(hasNote?'<th>Notes</th>':'')+'</tr></thead><tbody>';
     rs.forEach(r=>{
       let sh=''; if(r.map) sh+='<span class="k">map</span> '+hl(r.map,t)+'<br>'; if(r.fishery) sh+='<span class="k">fishery</span> '+hl(r.fishery,t);
-      let note=hl(r.note,t).replace('Japanese partly unverified','<span class="warn">Japanese partly unverified</span>');
+      let note=hl(r.note,t);
       html+='<tr><td class="jp">'+hl(r.jp,t)+'</td><td class="ro">'+hl(r.romaji,t)+'</td><td class="en">'+hl(r.en,t)+'</td>'+(hasShort?'<td class="sh">'+sh+'</td>':'')+(hasSci?'<td class="sci">'+hl(r.sci,t)+'</td>':'')+(hasNote?'<td class="note">'+note+'</td>':'')+'</tr>';
     });
     html+='</tbody></table></div></section>';
@@ -143,5 +166,14 @@ function render(){
   out.innerHTML=html;
 }
 q.addEventListener('input',render);
+document.getElementById('reset').onclick=()=>{
+  q.value='';
+  active.clear();
+  for(const b of chips.children) b.setAttribute('aria-pressed','false');
+  chips.scrollLeft=0;
+  render();
+  q.focus();
+};
 render();
 </script>
+</html>

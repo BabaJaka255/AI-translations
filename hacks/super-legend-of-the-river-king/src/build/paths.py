@@ -6,7 +6,7 @@ Layout (relative to src/):
   rom/     your ROM (git-ignored)                            out/     build output (git-ignored)
 
 The original ROM is not included. Put it in src/rom/ (any *.sfc), or set KNT2_ROM=/path/to/rom.sfc."""
-import os, glob, zlib
+import os, glob, zlib, hashlib
 BUILD=os.path.dirname(os.path.abspath(__file__))
 ROOT=os.path.dirname(BUILD)
 ANALYSIS=os.path.join(ROOT,'tools')
@@ -32,9 +32,16 @@ def out(x):
     p=os.path.join(OUT,x); os.makedirs(os.path.dirname(p),exist_ok=True); return p
 
 def check_rom():
+    if not __debug__:
+        raise SystemExit('Build checks require assertions. Run Python without -O or PYTHONOPTIMIZE.')
     if not os.path.exists(ROM):
         raise SystemExit('Original ROM not found. Put it in %s or set KNT2_ROM.'%os.path.join(ROOT,'rom'))
-    d=open(ROM,'rb').read()
+    with open(ROM, 'rb') as f:
+        d=f.read()
     if len(d)%0x8000==512: raise SystemExit('ROM has a 512-byte copier header; remove it first.')
+    if len(d)!=0x180000:
+        raise SystemExit('Expected a clean 1,572,864-byte Japanese ROM, got %d bytes.'%len(d))
     crc=zlib.crc32(d)&0xFFFFFFFF
-    if crc!=ROM_CRC32: print('WARNING: ROM CRC32 is %08X, expected %08X'%(crc,ROM_CRC32))
+    if crc!=ROM_CRC32 or hashlib.sha1(d).hexdigest()!='c2103dd94e2a1a65a495fc02adc2e7d040f31212':
+        raise SystemExit('Wrong source ROM (CRC32 %08X). Use the unpatched Japanese release, CRC32 %08X.'%(crc,ROM_CRC32))
+    return d

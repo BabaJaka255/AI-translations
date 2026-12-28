@@ -2,11 +2,11 @@
 
 This log covers how the English translation of *Kawa no Nushi Tsuri 2* (Super Famicom, 1995) was made, written from the chat in which it was built (October–November 2026).
 
-Two people did the work:
+The original project had two contributors.
 - **Claude (Anthropic):** the analysis, code and first-draft translation, working in a cloud sandbox with Python and no emulator.
 - **"The tester":** a human working in the Mesen-S emulator, who ran every build, sent screenshots and memory dumps, made the naming and art calls, drew the title logo and edited the script.
 
-Version numbers are the test patches sent during the chat (v0.1 → v1.3).
+The original account through v1.3 is preserved below. The [December follow-up](#december-follow-up) covers the subsequent repository releases.
 
 ---
 
@@ -176,7 +176,7 @@ Claude set out the division of labour at the start:
 
 ---
 
-## Testing
+## Testing through v1.3
 
 **Setup.** All testing was done by the tester in **Mesen-S** on a PC. Nothing was tested on real hardware or a flash cart.
 
@@ -240,7 +240,7 @@ Claude set out the division of labour at the start:
 
 ---
 
-## Known gaps and ideas
+## Open questions as of v1.3
 
 - **Not hardware-tested.** It should be tried on a real SNES with a flash cart. The patch expands the ROM to 16 Mbit LoROM.
 - **No full playthrough.** Late-game scenes and endings were checked in the simulator, not seen in play.
@@ -253,3 +253,19 @@ Claude set out the division of labour at the start:
 - **IPS size.** The IPS is large because it includes the whole expanded region; a BPS would be smaller and checksummed.
 - **Map labels** still use 8 px per letter. A variable-width renderer would let more names appear in full.
 - **For related games** (other Nushi Tsuri titles), start with `docs/ENGINE_NOTES.md` section 5 and the porting tools in `src/tools/`. The LZSS format, text encoding and hook patterns are likely to carry over, but every address has to be found again.
+
+---
+
+## December follow-up
+
+**v1.3.1 · 23 December 2026.** The first repository audit fixed the cartridge checksum and revised decoy fishing, the carp length clue and three Fishing Note entries. It confirmed ROD and SINKER in Snes9x. The remaining gear placeholders and late scenes still needed checks.
+
+**v1.4 · 27 December 2026.** The project owner asked for a second pass using the shared series glossary. Codex (OpenAI) reviewed the Japanese against the existing English, traced display and input issues in the cartridge and added replayable tests. The owner wanted the characters' English voices and speaker labels kept while restoring the Japanese events. Sanpei now expects to be away for a while. Nana's mother fed her the fish to keep her healthy. The tiny 遊 over YOU on the postcard stays as a maker's mark.
+
+The old glyph matcher had confused several characters in the item lists and fish descriptions. One of the least obvious errors came from treating a zero after a kanji lead byte as a string terminator. That cut off a description at 化. The revised tables and parser now support a single export for the workbook, the glossary and the patch.
+
+Among the missed graphics, two were tied to the Fishing Note. One was the large-catch stamp, visible only when a recorded length reaches the game's threshold. The other appeared after opening and closing the Fishing Note in a cave. This prompted checks of the other windows that reuse the same tile space, including the board names, map borders, postcard keys and empty tackle labels.
+
+Playing with Kyoko's ordinary starting kit exposed a third omission. The dango banner at Lake used a single shade for its lettering, defeating a search that assumed two. The build checks the pixel pattern in all five towns that use the banner, plus the smaller flag at Coast.
+
+A controller replay now takes Taro all the way to his successful return, using the original bonus name. A second replay sends a full postcard across restarts. Branches from those sessions exercise the other family endings, the final delivery and the competition rules. The [v1.4 audit](docs/AUDIT.md) records where these tests used staged conditions and which questions remain open. Physical hardware and four independent playthroughs remain untested.

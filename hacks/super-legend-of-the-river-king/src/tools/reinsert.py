@@ -9,7 +9,7 @@ def rebuild(rom,new_bytes_by_id=None,text_start=0x2BF07,limit=0x2F379):
     first={}
     for i,r in enumerate(tg): first.setdefault(r,i)
     out=bytearray(rom); pos=text_start; newptr={}
-    for r,i in sorted(first.items(),key=lambda kv:kv[1]) if False else sorted(first.items(),key=lambda kv:kv[0]):
+    for r,i in sorted(first.items()):
         data=(new_bytes_by_id or {}).get(i, rom[r:ends[r]])+b'\x00'
         assert pos+len(data)<=limit,"text region overflow by %d bytes"%(pos+len(data)-limit)
         out[pos:pos+len(data)]=data; newptr[r]=0x8000|(pos-0x28000)&0x7FFF; pos+=len(data)

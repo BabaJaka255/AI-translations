@@ -21,7 +21,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "誰の記録を\n消しますか?",
-  "en": "Whose file\nto erase?",
+  "en": "Whose file do\nyou want to erase?",
   "translated": "yes",
   "note": ""
  },
@@ -43,13 +43,13 @@
   "snes": "05:BF39",
   "rom": "02BF39",
   "aliases": "",
-  "box": "dialogue",
-  "max_cols": "23",
-  "max_lines": "",
+  "box": "role tags",
+  "max_cols": "",
+  "max_lines": "1",
   "jp": "兄妹父母",
   "en": "",
-  "translated": "no",
-  "note": "Character-select relation labels; removed by cs_names.py instead of translated."
+  "translated": "graphics",
+  "note": "BRO / SIS / PA / MA on both character-select panels."
  },
  {
   "id": 4,
@@ -57,12 +57,12 @@
   "rom": "02BF42",
   "aliases": "",
   "box": "fixed columns",
-  "max_cols": "see note",
+  "max_cols": "4",
   "max_lines": "1",
   "jp": "年齢",
-  "en": "Age ",
+  "en": "Age:",
   "translated": "yes",
-  "note": "Status label; keep the trailing space."
+  "note": "Four cells including the colon."
  },
  {
   "id": 5,
@@ -70,7 +70,7 @@
   "rom": "02BF47",
   "aliases": "",
   "box": "fixed columns",
-  "max_cols": "see note",
+  "max_cols": "14",
   "max_lines": "1",
   "jp": "最初から始める",
   "en": "New Game      ",
@@ -134,26 +134,26 @@
   "snes": "05:BF66",
   "rom": "02BF66",
   "aliases": "",
-  "box": "dialogue",
-  "max_cols": "23",
+  "box": "name entry",
+  "max_cols": "",
   "max_lines": "",
   "jp": "あかさたなはまやらわいきしちにひみゃりをうくすつぬふむゆるんえけせてねへめゅれょおこそとのほもよ",
   "en": "",
-  "translated": "no",
-  "note": "Name-entry kana/kanji palette; replaced by the English keyboard (name_entry.py)."
+  "translated": "keyboard",
+  "note": "Replaced by the English character keyboard."
  },
  {
   "id": 11,
   "snes": "05:BF97",
   "rom": "02BF97",
   "aliases": "",
-  "box": "dialogue",
-  "max_cols": "23",
+  "box": "name entry",
+  "max_cols": "",
   "max_lines": "",
   "jp": "ろっ一二三八十英規義久恭敬宏幸広康浩行作司治樹秀重俊順助彰昌丈真仁成政晴正生精荘造太泰男知哲徹典年之博繁芳明也勇裕雄利隆郎和",
   "en": "",
-  "translated": "no",
-  "note": "Name-entry kana/kanji palette; replaced by the English keyboard (name_entry.py)."
+  "translated": "keyboard",
+  "note": "Replaced by the English character keyboard."
  },
  {
   "id": 12,
@@ -161,7 +161,7 @@
   "rom": "02C012",
   "aliases": "",
   "box": "fixed columns",
-  "max_cols": "see note",
+  "max_cols": "22",
   "max_lines": "1",
   "jp": "  はじめる  記録を消す",
   "en": "  Start     Erase Data",
@@ -173,52 +173,52 @@
   "snes": "05:C023",
   "rom": "02C023",
   "aliases": "",
-  "box": "dialogue",
-  "max_cols": "23",
+  "box": "name entry",
+  "max_cols": "",
   "max_lines": "",
   "jp": "ろっ春夏秋冬亜愛栄英延佳花雅紀輝義菊京君恵江菜三子志枝糸時実紗寿重俊順昌照真政静千代知智津定登道徳敦八美敏穂芳満由理良緑倫和",
   "en": "",
-  "translated": "no",
-  "note": "Name-entry kana/kanji palette; replaced by the English keyboard (name_entry.py)."
+  "translated": "keyboard",
+  "note": "Replaced by the English character keyboard."
  },
  {
   "id": 14,
   "snes": "05:C09E",
   "rom": "02C09E",
   "aliases": "",
-  "box": "dialogue",
-  "max_cols": "23",
+  "box": "postcard entry",
+  "max_cols": "",
   "max_lines": "",
   "jp": "あかさたなはまやらわいきしちにひみゃりをうくすつぬふむゆるんえけせてねへめゅれょおこそとのほもよろっ",
   "en": "",
-  "translated": "no",
-  "note": "Name-entry kana/kanji palette; replaced by the English keyboard (name_entry.py)."
+  "translated": "keyboard",
+  "note": "Replaced by the English postcard keyboard."
  },
  {
   "id": 15,
   "snes": "05:C0D1",
   "rom": "02C0D1",
   "aliases": "",
-  "box": "dialogue",
-  "max_cols": "23",
+  "box": "postcard entry",
+  "max_cols": "",
   "max_lines": "",
   "jp": "アカサタナハマヤラワイキシチニヒミャリヲウクスツヌフムユルンエケセテネヘメュレョオコソトノホモヨロッ",
   "en": "",
-  "translated": "no",
-  "note": "Name-entry kana/kanji palette; replaced by the English keyboard (name_entry.py)."
+  "translated": "keyboard",
+  "note": "Replaced by the English postcard keyboard."
  },
  {
   "id": 16,
   "snes": "05:C104",
   "rom": "02C104",
   "aliases": "",
-  "box": "dialogue",
-  "max_cols": "23",
+  "box": "postcard entry",
+  "max_cols": "",
   "max_lines": "",
   "jp": "渓清下上流山湖河口家釣竿針餌魚動物池川岸沢滝尾振投大小行場所僕私友達曜日時教勝負恋愛好嫌情欲拝啓敬具",
   "en": "",
-  "translated": "no",
-  "note": "Name-entry kana/kanji palette; replaced by the English keyboard (name_entry.py)."
+  "translated": "keyboard",
+  "note": "Replaced by the English postcard keyboard."
  },
  {
   "id": 17,
@@ -229,7 +229,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "山奥の せせらぎから\n端を発した流れは 渓谷を\n下り しだいに川幅を\n増していく。\nやがて ゆるやかになった\n流れは 数多くの沼や湖\n湿地帯の間を通って\n蛇行しながら流れ下る。\n一方 川の中では数多くの\n種類の魚が 元気よく\n泳ぎ回っている。",
-  "en": "Deep in the mountains,\na stream begins to flow\ndown the gorge, growing\nwider as it goes.\nSlowing, it winds past\nmarshes and many lakes,\nmeandering downstream.\nBeneath the surface,\ncountless kinds of fish\nswim about with vigor.",
+  "en": "High in the mountains,\na stream trickles down\na ravine and widens\ninto a river.\nThe current slows as\nthe river winds past\nlakes and marshes.\nBeneath the surface,\nfish of all kinds dart\nthrough the water.",
   "translated": "yes",
   "note": ""
  },
@@ -242,7 +242,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "ある日のこと\n{CD}の家に 友達の\n三平がやって来て・・・",
-  "en": "One day, Sanpei came\nto see {CD}...",
+  "en": "One day, Sanpei stopped\nby to see {CD}...",
   "translated": "yes",
   "note": ""
  },
@@ -268,7 +268,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "よう 三平!\n釣りのさそいに来たのか?",
-  "en": "{CD}:\nHey, Sanpei!\nYou wanna go fishing?",
+  "en": "{CD}:\nHey, Sanpei!\nWanna go fishing?",
   "translated": "yes",
   "note": ""
  },
@@ -281,7 +281,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "俺らぁこれから ぬし釣り\nの旅に出るんだ。",
-  "en": "Sanpei:\nActually, I'm here\nto say goodbye!\nI'm off on a journey to\ncatch the River King!",
+  "en": "Sanpei:\nI'm off on a trip to\ncatch the River King!",
   "translated": "yes",
   "note": ""
  },
@@ -294,7 +294,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "ぬし釣りの旅?",
-  "en": "{CD}:\nHuh? What's the\nRiver King?",
+  "en": "{CD}:\nA trip to catch\nthe River King?",
   "translated": "yes",
   "note": ""
  },
@@ -307,7 +307,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "川のぬし と呼ばれている\n魚は 強すぎて まだ\n誰も 釣りあげる事が\n出来ないんだ。\n俺らあ これから旅に出て\nきっと 釣り上げて\nくるつもりなんだ だから\nしばらくは会えなくなるな",
-  "en": "Sanpei:\nThere's a fish known\nas the River King,\nthat's so strong that\nnobody has ever managed\nto land it.\nThat just means I'll\nbe the first!\nI just wanted to\ncome by and tell you,\nin case you hear word\nof my success before\nI get back. See ya!",
+  "en": "Sanpei:\nThere's a fish they\ncall the River King.\nIt's so strong that\nnobody's ever landed\nit. But just you wait!\nI'll be the first!\nGuess we won't see\neach other for a while.",
   "translated": "yes",
   "note": ""
  },
@@ -333,7 +333,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "・・・・・ム、ム、ム。",
-  "en": "{CD}:\n.....Mm, mm, mm.",
+  "en": "{CD}:\n.....Grrr...",
   "translated": "yes",
   "note": ""
  },
@@ -359,7 +359,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "話を聞いた {CD}も\n川のぬし を釣りに\n出かけることにしました。",
-  "en": "Hearing this, {CD}\ndecided to go fishing\nfor the River King.",
+  "en": "That settled it.\n{CD} was going\nafter the River King,\ntoo.",
   "translated": "yes",
   "note": ""
  },
@@ -437,7 +437,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "話を読んだ {CD}は\n川のぬし を釣りに\n出かけることにしました。",
-  "en": "Reading this, {CD}\ndecided to go fishing\nfor the River King.",
+  "en": "After reading the tale,\n{CD} set out to\ncatch the River King.",
   "translated": "yes",
   "note": ""
  },
@@ -489,7 +489,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "それ以来 川のぬしを\n釣り上げると なんでも\n願い事が かなうという\n伝説が湖に残っている。",
-  "en": "Since then, the lake\nholds a legend that\nwhoever lands the River\nKing gets any wish\ngranted.",
+  "en": "Since then, folks by\nthe lake have said the\nRiver King will grant\nany wish to whoever\ncatches it.",
   "translated": "yes",
   "note": ""
  },
@@ -502,7 +502,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "ある日のこと\n村の 物知り婆さんが\n遊びにきて・・・",
-  "en": "One day, the village's\nwise old granny came\nto visit...",
+  "en": "One day, the village's\nwise old granny came\nfor a visit...",
   "translated": "yes",
   "note": ""
  },
@@ -515,7 +515,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "わたしが まだ\n九つの時じゃった。\n食べると 病気をしない\n川のぬし と呼ばれる\n魚が おるのじゃが。\n母が その魚を釣ってきて\n食べさせて くれた。\nおかげで この歳まで\n病気一つせなんだ。",
-  "en": "Nana:\nI was only nine years\nold when I came down\nwith an awful illness.\nThey said a fish\ncalled the River King\ncould cure any sickness\nif you eat it.\nMy mother caught one\nand fed it to me.\nThanks to that, I've\nnever been sick since.",
+  "en": "Nana:\nI was just nine years\nold. They say there's\na fish called the\nRiver King. Eat it and\nyou'll never get sick.\nMy mother caught one\nand fed it to me.\nAnd here I am, all\nthese years later.\nI've never been sick\na day since!",
   "translated": "yes",
   "note": ""
  },
@@ -528,7 +528,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "話を聞いた {CD}は\n川のぬし を釣りに\n出かけることにしました。",
-  "en": "Hearing this, {CD}\ndecided to go fishing\nfor the River King.",
+  "en": "That was all {CD}\nneeded to hear. Off\nshe went to catch the\nRiver King!",
   "translated": "yes",
   "note": ""
  },
@@ -567,7 +567,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "おまえの 魚料理は\n天下逸品だからな。\n気を付けて 行って\nこいよ。",
-  "en": "Pa:\nYour fish dishes are\nthe best in the land!\nBe careful out there,\nand come back.",
+  "en": "Pa:\nYour fish dishes are\nthe best in the land!\nTake care out there.\nCome home safe!",
   "translated": "yes",
   "note": ""
  },
@@ -593,7 +593,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "前略\n突然ですが わが村の\n湖に 川のぬしが 現れて\n魚を 食い荒らしたり\n人を 襲ったりして\n大変困っております。\nこの 川のぬしを\n釣り上げられるのは\n日本一の釣り師と言われた\n貴方しか いないのです。\n                    草々",
-  "en": "Dear Sir,\nForgive our abruptness,\nbut a River King has\nappeared at our village\nlake, eating the fish\nand attacking people.\nWe're in great trouble.\nOnly you, said to be\nJapan's best angler,\ncan land this fish.\n        Sincerely,\n        The villagers",
+  "en": "Dear Sir,\nPlease forgive us for\nwriting out of the\nblue. A River King has\nappeared in our lake.\nIt's devouring the fish\nand attacking people!\nOur village is in dire\nneed of help. They say\nyou're Japan's best\nangler. Only you can\nland this fish.\n        Sincerely,\n        The villagers",
   "translated": "yes",
   "note": ""
  },
@@ -606,7 +606,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "手紙を読んだ {CD}は\n川のぬし を釣りに\n出かけることにしました。",
-  "en": "Reading it, {CD}\ndecided to go fishing\nfor the River King.",
+  "en": "After reading the\nletter, {CD} set\nout to catch the\nRiver King.",
   "translated": "yes",
   "note": ""
  },
@@ -671,7 +671,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "ごくろうさまです。",
-  "en": "Pa:\nThanks for the trouble.",
+  "en": "Pa:\nThanks for bringing it.",
   "translated": "yes",
   "note": ""
  },
@@ -681,10 +681,10 @@
   "rom": "02C744",
   "aliases": "",
   "box": "fixed columns",
-  "max_cols": "see note",
+  "max_cols": "16",
   "max_lines": "1",
   "jp": "釣果最長生活利用",
-  "en": "Got BestInfoUse ",
+  "en": "Got BestInfoUses",
   "translated": "yes",
   "note": "Four column headers, each padded to its column width."
  },
@@ -694,12 +694,12 @@
   "rom": "02C755",
   "aliases": "",
   "box": "Fishing Note contents",
-  "max_cols": "48 (8 fixed slots)",
+  "max_cols": "48",
   "max_lines": "1",
   "jp": "釣りノートもくじ渓流山上湖清流湖下流河口",
-  "en": "Fish NotesIndexStreamAlpineCreekLakePlainsCoast",
+  "en": "Fishing NoteListStreamAlpineCreekLakePlainsCoast",
   "translated": "yes",
-  "note": "Eight labels run together; the contents page maps each column. Change only if lengths stay the same."
+  "note": "Eight labels run together; the contents page maps each column. Edit the matching tilemap in content_page.py first."
  },
  {
   "id": 54,
@@ -712,7 +712,7 @@
   "jp": " 渓流",
   "en": "Stream",
   "translated": "yes",
-  "note": ""
+  "note": "Match the area in ID 53, content_page.PARTS and labels.LABELS."
  },
  {
   "id": 55,
@@ -725,7 +725,7 @@
   "jp": "山上湖",
   "en": "Alpine",
   "translated": "yes",
-  "note": ""
+  "note": "Match the area in ID 53, content_page.PARTS and labels.LABELS."
  },
  {
   "id": 56,
@@ -738,7 +738,7 @@
   "jp": " 清流",
   "en": "Creek",
   "translated": "yes",
-  "note": ""
+  "note": "Match the area in ID 53, content_page.PARTS and labels.LABELS."
  },
  {
   "id": 57,
@@ -751,7 +751,7 @@
   "jp": "  湖",
   "en": "Lake",
   "translated": "yes",
-  "note": ""
+  "note": "Match the area in ID 53, content_page.PARTS and labels.LABELS."
  },
  {
   "id": 58,
@@ -764,7 +764,7 @@
   "jp": " 下流",
   "en": "Plains",
   "translated": "yes",
-  "note": ""
+  "note": "Match the area in ID 53, content_page.PARTS and labels.LABELS."
  },
  {
   "id": 59,
@@ -777,7 +777,7 @@
   "jp": " 河口",
   "en": "Coast",
   "translated": "yes",
-  "note": ""
+  "note": "Match the area in ID 53, content_page.PARTS and labels.LABELS."
  },
  {
   "id": 60,
@@ -957,7 +957,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "びくがいっぱいで\n釣りができない。",
-  "en": "Your creel is full,\nso you can't fish.",
+  "en": "Your creel is full.\nYou can't fish now.",
   "translated": "yes",
   "note": ""
  },
@@ -970,7 +970,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "{D8}を\n釣りあげた。\n大きさは {DA}cm。",
-  "en": "You caught\n{D8}!\nSize: {DA}cm.",
+  "en": "You got one!\n{D8}\nLength: {DA} cm",
   "translated": "yes",
   "note": ""
  },
@@ -983,7 +983,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "ハリが盗られてしまった。\n{D8}に\n逃げられた。\n{DA}ポイントの\nダメージを受けた。",
-  "en": "The hook was stolen.\n{D8}\ngot away.\nTook {DA} points\nof damage.",
+  "en": "{D8}\ngot away with your\nhook!\nYou lost {DA} HP.",
   "translated": "yes",
   "note": ""
  },
@@ -1009,7 +1009,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "{D8}に\n逃げられた。\nエサが盗られてしまった。",
-  "en": "{D8}\ngot away.\nThe bait was stolen.",
+  "en": "{D8}\ngot away with the bait!",
   "translated": "yes",
   "note": ""
  },
@@ -1022,7 +1022,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "{D8}の\n若魚を 釣りあげた。\n大きさは {DA}cm。",
-  "en": "You caught a young\n{D8}!\nSize: {DA}cm.",
+  "en": "You caught a young\n{D8}!\nLength: {DA} cm",
   "translated": "yes",
   "note": ""
  },
@@ -1035,7 +1035,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "{D8}は\n元気良く 泳いでいった。",
-  "en": "{D8}\nswam away\nin good health.",
+  "en": "{D8}\nswam off, strong and\nhealthy.",
   "translated": "yes",
   "note": ""
  },
@@ -1048,7 +1048,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "{D8}を\n釣りあげた。\n大きさは {DA}cm。\n{D8}の\n最高記録だ。",
-  "en": "You caught\n{D8}!\nSize: {DA}cm.\nA new personal best\nfor {D8}!",
+  "en": "You got one!\n{D8}\nLength: {DA} cm\nA new record for\n{D8}!",
   "translated": "yes",
   "note": ""
  },
@@ -1074,7 +1074,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "ルアーが盗られた。\n{D8}に\n逃げられた。\n{DA}ポイントの\nダメージを受けた。",
-  "en": "The lure was stolen.\n{D8}\ngot away.\nTook {DA} points\nof damage.",
+  "en": "{D8}\ngot away with your\nlure!\nYou lost {DA} HP.",
   "translated": "yes",
   "note": ""
  },
@@ -1087,7 +1087,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "毛バリが盗られた。\n{D8}に\n逃げられた。\n{DA}ポイントの\nダメージを受けた。",
-  "en": "The fly was stolen.\n{D8}\ngot away.\nTook {DA} points\nof damage.",
+  "en": "{D8}\ngot away with your\nfly!\nYou lost {DA} HP.",
   "translated": "yes",
   "note": ""
  },
@@ -1113,7 +1113,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "{D8}を 釣りあげた。\n経験値 {DA} 獲得。",
-  "en": "Caught\n{D8}!\nGot {DA} EXP.",
+  "en": "You got one!\n{D8}\nEarned {DA} EXP.",
   "translated": "yes",
   "note": ""
  },
@@ -1126,7 +1126,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "{D8}を 釣りあげた。\n経験値 {DA} 獲得。\n最大体力が 一つふえて\n{D4}になった。",
-  "en": "Caught\n{D8}!\nGot {DA} EXP.\nMax HP went up by one\nto {D4}.",
+  "en": "You got one!\n{D8}\nEarned {DA} EXP.\nMax HP rose by one\nto {D4}.",
   "translated": "yes",
   "note": ""
  },
@@ -1139,7 +1139,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "おとりアユが\n死んでしまった。",
-  "en": "The decoy sweetfish\nhas died.",
+  "en": "Your decoy Ayu died.",
   "translated": "yes",
   "note": ""
  },
@@ -1152,7 +1152,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "おとりアユに\n逃げられた。\n{DA}ポイントの\nダメージを受けた。",
-  "en": "The decoy sweetfish\ngot away.\nTook {DA} points\nof damage.",
+  "en": "Your decoy Ayu got\naway!\nYou lost {DA} HP.",
   "translated": "yes",
   "note": ""
  },
@@ -1204,7 +1204,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "エサを{CE}\nにした。",
-  "en": "Bait: {CE}.",
+  "en": "Bait changed to\n{CE}.",
   "translated": "yes",
   "note": ""
  },
@@ -1217,7 +1217,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "{CE}は、\nついている。",
-  "en": "{CE}\nis attached.",
+  "en": "{CE}\nis already attached.",
   "translated": "yes",
   "note": ""
  },
@@ -1230,7 +1230,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "針が無いので、エサを\nつけられない。",
-  "en": "No hook, so the bait\ncan't be attached.",
+  "en": "You'll need a hook\nto attach the bait.",
   "translated": "yes",
   "note": ""
  },
@@ -1334,7 +1334,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "アユはハナカンを使って\nつけてください。",
-  "en": "Use a nose ring to\nattach the sweetfish.",
+  "en": "Use a nose ring to\nattach the Ayu.",
   "translated": "yes",
   "note": ""
  },
@@ -1360,7 +1360,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "釣ったアユを おとりアユ\nにした。",
-  "en": "The sweetfish you\ncaught is now a\ndecoy sweetfish.",
+  "en": "The Ayu you caught is\nnow your decoy.",
   "translated": "yes",
   "note": ""
  },
@@ -1594,7 +1594,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "ウキづりを\nすることにした。",
-  "en": "You decided to go\nfloat fishing.",
+  "en": "You chose float\nfishing.",
   "translated": "yes",
   "note": ""
  },
@@ -1607,7 +1607,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "投げづりを\nすることにした。",
-  "en": "You decided to go\ncast fishing.",
+  "en": "You chose casting.",
   "translated": "yes",
   "note": ""
  },
@@ -1620,7 +1620,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "ルアーづりを\nすることにした。",
-  "en": "You decided to go\nlure fishing.",
+  "en": "You chose lure\nfishing.",
   "translated": "yes",
   "note": ""
  },
@@ -1633,7 +1633,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "毛バリつりを\nすることにした。",
-  "en": "You decided to go\nfly fishing.",
+  "en": "You chose fly fishing.",
   "translated": "yes",
   "note": ""
  },
@@ -1659,7 +1659,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "さっき まいたのでまだ\nまく必要がありません。",
-  "en": "You just scattered\nsome chum, no need yet.",
+  "en": "You just scattered\nchum. Give it a while.",
   "translated": "yes",
   "note": ""
  },
@@ -1698,7 +1698,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "投げづりでは、\nつかえません。",
-  "en": "Can't be used when\ncast fishing.",
+  "en": "You can't use that\nwhile casting.",
   "translated": "yes",
   "note": ""
  },
@@ -1711,7 +1711,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "アユの友づりでは、\nつかえません。",
-  "en": "Can't be used for\ndecoy fishing.",
+  "en": "You can't use that\nfor decoy fishing.",
   "translated": "yes",
   "note": ""
  },
@@ -1720,104 +1720,104 @@
   "snes": "05:CC6A",
   "rom": "02CC6A",
   "aliases": "",
-  "box": "dialogue",
-  "max_cols": "23",
+  "box": "insert only",
+  "max_cols": "",
   "max_lines": "",
   "jp": "{CE}",
   "en": "",
-  "translated": "no",
-  "note": "Contains only an insert code; nothing to translate."
+  "translated": "code",
+  "note": "Bare substitution. No literal characters."
  },
  {
   "id": 137,
   "snes": "05:CC6C",
   "rom": "02CC6C",
   "aliases": "",
-  "box": "dialogue",
-  "max_cols": "23",
+  "box": "insert only",
+  "max_cols": "",
   "max_lines": "",
   "jp": "{CF}",
   "en": "",
-  "translated": "no",
-  "note": "Contains only an insert code; nothing to translate."
+  "translated": "code",
+  "note": "Bare substitution. No literal characters."
  },
  {
   "id": 138,
   "snes": "05:CC6E",
   "rom": "02CC6E",
   "aliases": "",
-  "box": "dialogue",
-  "max_cols": "23",
+  "box": "insert only",
+  "max_cols": "",
   "max_lines": "",
   "jp": "{D0}",
   "en": "",
-  "translated": "no",
-  "note": "Contains only an insert code; nothing to translate."
+  "translated": "code",
+  "note": "Bare substitution. No literal characters."
  },
  {
   "id": 139,
   "snes": "05:CC70",
   "rom": "02CC70",
   "aliases": "",
-  "box": "dialogue",
-  "max_cols": "23",
+  "box": "insert only",
+  "max_cols": "",
   "max_lines": "",
   "jp": "{D1}",
   "en": "",
-  "translated": "no",
-  "note": "Contains only an insert code; nothing to translate."
+  "translated": "code",
+  "note": "Bare substitution. No literal characters."
  },
  {
   "id": 140,
   "snes": "05:CC72",
   "rom": "02CC72",
   "aliases": "",
-  "box": "dialogue",
-  "max_cols": "23",
+  "box": "insert only",
+  "max_cols": "",
   "max_lines": "",
   "jp": "{D2}",
   "en": "",
-  "translated": "no",
-  "note": "Contains only an insert code; nothing to translate."
+  "translated": "code",
+  "note": "Bare substitution. No literal characters."
  },
  {
   "id": 141,
   "snes": "05:CC74",
   "rom": "02CC74",
   "aliases": "",
-  "box": "dialogue",
-  "max_cols": "23",
+  "box": "insert only",
+  "max_cols": "",
   "max_lines": "",
   "jp": "{D3}",
   "en": "",
-  "translated": "no",
-  "note": "Contains only an insert code; nothing to translate."
+  "translated": "code",
+  "note": "Bare substitution. No literal characters."
  },
  {
   "id": 142,
   "snes": "05:CC76",
   "rom": "02CC76",
   "aliases": "143",
-  "box": "dialogue",
-  "max_cols": "23",
+  "box": "insert only",
+  "max_cols": "",
   "max_lines": "",
   "jp": "{D5}",
   "en": "",
-  "translated": "no",
-  "note": "Contains only an insert code; nothing to translate."
+  "translated": "code",
+  "note": "Bare substitution. No literal characters."
  },
  {
   "id": 144,
   "snes": "05:CC78",
   "rom": "02CC78",
   "aliases": "",
-  "box": "dialogue",
-  "max_cols": "23",
+  "box": "insert only",
+  "max_cols": "",
   "max_lines": "",
   "jp": "{D8}",
   "en": "",
-  "translated": "no",
-  "note": "Contains only an insert code; nothing to translate."
+  "translated": "code",
+  "note": "Bare substitution. No literal characters."
  },
  {
   "id": 145,
@@ -1828,7 +1828,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "{D5}を食べた。",
-  "en": "Ate {D5}.",
+  "en": "You ate the\n{D5}.",
   "translated": "yes",
   "note": ""
  },
@@ -1854,7 +1854,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "最大体力まで\nあと {DA}です。",
-  "en": "{DA} more until\nmax HP.",
+  "en": "{DA} HP short of\na full recovery.",
   "translated": "yes",
   "note": ""
  },
@@ -1893,7 +1893,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "{D8}を\n焼いてたべた。",
-  "en": "Grilled and ate\n{D8}.",
+  "en": "You grilled and ate the\n{D8}.",
   "translated": "yes",
   "note": ""
  },
@@ -1919,7 +1919,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "{D8}の毒で\n力つきてしまった。",
-  "en": "The poison of\n{D8}\nexhausted you.",
+  "en": "The poison in the\n{D8}\nknocked you out.",
   "translated": "yes",
   "note": ""
  },
@@ -1945,7 +1945,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "きのこを たべた。\n・・・・\nきのこの毒で\n力つきてしまった。",
-  "en": "Ate a mushroom.\n....\nThe mushroom's poison\nexhausted you.",
+  "en": "You ate a mushroom.\n...\nThe poison knocked\nyou out.",
   "translated": "yes",
   "note": ""
  },
@@ -1958,7 +1958,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "{D6}は\nここでは使えない。",
-  "en": "{D6} can't\nbe used here.",
+  "en": "{D6}\ncan't be used here.",
   "translated": "yes",
   "note": ""
  },
@@ -1984,7 +1984,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "{D6}を水に浮かべた。",
-  "en": "Put {D6}\non the water.",
+  "en": "You launched the\n{D6}.",
   "translated": "yes",
   "note": ""
  },
@@ -1997,7 +1997,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "{D6}は今使っている。",
-  "en": "{D6} is in use.",
+  "en": "{D6}\nis already in use.",
   "translated": "yes",
   "note": ""
  },
@@ -2010,7 +2010,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "{CE}を\n{DA}匹見つけた。",
-  "en": "Found {DA}\n{CE}.",
+  "en": "Found bait!\n{CE} x{DA}",
   "translated": "yes",
   "note": ""
  },
@@ -2023,7 +2023,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "{CE}を\n{DA}コ見つけた。",
-  "en": "Found {DA}\n{CE}.",
+  "en": "Found bait!\n{CE} x{DA}",
   "translated": "yes",
   "note": ""
  },
@@ -2036,7 +2036,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "何も見つからない。",
-  "en": "Nothing was found.",
+  "en": "You found nothing.",
   "translated": "yes",
   "note": ""
  },
@@ -2049,7 +2049,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "磁石の針が {D7}を指した。\n現在地は {DA}の{D4}だ。",
-  "en": "The compass needle\npoints {D7}.\nAt {DA}, {D4}.",
+  "en": "The compass points\n{D7}.\nHere: {DA}, {D4}.",
   "translated": "yes",
   "note": ""
  },
@@ -2088,7 +2088,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "現在地は {DA}の{D4}だ。",
-  "en": "At {DA}, {D4}.",
+  "en": "Here: {DA}, {D4}.",
   "translated": "yes",
   "note": ""
  },
@@ -2166,7 +2166,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "{CE}を見つけたが\nこれ以上 持てません。",
-  "en": "Found {CE}, but\nyou can't carry more.",
+  "en": "You found some bait,\nbut can't carry more\n{CE}.",
   "translated": "yes",
   "note": ""
  },
@@ -2179,7 +2179,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "金アミは、浅瀬で\n虫取りに使います。",
-  "en": "The gold net is for\ncatching bugs\nin the shallows.",
+  "en": "Use the wire net to\ncatch bugs in shallow\nwater.",
   "translated": "yes",
   "note": ""
  },
@@ -2374,7 +2374,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "お泊まりには お金を\n{DA}円 いただきますが",
-  "en": "Inn Keeper:\nA night's stay will\ncost {DA} yen.",
+  "en": "Innkeeper:\nA night's stay will\ncost {DA} yen.",
   "translated": "yes",
   "note": ""
  },
@@ -2387,7 +2387,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "どうぞ ごゆっくり。",
-  "en": "Please, take your time.",
+  "en": "Make yourself at home.",
   "translated": "yes",
   "note": ""
  },
@@ -2413,7 +2413,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "この度は ありがとう\nございました。",
-  "en": "Thank you very\nmuch for coming.",
+  "en": "Thank you for staying\nwith us!",
   "translated": "yes",
   "note": ""
  },
@@ -2426,7 +2426,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "お金がないのか!\nしょうがないねえ!",
-  "en": "No money?\nThat can't be helped!",
+  "en": "Short on cash? Just\npay what you can.",
   "translated": "yes",
   "note": ""
  },
@@ -2439,7 +2439,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "釣れてるわね!\n大会の結果が楽しみね。",
-  "en": "You've caught some!\nCan't wait for results.",
+  "en": "Nice catch! I can't\nwait to see how you\nplace.",
   "translated": "yes",
   "note": ""
  },
@@ -2478,7 +2478,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "お客さん、朝ですよ。\n起きてください。",
-  "en": "Inn Keeper:\nExcuse me, it's\nmorning. Wake up.",
+  "en": "Innkeeper:\nMorning! Time to\nwake up.",
   "translated": "yes",
   "note": ""
  },
@@ -2491,7 +2491,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "いらっしゃいませ!\n何を、お探しですか?",
-  "en": "Shop Keeper:\nWelcome!\nWhat are you after?",
+  "en": "Shopkeeper:\nWelcome!\nWhat are you after?",
   "translated": "yes",
   "note": ""
  },
@@ -2608,7 +2608,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "お金が 足らないけれど。",
-  "en": "You don't have enough\nmoney, though.",
+  "en": "You don't have enough\nmoney.",
   "translated": "yes",
   "note": ""
  },
@@ -2673,7 +2673,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "{D1}は9本以上\n持てません。",
-  "en": "You can't carry more\nthan 9 of\n{D1}.",
+  "en": "You can only carry 9.\n{D1}\nwon't fit.",
   "translated": "yes",
   "note": ""
  },
@@ -2725,7 +2725,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "{CE}は9個以上\n持てません。",
-  "en": "You can't carry more\nthan 9 of {CE}.",
+  "en": "You can only carry 9.\n{CE}\nwon't fit.",
   "translated": "yes",
   "note": ""
  },
@@ -2764,7 +2764,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "大切に使ってよ。",
-  "en": "Take good care of it.",
+  "en": "Treat it right, OK?",
   "translated": "yes",
   "note": ""
  },
@@ -2777,7 +2777,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "大切に使ってね。",
-  "en": "Take good care of it.",
+  "en": "Please look after it!",
   "translated": "yes",
   "note": ""
  },
@@ -2803,7 +2803,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "大切に使うんだぞ。",
-  "en": "Take good care of it.",
+  "en": "Look after it, y'hear?",
   "translated": "yes",
   "note": ""
  },
@@ -2933,7 +2933,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "釣れているじゃないか!\nびくの中の 魚全部で",
-  "en": "You've got some fish!\nAll the fish in your",
+  "en": "That's a fine catch!\nFor the whole creel,",
   "translated": "yes",
   "note": ""
  },
@@ -2946,7 +2946,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "{DA}円 になるけど\n売ってくれるかい?",
-  "en": "creel come to {DA}\nyen.\nWill you sell them?",
+  "en": "I'll pay {DA} yen.\nDo we have a deal?",
   "translated": "yes",
   "note": ""
  },
@@ -3063,7 +3063,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "  力一杯ぶんなぐった!",
-  "en": "  Punched with all\n  your might!",
+  "en": "  You threw a punch\n  with all your might!",
   "translated": "yes",
   "note": ""
  },
@@ -3076,7 +3076,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "  必死に 逃げた!",
-  "en": "  Desperately fled!",
+  "en": "  You ran for it!",
   "translated": "yes",
   "note": ""
  },
@@ -3102,7 +3102,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "{D9}の攻撃!",
-  "en": "{D9} attacks!",
+  "en": "{D9}\nattacks!",
   "translated": "yes",
   "note": ""
  },
@@ -3115,7 +3115,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "{D9}を 倒した。",
-  "en": "Defeated {D9}.",
+  "en": "You defeated\n{D9}!",
   "translated": "yes",
   "note": ""
  },
@@ -3141,7 +3141,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "{D9}は\n追って来なかった。",
-  "en": "{D9} did\nnot follow you.",
+  "en": "{D9}\ndidn't chase you.",
   "translated": "yes",
   "note": ""
  },
@@ -3167,7 +3167,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "{DA}ポイントの\nダメージを受けた。",
-  "en": "Took {DA} points\nof damage.",
+  "en": "You lost {DA} HP.",
   "translated": "yes",
   "note": ""
  },
@@ -3180,7 +3180,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "{DA}ポイントの\nダメージを与えた。",
-  "en": "Dealt {DA} points\nof damage.",
+  "en": "You hit for {DA} HP.",
   "translated": "yes",
   "note": ""
  },
@@ -3193,7 +3193,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "最大体力が 一つふえて\n{DA}になった。",
-  "en": "Max HP went up by one\nto {DA}.",
+  "en": "Max HP rose by one\nto {DA}.",
   "translated": "yes",
   "note": ""
  },
@@ -3284,7 +3284,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "{D5}を あげた。",
-  "en": "Gave {D5}.",
+  "en": "You gave it the\n{D5}.",
   "translated": "yes",
   "note": ""
  },
@@ -3297,7 +3297,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "{D9}は 歓んで\n口にくわえて\n行ってしまった。\n{DA}ポイント\nなかよしに なった。",
-  "en": "{D9} gladly\ntook it in its mouth\nand left.\nGained {DA} points of\nfriendship.",
+  "en": "{D9} gladly\ntook the food and left.\nFriendship rose\nby {DA}.",
   "translated": "yes",
   "note": ""
  },
@@ -3310,7 +3310,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "{D9}は\n{D5}を 食べた。\n{DA}ポイント\nなかよしに なった。",
-  "en": "{D9}\nate {D5}.\nGained {DA} points of\nfriendship.",
+  "en": "{D9}\nate the {D5}.\nFriendship rose\nby {DA}.",
   "translated": "yes",
   "note": ""
  },
@@ -3362,7 +3362,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "{D9}は 歓んで\n口にくわえて\n行ってしまった。\n大のなかよしに なった。",
-  "en": "{D9} gladly\ntook it in its mouth\nand left.\nBecame best friends.",
+  "en": "{D9} gladly\ntook the food and left.\nYou're best friends!",
   "translated": "yes",
   "note": ""
  },
@@ -3375,7 +3375,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "{D9}は\n{D5}を 食べた。\n大のなかよしに なった。",
-  "en": "{D9}\nate {D5}.\nBecame best friends.",
+  "en": "{D9}\nate the {D5}.\nYou're best friends!",
   "translated": "yes",
   "note": ""
  },
@@ -3388,7 +3388,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "{D9}は\nかわいい目で 見ている。",
-  "en": "{D9}\nis watching with\ncute eyes.",
+  "en": "{D9}\nis looking at you with\nbig, pleading eyes.",
   "translated": "yes",
   "note": ""
  },
@@ -3401,7 +3401,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "{D9}は\n{D5}を 食べると\n突然 ばったり\n倒れてしまった。",
-  "en": "{D9}\nate {D5} and\nsuddenly collapsed.",
+  "en": "{D9}\nate the {D5}\nand suddenly collapsed.",
   "translated": "yes",
   "note": ""
  },
@@ -3414,7 +3414,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "{D8}5尾の\n体長の合計を競う\n大会です。\n参加料{DA}円です。\n優勝賞金は 1000円\n計量した魚は放流します。\nがんばって 釣ってきて\nください。",
-  "en": "This is a contest\nto see who can land\nthe greatest combined\nlength of 5\n{D8}.\nEntry fee: {DA} yen.\nFirst prize: 1000 yen.\nMeasured fish are\nreleased. Do your best,\nand happy fishing!",
+  "en": "We add up the lengths\nof your five longest\n{D8}.\nIf you have fewer,\nwe count what you have.\nEntry fee: {DA} yen.\nFirst prize: 1000 yen.\nWe release the fish we\nmeasure. Good luck!",
   "translated": "yes",
   "note": ""
  },
@@ -3440,7 +3440,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "{DA}尾で{D4}cmです。",
-  "en": "{DA} fish, {D4}cm.",
+  "en": "{DA} fish, {D4} cm.",
   "translated": "yes",
   "note": ""
  },
@@ -3466,7 +3466,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "前回の記録のほうが\nよいので登録しません。\nまた がんばって下さい。",
-  "en": "Your previous record\nis better, so it\nwon't be registered.\nTry again!",
+  "en": "Your old record still\nstands. Better luck\nnext time!",
   "translated": "yes",
   "note": ""
  },
@@ -3479,7 +3479,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "お金がないのか!\nしょうがねえなあ!",
-  "en": "No money?\nThat can't be helped!",
+  "en": "Short on cash? Hand\nover what you've got!",
   "translated": "yes",
   "note": ""
  },
@@ -3505,7 +3505,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "おめでとうございます。\n賞金として 1000円\nが贈られます。",
-  "en": "Congratulations!\nYou win 1000 yen\nin prize money.",
+  "en": "Congratulations!\nYou won 1000 yen!",
   "translated": "yes",
   "note": ""
  },
@@ -3515,7 +3515,7 @@
   "rom": "02D5BF",
   "aliases": "",
   "box": "fixed columns",
-  "max_cols": "see note",
+  "max_cols": "12",
   "max_lines": "1",
   "jp": "順位名前記録",
   "en": "RankNameBest",
@@ -3527,78 +3527,78 @@
   "snes": "05:D5CC",
   "rom": "02D5CC",
   "aliases": "",
-  "box": "dialogue",
-  "max_cols": "23",
-  "max_lines": "",
+  "box": "record heading",
+  "max_cols": "30",
+  "max_lines": "1",
   "jp": "  イワナの記録",
   "en": "Char Records",
   "translated": "yes",
-  "note": ""
+  "note": "One line. Must fit 176 pixels at build time."
  },
  {
   "id": 283,
   "snes": "05:D5D7",
   "rom": "02D5D7",
   "aliases": "",
-  "box": "dialogue",
-  "max_cols": "23",
-  "max_lines": "",
+  "box": "record heading",
+  "max_cols": "30",
+  "max_lines": "1",
   "jp": "ブラックバス大会",
-  "en": "Bass Contest",
+  "en": "Black Bass Contest",
   "translated": "yes",
-  "note": ""
+  "note": "One line. Must fit 176 pixels at build time."
  },
  {
   "id": 284,
   "snes": "05:D5E2",
   "rom": "02D5E2",
   "aliases": "",
-  "box": "dialogue",
-  "max_cols": "23",
-  "max_lines": "",
+  "box": "record heading",
+  "max_cols": "30",
+  "max_lines": "1",
   "jp": " アユ釣りの記録",
-  "en": "Sweetfish Records",
+  "en": "Ayu Records",
   "translated": "yes",
-  "note": ""
+  "note": "One line. Must fit 176 pixels at build time."
  },
  {
   "id": 285,
   "snes": "05:D5EE",
   "rom": "02D5EE",
   "aliases": "",
-  "box": "dialogue",
-  "max_cols": "23",
-  "max_lines": "",
+  "box": "record heading",
+  "max_cols": "30",
+  "max_lines": "1",
   "jp": "  ヘラブナ大会",
-  "en": "W.Crucian Contest",
+  "en": "White Crucian Carp Contest",
   "translated": "yes",
-  "note": ""
+  "note": "One line. Must fit 176 pixels at build time."
  },
  {
   "id": 286,
   "snes": "05:D5F9",
   "rom": "02D5F9",
   "aliases": "",
-  "box": "dialogue",
-  "max_cols": "23",
-  "max_lines": "",
+  "box": "record heading",
+  "max_cols": "30",
+  "max_lines": "1",
   "jp": " ドジョウの記録",
   "en": "Loach Records",
   "translated": "yes",
-  "note": ""
+  "note": "One line. Must fit 176 pixels at build time."
  },
  {
   "id": 287,
   "snes": "05:D604",
   "rom": "02D604",
   "aliases": "",
-  "box": "dialogue",
-  "max_cols": "23",
-  "max_lines": "",
+  "box": "record heading",
+  "max_cols": "30",
+  "max_lines": "1",
   "jp": "   スズキ大会",
-  "en": "Seabass Contest",
+  "en": "Sea Bass Contest",
   "translated": "yes",
-  "note": ""
+  "note": "One line. Must fit 176 pixels at build time."
  },
  {
   "id": 288,
@@ -3622,7 +3622,7 @@
   "max_cols": "32",
   "max_lines": "",
   "jp": "誰に絵はがきを送りますか?",
-  "en": "Send a postcard to whom?",
+  "en": "Who gets the postcard?",
   "translated": "yes",
   "note": ""
  },
@@ -3631,78 +3631,78 @@
   "snes": "05:D638",
   "rom": "02D638",
   "aliases": "",
-  "box": "dialogue",
-  "max_cols": "23",
-  "max_lines": "",
+  "box": "postal address",
+  "max_cols": "13 / 16",
+  "max_lines": "2",
   "jp": "岩魚沢  魚止め村",
-  "en": "Fishstop Village",
+  "en": "Char Creek\nFishstop Village",
   "translated": "yes",
-  "note": ""
+  "note": "Address. Region above (max 13), town below (max 16)."
  },
  {
   "id": 291,
   "snes": "05:D648",
   "rom": "02D648",
   "aliases": "",
-  "box": "dialogue",
-  "max_cols": "23",
-  "max_lines": "",
+  "box": "postal address",
+  "max_cols": "13 / 16",
+  "max_lines": "2",
   "jp": "山奥湖  六つ墓村",
-  "en": "Sixgrave Village",
+  "en": "Mountain Lake\nSixgrave Village",
   "translated": "yes",
-  "note": ""
+  "note": "Address. Region above (max 13), town below (max 16)."
  },
  {
   "id": 292,
   "snes": "05:D658",
   "rom": "02D658",
   "aliases": "",
-  "box": "dialogue",
-  "max_cols": "23",
-  "max_lines": "",
+  "box": "postal address",
+  "max_cols": "13 / 16",
+  "max_lines": "2",
   "jp": "清瀬川  鮎の里",
-  "en": "Sweetfish Hamlet",
+  "en": "Kiyose River\nAyu Hamlet",
   "translated": "yes",
-  "note": ""
+  "note": "Address. Region above (max 13), town below (max 16)."
  },
  {
   "id": 293,
   "snes": "05:D666",
   "rom": "02D666",
   "aliases": "",
-  "box": "dialogue",
-  "max_cols": "23",
-  "max_lines": "",
+  "box": "postal address",
+  "max_cols": "13 / 16",
+  "max_lines": "2",
   "jp": "芦の湖  鯉の町",
-  "en": "Carp Town",
+  "en": "Lake Ashi\nCarp Town",
   "translated": "yes",
-  "note": ""
+  "note": "Address. Region above (max 13), town below (max 16)."
  },
  {
   "id": 294,
   "snes": "05:D673",
   "rom": "02D673",
   "aliases": "",
-  "box": "dialogue",
-  "max_cols": "23",
-  "max_lines": "",
+  "box": "postal address",
+  "max_cols": "13 / 16",
+  "max_lines": "2",
   "jp": "大蓮沼  田の村",
-  "en": "Paddy Village",
+  "en": "Big Lotus Bog\nPaddy Village",
   "translated": "yes",
-  "note": ""
+  "note": "Address. Region above (max 13), town below (max 16)."
  },
  {
   "id": 295,
   "snes": "05:D681",
   "rom": "02D681",
   "aliases": "",
-  "box": "dialogue",
-  "max_cols": "23",
-  "max_lines": "",
+  "box": "postal address",
+  "max_cols": "13 / 16",
+  "max_lines": "2",
   "jp": "海の口  愛の浜",
-  "en": "Love Beach",
+  "en": "Sea Inlet\nLove Beach",
   "translated": "yes",
-  "note": ""
+  "note": "Address. Region above (max 13), town below (max 16)."
  },
  {
   "id": 296,
@@ -3722,9 +3722,9 @@
   "snes": "05:D69E",
   "rom": "02D69E",
   "aliases": "",
-  "box": "wide window",
-  "max_cols": "32",
-  "max_lines": "",
+  "box": "fixed columns",
+  "max_cols": "28",
+  "max_lines": "1",
   "jp": "投函しますか?  はい  いいえ",
   "en": "Mail it?        Yes   No    ",
   "translated": "yes",
@@ -3749,7 +3749,7 @@
   "rom": "02D6C1",
   "aliases": "",
   "box": "fixed columns",
-  "max_cols": "see note",
+  "max_cols": "3",
   "max_lines": "1",
   "jp": "?!",
   "en": "? !",
@@ -3856,7 +3856,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "宝箱を 開けた。\n{D6}が 入っていた。",
-  "en": "Opened the chest.\nFound {D6}.",
+  "en": "Opened the chest.\nFound\n{D6}.",
   "translated": "yes",
   "note": ""
  },
@@ -3908,7 +3908,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "{D5}を\nお供えしました。",
-  "en": "Offered {D5}.",
+  "en": "You offered the\n{D5}.",
   "translated": "yes",
   "note": ""
  },
@@ -3947,7 +3947,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "ボタンを押して下さい。\n全体を初期化して\nゲームをはじめます。",
-  "en": "Press a button.\nEverything will be\nreset and the game\nwill start.",
+  "en": "Press a button to\nerase all save data\nand start over.",
   "translated": "yes",
   "note": ""
  },
@@ -3960,7 +3960,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "やったーっ! ついに\nぬしの{D8}を\n釣り上げた。\n大きさは {DA}cm。\nでも! {D8}の成魚は\n珍しい魚です。\n釣り上げずに\n逃がしてあげて下さい。",
-  "en": "Hooray! You finally\ncaught the River King\n{D8}!\nSize: {DA}cm.\nBut! Adult\n{D8}\nare rare fish.\nPlease let it go\ninstead of keeping it.",
+  "en": "You landed the\nRiver King!\n{D8}\nLength: {DA} cm\nA fully grown\n{D8}\nis a rare sight.\nPlease let it go.",
   "translated": "yes",
   "note": ""
  },
@@ -3973,7 +3973,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "やったーっ! ついに\n白いタナゴを 釣り上げた。\n大きさは {DA}cm。\nさあ! 願い事を\n唱えましょう。\n・・・・・・・・\n・・・・・・\n願いが かなう\nといいですね。\n白いタナゴは\n釣り上げずに\n逃がしてあげて下さい。",
-  "en": "Hooray! You finally\ncaught the white\nbitterling!\nSize: {DA}cm.\nNow! Make your wish.\n........\n......\nI hope it comes true.\nPlease let the white\nbitterling go free.",
+  "en": "You caught the white\nbitterling!\nLength: {DA} cm\nNow make a wish!\n........\n......\nI hope it comes true.\nPlease let the white\nbitterling go free.",
   "translated": "yes",
   "note": ""
  },
@@ -3986,7 +3986,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "やったーっ! ついに\n金色のコイを 釣り上げた。\n大きさは {DA}cm。\nさあ! すぐに家へ帰って\n家族に 金色のコイを\n食べさせてあげて下さい。",
-  "en": "Hooray! You finally\ncaught the golden carp!\nSize: {DA}cm.\nNow! Hurry home and\nfeed the golden carp\nto your family.",
+  "en": "You caught the golden\ncarp!\nLength: {DA} cm\nHurry home and cook it\nfor your family!",
   "translated": "yes",
   "note": ""
  },
@@ -3999,7 +3999,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "やったーっ! ついに\n大ナマズを 釣り上げた。\n大きさは {DA}cm。\nさあ! これで村人も\n安心です。",
-  "en": "Hooray! You finally\ncaught the big catfish!\nSize: {DA}cm.\nNow the villagers can\nrest easy.",
+  "en": "You caught the giant\ncatfish!\nLength: {DA} cm\nNow the villagers can\nrest easy.",
   "translated": "yes",
   "note": ""
  },
@@ -4012,7 +4012,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "やったーっ! ついに\n{D8}を釣り上げた。\n大きさは {DA}cm。\nさあ! 村に戻って\nやぶ医者に 食べさせて\nあげましょう。",
-  "en": "Hooray! You finally\ncaught\n{D8}!\nSize: {DA}cm.\nNow! Return to the\nvillage and feed it to\nthe quack doctor.",
+  "en": "You finally caught the\n{D8}!\nLength: {DA} cm\nHurry back to the\nvillage and feed it\nto the quack doctor.",
   "translated": "yes",
   "note": ""
  },
@@ -4025,7 +4025,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "この井戸の中に アマゴを\n入れとったが いなくなっ\nてしもうてのう!\nお願いじゃが 釣ってきて\nもらえんじゃろうか?",
-  "en": "I kept redspot trout in\nthis well, but they've\nall disappeared! Could\nyou catch me some?",
+  "en": "All the red-spotted\ntrout I kept in this\nwell have vanished!\nCould you catch one\nfor me?",
   "translated": "yes",
   "note": ""
  },
@@ -4038,7 +4038,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "おおっ! アマゴじゃな。\nもらって いいのか。\nお礼に わしの金アミを\n差しあげよう。",
-  "en": "Oh! A redspot trout!\nIs it really for me?\nAs thanks, take my\ngold net.",
+  "en": "A red-spotted trout!\nIs it really for me?\nHere, take my wire net\nas a thank-you.",
   "translated": "yes",
   "note": ""
  },
@@ -4051,7 +4051,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "あんたのおかげで 毎日\nアマゴの姿を見られるよ。",
-  "en": "Thanks to you, I can\nsee redspot trout\nevery day.",
+  "en": "Thanks to you, I get\nto see a red-spotted\ntrout every day.",
   "translated": "yes",
   "note": ""
  },
@@ -4064,7 +4064,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "金アミを使って、\n川の浅瀬のゴミをすくえば\nエサなんか いくらでも\nめっかるぞ。",
-  "en": "Use the gold net to\nscoop trash in shallow\nwater and you'll find\nplenty of bait.",
+  "en": "Scoop up the debris in\nthe shallows with your\nwire net. You'll find\nall the bait you need!",
   "translated": "yes",
   "note": ""
  },
@@ -4103,7 +4103,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "あー忙しか 忙しか。\n魚が 釣れない時には\n魚の集まる ポイントを\n見つけろよ。\nエサも よく選ぶんだぞ。",
-  "en": "Ah, so busy, so busy.\nWhen the fish aren't\nbiting, find a spot\nwhere they gather.\nAnd choose bait well.",
+  "en": "Busy, busy, busy!\nNo bites? Look for a\nspot where the fish\ngather, and choose\nyour bait with care.",
   "translated": "yes",
   "note": ""
  },
@@ -4116,7 +4116,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "ウキが ピクピク動いても\nエサが合ってないと 魚は\n絶対に食べないからね。",
-  "en": "Even if the float\ntwitches, fish never\neat bait that doesn't\nsuit them.",
+  "en": "The float may twitch,\nbut a fish won't bite\nif you use the wrong\nbait.",
   "translated": "yes",
   "note": ""
  },
@@ -4129,7 +4129,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "私が この村の医者だが。\nここの村人は 健康で\n病気をしないから 毎日\n釣りをしているんだ。",
-  "en": "I'm this village's\ndoctor. The villagers\nare so healthy they\njust fish every day.",
+  "en": "I'm the village doctor.\nEveryone here is so\nhealthy that I get to\ngo fishing every day!",
   "translated": "yes",
   "note": ""
  },
@@ -4142,7 +4142,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "洞穴は、下流の村への\n近道だから じょうずに\n利用してね。\n磁石があれば、洞穴の方角\nが分かるよ。",
-  "en": "The cave is a shortcut\nto the downstream\nvillage, so use it\nwell. With a compass,\nyou'll know which way\nthe cave runs.",
+  "en": "The cave is a shortcut\nto the next village\ndownstream. A compass\nwill point the way to\nthe cave.",
   "translated": "yes",
   "note": ""
  },
@@ -4168,7 +4168,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "若魚を釣りあげた時は\n逃がさないかんぞ",
-  "en": "If you catch a young\nfish, let it go.",
+  "en": "If you catch a young\nfish, hold Down to\nlet it go.",
   "translated": "yes",
   "note": ""
  },
@@ -4233,7 +4233,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "タライ作りの じいとは\nわしのことじゃ!\nじつは ハリヨの魚拓を\n作りたいが 釣って来て\nもらえんじゃろうか?",
-  "en": "I'm the old man who\nmakes washtubs!\nI want a fish print of\na stickleback. Can you\ngo catch one for me?",
+  "en": "I'm the old fellow who\nmakes washtubs! I'd\nlove to make a print\nof a threespine\nstickleback. Could you\ncatch one for me?",
   "translated": "yes",
   "note": ""
  },
@@ -4246,7 +4246,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "おうっ! やりおったな。\nわしにも釣れんかった魚を\nとうとう 釣りあげたか!\nわしが たんねんに作った\nタライじゃが持っていけ。",
-  "en": "Oh! You did it! You\nfinally caught a fish\neven I couldn't!\nTake the washtub I\ncarefully made.",
+  "en": "You caught one! Even I\ncouldn't do that!\nHere, I made this\nwashtub with my own\ntwo hands. It's yours.",
   "translated": "yes",
   "note": ""
  },
@@ -4259,7 +4259,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "タライに 乗っているか!",
-  "en": "Riding the washtub?",
+  "en": "How's that washtub\ntreating you?",
   "translated": "yes",
   "note": ""
  },
@@ -4298,7 +4298,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "島に おなかをすかせて\n倒れているクマがいたんだ\nかわいそうに・・・・",
-  "en": "A hungry bear was\ncollapsed on the\nisland... poor thing.",
+  "en": "There's a bear on\nthe island. Poor thing\ncollapsed from hunger.",
   "translated": "yes",
   "note": ""
  },
@@ -4324,7 +4324,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "ほらほらっ アブラハヤが\n入れぐいだぞっ!",
-  "en": "Look, look! The\nminnows are biting\nlike mad!",
+  "en": "Look! The Japanese\nminnows are biting as\nfast as I can cast!",
   "translated": "yes",
   "note": ""
  },
@@ -4350,7 +4350,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "グーグー おなかが\nすいて 動けないんだ。\nサクラマスを 釣ってきて\n食べさせてくれ。",
-  "en": "I'm so hungry I can't\nmove. Please catch a\nmasu salmon and\nfeed me.",
+  "en": "I'm too hungry to\nmove. Could you catch\nme a masu salmon?",
   "translated": "yes",
   "note": ""
  },
@@ -4363,7 +4363,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "大好きな サクラマスだ。\nムシャムシャ 美味しい。\nありがとう。",
-  "en": "My favorite, masu\nsalmon! Munch munch,\ndelicious. Thank you.",
+  "en": "Masu salmon! My\nfavorite! Munch, munch.\nDelicious! Thank you!",
   "translated": "yes",
   "note": ""
  },
@@ -4376,7 +4376,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "お腹が一杯で 眠くて\nグーグー\n・・・・・",
-  "en": "My belly's full and\nI'm sleepy. Zzz...\n.....",
+  "en": "I'm stuffed...\nSo sleepy...\nZzz...",
   "translated": "yes",
   "note": ""
  },
@@ -4389,7 +4389,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "カヌー作りの じいとは\nわしのことじゃ!\nじつは おいしい牛乳が\n呑みたいんじゃが\nしぼってきて\nもらえんじゃろうか?\n牛乳ビンは 家の中の箱に\n入っているから。",
-  "en": "I'm the old man who\nmakes canoes!\nI'd love some tasty\nmilk. Could you go\nmilk a cow for me?\nThe milk bottle is in\na box in the house.",
+  "en": "I'm the old fellow who\nmakes canoes! I'd love\nsome fresh milk. Would\nyou milk a cow for me?\nThere's a milk bottle\nin a chest inside.",
   "translated": "yes",
   "note": ""
  },
@@ -4402,7 +4402,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "おうっ! ありがとう。\nゴクゴクゴク 仕事の後の\nしぼりたての 牛乳は\n最高じゃ! ゴクゴク\nわしが たんねんに作った\nカヌーじゃが持っていけ。",
-  "en": "Oh! Thank you.\nGlug glug glug. Fresh\nmilk after work is\nthe best! Glug glug.\nTake the canoe I\ncarefully made.",
+  "en": "Thank you! Glug, glug.\nNothing beats fresh\nmilk after a hard\nday's work! Glug...\nHere, take this canoe.\nI made it myself!",
   "translated": "yes",
   "note": ""
  },
@@ -4415,7 +4415,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "カヌーに 乗っているか!",
-  "en": "Riding the canoe?",
+  "en": "How's that canoe\ntreating you?",
   "translated": "yes",
   "note": ""
  },
@@ -4428,7 +4428,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "ヤマノカミを釣ったことが\nあるかい? 釣って来たら\n名人と 言ってやるぜっ!",
-  "en": "Ever caught a rough\nsculpin? Catch one\nand I'll call you a\nmaster!",
+  "en": "Ever caught a\nroughskin sculpin?\nCatch one and I'll\ncall you a master!",
   "translated": "yes",
   "note": ""
  },
@@ -4441,7 +4441,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "いよっ!\nヤマノカミ釣り名人。\nわしの畑でとれた\nダイコンだけど\n持っていっていいよ。",
-  "en": "Yo! Sculpin master!\nHere, take this radish\nfrom my field.",
+  "en": "Hey, roughskin sculpin\nmaster! Have a daikon\nfrom my field.",
   "translated": "yes",
   "note": ""
  },
@@ -4454,7 +4454,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "いよっ!\nヤマノカミ釣り名人。",
-  "en": "Yo!\nSculpin master!",
+  "en": "Hey, roughskin sculpin\nmaster!",
   "translated": "yes",
   "note": ""
  },
@@ -4467,7 +4467,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "最近は わたしの姿も\n少なくなりました。",
-  "en": "Not many folks like me\nwork the fields\nthese days.",
+  "en": "You don't see many\nlike me these days.",
   "translated": "yes",
   "note": ""
  },
@@ -4480,7 +4480,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "カヌーがないと\nこの先の滝は登れないよ。\nカヌーを こぐ時にゃ用心\nせいよ。体力をいっぱい\n使うからなっ。",
-  "en": "Without a canoe you\ncan't climb the falls\nahead. Be careful when\npaddling; it takes lots\nof stamina.",
+  "en": "You'll need a canoe to\nget up the falls ahead.\nGo easy on the paddle.\nIt takes a lot of HP!",
   "translated": "yes",
   "note": ""
  },
@@ -4506,7 +4506,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "あんた アユを釣るんなら\n友釣りが ええぞ。\n釣ったばかりの\n元気なアユを あげるから\n友釣りを やってごらん。",
-  "en": "After sweetfish? Try\ndecoy fishing! I'll\ngive you a lively\nsweetfish to use\nas a decoy.",
+  "en": "Fishing for Ayu? Try\ndecoy fishing! Here,\ntake this lively Ayu.\nI just caught it.",
   "translated": "yes",
   "note": ""
  },
@@ -4519,7 +4519,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "オトリのアユが\nなわばりに 入り込むと\nアユは 体当たりで\n追い払おうとして\n針にかかるんじゃ。",
-  "en": "When a decoy sweetfish\nenters their territory,\nsweetfish ram it to\ndrive it off and get\nhooked.",
+  "en": "When the decoy swims\ninto another Ayu's\nterritory, the Ayu\nrams it to drive it\noff and gets hooked.",
   "translated": "yes",
   "note": ""
  },
@@ -4532,7 +4532,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "サツキマスを 滝の上で\nつり上げたんだ。\nうそじゃないよ",
-  "en": "I caught a redspot\nsalmon above the falls.\nNo lie!",
+  "en": "I caught a red-spotted\nsalmon above the falls.\nHonest!",
   "translated": "yes",
   "note": ""
  },
@@ -4571,7 +4571,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "ヤマノカミは 少し下で\n見かけたけどなあ!",
-  "en": "I saw a rough sculpin\na bit downstream,\nthough!",
+  "en": "I saw a roughskin\nsculpin just a little\nfarther downstream!",
   "translated": "yes",
   "note": ""
  },
@@ -4584,7 +4584,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "モー モー\nお乳がはって 痛いのよ。\n早くしぼってちょうだい。",
-  "en": "Moo moo\nMy udders ache.\nMilk me quick, please.",
+  "en": "Moo, moo!\nMy udder aches. Please\nhurry and milk me!",
   "translated": "yes",
   "note": ""
  },
@@ -4597,7 +4597,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "モー モー\nさっき 乳をしぼったから\nもう出ないわ。ごめんね。",
-  "en": "Moo moo\nI was just milked, so\nno more now. Sorry.",
+  "en": "Moo, moo!\nSorry, I just got\nmilked. I'm all out.",
   "translated": "yes",
   "note": ""
  },
@@ -4610,7 +4610,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "モー モー\n早くしぼってちょうだい。\nジュッジュッジュッ・・\nジュッジュッジョ\nジュッジョ\nモー 気持ちがいいわ。",
-  "en": "Moo moo\nMilk me quick, please.\nSquirt squirt squirt...\nSquirt squirt\nSquirt\nMoo, that feels nice.",
+  "en": "Moo, moo!\nPlease milk me, quick!\nSquirt, squirt, squirt!\nSquirt, squirt...\nSquirt!\nMoo! That feels good.",
   "translated": "yes",
   "note": ""
  },
@@ -4623,7 +4623,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "モー モー",
-  "en": "Moo moo",
+  "en": "Moo, moo!",
   "translated": "yes",
   "note": ""
  },
@@ -4636,7 +4636,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "モー モー\n「人生牧場」では\nわたしが 主役よ。\nかわいがってね・・\nモー",
-  "en": "Moo moo\nAt \"Life Ranch,\" I'm\nthe star. Take care of\nme... Moo",
+  "en": "Moo, moo!\nI'm the star of\nLife Ranch. Take good\ncare of me, won't you?\nMoo!",
   "translated": "yes",
   "note": ""
  },
@@ -4701,7 +4701,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "最近、村人の多くが\nキツネに化かされて\nいろいろな被害にあって\nいるんだ\nあんたも気をつけなよ!",
-  "en": "Lately many villagers\nhave been tricked by\nfoxes and suffered all\nsorts of damage.\nBe careful too!",
+  "en": "The foxes have been\nplaying tricks on the\nvillagers and causing\nall kinds of trouble.\nYou be careful, too!",
   "translated": "yes",
   "note": ""
  },
@@ -4727,7 +4727,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "おなかがすいたので\n友だちが 魚を釣ったら\nもらうんだ。",
-  "en": "I'm hungry, so when a\nfriend catches fish,\nI'll get some.",
+  "en": "I'm hungry. When my\nfriend catches a fish,\nI'll ask for some.",
   "translated": "yes",
   "note": ""
  },
@@ -4740,7 +4740,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "おぬしも ぬし釣りの\n旅をしているだか?\nウム がんばれよ!",
-  "en": "Are you on a River\nKing journey too?\nMm, do your best!",
+  "en": "You're after the\nRiver King too, eh?\nGood luck to you!",
   "translated": "yes",
   "note": ""
  },
@@ -4753,7 +4753,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "貴方なら\n必ずきてくれると\n信じていました。\n大きなナマズが 暴れて\n漁師が こまっています。\n釣り上げて 退治して\nください。\n困った 困った ・・・",
-  "en": "I believed you would\nsurely come.\nA huge catfish is\nrampaging and the\nfishermen are in a\nbind.\nPlease catch and\nsubdue it.\nWhat a bind...",
+  "en": "I knew you'd come!\nThere's a huge catfish\non the rampage. Our\nfishermen are at their\nwits' end. Please,\ncatch it and put a\nstop to this!\nOh, what a mess...",
   "translated": "yes",
   "note": ""
  },
@@ -4766,7 +4766,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "イョ!\n日本一の釣り師。\nこれで 安心して\n漁をすることが出来ます。\nありがとう。\nうむ、すごいお人だ・・・",
-  "en": "Hey!\nJapan's best angler.\nNow we can fish\nin peace.\nThank you.\nHm, what a remarkable\nperson...",
+  "en": "Three cheers for\nJapan's best angler!\nWe can fish in peace\nagain. Thank you!\nWhat a man...",
   "translated": "yes",
   "note": ""
  },
@@ -4818,7 +4818,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "エサだけ とられると\nくやしいよね。",
-  "en": "It's frustrating when\nonly the bait gets\ntaken, isn't it?",
+  "en": "Don't you hate it when\nthey just steal the\nbait?",
   "translated": "yes",
   "note": ""
  },
@@ -4844,7 +4844,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "あら ありがとう。\nパク パク パク\nこのあぶらあげ 最高に\nおいしいわ。\nでも もっと食べないと\n動けそうにないわ。",
-  "en": "Oh, thank you.\nMunch munch munch\nThis fried tofu is the\nbest. But I still need\nmore to eat or I won't\nbe able to move.",
+  "en": "Oh, thank you!\nMunch, munch, munch...\nThis fried tofu is the\nbest! But I still need\nto eat more before I\ncan move.",
   "translated": "yes",
   "note": ""
  },
@@ -4857,7 +4857,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "シュー 花火を使った。",
-  "en": "Fizzle! Used fireworks.",
+  "en": "Fsssh! You set off\nthe fireworks.",
   "translated": "yes",
   "note": ""
  },
@@ -4870,7 +4870,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "きつねが 驚いて姿を\n見せて 逃げていった。",
-  "en": "The fox was startled,\nshowed itself, and\nran away.",
+  "en": "The startled fox\nshowed its true form\nand ran away.",
   "translated": "yes",
   "note": ""
  },
@@ -4896,7 +4896,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "ごめんなさい。\nもう 悪いことはしません\nおいらより このあたりで\n暴れている 大きなナマズ\nのほうが悪いヤツですよ。",
-  "en": "I'm sorry. I won't do\nanything bad anymore.\nThe big catfish rampag-\ning around here is the\nreal villain, not me.",
+  "en": "I'm sorry! I'll be\ngood from now on.\nThat giant catfish\ntearing up the place\nis much worse than me!",
   "translated": "yes",
   "note": ""
  },
@@ -4987,7 +4987,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "あんたの竿じゃあ 魚に\n逃げられちゃうねぇ。\n沼のさきの 竿屋さんで\nいい竿を 売ってるよ。",
-  "en": "Your rod will let the\nfish get away. The rod\nshop past the swamp\nsells good rods.",
+  "en": "You'll lose fish with\na rod like that. Try\nthe rod shop past the\nswamp. They sell some\nfine rods!",
   "translated": "yes",
   "note": ""
  },
@@ -5052,7 +5052,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "ブヒーッ。\n食べると 元気になる魚?\nそれは\n川の王者 金色のコイだ!\nおいらは 陸の王者だ。\nブヒーツ。",
-  "en": "Oink. A fish that\nmakes you healthy when\nyou eat it? That's\nthe champion of the\nriver, the golden carp!\nI'm the champ of the\nland. Oink.",
+  "en": "Oink! A fish that\nmakes you healthy?\nThat's the golden carp,\nking of the river!\nMe? I'm king of the\nland! Oink!",
   "translated": "yes",
   "note": ""
  },
@@ -5104,7 +5104,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "おめでとう ございます。\n大当たり。\n二等 1000円です。\nきっと、おこないが良いの\nでしょう。",
-  "en": "Congratulations!\nIt's a winner.\nSecond prize: 1000 yen.\nYou must live right.",
+  "en": "Congratulations!\nIt's a winner!\nSecond prize: 1000 yen.\nYou must've done some\ngood deeds!",
   "translated": "yes",
   "note": ""
  },
@@ -5117,7 +5117,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "おめでとう ございます。\n当たりです。\n三等 100円です。\n運は少しづつ使うのがコツ\nですよね。",
-  "en": "Congratulations!\nA modest win.\nThird prize: 100 yen.\nLuck is best used\nlittle by little.",
+  "en": "Congratulations!\nYou've won third prize!\nThat's 100 yen.\nThe trick is to use\nyour luck a little at\na time.",
   "translated": "yes",
   "note": ""
  },
@@ -5130,7 +5130,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "残念です。空くじです。\nまた挑戦してね。\n収益は 魚の放流資金に\n使わせて もらいます。",
-  "en": "Too bad, a blank.\nTry again!\nProceeds go to funds\nfor stocking fish.",
+  "en": "Sorry, no prize this\ntime. Try again!\nYour money helps us\nrestock the river.",
   "translated": "yes",
   "note": ""
  },
@@ -5234,7 +5234,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "こまった。こまった。\nロウソクが ないんです。\n好江さんが 合図を\n待っているのに・・・",
-  "en": "What a pickle! I have\nno candle. Yoshie is\nwaiting for the\nsignal...",
+  "en": "Oh, no! I'm out of\ncandles, and Yoshie's\nwaiting for my signal!",
   "translated": "yes",
   "note": ""
  },
@@ -5273,7 +5273,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "ありがとう\nございました。\n二人で ここから\n湖を見ていると\n北西側の大きな深みで、\n真っ赤な目をした\nすごく大きな アカメが\n泳いでいるのを\n見られるんです。\n二人の 守り神なんです。",
-  "en": "Thank you\nvery much.\nIf you look at the lake\nfrom here, you can see\nin the deep northwest\na huge Japanese lates\nwith bright red eyes\nswimming. It's our\nguardian spirit.",
+  "en": "Thank you!\nWhen we look out over\nthe lake together, we\ncan see a huge\nJapanese lates with\nbright red eyes in the\ndeep water to the\nnorthwest. It's our\nguardian spirit.",
   "translated": "yes",
   "note": ""
  },
@@ -5364,7 +5364,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "岬の とうろうに\n灯りが ともらないの。\n・・シク シク\nとうろうの火は\n勝洋さんが 呼んでいる\n合図なの・・・\n・・・シク シク",
-  "en": "The lantern on the\ncape won't light.\n..Sob sob\nThe lantern's flame is\nthe signal Katsuhiro\nis calling with...\n...Sob sob",
+  "en": "The lantern on the\ncape is dark...\nSniff, sniff...\nWhen Katsuhiro lights\nit, that's my signal\nto come meet him...\nSniff...",
   "translated": "yes",
   "note": ""
  },
@@ -5416,7 +5416,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "おう!{CD}\n。\n大きな アカメを\n釣り上げるんだ。\nどっちが先に釣り上げるか\n競争だぞ。",
-  "en": "Hey, {CD}!\nI'm going to land a big\nJapanese lates. Let's\nrace to see who\ncatches it first.",
+  "en": "Hey, {CD}!\nI'm going to land a\nhuge Japanese lates!\nLet's see who catches\none first!",
   "translated": "yes",
   "note": ""
  },
@@ -5455,7 +5455,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "くやしい! くやしい!\nとにかく くやしーい。",
-  "en": "I'm so frustrated!\nJust so frustrated!",
+  "en": "No fair! No fair!\nThis is so frustrating!",
   "translated": "yes",
   "note": ""
  },
@@ -5494,7 +5494,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "おかえりなさい",
-  "en": "Welcome back.",
+  "en": "Welcome home!",
   "translated": "yes",
   "note": ""
  },
@@ -5507,7 +5507,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "{CD}は、\n川のぬしを釣り上げた\n話をしました。",
-  "en": "{CD}\ntold the story of\ncatching the River\nKing.",
+  "en": "{CD} told the\nfamily how he caught\nthe River King.",
   "translated": "yes",
   "note": ""
  },
@@ -5520,7 +5520,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "川のぬしは、「アカメ」\nという魚で 目が赤く\n体は銀色の でかい魚で\n・・・・・",
-  "en": "The River King was a\nJapanese lates: a big\nsilver fish with red\neyes...",
+  "en": "The River King was a\nJapanese lates, a huge\nsilver fish with red\neyes...",
   "translated": "yes",
   "note": ""
  },
@@ -5533,7 +5533,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "話を聞いて、よろこびの\n声がわき上がりました。",
-  "en": "Hearing the story,\ncheers rose up.",
+  "en": "The whole family burst\ninto cheers.",
   "translated": "yes",
   "note": ""
  },
@@ -5572,7 +5572,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "遊んでばかりいないで\n勉強しなさい。\n釣りノートも まだ\n完成していないんでしょ。",
-  "en": "Stop playing around\nand study. Your fishing\nnotebook isn't done\nyet, is it?",
+  "en": "Enough playing around!\nTime to study. You\nhaven't even finished\nyour Fishing Note yet,\nhave you?",
   "translated": "yes",
   "note": ""
  },
@@ -5585,7 +5585,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "でも、本当につりあげたの。",
-  "en": "But I really caught it.",
+  "en": "But did you really\ncatch it?",
   "translated": "yes",
   "note": ""
  },
@@ -5611,7 +5611,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "おかえりなさい",
-  "en": "Welcome back.",
+  "en": "Welcome home!",
   "translated": "yes",
   "note": ""
  },
@@ -5624,7 +5624,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "{CD}は、\n川のぬしを釣り上げた\n話をしました。",
-  "en": "{CD}\ntold the story of\ncatching the River\nKing.",
+  "en": "{CD} told the\nfamily how she caught\nthe River King.",
   "translated": "yes",
   "note": ""
  },
@@ -5637,7 +5637,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "川のぬしは、「タナゴ」\nという魚で ひらべったく\n小さな魚で\n・・・・・",
-  "en": "The River King was a\nfish called\n\"bitterling\": a flat,\nsmall fish...",
+  "en": "The River King was a\nbitterling, a tiny,\nflat fish...",
   "translated": "yes",
   "note": ""
  },
@@ -5650,7 +5650,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "話を聞いて、よろこびの\n声がわき上がりました。",
-  "en": "Hearing the story,\ncheers rose up.",
+  "en": "The whole family burst\ninto cheers.",
   "translated": "yes",
   "note": ""
  },
@@ -5676,7 +5676,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "よくやった。\n富くじの一等が当たるぞ。",
-  "en": "Well done.\nYou'll win first prize\nin the lottery!",
+  "en": "Well done! Now I'll\nwin first prize in\nthe lottery!",
   "translated": "yes",
   "note": ""
  },
@@ -5689,7 +5689,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "父さんがまじめに働くよう\nお願いすればよかったわ。\n{CD}は、何を\nお願いしたの?",
-  "en": "I should have wished\nfor Dad to work hard.\nWhat did {CD}\nwish for?",
+  "en": "I should've wished for\nyour father to get to\nwork. What did you\nwish for, {CD}?",
   "translated": "yes",
   "note": ""
  },
@@ -5702,7 +5702,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "釣りノートが完成したら\nおいらの 宿題を\nてつだえよ。",
-  "en": "When your fishing\nnotebook is finished,\nhelp me with homework.",
+  "en": "Once you've filled in\nyour Fishing Note,\ncome help me with my\nhomework!",
   "translated": "yes",
   "note": ""
  },
@@ -5728,7 +5728,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "おかえりなさい",
-  "en": "Welcome back.",
+  "en": "Welcome home!",
   "translated": "yes",
   "note": ""
  },
@@ -5741,7 +5741,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "さっそく{CD}は、\n川のぬしを料理して\nみんなで食べました。",
-  "en": "Right away, {CD}\ncooked the River King\nand everyone ate it.",
+  "en": "{CD} got right\nto work cooking the\nRiver King, and the\nwhole family dug in.",
   "translated": "yes",
   "note": ""
  },
@@ -5767,7 +5767,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "美味しくて、よろこびの\n歓声がわき上がりました。",
-  "en": "It was so tasty that\ncheers of joy rose up.",
+  "en": "It was delicious!\nEveryone cheered.",
   "translated": "yes",
   "note": ""
  },
@@ -5806,7 +5806,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "かあさんの料理には\nかなわないわ。\nお手伝いするから\n作り方おしえて。",
-  "en": "I can't match Mom's\ncooking. I'll help, so\nteach me the recipe.",
+  "en": "I can't cook like you,\nMom. Let me help next\ntime so I can learn!",
   "translated": "yes",
   "note": ""
  },
@@ -5819,7 +5819,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "お母さん、おいしかったよ\nぼくの誕生日に\nまた作ってね。\n早く、釣りノートが\n完成するといいね。",
-  "en": "Mom, it was delicious.\nMake it again on my\nbirthday. I hope the\nfishing notebook gets\nfinished soon.",
+  "en": "That was great, Mom!\nMake it again for my\nbirthday! I hope you\nfinish filling in your\nFishing Note soon.",
   "translated": "yes",
   "note": ""
  },
@@ -5845,7 +5845,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "おかえりなさい",
-  "en": "Welcome back.",
+  "en": "Welcome home!",
   "translated": "yes",
   "note": ""
  },
@@ -5858,7 +5858,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "{CD}は、\n川のぬしを釣り上げた\n話をしました。",
-  "en": "{CD}\ntold the story of\ncatching the River\nKing.",
+  "en": "{CD} told the\nfamily how he caught\nthe River King.",
   "translated": "yes",
   "note": ""
  },
@@ -5871,7 +5871,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "川のぬしは、大ナマズ\nという魚で でかくて\n重たくて、獰猛で\n・・・・・",
-  "en": "The River King was a\nfish called \"big\ncatfish\": huge, heavy\nand fierce...",
+  "en": "The River King was a\ngiant catfish. Huge,\nheavy and fierce...",
   "translated": "yes",
   "note": ""
  },
@@ -5884,7 +5884,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "話を聞いて、よろこびの\n歓声がわき上がりました。",
-  "en": "Hearing the story,\ncheers of joy rose up.",
+  "en": "The whole family burst\ninto cheers.",
   "translated": "yes",
   "note": ""
  },
@@ -5910,7 +5910,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "見直したわ。\n素敵。\nでも、村でどんちゃん騒ぎ\nしたんじゃ、\nないでしょうね。",
-  "en": "I see you in a new\nlight. Wonderful.\nBut you didn't make a\nbig party in the\nvillage, did you?",
+  "en": "Well, I'm impressed!\nYou were wonderful.\nYou didn't go wild\ncelebrating in the\nvillage, did you?",
   "translated": "yes",
   "note": ""
  },
@@ -5923,7 +5923,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "おとうちゃん\nもう、\n危険なことはしないでね。",
-  "en": "Daddy,\nplease don't do\ndangerous things again.",
+  "en": "Daddy, promise you\nwon't do anything that\ndangerous again.",
   "translated": "yes",
   "note": ""
  },
@@ -5936,7 +5936,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "とうちゃんは、\nすごいや。\n早く、釣りノートが\n完成するといいね。",
-  "en": "Dad is amazing!\nI hope the fishing\nnotebook gets finished\nsoon.",
+  "en": "You're amazing, Dad!\nI hope you finish your\nFishing Note soon.",
   "translated": "yes",
   "note": ""
  },
@@ -5962,7 +5962,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "おいら 大ウナギを\n河口の 湖で\n見たことがあるんだ。",
-  "en": "I've seen a giant eel\nin the lake at the\nriver mouth.",
+  "en": "I once saw a giant eel\nin the lake at the\nriver mouth.",
   "translated": "yes",
   "note": ""
  },
@@ -6001,7 +6001,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "大ウナギを 食べれば\n病気はすぐに 治るわ。",
-  "en": "Eat a giant eel and\nyour illness will heal\nfast.",
+  "en": "Eat a giant eel and\nyou'll be better in\nno time.",
   "translated": "yes",
   "note": ""
  },
@@ -6040,7 +6040,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "父さんも 川のぬしを\n釣りにいくぞ。",
-  "en": "Dad's going to go\nfishing for the River\nKing too!",
+  "en": "Your old man is going\nafter the River King,\ntoo!",
   "translated": "yes",
   "note": ""
  },
@@ -6066,7 +6066,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "やぶ医者でも 村でたった\n一人の医者なの。\nたすけて あげましょう。",
-  "en": "A quack is still the\nonly doctor in the\nvillage. Let's help.",
+  "en": "He may be a quack, but\nhe's the only doctor\nwe have. Let's help!",
   "translated": "yes",
   "note": ""
  },
@@ -6092,7 +6092,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "大ウナギは 獰猛な肉食\nだから 餌はカエルや\n小魚、エビ、ゴカイなどで\n釣れるはずよ。",
-  "en": "Giant eels are fierce\ncarnivores, so you\nshould catch them with\nfrogs, small fish,\nshrimp or lugworms.",
+  "en": "Giant eels are fierce\nmeat eaters. Try using\nfrogs, fingerlings,\nshrimp or ragworms\nfor bait.",
   "translated": "yes",
   "note": ""
  },
@@ -6105,7 +6105,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "大ウナギは 河口の湖で\n釣れたことがあるそうだ。",
-  "en": "They say a giant eel\nwas once caught in the\nlake at the river\nmouth.",
+  "en": "Someone once caught a\ngiant eel in the lake\nat the river mouth.",
   "translated": "yes",
   "note": ""
  },
@@ -6118,7 +6118,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "ゴホ ゴホ・・・\n・・・・・・\n村の医者の私が 病気に\nなってしまった。",
-  "en": "Cough cough...\n......\nI, the village doctor,\nhave fallen ill.",
+  "en": "Cough, cough...\nOf all people to fall\nill, it had to be me,\nthe village doctor!",
   "translated": "yes",
   "note": ""
  },
@@ -6131,7 +6131,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "ウーン・・・。そうだっ\nこの病気を治すには今すぐ\n大ウナギを 釣ってきて\n食べなくては。",
-  "en": "Hmm... That's it!\nTo cure this illness I\nmust eat a giant eel\nright now.",
+  "en": "Hmm... I've got it!\nThe only cure is to\neat a giant eel, and\nfast!",
   "translated": "yes",
   "note": ""
  },
@@ -6144,7 +6144,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "すまないが・・・\nゴホ ゴホ\n大ウナギを 釣ってきて\nもらえんじゃろか。",
-  "en": "I'm sorry to ask...\nCough cough\nCould you catch a big\neel for me?",
+  "en": "Sorry to ask...\nCough, cough...\nCould you catch a\ngiant eel for me?",
   "translated": "yes",
   "note": ""
  },
@@ -6157,7 +6157,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "大ウナギから 作った薬を\n医者に 飲ませてあげた。\nすると すぐに元気になり\n立ち上がりました。",
-  "en": "They gave the doctor\nmedicine made from the\ngiant eel. He recovered\nat once and stood up.",
+  "en": "You gave the doctor\nsome medicine made\nfrom the giant eel.\nHe sprang to his feet,\ngood as new!",
   "translated": "yes",
   "note": ""
  },
@@ -6170,7 +6170,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "  バンザーイ\n村人の間から よろこびの\n歓声がわき上がりました。",
-  "en": "  Hooray!\nCheers of joy rose up\nfrom the villagers.",
+  "en": "  Hooray!\nThe villagers cheered.",
   "translated": "yes",
   "note": ""
  },
@@ -6183,7 +6183,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "釣ってきた 大ウナギを\n料理してみんなで\n食べました。\n \n    おわり",
-  "en": "They cooked the giant\neel they caught and\neveryone ate it.\n \n    The End",
+  "en": "Everyone shared a meal\nof the giant eel you\ncaught.\n \n        The End",
   "translated": "yes",
   "note": ""
  },
@@ -6235,7 +6235,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "蒲焼きは私の十八番\nおいしいのつくるわ",
-  "en": "Grilled eel is my\nspecialty. I'll make\nit delicious!",
+  "en": "Grilled eel is my\nspecialty. It'll be\ndelicious!",
   "translated": "yes",
   "note": ""
  },
@@ -6287,7 +6287,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "いやー 村のほこりじゃ。\nめでたい めでたい。",
-  "en": "Ah, the pride of the\nvillage. How joyous!",
+  "en": "You're the pride of\nthe village! What a\nday to celebrate!",
   "translated": "yes",
   "note": ""
  },
@@ -6313,7 +6313,7 @@
   "max_cols": "23",
   "max_lines": "",
   "jp": "実は、・・・・・\n病気というのは・・\nウソだったんだ。\n大ウナギを どうしても\n食べてみたくて・・・・\n病気だとうそをついて\nごめんなさい。\nこんな私の ために\nぬしを釣ってきてくれて\nありがとう。",
-  "en": "Actually... the\nillness was...\na lie.\nI really wanted to\neat a giant eel...\nI'm sorry I lied\nabout being sick.\nThank you for catching\nthe River King for me.",
+  "en": "The truth is...\nI wasn't really sick.\nI just wanted to try\ngiant eel so badly...\nI'm sorry I lied.\nThank you for catching\nthe River King for the\nlikes of me.",
   "translated": "yes",
   "note": ""
  },
@@ -6322,390 +6322,390 @@
   "snes": "05:DAFF",
   "rom": "02DAFF",
   "aliases": "",
-  "box": "dialogue",
-  "max_cols": "23",
-  "max_lines": "",
+  "box": "record name",
+  "max_cols": "11",
+  "max_lines": "1",
   "jp": "七郎",
   "en": "Shichiro",
   "translated": "yes",
-  "note": ""
+  "note": "Contest ranking. One line up to 11 letters."
  },
  {
   "id": 498,
   "snes": "05:DB30",
   "rom": "02DB30",
   "aliases": "",
-  "box": "dialogue",
-  "max_cols": "23",
-  "max_lines": "",
+  "box": "record name",
+  "max_cols": "11",
+  "max_lines": "1",
   "jp": "義平",
   "en": "Yoshihei",
   "translated": "yes",
-  "note": ""
+  "note": "Contest ranking. One line up to 11 letters."
  },
  {
   "id": 499,
   "snes": "05:DB71",
   "rom": "02DB71",
   "aliases": "",
-  "box": "dialogue",
-  "max_cols": "23",
-  "max_lines": "",
+  "box": "record name",
+  "max_cols": "11",
+  "max_lines": "1",
   "jp": "富蔵",
   "en": "Tomizo",
   "translated": "yes",
-  "note": ""
+  "note": "Contest ranking. One line up to 11 letters."
  },
  {
   "id": 500,
   "snes": "05:DBB8",
   "rom": "02DBB8",
   "aliases": "",
-  "box": "dialogue",
-  "max_cols": "23",
-  "max_lines": "",
+  "box": "record name",
+  "max_cols": "11",
+  "max_lines": "1",
   "jp": "寿次",
   "en": "Juji",
   "translated": "yes",
-  "note": ""
+  "note": "Contest ranking. One line up to 11 letters."
  },
  {
   "id": 501,
   "snes": "05:DBE2",
   "rom": "02DBE2",
   "aliases": "",
-  "box": "dialogue",
-  "max_cols": "23",
-  "max_lines": "",
+  "box": "record name",
+  "max_cols": "11",
+  "max_lines": "1",
   "jp": "三平",
   "en": "Sanpei",
   "translated": "yes",
-  "note": ""
+  "note": "Contest ranking. One line up to 11 letters."
  },
  {
   "id": 502,
   "snes": "05:DCD5",
   "rom": "02DCD5",
   "aliases": "",
-  "box": "dialogue",
-  "max_cols": "23",
-  "max_lines": "",
+  "box": "record name",
+  "max_cols": "11",
+  "max_lines": "1",
   "jp": "音吉",
   "en": "Otokichi",
   "translated": "yes",
-  "note": ""
+  "note": "Contest ranking. One line up to 11 letters."
  },
  {
   "id": 503,
   "snes": "05:DD11",
   "rom": "02DD11",
   "aliases": "",
-  "box": "dialogue",
-  "max_cols": "23",
-  "max_lines": "",
+  "box": "record name",
+  "max_cols": "11",
+  "max_lines": "1",
   "jp": "忠吉",
   "en": "Tadakichi",
   "translated": "yes",
-  "note": ""
+  "note": "Contest ranking. One line up to 11 letters."
  },
  {
   "id": 504,
   "snes": "05:DD3C",
   "rom": "02DD3C",
   "aliases": "",
-  "box": "dialogue",
-  "max_cols": "23",
-  "max_lines": "",
+  "box": "record name",
+  "max_cols": "11",
+  "max_lines": "1",
   "jp": "小次郎",
   "en": "Kojiro",
   "translated": "yes",
-  "note": ""
+  "note": "Contest ranking. One line up to 11 letters."
  },
  {
   "id": 505,
   "snes": "05:DD69",
   "rom": "02DD69",
   "aliases": "",
-  "box": "dialogue",
-  "max_cols": "23",
-  "max_lines": "",
+  "box": "record name",
+  "max_cols": "11",
+  "max_lines": "1",
   "jp": "大五郎",
   "en": "Daigoro",
   "translated": "yes",
-  "note": ""
+  "note": "Contest ranking. One line up to 11 letters."
  },
  {
   "id": 506,
   "snes": "05:DD87",
   "rom": "02DD87",
   "aliases": "",
-  "box": "dialogue",
-  "max_cols": "23",
-  "max_lines": "",
+  "box": "record name",
+  "max_cols": "11",
+  "max_lines": "1",
   "jp": "弥吉",
   "en": "Yakichi",
   "translated": "yes",
-  "note": ""
+  "note": "Contest ranking. One line up to 11 letters."
  },
  {
   "id": 507,
   "snes": "05:DFBF",
   "rom": "02DFBF",
   "aliases": "",
-  "box": "dialogue",
-  "max_cols": "23",
-  "max_lines": "",
+  "box": "record name",
+  "max_cols": "11",
+  "max_lines": "1",
   "jp": "東作",
   "en": "Tosaku",
   "translated": "yes",
-  "note": ""
+  "note": "Contest ranking. One line up to 11 letters."
  },
  {
   "id": 508,
   "snes": "05:E03D",
   "rom": "02E03D",
   "aliases": "",
-  "box": "dialogue",
-  "max_cols": "23",
-  "max_lines": "",
+  "box": "record name",
+  "max_cols": "11",
+  "max_lines": "1",
   "jp": "安太郎",
   "en": "Yasutaro",
   "translated": "yes",
-  "note": ""
+  "note": "Contest ranking. One line up to 11 letters."
  },
  {
   "id": 509,
   "snes": "05:E064",
   "rom": "02E064",
   "aliases": "",
-  "box": "dialogue",
-  "max_cols": "23",
-  "max_lines": "",
+  "box": "record name",
+  "max_cols": "11",
+  "max_lines": "1",
   "jp": "団次",
   "en": "Danji",
   "translated": "yes",
-  "note": ""
+  "note": "Contest ranking. One line up to 11 letters."
  },
  {
   "id": 510,
   "snes": "05:E08A",
   "rom": "02E08A",
   "aliases": "",
-  "box": "dialogue",
-  "max_cols": "23",
-  "max_lines": "",
+  "box": "record name",
+  "max_cols": "11",
+  "max_lines": "1",
   "jp": "拓助",
   "en": "Takusuke",
   "translated": "yes",
-  "note": ""
+  "note": "Contest ranking. One line up to 11 letters."
  },
  {
   "id": 511,
   "snes": "05:E0AB",
   "rom": "02E0AB",
   "aliases": "",
-  "box": "dialogue",
-  "max_cols": "23",
-  "max_lines": "",
+  "box": "record name",
+  "max_cols": "11",
+  "max_lines": "1",
   "jp": "銀之助",
   "en": "Ginnosuke",
   "translated": "yes",
-  "note": ""
+  "note": "Contest ranking. One line up to 11 letters."
  },
  {
   "id": 512,
   "snes": "05:E249",
   "rom": "02E249",
   "aliases": "",
-  "box": "dialogue",
-  "max_cols": "23",
-  "max_lines": "",
+  "box": "record name",
+  "max_cols": "11",
+  "max_lines": "1",
   "jp": "民次郎",
   "en": "Tamijiro",
   "translated": "yes",
-  "note": ""
+  "note": "Contest ranking. One line up to 11 letters."
  },
  {
   "id": 513,
   "snes": "05:E30E",
   "rom": "02E30E",
   "aliases": "",
-  "box": "dialogue",
-  "max_cols": "23",
-  "max_lines": "",
+  "box": "record name",
+  "max_cols": "11",
+  "max_lines": "1",
   "jp": "聡次郎",
   "en": "Sojiro",
   "translated": "yes",
-  "note": ""
+  "note": "Contest ranking. One line up to 11 letters."
  },
  {
   "id": 514,
   "snes": "05:E356",
   "rom": "02E356",
   "aliases": "",
-  "box": "dialogue",
-  "max_cols": "23",
-  "max_lines": "",
+  "box": "record name",
+  "max_cols": "11",
+  "max_lines": "1",
   "jp": "信吉郎",
   "en": "Shinkichiro",
   "translated": "yes",
-  "note": ""
+  "note": "Contest ranking. One line up to 11 letters."
  },
  {
   "id": 515,
   "snes": "05:E37F",
   "rom": "02E37F",
   "aliases": "",
-  "box": "dialogue",
-  "max_cols": "23",
-  "max_lines": "",
+  "box": "record name",
+  "max_cols": "11",
+  "max_lines": "1",
   "jp": "波介",
   "en": "Namisuke",
   "translated": "yes",
-  "note": ""
+  "note": "Contest ranking. One line up to 11 letters."
  },
  {
   "id": 516,
   "snes": "05:E3A9",
   "rom": "02E3A9",
   "aliases": "",
-  "box": "dialogue",
-  "max_cols": "23",
-  "max_lines": "",
+  "box": "record name",
+  "max_cols": "11",
+  "max_lines": "1",
   "jp": "貞次郎",
   "en": "Teijiro",
   "translated": "yes",
-  "note": ""
+  "note": "Contest ranking. One line up to 11 letters."
  },
  {
   "id": 517,
   "snes": "05:E5A1",
   "rom": "02E5A1",
   "aliases": "",
-  "box": "dialogue",
-  "max_cols": "23",
-  "max_lines": "",
+  "box": "record name",
+  "max_cols": "11",
+  "max_lines": "1",
   "jp": "春吉",
   "en": "Harukichi",
   "translated": "yes",
-  "note": ""
+  "note": "Contest ranking. One line up to 11 letters."
  },
  {
   "id": 518,
   "snes": "05:E5DD",
   "rom": "02E5DD",
   "aliases": "",
-  "box": "dialogue",
-  "max_cols": "23",
-  "max_lines": "",
+  "box": "record name",
+  "max_cols": "11",
+  "max_lines": "1",
   "jp": "小梅",
   "en": "Koume",
   "translated": "yes",
-  "note": ""
+  "note": "Contest ranking. One line up to 11 letters."
  },
  {
   "id": 519,
   "snes": "05:E623",
   "rom": "02E623",
   "aliases": "",
-  "box": "dialogue",
-  "max_cols": "23",
-  "max_lines": "",
+  "box": "record name",
+  "max_cols": "11",
+  "max_lines": "1",
   "jp": "富士太郎",
   "en": "Fujitaro",
   "translated": "yes",
-  "note": ""
+  "note": "Contest ranking. One line up to 11 letters."
  },
  {
   "id": 520,
   "snes": "05:E64C",
   "rom": "02E64C",
   "aliases": "",
-  "box": "dialogue",
-  "max_cols": "23",
-  "max_lines": "",
+  "box": "record name",
+  "max_cols": "11",
+  "max_lines": "1",
   "jp": "時貞",
   "en": "Tokisada",
   "translated": "yes",
-  "note": ""
+  "note": "Contest ranking. One line up to 11 letters."
  },
  {
   "id": 521,
   "snes": "05:E66C",
   "rom": "02E66C",
   "aliases": "",
-  "box": "dialogue",
-  "max_cols": "23",
-  "max_lines": "",
+  "box": "record name",
+  "max_cols": "11",
+  "max_lines": "1",
   "jp": "喜太郎",
   "en": "Kitaro",
   "translated": "yes",
-  "note": ""
+  "note": "Contest ranking. One line up to 11 letters."
  },
  {
   "id": 522,
   "snes": "05:E905",
   "rom": "02E905",
   "aliases": "",
-  "box": "dialogue",
-  "max_cols": "23",
-  "max_lines": "",
+  "box": "record name",
+  "max_cols": "11",
+  "max_lines": "1",
   "jp": "忠治",
   "en": "Chuji",
   "translated": "yes",
-  "note": ""
+  "note": "Contest ranking. One line up to 11 letters."
  },
  {
   "id": 523,
   "snes": "05:E946",
   "rom": "02E946",
   "aliases": "",
-  "box": "dialogue",
-  "max_cols": "23",
-  "max_lines": "",
+  "box": "record name",
+  "max_cols": "11",
+  "max_lines": "1",
   "jp": "金太郎",
   "en": "Kintaro",
   "translated": "yes",
-  "note": ""
+  "note": "Contest ranking. One line up to 11 letters."
  },
  {
   "id": 524,
   "snes": "05:E963",
   "rom": "02E963",
   "aliases": "",
-  "box": "dialogue",
-  "max_cols": "23",
-  "max_lines": "",
+  "box": "record name",
+  "max_cols": "11",
+  "max_lines": "1",
   "jp": "春雄",
   "en": "Haruo",
   "translated": "yes",
-  "note": ""
+  "note": "Contest ranking. One line up to 11 letters."
  },
  {
   "id": 525,
   "snes": "05:E981",
   "rom": "02E981",
   "aliases": "",
-  "box": "dialogue",
-  "max_cols": "23",
-  "max_lines": "",
+  "box": "record name",
+  "max_cols": "11",
+  "max_lines": "1",
   "jp": "菊次",
   "en": "Kikuji",
   "translated": "yes",
-  "note": ""
+  "note": "Contest ranking. One line up to 11 letters."
  },
  {
   "id": 526,
   "snes": "05:E997",
   "rom": "02E997",
   "aliases": "",
-  "box": "dialogue",
-  "max_cols": "23",
-  "max_lines": "",
+  "box": "record name",
+  "max_cols": "11",
+  "max_lines": "1",
   "jp": "三平",
   "en": "Sanpei",
   "translated": "yes",
-  "note": ""
+  "note": "Contest ranking. One line up to 11 letters."
  },
  {
   "id": 527,
@@ -6716,9 +6716,9 @@
   "max_cols": "28",
   "max_lines": "5",
   "jp": "前略 医者の私が、病気に\nなってしまいました。病気を\n治すには、大ウナギを食べなく\nてはなりません。釣ってきて\n下さい。待っています。",
-  "en": "Dear Sir, I, the village\ndoctor, have fallen ill. To\ncure it, I must eat a giant\neel. Please go catch one.\nI'll be waiting.",
+  "en": "Who'd have thought the\nvillage doctor would fall\nill? Only a giant eel can\ncure me. Please catch one\nfor me. I'll be waiting.",
   "translated": "yes",
-  "note": ""
+  "note": "Shown on a postcard: max 5 lines of 28 characters."
  },
  {
   "id": 528,
@@ -6729,35 +6729,35 @@
   "max_cols": "28",
   "max_lines": "5",
   "jp": "拝啓 この度は、川のぬし釣り\nを最後まで 遊んでいただき\nありがとうございます。\nこれからも 釣りのゲームを\n応援して下さい。    敬具",
-  "en": "Dear Sir, thank you for\nplaying Super Legend of the\nRiver King to the very end.\nKeep supporting fishing\ngames!     - The Developers",
+  "en": "Thanks for playing Super\nLegend of the River King to\nthe very end! We hope you'll\nkeep supporting our fishing\ngames.      - The Developers",
   "translated": "yes",
-  "note": ""
+  "note": "Shown on a postcard: max 5 lines of 28 characters."
  },
  {
   "id": 529,
   "snes": "05:F287",
   "rom": "02F287",
   "aliases": "",
-  "box": "dialogue",
-  "max_cols": "23",
-  "max_lines": "",
+  "box": "postal address",
+  "max_cols": "13 / 16",
+  "max_lines": "2",
   "jp": "東京都  南青山",
-  "en": "Aoyama, Tokyo",
+  "en": "Tokyo\nMinami-Aoyama",
   "translated": "yes",
-  "note": ""
+  "note": "Address. Region above (max 13), town below (max 16)."
  },
  {
   "id": 530,
   "snes": "05:F296",
   "rom": "02F296",
   "aliases": "",
-  "box": "dialogue",
-  "max_cols": "23",
-  "max_lines": "",
+  "box": "postcard sender",
+  "max_cols": "16",
+  "max_lines": "1",
   "jp": "作者",
-  "en": "Author",
+  "en": "Developers",
   "translated": "yes",
-  "note": ""
+  "note": "Sender. One line up to 16 letters."
  },
  {
   "id": 531,
@@ -6770,33 +6770,33 @@
   "jp": "        感謝状\nいつも 私たちをかわいがって\nくれて ありがとう。\nこれからも なかよくして\nくださいね。    動物組合",
   "en": "      Letter of Thanks\nThank you for always being\nso kind to us. Please stay\nfriends.       Sincerely,\n            The Animal Union",
   "translated": "yes",
-  "note": ""
+  "note": "Shown on a postcard: max 5 lines of 28 characters."
  },
  {
   "id": 532,
   "snes": "05:F2E5",
   "rom": "02F2E5",
   "aliases": "",
-  "box": "dialogue",
-  "max_cols": "23",
-  "max_lines": "",
+  "box": "postal address",
+  "max_cols": "13 / 16",
+  "max_lines": "2",
   "jp": "海の口  愛の岬",
-  "en": "Love Cape",
+  "en": "Sea Inlet\nLove Cape",
   "translated": "yes",
-  "note": ""
+  "note": "Address. Region above (max 13), town below (max 16)."
  },
  {
   "id": 533,
   "snes": "05:F2F2",
   "rom": "02F2F2",
   "aliases": "",
-  "box": "dialogue",
-  "max_cols": "23",
-  "max_lines": "",
+  "box": "postcard sender",
+  "max_cols": "16",
+  "max_lines": "1",
   "jp": "月の輪熊",
-  "en": "Moonbear",
+  "en": "Moon Bear",
   "translated": "yes",
-  "note": ""
+  "note": "Sender. One line up to 16 letters."
  },
  {
   "id": 534,
@@ -6807,34 +6807,34 @@
   "max_cols": "28",
   "max_lines": "5",
   "jp": "      優良釣師認定証\n釣師としての マナーを守り\n我々を 見事だまし釣り上げる\n貴方の技術を評価し 優良釣師\nと認定します。   魚類組合",
-  "en": "     Fine Angler Award\nFor your good manners and\nyour skill at tricking and\nlanding us, you are a fine\nangler!  - The Fish Union",
+  "en": "     Fine Angler Award\nFor your good sportsmanship\nand skill at outwitting and\nlanding us, we name you a\nfine angler!  The Fish Union",
   "translated": "yes",
-  "note": ""
+  "note": "Shown on a postcard: max 5 lines of 28 characters."
  },
  {
   "id": 535,
   "snes": "05:F362",
   "rom": "02F362",
   "aliases": "",
-  "box": "dialogue",
-  "max_cols": "23",
-  "max_lines": "",
+  "box": "postal address",
+  "max_cols": "13 / 16",
+  "max_lines": "2",
   "jp": "岩魚沢  魚止め滝",
-  "en": "Fishstop Falls",
+  "en": "Char Creek\nFishstop Falls",
   "translated": "yes",
-  "note": ""
+  "note": "Address. Region above (max 13), town below (max 16)."
  },
  {
   "id": 536,
   "snes": "05:F372",
   "rom": "02F372",
   "aliases": "",
-  "box": "dialogue",
-  "max_cols": "23",
-  "max_lines": "",
+  "box": "postcard sender",
+  "max_cols": "16",
+  "max_lines": "1",
   "jp": "大岩魚",
   "en": "Big Char",
   "translated": "yes",
-  "note": ""
+  "note": "Sender. One line up to 16 letters."
  }
 ]

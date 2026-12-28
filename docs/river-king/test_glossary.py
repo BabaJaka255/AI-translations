@@ -88,6 +88,8 @@ class GlossaryTest(unittest.TestCase):
                 self.assertEqual(len({m["field"] for m in selected}), count)
                 self.assertTrue(all(len(m["field"]) <= m["field_limit"] for m in selected))
             if game == "SR":
+                self.assertTrue(all(m["current"] == m["proposed"] for m in selected))
+                self.assertEqual({m["field_limit"] for m in selected}, {22})
                 self.assertEqual(len({m["fishery"] for m in selected}), count)
                 self.assertTrue(all(0 < len(m["fishery"]) <= 13 for m in selected))
 
@@ -138,9 +140,23 @@ class GlossaryTest(unittest.TestCase):
             else:
                 en = sea["NAMES86"][int(loc.split(":")[1], 16)]
             self.assertEqual(en.strip(), a["english"], loc)
-        river = constants("SR", "build/user_edits.py", {"Z_USER", "FISHERY_SHORT_USER"})
-        maps = constants("SR", "build/map_labels.py", {"SHORT"})["SHORT"]
+        river = constants("SR", "build/user_edits.py", {"EN_USER", "Z_USER", "FISHERY_SHORT_USER", "MAP_SHORT_USER"})
+        maps = river["MAP_SHORT_USER"]
+        self.assertEqual(sum(a["group"] == "Place" for a in self.game("SR")), 15)
+        sr = [m for term in self.terms for m in term["maps"] if m["game"] == "SR"]
+        self.assertEqual({m["field"]: m["current"] for m in sr if m["field"] != m["current"]}, maps)
+        self.assertEqual({m["field"]: m["fishery"] for m in sr if m["field"] != m["fishery"]},
+                         river["FISHERY_SHORT_USER"])
+        self.assertEqual(self.index["Rod", "両手投げ竿"]["preferred"], "Two-Handed Casting Rod")
+        self.assertNotIn(("Rod", "岡手投げ竿"), self.index)
+        self.assertEqual(self.index["Tool", "金アミ"]["preferred"], "Wire Net")
         for a in self.game("SR"):
+            if a["group"] == "Place":
+                i = int(a["location"].split()[1])
+                lines = river["EN_USER"][i].split("\n")
+                self.assertEqual(len(lines), 2 if i >= 290 else 1)
+                self.assertEqual(", ".join(lines), a["english"])
+                continue
             en = river["Z_USER"][a["japanese"]]
             if a["role"] == "map_short":
                 en = maps[en]

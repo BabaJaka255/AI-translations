@@ -44,7 +44,141 @@ def glyph_block(chars,glyph):
                 out[o+1]|=b                         # ink = colour 3 (plane 0 already 1)
     return bytes(out)
 
-def apply(rom,orig,glyph):
+# These are the only five Japanese names for which there is an exact English
+# equivalent. SRAM has no encoding flag. Some kana are also printable ASCII.
+LEGACY = ('e044e022', 'e0c0e046', 'e08ee056', 'e1bfe046', '2f55e044e022')
+SECRET = b'FishTaro'
+
+
+def name_routines(rom, defaults):
+    """Translate default names at read time. Never update SRAM from the renderer."""
+    from asm import assemble
+
+    start, data = 0x9D40, 0x9F80
+    names = [n.encode('ascii') for n in defaults] + [SECRET]
+    assert len(names) == len(LEGACY) and all(1 <= len(n) <= 8 for n in names)
+    table = b''.join(n.ljust(10, b'\0') for n in names)
+    assert data + len(table) <= 0xA000  # postcard tiles
+    # $0C low byte = bank. High byte = English text flag. Caller supplies
+    # $0A. Only the name editor takes a working copy in RAM ($086A..$0873).
+    source = """
+    slot:   LDA #$0170
+            STA $0C
+            JSR choose
+            RTL
+    player: LDA #$0100
+            STA $0C
+            JSR choose
+            RTL
+    editor: LDA #$0100
+            STA $0C
+            JSR choose
+            CMP #$0138
+            BNE done
+            PHX
+            PHY
+            LDX #0
+            LDY #0
+    copy:   LDA [$0A],Y
+            STA $7E086A,X
+            INX
+            INX
+            INY
+            INY
+            CPY #10
+            BCC copy
+            PLY
+            PLX
+    redraw: LDA #$086A
+            STA $0A
+            LDA #$0100
+            STA $0C
+            JSR detect
+    done:   RTL
+
+    ; $01:B372 puts the byte count in $10. $16C0 is only a glyph
+    ; count and can allow a write over the equipped rod at $0874.
+    ; Reject adding ASCII to an unambiguously Japanese name until
+    ; the player removes the non-ASCII characters with Back.
+    full:   LDA $10
+            CMP #8
+            BCS done
+            PHX
+            LDX #0
+    scan:   LDA $7E086A,X
+            AND #$00FF
+            BEQ space
+            CMP #$0020
+            BCC refuse
+            CMP #$007F
+            BCS refuse
+            INX
+            CPX #8
+            BCC scan
+    refuse: SEC
+            PLX
+            RTL
+    space:  CLC
+            PLX
+            RTL
+
+    choose: PHY
+    """
+    for i, hx in enumerate(LEGACY):
+        raw = bytes.fromhex(hx)
+        for off in range(0, len(raw), 2):
+            word = int.from_bytes(raw[off:off+2], 'little')
+            source += f"""
+            LDY #{off}
+            LDA [$0A],Y
+            CMP #${word:04X}
+            BNE next{i}
+            """
+        source += f"""
+            LDY #{len(raw)}
+            LDA [$0A],Y
+            AND #$00FF
+            BNE next{i}
+            LDA #${data+10*i:04X}
+            STA $0A
+            LDA #$0138
+            STA $0C
+            PLY
+            RTS
+    next{i}:
+        """
+    source += """
+            PLY
+    detect: PHY
+            LDY #0
+    check:  LDA [$0A],Y
+            AND #$00FF
+            BEQ finish
+            CMP #$0020
+            BCC native
+            CMP #$007F
+            BCS native
+            INY
+            CPY #8
+            BCC check
+    finish: LDA $0C
+            PLY
+            RTS
+    native: LDA $0C
+            AND #$00FF
+            STA $0C
+            PLY
+            RTS
+    """
+    code, labels = assemble(source, start)
+    assert start + len(code) <= data
+    for a, block in ((start, code), (data, table)):
+        o = lo(BANK, a)
+        assert set(rom[o:o+len(block)]) <= {0xff}
+        rom[o:o+len(block)] = block
+    return labels
+
+def apply(rom,orig,glyph,defaults):
     kana=glyph_block(list(CELLS[:48]),glyph); assert len(kana)==0xC00
     kanji=glyph_block(list(CELLS[48:110]),glyph); assert len(kanji)==0x1000
     rom[BASE:BASE+0xC00]=kana
@@ -85,8 +219,8 @@ def apply(rom,orig,glyph):
     o=lo(1,0xAF5F); assert orig[o:o+3]==bytes.fromhex('ad6008')
     code=dma(0x3000,KANJI_A,0x1000,0xAFA0); rom[o:o+len(code)]=code
     assert orig[lo(1,0xAFA0):lo(1,0xAFA0)+3]==bytes.fromhex('a9d49c')
-    # name length 4 -> 8
-    hk(1,0xB38C,bytes.fromhex('c90400'),bytes.fromhex('c90800'))
+    routines = name_routines(rom,defaults)
+    hk(1,0xB389,bytes.fromhex('adc016c90400'),JSL(routines['full']))
     # cursor: x = min(count,7)*8 + 8
     hk(1,0xB3E6,bytes.fromhex('c90400d003a90300'),bytes.fromhex('c90800d003a90700'))
     hk(1,0xB3EE,bytes.fromhex('0a0a0a0a'),bytes.fromhex('0a0a0aEA'))
@@ -95,15 +229,13 @@ def apply(rom,orig,glyph):
     # and make them inert anyway (error beep) in case they are reached
     hk(1,0xB457,bytes.fromhex('201bb4'),bytes.fromhex('4c78b4'))
     hk(1,0xB486,bytes.fromhex('201bb4'),bytes.fromhex('4ca8b4'))
-    # names are stored without the English marker: force English rendering wherever a name is drawn
-    hk(1,0xB596,bytes.fromhex('a90000850c'),bytes.fromhex('a90001850c'))
-    hk(1,0xAFD0,bytes.fromhex('a90000850c'),bytes.fromhex('a90001850c'))
-    hk(2,0x874F,bytes.fromhex('a90000850c'),bytes.fromhex('a90001850c'))
+    # Mark untagged names by encoding, substitute only exact Japanese defaults.
+    for bank, a, entry in ((1,0xB596,'redraw'), (1,0xAFD0,'editor'), (2,0x874F,'player')):
+        hk(bank,a,bytes.fromhex('a90000850c'),JSL(routines[entry]))
     for a in (0xa526,0xa585,0xa5d1,0xa61d,0xdba6,0xe14d,0xe5e0,0xe5f2,0xe604,0xe616,0xf541,0xf882):
-        o=a; assert orig[o:o+5]==bytes.fromhex('a97000850c'),hex(a)
-        rom[o:o+5]=bytes.fromhex('a97001850c')
+        hk(1,a,bytes.fromhex('a97000850c'),JSL(routines['slot']))
 
-def secret_name(rom,orig,name=b'FishTaro'):
+def secret_name(rom,orig,name=SECRET):
     """The brother's hidden name つり太郎 ("Tsuri Taro", the developers' earlier fishing game) unlocks a
     stocked inventory (81:B077 compares 8 bytes of the name with 01:B0F0). English keyboard version."""
     assert orig[0xB0F0:0xB0F8]==bytes.fromhex('2f55e044e0220000') and len(name)<=8
