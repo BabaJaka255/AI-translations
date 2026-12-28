@@ -295,42 +295,12 @@ def snooze(rom, original):
             s.finish()
 
 
-def vanilla(s, x, y, arc=0, clip=0):
-    """Upside-down バニラ label on the overturned cup, including printed art."""
-    letters = {
-        "V": (5, 5, 5, 5, 2), "A": (2, 5, 7, 5, 5),
-        "N": (9, 13, 11, 9, 9), "I": (1,) * 5, "L": (4, 4, 4, 4, 7)
-    }
-    k = 0
-    for ch in reversed("VANILLA"):
-        width = {"N": 4, "I": 1}.get(ch, 3)
-        lift = arc * round((k + (width - 1) / 2 - 12) / 7)
-        for col in range(width):
-            for row, bits in enumerate(reversed(letters[ch])):
-                if (bits >> col) & 1 and x + k >= clip:
-                    s.put(x + k, y + lift + row, 3)
-            k += 1
-        k += 1
-
-
-def ribbon_and_cup(rom, original):
+def ribbon(rom, original):
     # 40. The reaction precedes the rising heart.
     s = pairs(rom, 0x161310, [0x9E, 0xA0, 0xA2])
     s.clear()
     word(s, "AH!", 1, 3, cap=10, width=5, weight=2, angle=-8)
     s.finish()
-
-    # 44. Two tiles (16 and 2f) are shared by the falling and landed
-    # cups, with precisely 16 pixels between the two label positions.
-    for bg, base, count, x, y, tilt, box in (
-            (0x189000, 0x140000, 0xC1, 60, 38, 0, (59, 35, 92, 46)),
-            (0x188800, 0x140000, 0xC1, 60, 22, 0, (65, 20, 86, 30)),
-            (0x188000, 0x156E70, 0x9D, 70, 47, 1, (71, 42, 94, 54)),
-            (0x18F800, 0x156E70, 0x9D, 65, 46, -1, (66, 43, 89, 55))):
-        s = Scene(rom, base, bg, count)
-        s.fill(*box, 0)
-        vanilla(s, x, y, tilt, clip=box[0] if bg == 0x188800 else 0)
-        s.finish()
 
 
 def leaps(rom, original):
@@ -342,7 +312,8 @@ def leaps(rom, original):
     word(s, "BOING", box=(0, 18, 42, 27), cap=16, width=5, weight=2.3, angle=-5)
     s.finish()
 
-    # 44. Midway through the POP! the balloon disappears one frame
+    # 44. Keep the upside-down バニラ on the cup in every pose.
+    # Midway through the POP! the balloon disappears one frame
     # before its text. Then the hamster panics on alternating sides.
     s = rect(rom, 0x13DCF0, 10, 4, 2)
     s.clear()
@@ -622,7 +593,7 @@ def input_rom(original):
 
 def draw(rom, original):
     for f in [borders, gimme, stretches, stare, munch, squeeze, snooze,
-              ribbon_and_cup, leaps, slips, drowsy,
+              ribbon, leaps, slips, drowsy,
               late, sleepy]:
         f(rom, original)
 

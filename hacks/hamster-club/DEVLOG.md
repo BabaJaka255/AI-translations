@@ -196,3 +196,17 @@ Two clean builds, one using the checked-in graphics and IPS files and another
 regenerating them, gave the same BPS. The site's copy of Rom Patcher JS
 produced the same game and refused incorrect sources. See the
 [build guide](src/BUILD.md) for the checks and expected hashes.
+
+## v0.14.1 (2026-12-28)
+
+The upside-down バニラ identifies the flavor on a tiny cup. The joke still
+reads in English with “POP!” and “OH NO” around the hamster, so all four
+poses and the printer card now keep the original label.
+
+The build from checked-in inputs matched a full regeneration. Against v0.14
+the only differences in the game are 332 restored art bytes and the two
+global checksum bytes. PyBoy reached 118 test screens, finished all 16
+contest entries, and saved and continued in both display modes. All 88
+tricks returned to judging at the same sampled frame numbers. Only the
+trick 44 sheet and print differed from the previous captures. The simulated
+printer received all 792 data packets for 88 pictures.

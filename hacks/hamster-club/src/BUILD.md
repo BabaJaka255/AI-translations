@@ -1,4 +1,4 @@
-# Building Hamster Club v0.14
+# Building Hamster Club v0.14.1
 
 All commands run from this `src` folder. The repository contains the build inputs and the project's `rhtk` toolkit. Supply your own Japanese dump in `rom/original.gbc`. Keep your game and saves outside version control.
 
@@ -17,7 +17,7 @@ Use Python 3.10 or newer and Pillow. The release was checked with Python 3.14 an
 python3 -m pip install "Pillow>=10"
 sh toolkit/rhtk.sh qa
 sh toolkit/rhtk.sh build
-python3 tools/check_english.py ../patches/HamsterClub_EN_v0.14.bps
+python3 tools/check_english.py ../patches/HamsterClub_EN_v0.14.1.bps
 ```
 
 PowerShell equivalent, in the same folder
@@ -27,21 +27,21 @@ py -3 -m pip install "Pillow>=10"
 $env:PYTHONPATH = (Resolve-Path ./toolkit).Path
 py -3 -m rhtk qa
 py -3 -m rhtk build
-py -3 tools/check_english.py ../patches/HamsterClub_EN_v0.14.bps
+py -3 tools/check_english.py ../patches/HamsterClub_EN_v0.14.1.bps
 ```
 
-When testing a deliberate change, omit the last argument to `check_english.py`. Otherwise it also requires byte equality with v0.14.
+When testing a deliberate change, omit the last argument to `check_english.py`. Otherwise it also requires byte equality with v0.14.1.
 
 | Output | Bytes | SHA-1 |
 |---|---:|---|
-| `build/hamster-club-gbc-en.gbc` | 4,194,304 | `6cac6f188c6d69ebb94856c7ac9012e16e7566d0` |
-| `build/hamster-club-gbc-en.bps` | 110,085 | `cbe2d853959027a7d561ea24191835ebf42a2a4f` |
+| `build/hamster-club-gbc-en.gbc` | 4,194,304 | `167c606a37bcc413f131d6af761e3807f660a53f` |
+| `build/hamster-club-gbc-en.bps` | 109,647 | `1a3819b3cbe26245032c8472bd04e4d804146683` |
 
-The game CRC32 is `6E310549`. Header checksum `34` and global checksum `4954` are hexadecimal. The toolkit inserts the script and PNGs, applies all nine IPS overlays in `project.json` order, fixes the checksums and creates the distributable BPS.
+The game CRC32 is `F43B1560`. Header checksum `34` and global checksum `6FB4` are hexadecimal. The toolkit inserts the script and PNGs, applies all nine IPS overlays in `project.json` order, fixes the checksums and creates the distributable BPS.
 
 - QA should report zero errors. The two placeholder warnings are literal question marks in both languages, in `events_0178` and `tricks_0040`.
 - `racehelp_0028` is an empty spacer. `inline0f_0047` supplies a single space after the cage's food separator. The generic QA count excludes these two fields. The final check rejects any other blank English field.
-- `check_english.py` re-extracts the original script, checks all 1,242 records, follows branches with maximum-length names, verifies relocation and return addresses, and checks 166 direct text loads, layout patches, cartridge checksums and BPS application. It cannot identify text drawn inside images.
+- `check_english.py` re-extracts the original script, checks all 1,242 records, follows branches with maximum-length names, verifies relocation and return addresses, and checks 166 direct text loads, layout patches, cartridge checksums and BPS application. It compares the backgrounds and printer label for trick 44 with the Japanese cartridge. Other lettering inside images still requires visual review.
 
 ## Optional emulator tests
 
