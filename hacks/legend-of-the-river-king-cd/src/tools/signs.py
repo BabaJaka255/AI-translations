@@ -67,26 +67,15 @@ def draw(g, rect, bg, rows, top):
             if ch == '#': g[top + dy][x0 + dx] = INK
 
 # Bay uses a separate storefront. Its inn has a low, wide board instead
-# of the square 宿 plaque. The tackle shop also has a tiny 氷 banner.
+# of the square 宿 plaque. Leave the tackle shop’s decorative 氷 flag intact.
 BAY = 602 * 2048
 BOARD = [[0x636, 0x637, 0x638, 0x639], [0x646, 0x647, 0x648, 0x649]]
-ICE = [[0x686], [0x696]]
 BOARD_TEXT = [
     '### #  # #  #',
     ' #  ## # ## #',
     ' #  ## # ## #',
     ' #  # ## # ##',
     '### #  # #  #',
-]
-# Red syrup over shaved ice in a blue bowl. Retain the flag and its trim.
-ICE_CUP = [
-    'fff11fff',
-    'ff2111ff',
-    'f2111f1f',
-    'fbbbbbbf',
-    'ffbbbbff',
-    'fffbbfff',
-    'ffbbbbff',
 ]
 
 
@@ -101,10 +90,7 @@ def bay_tiles(data):
         for x, ink in enumerate(row, 9):
             if ink == '#':
                 board[y][x] = 9
-    ice = block(art, ICE)
-    for y, row in enumerate(ICE_CUP, 5):
-        ice[y] = [int(c, 16) for c in row]
-    for tile, new in {**split(board, BOARD), **split(ice, ICE)}.items():
+    for tile, new in split(board, BOARD).items():
         p = BAY + 32 * (tile - 0x600)
         original = data[p:p+32]
         assert data.count(original) == 1, hex(tile)

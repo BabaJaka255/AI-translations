@@ -1,4 +1,4 @@
-# Legend of the River King CD v1.0 | Beetle PCE | Empty backup memory
+# Legend of the River King CD v1.0.1 | Beetle PCE | Empty backup memory
 # Controller input in frames. A = I, B = II, S = Run, U D L R = directions.
 # A number with no button is neutral. @ = total frames, display hash, scene.
 

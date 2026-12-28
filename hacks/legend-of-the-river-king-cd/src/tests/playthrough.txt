@@ -1,4 +1,4 @@
-# Legend of the River King CD v1.0 | Beetle PCE | Japanese System Card 3.0
+# Legend of the River King CD v1.0.1 | Beetle PCE | Japanese System Card 3.0
 # Durations in video frames. A = I, B = II, S = Run, U D L R = directions.
 # A number with no button is neutral. @ = total frames, display hash, scene.
 # Cold boot, no external save. See ../BUILD.md for the test disc and core.
@@ -593,7 +593,7 @@ L11 8 L11 8 L11 8 L11 8 L11 8 L11 8 L11 8 L11 8 U11 8 L11 8 L11 8 L11 8 L11 8
 L11 8 L11 8 L11 8 L11 8 L11 8 L11 8 L11 8 L11 8 L11 8 U11 8 U11 8 U11 8 U11 8
 A11 192 R11 92 A11 183 A11 199 B11 170 B10 152 A12 209 D11 90 D11 90 A12 201 D11
 98 D11 98 A12 189 B11 172 U16 10 L46 10 U15 62 L11 8 L11 8 L11 8 L11 8 U17 157
-@ 284357 2493bed383f06781 Bay inn and shaved-ice signs
+@ 284357 9c454531e690f967 Bay inn and original ice flag
 
 L15 9 U62 12 R95 10 U20 127 R13 12 U58 168 D12 72 D12 72 D12 72
 @ 285210 18a3bd1f524c06e3 Choose the King Rod

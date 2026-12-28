@@ -140,7 +140,11 @@ def graphics(jp, en):
             start = m.start()
             assert en[start:start+32] == new, hex(start)
             checked += old != new
-    assert checked == 98, checked
+    assert checked == 96, checked
+    # The two tiles of the ornamental 氷 flag belong to the Bay shop, not the inn.
+    for tile in (0x686, 0x696):
+        p = 602 * 2048 + (tile - 0x600) * 32
+        assert en[p:p+32] == jp[p:p+32], hex(p)
     for p, data, _ in patches():
         assert en[p:p+len(data)] == data
     # Only extend the frame rows. Do not modify any artwork or unused

@@ -9,12 +9,12 @@ backup memory messages and ending.
 ![Glen and its English signs](docs/images/v1_glen.png)
 ![Bait and quantities](docs/images/v1_bait.png)
 
-## Applying v1.0
+## Applying v1.0.1
 
 1. Back up your original 30-track BIN/CUE set and any backup memory saves.
 2. Apply **one** patch to a clean Japanese **Track 02**. Use the
-   [xdelta patch](patches/KawaNoNushiTsuriShizenha_EN_v1.0.xdelta) with xdelta3
-   or Delta Patcher, or the [IPS patch](patches/KawaNoNushiTsuriShizenha_EN_v1.0.ips)
+   [xdelta patch](patches/KawaNoNushiTsuriShizenha_EN_v1.0.1.xdelta) with xdelta3
+   or Delta Patcher, or the [IPS patch](patches/KawaNoNushiTsuriShizenha_EN_v1.0.1.ips)
    with an IPS patcher. Both produce identical data. Start from the original
    even if you already have v0.9.7.
 3. In a copy of the disc folder, give the patched BIN the original Track 02
@@ -25,7 +25,7 @@ backup memory messages and ending.
 | Track 02 | Bytes | CRC32 | SHA-1 |
 |---|---:|---|---|
 | `Kawa no Nushitsuri - Shizen-ha (Japan) (Track 02).bin` | 7,832,160 | `269CFEAF` | `660c5950bf93a35a095b53116379b760875d07f3` |
-| English v1.0 | 7,832,160 | `D1B68B43` | `6d2ca1cb221b2b2db9fb1427dd460097eea5d48c` |
+| English v1.0.1 | 7,832,160 | `F1D4003C` | `fcb8fe2f7ee7959eb925cd6f9ffa1856b1bb52ae` |
 
 The input is a raw Mode 1 track with 2,352-byte sectors and its original
 pregap. The patch repairs the EDC and ECC of every changed sector. Verify the
@@ -43,13 +43,15 @@ output before burning or converting to CHD.
   distinguish them. The command and shop labels now use names such as
   Compass, Creel and Paste Bait. The four-column food list shortens Rice
   Cake to Cake.
-- **More of the screen is translated.** The Bay has its own inn sign and
-  shaved-ice flag. Both are now covered. Long opponent names wrap with their
-  messages. The backup error screen displays both lines if a save is damaged.
+- **The Bay inn has its own English sign.** The small 氷 flag by the tackle
+  shop keeps its original artwork in v1.0.1. Long opponent names wrap with
+  their messages. The backup error screen displays both lines if a save is
+  damaged.
 - **The font fits in standard CD RAM.** The English patch no longer loads
   an extra font into Super CD-ROM² expansion RAM. The original boot code is
   intact.
 
+![The English inn sign and original ice flag in the Bay](docs/images/v101_bay.png)
 ![Buying fish in Glen](docs/images/v1_buyer.png)
 ![Threespine Stickleback card with a test catch count](docs/images/v1_guide.png)
 
@@ -93,7 +95,7 @@ scenes. A rare scene outside that route could still reveal an issue.
 The project's tester directed the translation, chose the English titles,
 designed the logo and playtested earlier builds. Claude (Anthropic) created
 the original translation and tools. OpenAI Codex revised the text, engine,
-patches and tests for v1.0. The font is based on the public-domain X11
+patches and tests for v1.0.1. The font is based on the public-domain X11
 `koi8x16` font. Testing used Beetle PCE via libretro.
 
 This is an unofficial fan translation. The game belongs to its rights
