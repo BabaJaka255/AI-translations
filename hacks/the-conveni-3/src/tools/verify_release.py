@@ -148,7 +148,10 @@ def check_sums(name, original, elf, data0, data, old, new):
     if name == 'ONETEX':
         events = [i for i, filename in enumerate(a.names) if filename.startswith(b'event')]
         assert events == list(range(20, 221))
-        assert sum(old[i] != new[i] for i in events) == 140
+        changed = {i for i in events if old[i] != new[i]}
+        assert len(changed) == 134
+        # These panels only contain decorative storefront or poster lettering.
+        assert changed.isdisjoint({21, 38, 39, 168, 186, 220})
         assert a.names[219:221] == [b'event75000.ext', b'event75200.ext']
         assert old[219] == new[219]  # retail placeholder for a LAWSON-only event
     for i, (x, y) in enumerate(zip(old, new, strict=True)):
@@ -200,6 +203,37 @@ def check_scenarios(old, new, entries, program, pairs):
     print(f'{len(fields)} CN3 fields, all surrounding bytes and {len(c3_records.MENU)} scenarios passed')
 
 
+def check_event_art(i, x, y):
+    # Check index bytes against the Japanese image. For ordinary product
+    # and sold-out panels, only the main sign can change. Everything else,
+    # including the product photo, must survive intact.
+    if 47 <= i <= 121 or 158 <= i <= 163:
+        region = (15, 127, 99, 226) if i <= 121 else (19, 132, 127, 214)
+        before, after = c3tex.tim_image(x), c3tex.tim_image(y)
+        before.paste(after.crop(region), region)
+        assert before.tobytes() == after.tobytes(), (i, 'outside main sign')
+        return
+
+    # Other compositions vary by scene. Protect the background lettering
+    # in the shop photo, window, fascia and doorway. The slanted placard
+    # in 169 leaves two separate areas of the entrance visible.
+    windows = {
+        (26, 37): ((101, 192, 135, 212),),
+        (122, 122): ((2, 114, 17, 144),),
+        (167, 167): ((108, 115, 204, 132),),
+        (169, 169): ((140, 88, 205, 150), (205, 88, 238, 110)),
+        (171, 172): ((150, 125, 245, 180),),
+        (178, 179): ((155, 90, 240, 120),),
+        (184, 185): ((270, 40, 348, 60),),
+    }
+    for (start, end), areas in windows.items():
+        if start <= i <= end:
+            before, after = c3tex.tim_image(x), c3tex.tim_image(y)
+            for area in areas:
+                assert before.crop(area).tobytes() == after.crop(area).tobytes(), (i, area)
+            break
+
+
 def check_pictures(name, old, new, edits):
     targets = {(e['member'], e['tim']) for e in edits if e['pac'] == name}
     expected = {m for m, k in targets}
@@ -214,15 +248,21 @@ def check_pictures(name, old, new, edits):
             a = info['img_off']
             b = a + info['img_len']
             assert len(x) == len(y) and x[:a] == y[:a] and x[b:] == y[b:], i
-            if 47 <= i <= 121:
-                # Preserve the photo in the newspaper.
-                crop = (16, 55, 96, 126)
-                assert c3tex.tim_image(x).crop(crop).tobytes() == c3tex.tim_image(y).crop(crop).tobytes(), i
+            check_event_art(i, x, y)
     else:
         # Check both copies of the title, including the one the game displays.
         eb, tex = new[c3_title.EB_MEMBER], new[c3_title.MEMBER]
         assert eb[c3_title.EB_TEX:] == tex + b'\0' * (-len(tex) % 4)
         assert struct.unpack_from('<I', eb, c3_title.EB_LEN)[0] == len(eb) - c3_title.EB_TEX
+        before = c3_title.to_image(unpack(old[c3_title.MEMBER]))
+        after = c3_title.to_image(unpack(tex))
+        assert before.tobytes() != after.tobytes(), 'missing title subtitle'
+        before.paste(after.crop(c3_title.BOX), c3_title.BOX)
+        assert before.tobytes() == after.tobytes(), 'title art outside subtitle'
+        # The loop below checks all unregistered TIMs byte for byte. Keep
+        # these five shop textures out of the list of permitted edits.
+        assert 26 not in changed
+        assert targets.isdisjoint({(27, k) for k in (42, 43, 50, 58)})
         for m in changed - {c3_title.EB_MEMBER, c3_title.MEMBER}:
             expected_data, actual = bytearray(unpack(old[m])), unpack(new[m])
             # Only registered image planes and the font atlas can change.

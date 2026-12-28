@@ -160,3 +160,31 @@ The source was rebuilt independently from the Japanese BIN after re-extracting t
 These checks cover specific paths and records. A full playthrough of every scenario and a physical PS2 test are still outstanding. The series logo, some trademarks, decorative packaging and Japanese keyboard characters remain by design. A loaded campaign can keep its old saved names, reports and objective text. Keep a backup of any real memory card.
 
 See [engine notes](docs/ENGINE_NOTES.md) for the revised text and graphics paths and [build instructions](src/BUILD.md) to reproduce the image.
+
+## Storefront artwork · 0.9.9-beta · 2026-12-28
+
+The title illustration keeps its three yellow banners. The store fixtures
+retain the red 氷 flag, both syrup labels, two sets of sale placards and
+the original lettering on the bins. The LAWSON shop and the backgrounds
+in event illustrations keep their original slogans and window notices.
+English still identifies the fixtures, advertising rates, the subtitle
+and the main event placards.
+
+Compared with 0.9.8, every changed pixel in the 108 revised event panels
+came from the Japanese release. Six panels now match it in full. Checks
+for background changes cover the other 102, including the shop photo
+in the magazine and the doorway behind the tilted product sign. Running
+these checks against the previous release detected all 102 differences.
+
+Of 80 disc files, only ALLDATA.PAC, ONETEX.PAC and the corresponding
+size and checksum entries in SLPM_623.22 changed. Both xdelta patches
+reproduced the same ISO. The release verifier, clock, money and message
+tests passed, as did all 2,078 preview boxes.
+
+In PCSX2 2.8.2, a fresh LAWSON campaign reached the store editor. The
+Shaved Ice and Trash Can entries still showed their English names, prices
+and descriptions. After selecting a preset layout and hiring staff, the
+store opened and the Advertising menu showed its rates. A separate test
+selected 12 event pictures directly in emulator memory and verified that
+the phone loaded each matching disc image. This checks rendering only.
+The test bypassed the usual story conditions for those calls.

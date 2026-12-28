@@ -1,6 +1,6 @@
 # Building The Conveni 3 in English
 
-These instructions reproduce **0.9.8-beta**. Run the commands in this game's `src/` directory. Use your own Japanese disc. Keep the input, working files and output separate.
+These instructions reproduce **0.9.9-beta**. Run the commands in this game's `src/` directory. Use your own Japanese disc. Keep the input, working files and output separate.
 
 ## Environment
 
@@ -39,13 +39,13 @@ sha1sum build/conveni3-en.iso
 |---|---:|---|---|
 | Japanese BIN, MODE2/2352 | 750,753,696 | `2143FE1F` | `597f58e9bef568d7ab07273210c625fd0252386d` |
 | Japanese ISO | 653,717,504 | `E2F31095` | `4fa209d0a691238593adcd4738096c5bd7c5fdcd` |
-| English ISO | 656,054,272 | `2077C5C6` | `1c0fd473edd90fc01209ca04bdbcca5ef4760c10` |
+| English ISO | 656,054,272 | `C1C35054` | `dc500bc275ec835f690a20bdfeb9b978f6fbe399` |
 
-Allow about ten minutes for the build on a recent PC. Most of that time goes to PAC recompression. The builder checks the source hash and reads the merged scripts in `script/`. Missing required text, missing glyphs or field overflows stop the release build. Expect 1,572 ELF entries, 1,190 CN3 entries in 15,113 locations, 488 saved letter-pair assignments, 506 artwork edits and 140 event pictures with artwork changes. Only `/PAC/CN3.PAC` relocates within the ISO.
+Allow about ten minutes for the build on a recent PC. Most of that time goes to PAC recompression. The builder checks the source hash and reads the merged scripts in `script/`. Missing required text, missing glyphs or field overflows stop the release build. Expect 1,572 ELF entries, 1,190 CN3 entries in 15,113 locations, 488 saved letter-pair assignments, 495 artwork edits and 134 event pictures with artwork changes. Only `/PAC/CN3.PAC` relocates within the ISO.
 
 ## Verify the result
 
-Keep assertions enabled. The verifier compares the actual disc files, offsets, pointers, glyph assignments, archive checksums, name keyboard, scenario copies, layouts and bytes around each occupied CN3 field. The preview renders the built fonts and text into 2,078 boxes in 22 groups. It cannot predict every combination of a player's names and runtime values.
+Keep assertions enabled. The verifier compares the actual disc files, offsets, pointers, glyph assignments, archive checksums, name keyboard, scenario copies, layouts and bytes around each occupied CN3 field. The verifier also checks the original shop fixtures, title art outside the subtitle and backgrounds behind product announcements. The preview renders the built fonts and text into 2,078 boxes in 22 groups. It cannot predict every combination of a player's names and runtime values.
 
 ```sh
 python3 tools/verify_release.py rom/conveni3.iso build/conveni3-en.iso
@@ -63,8 +63,8 @@ The last three tests execute MIPS code from the finished ISO. They cover hours 0
 Use xdelta3 with LZMA support (reference version 3.0.11). `-A` omits source and target filenames from the patch header. Use an empty output directory for the patch files. Each patch goes directly from its Japanese input to the same English ISO.
 
 ```sh
-iso_patch=build/Conveni3_EN_v0.9.8-beta_ISO.xdelta
-bin_patch=build/Conveni3_EN_v0.9.8-beta_RedumpBin.xdelta
+iso_patch=build/Conveni3_EN_v0.9.9-beta_ISO.xdelta
+bin_patch=build/Conveni3_EN_v0.9.9-beta_RedumpBin.xdelta
 xdelta3 -e -6 -S lzma -A -B 1073741824 -s rom/conveni3.iso build/conveni3-en.iso "$iso_patch"
 xdelta3 -e -6 -S lzma -A -B 1073741824 -s "$bin" build/conveni3-en.iso "$bin_patch"
 xdelta3 -d -B 1073741824 -s rom/conveni3.iso "$iso_patch" build/from-iso.iso
