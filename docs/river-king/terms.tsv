@@ -1101,7 +1101,7 @@ Hook	サワラ	Seerfish			-	64
 Hook	セイゴ2本仕掛	Seigo 2-Hook Rig			-	64
 Hook	せいごバリ	Seigo Hook			Check other named hooks before shortening. Keep a separate Sea Bass Hook for スズキ.	Guide
 Hook	フカ	Shark			-	64
-Hook	シビ	Shibi			-	SR
+Hook	シビ	Shibi Hook	Shibi		Name of a hook pattern in SR. Keep it separate from the tuna catch.	SR
 Hook	磯バリ	Shore Hook			-	64
 Hook	袖	Sode Hook	Sode		-	Guide
 Hook	ツノバリ	Squid Jig	Tsuno Jig		Verify the rig in the fishing tutorial before using the prototype label.	Guide
@@ -1188,21 +1188,21 @@ Lure	ワーム＋ジグヘッド	Worm + Jig Head			-	64
 Lure	弓角ステン針毛付	Yumizuno Hook, Feathered			-	64
 Lure	弓角ステン針	Yumizuno Steel Hook			-	64
 Place	山上湖	Alpine Lake	Alpine	さんじょうこ	-	Guide
-Place	東京都 南青山	Aoyama, Tokyo			SR name. Check the local map.	Guide
-Place	清瀬川 鮎の里	Ayu Hamlet			The SR town was Sweetfish Hamlet. Check the art, map, signs and directions together.	Guide
+Place	東京都 南青山	Tokyo, Minami-Aoyama	Minami-Aoyama		SR postcard. Print the district beside the postal code and the locality below.	Guide
+Place	清瀬川 鮎の里	Kiyose River, Ayu Hamlet	Ayu Hamlet		SR postcard. Print the district beside the postal code and the locality below.	Guide
 Place	砂浜	Beach		すなはま	-	Guide
 Place	防波堤	Breakwater		ぼうはてい	-	Guide
 Place	駄菓子屋	Candy Store			-	Guide
 Place	岬	Cape			-	Guide
-Place	芦の湖 鯉の町	Carp Town			SR name. Check the local map.	Guide
+Place	芦の湖 鯉の町	Lake Ashi, Carp Town	Carp Town		SR postcard. Print the district beside the postal code and the locality below.	Guide
 Place	洞窟	Cave			-	Guide
 Place	河口	Coast		かこう	Named SR area. In ordinary prose use the river mouth.	Guide
 Place	清流	Creek		せいりゅう	Change together with 渓流. The two Advance games use Stream here.	Guide
 Place	だんご屋	Dango Shop		団子屋	-	Guide
 Place	さかなや	Fish Shop		魚屋	The first GB manual calls the market Fish Market. A fish icon serves on a tiny plaque.	Guide
 Place	釣り堀	Fishing Pond	Pond	つりぼり	-	Guide
-Place	岩魚沢 魚止め滝	Fishstop Falls			SR name. Check the local map.	Guide
-Place	岩魚沢 魚止め村	Fishstop Village			SR name. Check the local map.	Guide
+Place	岩魚沢 魚止め滝	Char Creek, Fishstop Falls	Fishstop Falls		SR postcard. Print the district beside the postal code and the locality below.	Guide
+Place	岩魚沢 魚止め村	Char Creek, Fishstop Village	Fishstop Village		SR postcard. Print the district beside the postal code and the locality below.	Guide
 Place	よろずや	General Store	Store	よろず屋	-	Guide
 Place	幽霊船	Ghost Ship			-	Guide
 Place	秘境	Hidden Lands	Secret	ひきょう	Hidden Lands title and short status label.	Guide
@@ -1211,22 +1211,22 @@ Place	宿屋	Inn		やどや|宿	Keep the inn sign in capitals.	Guide
 Place	離島	Island		りとう	-	Guide
 Place	湖	Lake		みずうみ	-	Guide
 Place	灯台	Lighthouse			-	Guide
-Place	海の口 愛の浜	Love Beach			SR name. Check the local map.	Guide
-Place	海の口 愛の岬	Love Cape			SR name. Check the local map.	Guide
+Place	海の口 愛の浜	Sea Inlet, Love Beach	Love Beach		SR postcard. Print the district beside the postal code and the locality below.	Guide
+Place	海の口 愛の岬	Sea Inlet, Love Cape	Love Cape		SR postcard. Print the district beside the postal code and the locality below.	Guide
 Place	下流湖	Lower Lake		かりゅうこ	-	Guide
 Place	沼	Marsh		ぬま	-	Guide
 Place	中流	Midstream		ちゅうりゅう	-	Guide
 Place	まぼろしこ	Mirage Lake			-	Guide
 Place	外洋	Ocean		がいよう	-	Guide
 Place	沖島	Oki Island		おきしま	R2 location. Preserve the distinctions among sea areas in Treasure Island.	Guide
-Place	大蓮沼 田の村	Paddy Village			SR name. Check the local map.	Guide
+Place	大蓮沼 田の村	Big Lotus Bog, Paddy Village	Paddy Village		SR postcard. Print the district beside the postal code and the locality below.	Guide
 Place	下流	Plains		かりゅう	Named SR area. In ordinary prose use downstream or the lower river.	Guide
 Place	池	Pond		いけ	-	Guide
 Place	磯場	Reef			-	Guide
 Place	磯	Rocky Shore		いそ	-	Guide
 Place	沿岸	Shore		えんがん	Use Coast where a game already calls 磯 Shore.	Guide
 Place	神社	Shrine		じんじゃ	-	Guide
-Place	山奥湖 六つ墓村	Sixgrave Village			SR name. Check the local map.	Guide
+Place	山奥湖 六つ墓村	Mountain Lake, Sixgrave Village	Sixgrave Village		SR postcard. Print the district beside the postal code and the locality below.	Guide
 Place	土産屋	Souvenir Shop			-	Guide
 Place	渓流	Stream		けいりゅう	House map for SR and related games. Use the complete map set for each Advance story.	Guide
 Place	つりぐや	Tackle Shop	Tackle	釣具屋|釣具店	A hook icon serves on a tiny plaque.	Guide
@@ -1358,8 +1358,7 @@ Rod	王家の釣り竿	Royal Rod			-	RK3
 Rod	磯底物竿1号5.3ｍ	Shore Bottom Rod #1 5.3m			-	64
 Rod	磯底物竿3号5.3ｍ	Shore Bottom Rod #3 5.3m			-	64
 Rod	磯底物竿5号5.3ｍ	Shore Bottom Rod #5 5.3m			-	64
-Rod	両手投げ竿	Shore Casting Rod			-	HL
-Rod	岡手投げ竿	Shore Casting Rod			-	SR
+Rod	両手投げ竿	Two-Handed Casting Rod	Two-Hand Casting Rod		両手 means both hands. The SR rod glyph was once transcribed as 岡手.	Guide
 Rod	磯上物竿1号5.3ｍ	Shore Float Rod #1 5.3m			-	64
 Rod	磯上物竿3号5.3ｍ	Shore Float Rod #3 5.3m			-	64
 Rod	磯上物竿5号5.3ｍ	Shore Float Rod #5 5.3m			-	64
@@ -1588,7 +1587,7 @@ Tool	あぶらあげ	Fried Tofu			-	SR
 Tool	ギャフ	Gaff			-	SS
 Tool	めがね	Glasses	Specs		-	Guide
 Tool	金の鍵	Gold Key			-	TI
-Tool	金アミ	Gold Net			-	SR
+Tool	金アミ	Wire Net			SR uses a wire mesh net. 金 describes the material.	SR
 Tool	ヘッドライト	Headlamp			-	SS
 Tool	天のほうぎょく	Heaven Jewel	Jewel		R2 dialogue. Keep the full story object distinct from the individual inventory stones.	Guide
 Tool	印籠	Inro			-	TI

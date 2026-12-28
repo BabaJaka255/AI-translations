@@ -8,7 +8,7 @@ Palette (OBJ palette 0): 2..7 red->yellow gradient, 10 pink highlight, 13 gold e
 9 white, 12 green, 14 grey."""
 import paths as P
 from PIL import Image, ImageFont, ImageDraw
-from lzss import decompress, compress_literal, lo
+from lzss import decompress, compress, lo
 SRC=(0x1E,0xEFE5); DST=(0x39,0x8000); SITE=0x9819
 FONT=P.font('DejaVuSans-Bold.ttf')
 W,H=192,48
@@ -47,13 +47,27 @@ def logo_image():
         style(img,b,y0,y1)
     return img
 
+# DejaVu Sans Bold, 13 px, stretched 115%. The v1.3.1 START mask is
+# fixed here so different FreeType/Pillow rasterizers yield identical pixels.
+START=(
+    "..#####...#########....##......#######...##########",
+    "###...#......##.......#####....##....##......##....",
+    "###..........##.......#####....##....##......##....",
+    "#####........##......##..###...##....##......##....",
+    "..#####......##......##..###...##....##......##....",
+    ".....###.....##.....##.....##..#######.......##....",
+    "......##.....##.....#########..##...##.......##....",
+    "##....##.....##.....##.....##..##....##......##....",
+    "#######......##....##.......##.##.....##.....##....",
+)
+
 def start_image():
-    w,h=64,16; img=[[0]*w for _ in range(h)]
-    b,_,_=place(mask_text('START',13,1.15),'c',2,w,h)
-    for (x,y) in b:
-        img[y][x]=9
-    for (x,y) in b:
-        if (x+1,y+1) not in b and x+1<w and y+1<h and img[y+1][x+1]==0: img[y+1][x+1]=14
+    img=[[0]*64 for _ in range(16)]
+    for y,row in enumerate(START,2):
+        for x,c in enumerate(row,6):
+            if c=='#':
+                img[y][x]=9
+                img[y+1][x+1]=14
     return img
 
 def put_tile(d,n,pix):
@@ -112,7 +126,8 @@ def apply(rom,orig):
     S=start_image()
     if os.path.exists(CUSTOM): S=[[{9:hi,14:lo_}.get(v,v) for v in row] for row in S]   # START uses the logo's lightest/darkest colours
     for i,t in enumerate((0x160,0x162,0x164,0x166)): blit(d,S,t,16*i,0,2)
-    blob=compress_literal(bytes(d))
+    blob=compress(bytes(d))
+    assert decompress(blob,0)==(d,len(blob))
     o=lo(*DST); assert len(blob)<=0x10000; rom[o:o+len(blob)]=blob
     assert orig[SITE:SITE+10]==bytes([0xA9,0xE5,0xEF,0x85,0x3E,0xA9,0x1E,0x00,0x85,0x40])
     rom[SITE+1:SITE+3]=bytes([DST[1]&255,DST[1]>>8]); rom[SITE+6]=DST[0]

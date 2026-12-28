@@ -1,15 +1,16 @@
-"""Export every font and replaced graphic from a patched ROM into ../fonts and ../graphics
-(PNG previews at 1x and 4x, plus raw/1bpp data and a JSON of the hand-drawn pixel fonts).
+"""Extract reference sheets from the local build into src/gfx/.
+Run python tools/export_assets.py after building knt2_en.sfc.
+"""
+from pathlib import Path
+import sys
 
-    python3 analysis/export_assets.py            (uses out/knt2_en.sfc from build_patch2.py)"""
-import sys as _s, os as _o; _d=_o.path.dirname(_o.path.abspath(__file__))
-while not _o.path.exists(_o.path.join(_d,'build','paths.py')): _d=_o.path.dirname(_d)
-_s.path.insert(0,_o.path.join(_d,'build')); _s.path.insert(0,_o.path.dirname(_o.path.abspath(__file__))); import paths as P
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'build'))
+import paths as P
 import os, json
 from PIL import Image, ImageDraw
 import lzss, map_labels, item_icons, gear_placeholders, labels, name_entry, postcard, field_signs, glyph_patch, ui_font
 
-orig=open(P.ROM,'rb').read()
+orig=P.check_rom()
 rom=open(P.out('knt2_en.sfc'),'rb').read()
 FD=os.path.join(P.ROOT,'gfx','fonts','made'); GD=os.path.join(P.ROOT,'gfx','sheets')
 os.makedirs(FD,exist_ok=True); os.makedirs(GD,exist_ok=True)
@@ -53,7 +54,7 @@ def dlg(i):
     return [[(rom[base+(y if y<8 else 0x80+y-8)]>>(7-x))&1 for x in range(8)] for y in range(16)]
 save(grid_px(dlg,8,16,16,95,[(20,20,30),(255,255,255)]),FD+'/dialogue_font_8x16.png')
 open(FD+'/dialogue_font_8x16_1bpp.bin','wb').write(bytes(sum(dlg(i)[y][x]<<(7-x) for x in range(8)) for i in range(95) for y in range(16)))
-manifest['dialogue_font_8x16']='ASCII 0x20-0x7E, 16 bytes per glyph (1bpp rows). Source: X11 koi8x16 bitmap font (build/fonts/koi8x16.pcf). In-game: ROM 0x182000 ($30:A000), 16x16 slot layout, left half used.'
+manifest['dialogue_font_8x16']='ASCII 0x20-0x7E, 16 bytes per glyph (1bpp rows). Source: X11 koi8x16 bitmap font (gfx/fonts/source/koi8x16.pcf). In-game: ROM 0x182000 ($30:A000), 16x16 slot layout, left half used.'
 
 # 2) Keyboard glyph blocks (16x16 cells, staging layout)
 def blockimg(o,size):
@@ -88,7 +89,7 @@ manifest['map_label_font_8x8']={'note':'2bpp SNES tiles, colour 3 = letter, 1 = 
 pix={'tiny_3x5 (item icons; M is 5 wide, N 4 wide)':item_icons.FONT,'small_5x5 (gear slots)':gear_placeholders.F5,
      'small_5x4 (gear slots, tight)':gear_placeholders.F4,'plaque_art_12x12 (town signs)':field_signs.ART,
      'yen_16x16 (main font counter glyph)':{'yen':glyph_patch.YEN},'yen_8x16 (window UI font)':{'yen':ui_font.YEN}}
-json.dump(pix,open(FD+'/pixel_fonts.json','w'),indent=1)
+json.dump(pix,open(FD+'/pixel_fonts.json','w',encoding='utf-8',newline='\n'),indent=1)
 imgs=[]
 for name,f in pix.items():
     ks=list(f); w=max(len(r) for k in ks for r in f[k]); h=max(len(f[k]) for k in ks)
@@ -134,5 +135,29 @@ for i,t in enumerate(field_signs.TABLE):
 # 9) Title logo
 from PIL import Image as I
 I.open(P.b('logo_custom.png')).save(GD+'/title_logo_192x48.png')
-json.dump(manifest,open(FD+'/fonts_manifest.json','w'),indent=1)
+# 10) Full-width Fishing Note headings use 512 bytes each. Skip the blank record.
+headers = []
+for i in range(73):
+    if i == 66:
+        continue
+    pos = lzss.lo(0x33, 0x8000) + 512*i
+    headers.append(tiles_img(rom[pos:pos+512], 2, 16, GREY4))
+heading_grid = Image.new('RGB', (3*136, 24*20), GREY4[0])
+for i, img in enumerate(headers):
+    heading_grid.paste(img, (4+136*(i//24), 2+20*(i%24)))
+heading_grid.save(GD+'/catch_headings.png')
+
+# 11) Record titles and family tags. Assemble the same pairs of tile rows as the game.
+panels = []
+for i in range(6):
+    start = lzss.lo(0x34, 0xB000 + 0x300*i)
+    panels.append(tiles_img(rom[start:start+704], 2, 22, GREY4))
+start = lzss.lo(0x34, 0xC400)
+panels.append(tiles_img(rom[start:start+512], 2, 16, GREY4))
+panels.append(tiles_img(rom[lzss.lo(0x38, 0xE600):lzss.lo(0x38, 0xE700)], 2, 8, GREY4))
+stack(panels).save(GD+'/ranking_and_role_labels.png')
+manifest['catch_headings'] = '72 Fishing Note headings in record order, down each column. Full names, 128 x 16.'
+manifest['ranking_and_role_labels'] = 'Six 176 x 16 record titles, family roles and fixed postcard keys.'
+
+json.dump(manifest,open(FD+'/fonts_manifest.json','w',encoding='utf-8',newline='\n'),indent=1)
 print('exported to',FD,'and',GD)

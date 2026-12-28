@@ -23,9 +23,43 @@ def compress_literal(data):
     return bytes(out)
 def compress(data):
     """Greedy LZSS matching the game's decoder (4K window, lengths 3..18)."""
-    n=len(data); out=bytearray([n&255,n>>8]); i=0
+    return len(data).to_bytes(2,'little') + _groups(data, 0)
+
+
+def replace_tail(rom, offset, data, first):
+    """Reuse whole flag groups before the edit. Keep the next asset at its original address."""
+    before, size = decompress(rom, offset)
+    if len(before) != len(data) or before[:first] != data[:first]:
+        raise ValueError("The replacement changed the LZSS prefix or the output size")
+    p, i = offset + 2, 0
+    while i < first:
+        start, decoded = p, i
+        flags = rom[p]
+        p += 1
+        for bit in range(8):
+            if flags & (1 << bit):
+                i += 1
+                p += 1
+            else:
+                i += (rom[p+1] & 15) + 3
+                p += 2
+            if i >= first:
+                break
+        if i >= first:
+            p, i = start, decoded
+            break
+    blob = rom[offset:p] + _groups(bytes(data), i)
+    if len(blob) > size or decompress(blob, 0) != (data, len(blob)):
+        raise ValueError("Replacement does not fit or failed LZSS round trip")
+    return blob
+
+
+def _groups(data, i):
+    n=len(data); out=bytearray()
     from collections import defaultdict
     heads=defaultdict(list)
+    for k in range(max(0, i-4095), i):
+        heads[data[k:k+3]].append(k)
     while i<n:
         flagpos=len(out); out.append(0); flags=0
         for bit in range(8):

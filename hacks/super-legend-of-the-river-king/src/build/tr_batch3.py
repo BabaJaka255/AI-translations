@@ -1,3 +1,4 @@
+# Historical draft. Edit user_edits.py or use script_io.py for the current translation.
 EN3={
 6:'Taro',7:'Kyoko',8:'Yuzo',9:'Noriko',   # default names: stored without the English marker (see NODF)
 53:"Fish NotesIndexStreamAlpineCreekLakePlainsCoast",   # see content_page.py: columns are remapped

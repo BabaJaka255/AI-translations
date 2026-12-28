@@ -4,9 +4,9 @@ We rewrite the tilemap so each label points at its English characters and store 
 from lzss import decompress, compress_literal, lo
 SRC=(0x21,0xA67F); DST=(0x30,0xD000); SITE=0xCE3B
 # (label, Japanese glyph columns used by the original layout as (first tile, number of columns))
-PARTS=[('Fish Notes',0x140,10),('Index',0x14A,6),('Stream',0x160,4),('Alpine',0x164,6),('Creek',0x16A,4),
+PARTS=[('Fishing Note',0x140,10),('List',0x14A,6),('Stream',0x160,4),('Alpine',0x164,6),('Creek',0x16A,4),
        ('Lake',0x16E,2),('Plains',0x180,4),('Coast',0x184,4)]
-TEXT=''.join(p[0] for p in PARTS)       # string #53 (47 columns)
+TEXT=''.join(p[0] for p in PARTS)       # string #53 (48 columns)
 def col_tile(c): return 0x140+(c//16)*0x20+(c%16)
 def apply(rom,orig):
     d=bytearray(decompress(orig,lo(*SRC))[0])
@@ -20,6 +20,8 @@ def apply(rom,orig):
     start=0
     for text,t0,n in PARTS:
         i,attr=pos[t0]
+        if t0==0x140:
+            i-=1  # center the 12-letter heading where the 10-tile title was
         for k in range(max(n,len(text))):
             top=i+k; bot=i+32+k
             if k<len(text):

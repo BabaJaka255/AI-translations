@@ -1,3 +1,4 @@
+# Historical draft. Edit user_edits.py or use script_io.py for the current translation.
 import paths as P
 EN2={
 27:"Hearing this, {CD}\ndecided to go fishing\nfor the River King.",

@@ -58,11 +58,46 @@ def apply(rom,orig,glyph):
     dg=c; code=bytes([0xAF,0x30,0x2C,0x7F,0x18,0x69,0x2E,0x6B])   # (8-bit A) LDA col / CLC / ADC #$2E / RTL
     rom[lo(BANK,dg):lo(BANK,dg)+len(code)]=code; c+=len(code)
     hk(0xF11A,'af302c7f3a',bytes([0x22,dg&255,dg>>8,BANK,0xEA]))
-    # dakuten / handakuten keys: always refuse
-    hk(0xEE2B,'af3a2c','4c82ee')
-    hk(0xEE90,'af3a2c','4c82ee')
+    keyboard(rom,orig,hk)
     # width counting: ASCII counts as one half-width unit
     hk(0xF018,'c90f','c980')
     # draw the message in English mode
     for a in (0xEA2E,0xEA81,0xF19E,0xF222):
         hk(a,'a97f00850c','a97f01850c')
+
+
+def keyboard(rom,orig,hk):
+    """Install the four fixed keys over the original illustrated card."""
+    import labels
+
+    # The first six punctuation keys now share the game's five-line guard.
+    hk(0xED7E,'c90300','c90500')
+    for addr, old, ch in ((0xEE2B,0x4E,"'"), (0xEE90,0x4F,'"')):
+        # Use the existing one-byte punctuation handler ($ED9F) with a new
+        # immediate. Its final JMP skips both obsolete kana modifier handlers.
+        copy = bytearray(orig[0xED9F:0xEDBD])
+        assert copy[11] == 0xAC and copy[-3:] == bytes.fromhex('4c78ef')
+        copy[11] = ord(ch)
+        assert orig[addr:addr+9] == bytes.fromhex('af3a2c7fc90200f0')+bytes([old])
+        rom[addr:addr+len(copy)] = copy
+
+    # The editor shares some tiles with other screens. Upload only its
+    # fixed key labels, keeping the original picture beneath the keyboard.
+    keys = bytearray(256)
+    for i, label in enumerate(("'", '"', 'Bk', 'Sp')):
+        labels.write_px(keys,0,8,i*2,2,labels.render(label,16))
+    code = bytearray()
+    def upload(dst, source, size):
+        for reg, val in ((0x46,dst), (0x42,source), (0x44,BANK), (0x3E,size)):
+            code.extend((0xA9,val&255,val>>8,0x85,reg))
+        code.extend(bytes.fromhex('2252da00'))
+    for top, pos in ((0x2360,0),(0x2150,64)):
+        upload(top,0xE600+pos,64)
+        upload(top+0x80,0xE680+pos,64)
+    code.extend(bytes.fromhex('e2209c0c426b'))  # displaced SEP and STZ, RTL
+    assert len(code)<=0x100
+    for a, data in ((0xE600,keys),(0xE700,code)):
+        off = lo(BANK,a)
+        assert set(rom[off:off+len(data)]) == {0xff}
+        rom[off:off+len(data)] = data
+    hk(0xF814,'e2209c0c42','2200e738ea')

@@ -12,6 +12,10 @@ Among the nine River King and Sea King projects, **128 of 238 distinct primary c
 
 **PC Engine CD v1.0 follow-up.** The original 12 review flags are resolved. The live check now includes all 25 battle animals, bringing the CD total to 172 labels. Of the 59 catch slots, 52 have guide cards. モロコ shares the イトモロコ counter. River Prawn is measured and sold but has no guide card. See the [CD engine notes](../../hacks/legend-of-the-river-king-cd/docs/ENGINE_NOTES.md).
 
+**Super River King v1.4 follow-up.** All 21 original review flags are resolved. The live comparison now includes 303 labels. Of these, 301 match the preferred form, with two accepted variants, **Maggots** and **Alpine**. All 72 map names match, including Lakeweed for ワタカ. The six areas and nine postcard addresses are indexed separately. See the [game’s test record](../../hacks/super-legend-of-the-river-king/docs/AUDIT.md) for the 97 regional selections and the differences between the guide, price and creel windows.
+
+The current series review has 3,555 occurrences. Of these, 3,014 are preferred and 317 are accepted variants, leaving 224 occurrences across 109 entries to review. The new readings of 両手投げ竿 and 金アミ identify two more differences in Hidden Lands. The table below preserves the original baseline.
+
 Counts under R1, R2, SEA and DS are overlaps with each reference's catch table. The columns overlap with each other. “Names” counts distinct primary glossary keys within a game, excluding separate aliases. “Labels” includes all selected categories, repeated slots and alternate fields. “Review” is the number of those labels that differ from the proposed name and alternatives. It includes terminology choices, screen constraints and possible errors.
 
 | Code | Project | Names | R1 | R2 | SEA | DS | Labels | Review |
@@ -40,11 +44,11 @@ Paths below start in the game's `src/` directory. Use the project's `BUILD.md` a
 |---|---|---|
 | FC | `tools/knt_names.py` and `tools/knt_windows.py` | Distinguish the two sticklebacks and the gudgeons. Check the tiny menus before changing abbreviations. |
 | CD | `tools/fish_guide.py`, `catch_names.py`, `tr_menus.py` and `tr_main.py` | Both inventory and shop now say Compass. Messages 51–54 describe its needle. The cave hint and both duplicate-item warnings name the compass. Glen, High, Mid, Low and Bay match the guide. |
-| SR | `build/user_edits.py` via `build/script_io.py`, plus `build/map_labels.py` and `build/fishery.py` | The imported workbook overrides `zones_en.py`. Check Ayu, both rods, the decoy, tournament text and the village signs together. Look up the separate map and fishery names. |
+| SR | `build/user_edits.py` or the workbook exported by `build/script_io.py` | This file includes both short-name tables. Update the note, gear, quest hints, board titles and addresses together. Run `tools/export_script_csv.py` before regenerating the comparison. |
 | AC3 | `tools/tr_g3_*.py`, `menus.py` and `g3*.py` | Test the axe exchange, the sister's quest, both lakes, the container-full prompt and the complete Raise Mode flow. |
 | AC4 | `tools/tr_g4_*.py`, `g4win.py` and `g4memo.py` | Test the Slender Gudgeon request, both attractants, the three legendary catches, and the map sequence. Preserve the existing Blackfish and Eagle fixes. |
 | RK3 | `text/ui_en.txt`, `text/script_en_*.txt` and `tools/maplabels.py` | `ui120` says Red Salmon for ベニザケ. Consider Sockeye Salmon. Check the guide and the actual window, and keep the game's G currency. |
-| HL | `text/en_*.txt` | Compare fish 797, 803 and 836 with SR. Check the Ayu decoy, rod descriptions and the related event. Do not infer a missing fish from the blank entry 847. |
+| HL | `text/en_*.txt` | Compare fish 797, 803 and 836 with SR. Check 両手投げ竿 and 金アミ in context. Check the Ayu decoy, rod descriptions and the related event. Do not infer a missing fish from the blank entry 847. |
 | 64 | `script/*.json`, `tools/maplabel.py` and the rendered note pages | Use the JSON records the build consumes. The earlier name batch under `script/tr/` omits 15 slots, including Ayu. The regular Japanese Lates is `system_0487`. It is already translated. |
 | SS | `build/tr_names.py`, the rest of `build/tr_*.py` and `build/map_labels.py` | Check each knifejaw and filefish pair on the map. Keep alias slots separate. Check fish 101, bait or tackle hints and the グレ hook. |
 | TI | `text/en_740.txt`, other `text/en_*.txt` and `tools/labels.py` | Address the map issue below before judging names. Review メジナ 828, hook 656 and prompts 452, 462, 465, 470, 473, 475 and 476 together. |
@@ -58,11 +62,11 @@ Kawa 4 uses the same fish at `g4_10aac` and `g4_10b6e`. The Arowana request uses
 
 ## Map checks
 
-The review export contains 36 proposed map changes across 325 slots. These are tracked on the primary label rows in `map_status`, separately from ordinary wording differences in `status`. The `snes_name` and `fishery` columns give the forms for the constrained lists. The [map checker](map_labels.py) reads the font and width constants from the checked-in sources. It tests the proposed label for each primary catch and rejects collisions between distinct base names. An abbreviation never changes the full guide entry. The source patches still need their own short-name dictionaries updated when adopting a change.
+The original 36 proposed map changes across 325 slots are down to 26 after the SR review. These are tracked on the primary label rows in `map_status`, separately from ordinary wording differences in `status`. The `snes_name` and `fishery` columns give the forms for the constrained lists. The [map checker](map_labels.py) reads the font and width constants from the checked-in sources. It tests the proposed label for each primary catch and rejects collisions between distinct base names. An abbreviation never changes the full guide entry. The source patches still need their own short-name dictionaries updated when adopting a change.
 
 | Map | Checked | What mattered |
 |---|---:|---|
-| Super River King | 72 slots, 9 cells | Use W.Gdgon and S.Gdgon for the quest pair, T.Gdgon for Topmouth. All 72 names also fit the 15-cell list and 13-cell fishery readout with distinct forms. |
+| Super River King | 72 slots, 9 cells | W.Gdgon, S.Gdgon and T.Gdgon distinguish Willow, Slender and Topmouth Gudgeon. Full names can use 22 cells in dialogue. The guide has a proportional 128-pixel title. The fishery fits 13 letters. The creel switches to the price label above 16. |
 | Super Sea King | 109 slots, 10 cells | 107 distinct current tags. Filefish currently serves both fish 23 and 34. Beakfish serves both 12 and 15. Using H.Filefish / Filefish and Sp.Knifejw / Knifejaw gives 109 distinct labels. |
 | River King 64 | 144 slots, 64 pixels | The widest proposed tag measures 63 pixels. The engine removes an initial `Big ` before applying its short-name lookup. The current Big Yellowtail then matches Yellowtail. Use Medium Yellowtail with map tag Md. Yellowtail. |
 

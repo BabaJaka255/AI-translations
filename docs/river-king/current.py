@@ -44,8 +44,6 @@ def normalize(text):
 
 
 def key(game, group, japanese):
-    if game == "SR":
-        japanese = SR_KEYS.get(japanese, japanese)
     if game == "CD":
         japanese = japanese.replace("_", "")  # blank cells in window templates
     jp = normalize(japanese)
@@ -146,20 +144,12 @@ def river64():
                 yield label("64", group, row["jp"], row["en"], path, row["id"])
 
 
-# Known transcription artifacts in the original SR export. Keep the raw field
-# available to the reader but use the corrected local glossary for comparison.
-SR_KEYS = {
-    "貝虫": "昆虫", "丸塋シモリ": "丸型シモリ", "小判塋おもり": "小判型おもり",
-    "ナツメ塋おもり": "ナツメ型おもり", "トップウ<B7>ータ": "トップウォータ",
-}
-
-
 def super_river():
     path = "script/names.csv"
     groups = {"Fish": "Catch", "Creature": "Enemy", "Float": "Gear", "Item": "Tool"}
     for i, row in enumerate(table("SR", path), 2):
-        if row["kind"] == "How to eat":
-            continue  # Whole phrases, often containing unresolved glyphs.
+        if row["kind"] == "Uses":
+            continue  # Preparation suggestions are complete phrases.
         jp = row["jp"]
         kind = groups.get(row["kind"], row["kind"])
         if jp == "寄せエサ":
@@ -171,6 +161,13 @@ def super_river():
         for field in ("map_short", "fishery_short"):
             if row[field]:
                 yield entry._replace(english=row[field], role=field)
+    path = "script/strings.csv"
+    places = {*range(54, 60), *range(290, 296), 529, 532, 535}
+    for row in table("SR", path):
+        if int(row["id"]) in places:
+            jp = " ".join(row["jp"].split())
+            en = row["en"].replace("\n", ", ")
+            yield label("SR", "Place", jp, en, path, f'ID {row["id"]}')
 
 
 def selected(game, path, classify):

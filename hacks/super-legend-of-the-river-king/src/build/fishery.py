@@ -1,11 +1,9 @@
 """Fishery price window (template 02:C7F6, drawn at 82:AAE6): the fish name is drawn into 12 tiles
 ($1A0-$1AB / $1B0-$1BB) at window columns 2-13; the price digits sit at columns 15-17.
 We widen the field to 13 tiles (columns 1-13) and give names longer than 13 a short form here only."""
+from user_edits import FISHERY_SHORT_USER as SHORT
 from name_entry import lo
 BANK=0x38; SHORT_A=0xCD00; CODE_A=0xCE80
-SHORT={'Bagrid Catfish':'Bagrid C.fish','Torrent Catfish':'Torrent Catf.','Amur Snakehead':'Amur Snakehd.',
-       'Pacific Redfin':'Pac. Redfin','Japanese Lates':'Jpn. Lates','Starry Flounder':'Star Flounder',
-       'Redspot Salmon':'Redspot Salm.','Softshell Turtle':'Softshell'}
 MAXC=13
 def apply(rom,orig,names):
     """names: {bank-5 pointer: English name} for every fish record name."""

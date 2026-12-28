@@ -15,6 +15,8 @@ def constants(game, name, wanted):
 def dimensions():
     for game in ("SR", "SS"):
         specs = constants(game, "build/map_labels.py", {"CHARS", "MAXLEN", "SHORT"})
+        if game == "SR":
+            specs["SHORT"] = constants(game, "build/user_edits.py", {"MAP_SHORT_USER"})["MAP_SHORT_USER"]
         # Each uses kana slot 78 for the hyphen, outside the CHARS pool.
         sizes = dict.fromkeys(specs["CHARS"] + "-", 1)
         yield game, specs["MAXLEN"], sizes, specs["SHORT"]
@@ -68,7 +70,7 @@ def attach(terms, rules, choice):
             if not entries:
                 continue
             candidate = choice(t, game)
-            cap = {"SR": 15, "SS": 18}.get(game, 0)
+            cap = {"SR": 22, "SS": 18}.get(game, 0)
             field = fit(candidate, cap) if cap else candidate["preferred"]
             fishery = ""
             if game == "SR":

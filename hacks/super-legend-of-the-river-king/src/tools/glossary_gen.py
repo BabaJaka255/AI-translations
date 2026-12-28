@@ -1,25 +1,22 @@
 """Step 1 of the glossary: collect every name and term with its Japanese source (writes out/glossary_rows.json).
 Then run glossary_build.py to write docs/glossary.{csv,xlsx,html}."""
-import sys as _s, os as _o; _d=_o.path.dirname(_o.path.abspath(__file__))
-while not _o.path.exists(_o.path.join(_d,'build','paths.py')): _d=_o.path.dirname(_d)
-_s.path.insert(0,_o.path.join(_d,'build')); _s.path.insert(0,_o.path.dirname(_o.path.abspath(__file__))); import paths as P
-import pickle,struct,sys,json
-from knt2lib import *
-from zones_en import Z
-import user_edits, fishery, map_labels, translations, tr_batch2, tr_batch3
-Z=dict(Z); Z.update(user_edits.Z_USER)
-FSH=dict(fishery.SHORT); FSH.update(user_edits.FISHERY_SHORT_USER)
-MSH=dict(map_labels.SHORT); MSH.update(user_edits.MAP_SHORT_USER)
-EN=dict(translations.EN);EN.update(tr_batch2.EN2);EN.update(tr_batch3.EN3);EN.update(user_edits.EN_USER)
-S={x['id']:x for x in json.load(open(P.b('script.json'),encoding='utf-8'))}
-rom=open(ROMPATH,'rb').read(); single=load_single(); kanji=load_kanji()
-zones=pickle.load(open(P.data('zones.pkl'),'rb'))
-FIX=[('貝虫','昆虫'),('塋','型'),('ブドウ涌煮','ブドウ酒煮'),('忖露煮','甘露煮'),('忖煮つけ','甘煮つけ'),('実験忖料','実験材料'),
-     ('蓙狎','産卵'),('狎柬','卵巣'),('艦賞','観賞'),('胙','酢'),('強壮劑','強壮剤'),('トップウ<B7>ータ','トップウォータ')]
-UNSURE={'つけやき・煉白'}
-def fix(j):
-    for a,b in FIX: j=j.replace(a,b)
-    return j
+from pathlib import Path
+import json
+import sys
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'build'))
+import paths as P
+import text_rules as rules
+import user_edits
+
+Z = user_edits.Z_USER
+FSH = user_edits.FISHERY_SHORT_USER
+MSH = user_edits.MAP_SHORT_USER
+EN = user_edits.EN_USER
+rom = P.check_rom()
+data = rules.sources(rom)
+rules.validate(data, EN, Z, user_edits.FD_USER, FSH, MSH)
+S, locations, descriptions, fish = data
 # --- kana -> Hepburn
 H="あいうえおかきくけこさしすせそたちつてとなにぬねのはひふへほまみむめもやゆよらりるれろわをんがぎぐげござじずぜぞだぢづでどばびぶべぼぱぴぷぺぽ"
 R="a i u e o ka ki ku ke ko sa shi su se so ta chi tsu te to na ni nu ne no ha hi fu he ho ma mi mu me mo ya yu yo ra ri ru re ro wa o n ga gi gu ge go za ji zu ze zo da ji zu de do ba bi bu be bo pa pi pu pe po".split()
@@ -67,15 +64,21 @@ SCI={'イワナ':'Salvelinus leucomaenis','アメマス':'Salvelinus leucomaenis
 'オオウナギ':'Anguilla marmorata','アブラハヤ':'Rhynchocypris lagowskii','クロダイ':'Acanthopagrus schlegelii','ヌマガレイ':'Platichthys stellatus',
 'クサフグ':'Takifugu alboplumbeus','テナガエビ':'Macrobrachium nipponense','サツキマス':'Oncorhynchus masou ishikawae (sea-run form)',
 'イモリ':'Cynops pyrrhogaster','ザリガニ':'Procambarus clarkii','スッポン':'Pelodiscus sinensis'}
-FNOTE={'ヤマメ':'River form of the masu salmon. The sea-run form (サクラマス) is "Masu Salmon".',
-'サクラマス':'Sea-run form of ヤマメ ("Masu Trout").','アマゴ':'River form; the sea-run form (サツキマス) is "Redspot Salmon".',
-'サツキマス':'Sea-run form of アマゴ ("Redspot Trout").','アメマス':'Sea-run form of イワナ ("Char").',
-'ヘラブナ':'Abbreviated "W.Crucian" in tight spaces (hooks, floats, rods, map).','マブナ':'General term for wild crucian carp.',
-'イトモロコ':'Japanese name kept: no common English name.','ムギツク':'Japanese name kept: no common English name.',
-'タモロコ':'Japanese name kept: no common English name.','ワタカ':'Japanese name kept: no common English name.',
-'ヒガイ':'Japanese name kept: no common English name.','ライギョ':'Generic snakehead; カムルチー is the species "Amur Snakehead".',
-'ヒメマス':'Landlocked sockeye salmon.','メゴチ':'In Japanese this name covers several small flatheads and dragonets.',
-'アブラハヤ':'Translated generically as "Minnow".','トウギョ':'"Fighting fish"; translated as Paradise Fish (Macropodus).'}
+FNOTE = {
+    'ヤマメ': 'River form of the masu salmon. The game lists the sea-run form separately.',
+    'サクラマス': 'Sea-run form of ヤマメ (Masu Trout).',
+    'アマゴ': 'River form of サツキマス (Red-Spotted Salmon).',
+    'サツキマス': 'Sea-run form of アマゴ (Red-Spotted Trout).',
+    'アメマス': 'Sea-run form of イワナ (Char).',
+    'ヘラブナ': 'The map uses W.Crucian. The float and paste keep White Crucian.',
+    'マブナ': 'General term for wild crucian carp.',
+    'ライギョ': 'The game lists Northern Snakehead separately under カムルチー.',
+    'ヒメマス': 'Landlocked sockeye salmon.',
+    'メゴチ': 'This common name can also refer to flatheads. The small, downturned mouth in the Fishing Note favors Dragonet.',
+    'アブラハヤ': 'The map and fishery use Minnow.',
+    'テナガエビ': 'The River Prawn has a page in the Fishing Note, like the 65 fish.',
+    'アユ': 'The same name appears on decoy bait and in Ayu Hamlet.',
+}
 READ={'ぬし釣り':'Nushi-tsuri','川のぬし釣り2':'Kawa no Nushi Tsuri 2','釣りノート':'Tsuri nōto','釣り方':'Tsurikata','投げづり':'Nagezuri',
 '毛バリ':'Kebari','無し':'Nashi','寄せエサ':'Yose-esa','道具':'Dōgu','体力':'Tairyoku','お金':'Okane','円':'En','経験値':'Keikenchi','命令':'Meirei',
 '尾 / 匹':'O / hiki','年齢':'Nenrei','釣果':'Chōka','最長':'Saichō','生活':'Seikatsu','利用':'Riyō','順位':'Jun\'i','名前':'Namae','記録':'Kiroku',
@@ -84,70 +87,97 @@ READ={'ぬし釣り':'Nushi-tsuri','川のぬし釣り2':'Kawa no Nushi Tsuri 2'
 '渓流':'Keiryū','山上湖':'Sanjōko','清流':'Seiryū','湖':'Mizuumi','下流':'Karyū','河口':'Kakō','ステレオ / モノラル':'Sutereo / monoraru',
 '紅ザシ':'Benizashi','ハチの子':'Hachi no ko','小魚':'Kozakana','貝のむきみ':'Kai no mukimi','おとりアユ':'Otori ayu','袖ヒガイ':'Sode higai',
 '目印':'Mejirushi','丸型シモリ':'Marugata shimori','流線シモリ':'Ryūsen shimori','玉ウキ':'Tama uki','棒ウキ':'Bō uki','小判型おもり':'Koban-gata omori',
-'ナツメ型おもり':'Natsume-gata omori','日の丸弁当':'Hinomaru bentō','釣った魚':'Tsutta sakana','虫メガネ':'Mushi megane','金アミ':'Kin ami',
+'ナツメ型おもり':'Natsume-gata omori','日の丸弁当':'Hinomaru bentō','釣った魚':'Tsutta sakana','虫メガネ':'Mushi megane','金アミ':'Kana-ami',
 '磁石':'Jishaku','牛乳ビン':'Gyūnyū bin','牛乳':'Gyūnyū','富くじ':'Tomikuji','花火':'Hanabi','昆虫':'Konchū','ソフト・赤ガエル':'Sofuto / aka gaeru','ウェット':'Wetto','トップウォータ':'Toppu wōta','月の輪熊':'Tsukinowaguma','大岩魚':'Ō-iwana','作者':'Sakusha',
 'イワナの記録':'Iwana no kiroku','ブラックバス大会':'Burakkubasu taikai','アユ釣りの記録':'Ayu-tsuri no kiroku','ヘラブナ大会':'Herabuna taikai',
 'ドジョウの記録':'Dojou no kiroku','スズキ大会':'Suzuki taikai','びく 容量10':'Biku yōryō 10','びく 容量20':'Biku yōryō 20','びく 容量30':'Biku yōryō 30'}
-rows=[]
-def add(cat,jp,en,**kw):
-    jp=fix(jp); d=dict(cat=cat,jp=jp,romaji=kw.pop('romaji',None) or READ.get(fix(jp)) or romaji(fix(jp)),en=en); d.update(kw)
-    if jp in UNSURE: d['note']=(d.get('note','')+' Japanese partly unverified (font-matched kanji).').strip()
-    rows.append(d)
-# Fish & catchables
-for i in range(73):
-    o=0x28018+i*23; p=struct.unpack('<H',rom[o+0x11:o+0x13])[0]
-    e=rom.index(b'\0',0x28000+p-0x8000); jp=decode(rom,0x28000+p-0x8000,e,single,kanji)
-    en=Z.get(jp)
-    if not en: continue
-    cat='Fish' if jp not in ('イモリ','カエル','ザリガニ','カメ','スッポン','カニ','テナガエビ') else 'Other catch'
-    add(cat,jp,en,map=MSH.get(en,'') if len(en)>9 else '',fishery=FSH.get(en,'') if len(en)>13 else '',sci=SCI.get(jp,''),note=FNOTE.get(jp,''))
-CATS={'bait':'Bait','hook':'Hooks','float':'Floats & sinkers','lure':'Lures','rod':'Rods','fly':'Flies','food':'Food','item':'Items','animal':'Creatures'}
-for zn,cat in CATS.items():
-    seen=[]
-    for s,e in zones[zn]:
-        jp=decode(rom,s,e,single,kanji)
-        if jp.strip() and jp not in seen and Z.get(jp): seen.append(jp); add(cat,jp,Z[jp])
-fz=[]
-fishjp={r['jp'] for r in rows}
-for s,e in zones['fish']:
-    jp=decode(rom,s,e,single,kanji)
-    if len(jp)<30 and jp not in fz and Z.get(jp) and fix(jp) not in fishjp: fz.append(jp); add('Fishing Note: how to eat',jp,Z[jp])
-# script-based terms
-def sid(cat,i,en=None,jp=None,note=''):
-    add(cat,(jp or S[i]['jp']).strip(),(en or EN[i]).strip(),note=note,src='string %d'%i)
-for i,rel,r in ((6,'Brother (兄)','Taro'),(7,'Sister (妹)','Kyoko'),(8,'Father (父)','Yuzo'),(9,'Mother (母)','Noriko')):
-    add('Characters',S[i]['jp'].strip(),EN[i].strip(),romaji=EN[i].strip(),src='string %d'%i,note='Default name for the '+rel.split()[0].lower()+' '+rel.split()[1]+'.')
-add('Characters','つり太郎','FishTaro',romaji='Tsuri Tarō',note='Secret name for the brother; unlocks a stocked tackle box.')
-for i,n in ((424,''),(425,'')): sid('Characters',i,en=EN[i].rstrip('!.').strip(),jp=S[i]['jp'].replace('さーん!','').replace('さん。',''),note='Named in the ending.')
-for i in range(497,527):
-    if i==526: continue
-    add('Characters',S[i]['jp'].strip(),EN[i],romaji=EN[i],note='Villager name.',src='string %d'%i)
-sid('Characters',533,note='Creature named in the endings.'); sid('Characters',536); sid('Characters',530)
-for i,v in ((54,'渓流'),(55,'山上湖'),(56,'清流'),(57,'湖'),(58,'下流'),(59,'河口')):
-    sid('Places',i,jp=v,note='Area name (Fishing Note, map).')
-for i in (290,291,292,293,294,295):
-    jp=S[i]['jp']; place,town=jp.split()
-    add('Places',jp.replace('  ',' '),EN[i],note='Village. The game shows the river/lake name ('+place+') and the village name together; the English keeps only the village.')
-for i in (535,532,529): sid('Places',i,jp=S[i]['jp'].replace('  ',' '))
-T=[('ぬし','River King','The legendary fish of each area. Follows the Game Boy "Legend of the River King" series.'),
+READ.update({'両手投げ竿': 'Ryōte nagezao', '洞窟': 'Dōkutsu', '遊': 'Yū'})
+rows = []
+
+
+def add(cat, jp, en, **kw):
+    reading = kw.pop('romaji', None) or READ.get(jp) or romaji(jp)
+    if not jp or not en or '<K' in jp or '<B7>' in jp:
+        raise ValueError((cat, jp, en))
+    rows.append(dict(cat=cat, jp=jp, romaji=reading, en=en, **kw))
+
+
+def sid(cat, i, note=''):
+    add(cat, S[i]['jp'].strip(), EN[i].strip(), note=note, src=f'string {i}')
+
+
+linked = {}
+for i, p in enumerate(fish):
+    if p not in locations:
+        assert i == 66
+        continue
+    jp = locations[p][1]
+    en = Z[jp]
+    use = locations[rules.use_address(rom, i)][1]
+    linked.setdefault(use, []).append(en)
+    cat = 'Other catch' if i > 65 or jp == 'テナガエビ' else 'Fish'
+    add(cat, jp, en, map=MSH.get(en, ''), fishery=FSH.get(en, ''),
+        sci=SCI.get(jp, ''), note=FNOTE.get(jp, ''))
+
+CATS = {'bait':'Bait', 'hook':'Hooks', 'float':'Floats & sinkers', 'lure':'Lures', 'rod':'Rods',
+        'fly':'Flies', 'food':'Food', 'item':'Items', 'animal':'Creatures', 'use':'Fishing Note: uses'}
+for group, jp in dict.fromkeys(locations.values()):
+    if group != 'fish':
+        note = ''
+        if group == 'use':
+            note = ' · '.join(linked[jp])
+            if jp == '無し':
+                note = 'No guide page for ' + ', '.join(linked[jp]) + '.'
+        if jp == 'つけない':
+            note = 'Skip an optional part at the fly shop. The picture reads NONE.'
+        if jp == '金アミ':
+            note = 'Scoop insects from debris in the shallows. The mesh is wire.'
+        if jp == 'シビ':
+            note = 'A hook pattern. The label appears on the tackle menu.'
+        if jp == '両手投げ竿':
+            note = 'The first character is 両, meaning both.'
+        add(CATS[group], jp, Z[jp], note=note)
+
+for i, role in enumerate(('Brother (兄)', 'Sister (妹)', 'Father (父)', 'Mother (母)'), 6):
+    sid('Characters', i, note='Default name. ' + role + '.')
+add('Characters', 'つり太郎', 'FishTaro', romaji='Tsuri Tarō',
+    note='Secret name for the brother. Starts with a stocked tackle box.')
+add('Characters', '勝洋', EN[424].rstrip('!'), note='Called by name in the scene at Love Cape.')
+add('Characters', '好江', EN[425].rstrip('.'), note='Called by name in the scene at Love Cape.')
+seen = set()
+for i in range(497, 527):
+    jp = S[i]['jp'].strip()
+    if (jp, EN[i]) not in seen:
+        sid('Characters', i, note='Contest name.' if jp != '三平' else 'Taro’s friend and fishing rival.')
+        seen.add((jp, EN[i]))
+for i in (533, 536, 530):
+    sid('Characters', i, note='Postcard sender.')
+for i in range(54, 60):
+    sid('Places', i, note='Area name on the map and in the Fishing Note.')
+add('Places', '洞窟', 'Cave', note='Status window in passages between areas.')
+for i in sorted(rules.postcard_regions.IDS):
+    add('Places', ' '.join(S[i]['jp'].split()), EN[i].replace('\n', ', '),
+        note='Postcard. The district sits beside the postal code, the locality below.', src=f'string {i}')
+add('Terms', '遊', 'YOU', note='Original maker’s mark on the delivered postcard. Both inscriptions are preserved.')
+T=[('ぬし','River King','The legendary fish sought by each family member.'),
 ('ぬし釣り','River King fishing','Used in "Kawa no Nushi Tsuri" (title) and dialogue.'),
 ('川のぬし釣り2','Super Legend of the River King','Title of this patch.'),
 ('釣りノート','Fishing Note',''),('釣り方','fishing style',''),('ウキづり','Float fishing','Fishing style (Select switches styles in the gear window).'),
 ('投げづり','Casting','Fishing style.'),('ルアー','Lure','Fishing style and gear.'),('フライ','Fly','Fishing style. Flies themselves are 毛バリ.'),('毛バリ','fly (artificial)',''),
 ('サオ','Rod','Gear slot; empty slot shows ROD.'),('ウキ','Float','Gear slot; empty slot shows FLOAT.'),('オモリ','Sinker','Gear slot; empty slot shows SINKER.'),
-('ハリ','Hook','Gear slot; empty slot shows HOOK.'),('無し','None','Empty-slot label; shows NONE.'),('エサ','bait',''),('寄せエサ','chum',''),('びく','creel','The fish basket; menu label "Creel".'),
+('ハリ','Hook','Gear slot; empty slot shows HOOK.'),('無し','None','The picture for an optional fly part reads NONE.'),('エサ','bait',''),('寄せエサ','chum',''),('びく','creel','The fish basket; menu label "Creel".'),
 ('道具','tools / gear',''),('体力','HP','Status window.'),('お金','Yen','Status window. Money is shown in yen.'),('円','yen','Currency counter.'),('経験値','EXP','Status window and battle.'),
 ('命令','Cmd','Battle command window title.'),('尾 / 匹','(fish counter, dropped)','Counters are omitted in English.'),('年齢','Age','Character select.'),
 ('釣果','Got','Fishing Note column: fish caught.'),('最長','Best','Fishing Note column: longest catch.'),('生活','Info','Fishing Note column: habitat notes.'),
-('利用','Use','Fishing Note column: how to eat.'),('順位','Rank','Contest records.'),('名前','Name','Contest records.'),('記録','Best / Records','Contest records.'),
-('大会','Contest','e.g. ブラックバス大会 = Bass Contest.'),('釣り大会','fishing tournament',''),('絵はがき','postcard',''),('届いた絵はがき','Received postcard',''),
+('利用','Uses','Preparation and other uses in the Fishing Note.'),('順位','Rank','Contest records.'),('名前','Name','Contest records.'),('記録','Best / Records','Contest records.'),
+('大会','Contest','The game holds three fishing contests.'),('釣り大会','fishing tournament',''),('絵はがき','postcard',''),('届いた絵はがき','Received postcard',''),
 ('記録を消す','Erase Data','Title menu.'),('はじめる','Start','Title screen sprite now reads START.'),('最初から始める','New Game','Title menu.'),
 ('ステレオ / モノラル','Stereo / Mono','Sound option item.'),('メイフライ','Mayfly','Fly category.'),('カディス','Caddis','Fly category.'),('ディプテラ','Diptera','Fly category.'),
 ('ストーンフライ','Stonefly','Fly category.'),('テレストリアル','Terrestrial','Fly category; menu label "Terrestr.".'),('東 / 西 / 南 / 北','East / West / South / North','Compass.'),
-('宿','INN','Town plaque.'),('魚','(fish icon)','Fish-shop plaque, now a picture.'),('釣','(hook icon)','Tackle-shop plaque, now a picture.'),('だんご','Dumpling / (dango icon)','Food item; the shop banner is now a dango picture.'),
+('宿','INN','Town plaque.'),('魚','(fish icon)','Fish-shop plaque, now a picture.'),('釣','(hook icon)','Tackle-shop plaque, now a picture.'),('だんご','Dango / (dango icon)','Food sold at tackle shops. Five towns show a skewer of dango on the banner.'),
 ('様','(honorific dropped)','Postcard address line.'),('才','(age suffix dropped)','Character select.')]
 for jp,en,n in T: add('Terms',jp,en,note=n)
-for i in (282,283,284,285,286,287): sid('Terms',i,note='Contest / records board title.')
-json.dump(rows,open(P.out('glossary_rows.json'),'w',encoding='utf-8'),ensure_ascii=False,indent=0)
-from collections import Counter; print(Counter(r['cat'] for r in rows)); print(len(rows))
-for r in rows[:12]+rows[-60:-40]: print(r)
+for i in range(282, 288): sid('Terms', i, note='Contest or records board title.')
+with open(P.out('glossary_rows.json'), 'w', encoding='utf-8') as f:
+    json.dump(rows, f, ensure_ascii=False, indent=0)
+print(f'{len(rows)} glossary entries')

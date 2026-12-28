@@ -75,6 +75,19 @@ Of its 106 paired records, 79 give the recommended English wording directly, ign
 
 The DS also gives Alligator Arowana for the silver form. Use [Silver Arowana](https://nas.er.usgs.gov/queries/FactSheet.aspx?speciesID=799) and keep Alligator Gar distinct. For トウギョ, keep the current Paradise Fish provisionally. The bubble nest in the SFC entry cannot settle the identification alone. Check the illustration and location before changing it to the DS Fighting Fish.
 
+### Super River King
+
+The [Japanese and English script exports](../../hacks/super-legend-of-the-river-king/src/script/) list the source text and message IDs. The spelling and story decisions use the original cartridge as their primary reference.
+
+| Lookup | Decision and supporting evidence |
+|---|---|
+| 両手投げ竿 | The SFC glyph is 両. The older transcription 岡手 was a recognition error. **Two-Handed Casting Rod** names the grip. This also consolidates the duplicate glossary keys. |
+| 金アミ | In messages 173, 321 and 323 the player scoops insects from shallow water with this reward. Compare the [wire-mesh river insect net](https://hoga-kyoto.com/syouhinnphoto/chiritori.html) sold for the same purpose. Use **Wire Net**. |
+| シビ | **Shibi Hook** preserves the name of the pattern. The Japanese trade also uses [シビ針](https://www.okizanmai.com/product/C1000019_1000027-P13673.html). This entry belongs to the hook menu. |
+| メゴチ | Fishing Note 50 describes feeding through a small, downward-facing mouth on sand or mud. This agrees with [Honda’s account of the angling name](https://www.honda.co.jp/fishing/picture-book/megochi/), which covers several dragonets. Keep **Dragonet** without narrowing it to a single scientific name. See the separate CD decision below. |
+| アカメ, タナゴ, ナマズ, コイ | Keep the catch labels **Japanese Lates**, **Bitterling**, **Catfish** and **Carp**. The special size or color belongs in the quest text. Compare [the four family routes](https://cap-games.jp/retro-190529-10/) and messages 315–318. |
+| 遊 | Keep the original tiny 遊 above YOU on the delivered postcard. This is an intentional maker’s mark. Its precise attribution remains uncertain. |
+
 ### Sea names and growth stages
 
 | Lookup | Decision and supporting evidence |

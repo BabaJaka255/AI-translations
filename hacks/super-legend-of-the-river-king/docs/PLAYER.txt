@@ -1,0 +1,75 @@
+SUPER LEGEND OF THE RIVER KING                                    v1.4
+English patch for Kawa no Nushi Tsuri 2 (Super Famicom, 1995)
+
+Choose a member of the family and follow the river from the mountain
+streams to the sea. Each person has a different reason to go fishing.
+Keep an eye on the Fishing Note and send postcards to your family.
+
+
+INSTALL
+
+1. Back up any existing in-game saves. Start with a clean, unpatched
+   copy of Kawa no Nushi Tsuri 2 (Japan).sfc every time you upgrade.
+2. Check the file against the original below. A 1,573,376-byte file
+   has an extra 512-byte copier header. Remove that header first.
+3. Apply KawaNoNushiTsuri2_EN_v1.4.ips with an IPS patcher such as
+   Floating IPS (Flips). Save the result as a separate .sfc file.
+4. Check the result, then start the game normally. Load an in-game
+   save from the title screen. Avoid save states from older builds.
+
+Original Japanese cartridge
+  Bytes    1,572,864
+  CRC32    716D3EFF
+  SHA-1    c2103dd94e2a1a65a495fc02adc2e7d040f31212
+
+English v1.4
+  Bytes    2,097,152
+  CRC32    092AF924
+  SHA-1    7fc7097bc7e9694389093fd4b08310573de196f0
+
+
+WHAT CHANGED
+
+* Sanpei and Nana tell their original stories again. Family roles
+  appear on character selection. Clues, gifts and letters have been
+  checked against the Japanese text.
+* The Fishing Note now shows full catch names, revised descriptions
+  and uses, a BIG! record stamp and cleaner regional maps. Long names
+  have distinct short forms in the map, price and creel windows.
+* Competition boards show the full headings, names and places.
+  The Cave label and border stay intact after you close the Fishing
+  Note. The fishing line still swings across the transparent catch
+  window, just as it does in the Japanese game.
+* Postcards include the district and the rest of the address. Use
+  Select to cycle the keyboard, Bk to erase and Sp for a space.
+  Messages can fill five rows of 28 characters. The illustrated card,
+  postal symbol and little maker's postmark above YOU are intentional.
+* The English keyboard accepts eight characters. The game recognizes
+  the four original Japanese default names and the special name when
+  it displays old saves. Some custom names share byte values with
+  English letters and can still look wrong. Clear a Japanese custom
+  name completely before typing a new one. Existing messages are not
+  automatically translated.
+
+This release was tested in Snes9x with additional checks in bsnes.
+It has not been tested on a physical cartridge.
+
+
+OPTIONAL SECRET
+
+Name the older brother FishTaro, exactly as written, to start with
+the original game's stocked tackle box.
+
+
+CREDITS
+
+Project tester    Direction, Mesen-S testing, edits and title logo
+Claude (Anthropic) Original translation, tools and patch implementation
+Codex (OpenAI)    Translation review, v1.4 code, glossary and tests
+Fonts             X11 koi8x16 and koi5x8, DejaVu Sans Bold
+Original game     Kawa no Nushi Tsuri 2, 1995 Pack-In-Video / Yuu Yuu
+
+Unofficial fan translation. Source and release notes are in the
+AI-translations project on GitHub, under super-legend-of-the-river-king.
+Translation and new artwork under CC BY 4.0. Code under MIT. Original
+game material belongs to its rights holders. Distribute the patch only.

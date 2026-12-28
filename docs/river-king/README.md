@@ -31,10 +31,11 @@ In the viewer, search for a Japanese name, English name or source ID. Open a res
 | 川のぬし | **River King**, except **Guardian** in the Kawa 3 quest | The first game's manual also uses Guardian Fish. Kawa 4 has River King, Sea King and King of Kings. Preserve the published title. |
 | びく / クーラー | **Creel / Cooler** | The first English game uses Pail. The CD menu now fits Creel. |
 | つりメモ / 釣りノート | **Fishing Memo / Fishing Note** | Short labels may use Fish Memo and Fish Note. Match the screen title, help and completion text. |
+| 両手投げ竿 / 金アミ | **Two-Handed Casting Rod / Wire Net** | In Super River King, the rod takes both hands. The net catches bait in shallow water. Check the original glyph and the item’s use together. |
 | うおっち | **Raise Mode** | Revisit the old Uocchi logo, menu, options and exit prompt together. |
 | 寄せエサ / コマセ | **Ground Bait / Scatter Bait** in Kawa 4 | The second English game sells both. The standalone attractant in other games can be Chum. |
 
-The guide has **1,644 entries**, including **309 catch names**. A catch can be a fish, a form, a local alias, a quest target or another creature. Counts here describe names and records, never a biological species census.
+The guide has **1,643 entries**, including **309 catch names**. A catch can be a fish, a form, a local alias, a quest target or another creature. Counts here describe names and records, never a biological species census.
 
 ## Choosing a form
 
@@ -67,4 +68,4 @@ python docs/river-king/glossary.py --review River-King-review.tsv
 
 The comparison export has one row per indexed occurrence. Filter `status` to `review` for wording that differs from both the effective preference and its alternatives. Filter `map_status` to `change` to see the proposed Fishing Note map updates on the corresponding primary rows. The `snes_name` and `fishery` columns contain the suggested names for the constrained displays. A match ignores English capitalization. A difference can be deliberate. These checks cover selected tables. They cannot certify an entire script, the fit of every screen or a playthrough. Optional [source verification](SOURCES.md) uses your own copies.
 
-[Earlier series notes](legacy.md) and the [Super River King release glossary](../../hacks/super-legend-of-the-river-king/docs/glossary.csv) document the previous patches. Preserve those records when making new editorial decisions.
+[Earlier series notes](legacy.md) preserve the pre-review wording. The [Super River King glossary](../../hacks/super-legend-of-the-river-king/docs/glossary.csv) follows the current release, including the full, map and fishery forms, addresses and Fishing Note uses.
