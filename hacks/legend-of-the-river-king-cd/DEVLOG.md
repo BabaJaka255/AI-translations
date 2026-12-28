@@ -166,3 +166,20 @@ video checkpoints.
 ![The final screen at home in Glen](docs/images/v1_end.png)
 
 </details>
+
+## v1.0.1 (28 Dec 2026)
+
+The inn sign tells the player where to stay. The 氷 flag by the tackle
+shop is part of the scenery. Version 1.0.1 keeps INN and restores the
+two original flag tiles in both copies of the Bay tileset.
+
+Relative to v1.0, only 25 data bytes per copy changed, all restored from
+the Japanese disc. The rest of the difference is the sector error checking
+and correction data. The IPS and xdelta patches produced the same Track 02.
+The English script and name exports stayed byte-identical.
+
+Frame 284357 is the only changed checkpoint in the 94-screen story replay.
+Its 28 different pixels all fall inside the flag. The 65 guide checkpoints
+still match on both tested cards and cores.
+
+![Bay inn and original 氷 flag at frame 284357](docs/images/v101_bay.png)

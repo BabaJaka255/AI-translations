@@ -1,4 +1,4 @@
-# Legend of the River King CD v1.0 engine notes
+# Legend of the River King CD v1.0.1 engine notes
 
 Use [BUILD.md](../src/BUILD.md) for input checksums, the build and the emulator
 replay. Addresses below are HuC6280 addresses unless marked as payload offsets.
@@ -11,8 +11,8 @@ Mode 1 pregap, and file sector 224 is the first data sector at LBA 3590. Each
 of the 3,106 sectors from there has 2,048 payload bytes at raw offsets 16–2063.
 
 The loader can retry reads from a second copy at **+1,478 sectors**. Sector 2
-differs between the original copies. Keep both loaders intact. The v1.0 build
-edits 78 sectors in each copy and recalculates EDC and ECC independently using
+differs between the original copies. Keep both loaders intact. The v1.0.1 build
+edits 77 sectors in each copy and recalculates EDC and ECC independently using
 the original physical header. `verify_release.py` checks the changed sector
 set, headers, parity, both sets of data and the untouched boot sectors.
 
@@ -61,7 +61,7 @@ string writes to 293.
 ## Dialogue without expansion RAM
 
 The earlier translation loaded a font from sector 38 into Super CD-ROM² bank
-`$68`. v1.0 uses the game's original 64 KiB CD RAM layout. The IPL, both
+`$68`. v1.0.1 uses the game's original 64 KiB CD RAM layout. The IPL, both
 sector-2 loaders and sector 38 stay byte-identical to the Japanese track.
 
 1. `english_font.py` moves the three opening strings out of `$B732` and the
@@ -150,10 +150,11 @@ first, then draw the original prompt. The same test checks cursor positions.
 - The title uses 43 sprites from the original 44 logo entries. `logo.py`
   reads the tester's mock-up. `title_sprites.py` draws Start, Resume and Guide
   in 32×16 strips. The cursor shares a blinking palette entry with the logo.
-- `signs.py` replaces 98 tile instances per copy, including the inn, hook,
-  fish and dango signs. The Bay uses separate art in sector 602. Its wide
-  宿 board and small 氷 banner now show INN and a bowl of shaved ice. Always
-  start from a cold boot to check these cached tiles.
+- `signs.py` replaces 96 tile instances per copy, including the inn, hook,
+  fish and dango signs. The Bay tileset starts in sector 602. The wide 宿
+  board reads INN. The two tiles of the 氷 flag (`$686` and `$696`) in
+  sector 604 retain their original pixels. The verifier checks both copies.
+  Start from a cold boot to check these cached tiles.
 
 ## Original game fixes
 

@@ -245,6 +245,17 @@ def check_scripts(cfg, jp, rom):
     print(f"{total} records across {len(cfg['blocks'])} blocks checked against the final ROM")
 
 
+def check_cup(jp, rom):
+    # Trick 44 shares two background tile sets across four poses. Its English
+    # reactions use separate tiles. The printer reads its own 16x16 tile map.
+    for base, count in ((0x140000, 0xC1), (0x156E70, 0x9D)):
+        end = base + count * 16
+        require(rom[base:end] == jp[base:end], f"trick 44 cup art changed at {base:#x}")
+    for row in (6, 7):
+        start = 0x89000 + (16 * row + 6) * 16
+        require(rom[start:start+64] == jp[start:start+64], "printer cup label changed")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("release", type=Path, nargs="?", help="compare a versioned BPS to the build")
@@ -267,6 +278,7 @@ def main():
     for offset, src, dst, label in HACKS:
         require(jp.startswith(bytes.fromhex(src), offset) and rom.startswith(bytes.fromhex(dst), offset),
                 f"bad layout patch at {offset:#x} ({label})")
+    check_cup(jp, rom)
     check_scripts(cfg, jp, rom)
     print(f"Checksums and BPS verified. ROM CRC32 {zlib.crc32(rom):08X}")
 

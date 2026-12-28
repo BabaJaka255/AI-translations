@@ -114,17 +114,6 @@ def repaint(data, at, draw, *args):
     data[pos:pos + t['img_len']] = original.tobytes()
 
 
-def welcome(im, box, lawson=False):
-    text = 'Your neighborhood stop' if lawson else 'Welcome!'
-    x, y, r, b = box
-    # Extend the gradient at the edge of the sign.
-    strip = im.crop((x, y, x + 1, b)).resize((r-x, b-y))
-    im.paste(strip, (x, y))
-    pad = 1 if b-y < 12 else 2
-    dx = pad if lawson else min(14, (r-x)//9)
-    label(im, (x+dx, y+pad, r-dx, b-pad), text, WHITE)
-
-
 def ribbon(im, star=False, sepia=False):
     # Lay the letters along the centreline of the curling prize ribbon.
     t = 'STAR EARNED!' if star else 'No. 1 in Service'
@@ -153,7 +142,7 @@ def ribbon(im, star=False, sepia=False):
             im.paste(row, (cx-w//2, y), row)
 
 
-def magazine(im, lawson, hot):
+def magazine(im, hot):
     # The printed photo, title strip, article box and two columns are
     # independent quadrilaterals. Leave the shop and all body ruling in place.
     head = ((19, 176), (90, 136), (101, 151), (39, 210))
@@ -163,10 +152,6 @@ def magazine(im, lawson, hot):
     skew(im, ((96, 272), (151, 253), (160, 269), (104, 289)), 'Our review', '#423126', '#db9b70')
     skew(im, ((202, 239), (211, 234), (235, 273), (224, 276)), 'REPORT', WHITE, '#953b28', turn=1)
     skew(im, ((270, 168), (282, 162), (320, 227), (306, 237)), 'SPECIAL', PAPER, '#b15454', turn=1)
-    if not lawson:
-        skew(im, ((103, 203), (131, 192), (135, 198), (106, 208)), 'Welcome!', WHITE, RED)
-    else:
-        skew(im, ((101, 207), (129, 197), (132, 201), (104, 212)), 'Your local stop', WHITE, BLUE)
 
 
 def product(im, lawson, tilted=False):
@@ -176,13 +161,6 @@ def product(im, lawson, tilted=False):
         label(card, (9, 143, 126, 268), 'IN!', RED)
         label(card, (135, 14, 160, 280), 'Our exclusive', INK, turn=1)
         plane(im, card, ((279, 62), (346, 119), (229, 252), (164, 199)))
-        # Only the text to the left of the slanted board remains visible.
-        skew(im, ((178, 117), (204, 112), (204, 125), (178, 130)), 'NEW!', BLUE, WHITE)
-        label(im, (177, 143, 193, 150), 'Here', INK, WHITE, 1)
-        skew(im, ((181, 89), (239, 89), (229, 100), (181, 100)), 'Welcome!', WHITE, '#da3730')
-        ImageDraw.Draw(im).polygon(((143,131), (158,117), (158,142), (144,142)), WHITE)
-        for y in range(134,141,3):
-            ImageDraw.Draw(im).line((146,y,156,y),'#aaa79f')
         return
     # Exactly the top 75 px of the foreground poster vary with the product.
     # Start below the last row of its picture, in the white margin.
@@ -190,44 +168,18 @@ def product(im, lawson, tilted=False):
     label(im, (17, 136, 79, 170), 'JUST', '#fa3738')
     label(im, (19, 173, 76, 216), 'IN!', '#fa3738')
     label(im, (83, 132, 96, 222), 'LAWSON only' if lawson else 'Our exclusive', INK, turn=1)
-    if lawson:
-        welcome(im, (172, 80, 256, 91), True)
-    else:
-        welcome(im, (181, 89, 248, 100))
-    # Smaller signs on the window and door.
-    y = 112 if lawson else 109
-    im.paste(WHITE, (131, y, 158, y + 32))
-    label(im, (132, y+2, 157, y+9), 'Notice', '#48403f')
-    for t in range(y+13, y+30, 3):
-        ImageDraw.Draw(im).line((134, t, 153 - (t%3), t), '#a49a90')
-    skew(im, ((174, 128), (202, 123), (202, 136), (174, 141)), 'NEW!', BLUE, WHITE)
-    label(im, (175, 149, 202, 157), 'In store', INK, WHITE, 1)
 
 
-def sold_out(im, lawson):
+def sold_out(im):
     old = im.copy()
     label(im, (20, 132, 127, 182), 'SOLD', RED, WHITE, 3)
     label(im, (19, 182, 127, 214), 'OUT', RED, WHITE, 2)
     preserve(im, old, [[(122, 144), (127, 137), (145, 136), (147, 194),
                          (133, 183), (134, 166), (122, 160)]])
-    if lawson:
-        welcome(im, (225, 49, 315, 61), True)
-    else:
-        welcome(im, (233, 54, 307, 66))
-    # The notice in the window is partly hidden by the clerks' caps.
-    im.paste(WHITE, (236, 98, 305, 144))
-    label(im, (239, 100, 300, 112), 'SOLD OUT', '#de4845')
-    label(im, (250, 115, 299, 125), 'for today', '#de4845')
-    label(im, (258, 129, 283, 138), 'Sorry!', '#de4845')
-    preserve(im, old, [[(196, 106), (232, 108), (241, 113), (251, 136),
-                         (257, 151), (226, 150)],
-                        [(275, 149), (278, 139), (292, 129), (305, 121),
-                         (338, 117), (331, 147)]])
 
 
 def grand_open(im, front):
     if front:
-        welcome(im, (108, 115, 204, 132))
         label(im, (25, 192, 58, 209), 'NOW', RED, '#ebe5e7', 2)
         label(im, (25, 209, 58, 249), 'OPEN', BLUE, '#ebe5e7', 4, turn=1)
         return
@@ -239,23 +191,14 @@ def grand_open(im, front):
 
 
 def shop(im, n):
-    if n == 21:  # smoke and the water jet hide part of the greeting
-        old = im.copy()
-        label(im, (109, 147, 179, 159), 'Welcome!', '#feeee2', '#b6463a', 2)
-        preserve(im, old, [[(129, 159), (152, 146), (187, 145), (180, 149),
-                            (157, 154), (149, 160)]])
-    elif n in (22, 23):
+    # Translate the headline or main placard and retain the storefront art.
+    if n in (22, 23):
         label(im, (1, 148, 36, 202), 'CLOSED', INK, PAPER, 4, turn=1)
         skew(im, ((94, 173), (110, 166), (111, 192), (94, 199)), 'Closed', INK, PAPER, turn=1)
     elif n in (24, 25, 166):
         ribbon(im, n == 166)
     elif 26 <= n <= 37:
-        magazine(im, (n-26) % 3 != 0, (n-26) % 3 == 1)
-    elif n in (38, 39, 168):
-        if n == 39:
-            welcome(im, (111, 94, 244, 112), True)
-        else:
-            welcome(im, (125, 105, 231, 122))
+        magazine(im, (n-26) % 3 == 1)
     elif 47 <= n <= 121:
         product(im, 77 <= n <= 91)
     elif n == 122:
@@ -273,11 +216,10 @@ def shop(im, n):
                     px[x, y] = tuple((p*(b-x)+q*(x-a))//(b-a)
                                      for p, q in zip(px[a, y], px[b, y]))
         skew(im, ((178, 163), (345, 139), (351, 201), (184, 223)), 'DUD!', '#db3332')
-        label(im, (2, 114, 17, 144), 'Notice', '#5d564d', WHITE, 1, turn=1)
     elif n in (123, 167):
         grand_open(im, n == 167)
     elif 158 <= n <= 163:
-        sold_out(im, n % 2 == 1)
+        sold_out(im)
     elif n == 169:
         product(im, False, True)
     elif n == 170:
@@ -313,14 +255,6 @@ def monopoly(im, lawson):
                 stroke_width=thickness, stroke_fill=edge)
     logo = logo.crop(logo.getbbox()).resize((301, 71), Image.Resampling.LANCZOS)
     im.paste(logo, (42, 10), logo)
-    if lawson:
-        welcome(im, (153, 133, 237, 144), True)
-    else:
-        im.paste('#cd352c', (155, 163, 243, 177))
-        label(im, (186, 164, 238, 175), 'Welcome!', WHITE)
-        preserve(im, original, [[(155, 174), (157, 167), (164, 169), (172, 179),
-                                 (182, 165), (187, 165), (182, 176), (195, 177),
-                                 (193, 189), (155, 187)]])
 
 
 def strike(im):
@@ -349,10 +283,6 @@ def broadcast(im, lawson):
             im.putpixel((x, y), im.getpixel((src, y)))
     label(im, (49, 19, 165, 37), 'Top Stores', WHITE, stroke='#221623')
     label(im, (50, 38, 141, 55), 'LIVE!', WHITE, stroke='#221623')
-    if lawson:
-        welcome(im, (169, 95, 236, 106), True)
-    else:
-        welcome(im, (158, 108, 227, 118))
 
 
 def future(im):
@@ -430,15 +360,8 @@ def news(im, n):
         broadcast(im, n == 179)
     elif n in (182, 183):
         future(im)
-    elif n in (184, 185, 186):
-        if n == 184:
-            welcome(im, (275, 41, 347, 53))
-        elif n == 185:
-            welcome(im, (271, 48, 346, 58), True)
-        else:
-            welcome(im, (154, 67, 231, 81))
-        if n != 186:
-            skew(im, ((204, 181), (225, 169), (225, 177), (205, 189)), 'POLICE', INK, '#d5d6d7')
+    elif n in (184, 185):
+        skew(im, ((204, 181), (225, 169), (225, 177), (205, 189)), 'POLICE', INK, '#d5d6d7')
     elif n in (187, 188):
         parade(im)
     elif n == 191:
@@ -528,8 +451,6 @@ def season(im, n):
         label(im, (43, 77, 146, 95), 'SURVEY', INK)
         preserve(im, old, [[(33, 79), (48, 86), (63, 97), (65, 106), (29, 107)]])
         skew(im, ((211, 191), (243, 182), (246, 188), (214, 198)), 'Survey', INK, PAPER)
-    elif n == 220:
-        label(im, (33, 75, 108, 83), 'Shop with ease!', '#284b89', '#edf0f7', 1)
 
 
 def ending(im, k):
@@ -560,8 +481,6 @@ def curtain(im, y, h, parts, bg, fg=WHITE, outline=None):
 def fixture(im, m, k):
     if m in (7, 17):
         ending(im, k)
-    elif m == 26:
-        welcome(im, (17, 196, 111, 206), True)
     elif m == 38:
         # The small /日 sprite, next to the stars, denotes the daily rate.
         label(im, (48, 480, 69, 500), '/day', WHITE, im.getpixel((48, 480)), 1)
@@ -599,22 +518,12 @@ def fixture(im, m, k):
     elif k in (40, 41):
         label(im, (86, 64, 128, 80), 'Crepes' if k == 40 else 'Donuts',
               PAPER, '#121550' if k == 40 else '#541d1d', 1)
-    elif k in (42, 43):
-        label(im, (98, 33, 127, 47), 'SALE!', WHITE, '#ca1032', 1)
-        label(im, (98, 49, 127, 63), 'Deals!', WHITE, '#ca1032', 1)
-    elif k == 50:
-        label(im, (5, 33, 31, 41), 'Trash', '#d0e7fa', '#1b426c')
-        label(im, (35, 33, 58, 41), 'Trash', '#d0e7fa', '#1b426c')
     elif k == 51:
         bg = im.getpixel((72, 0))
         im.paste(bg, (73, 0, 121, 128))
         label(im, (77, 4, 115, 37), 'NOW', '#00bcef', stroke=WHITE)
         label(im, (79, 48, 114, 81), 'OP', '#161622', stroke=WHITE)
         label(im, (79, 89, 114, 123), 'EN', '#161622', stroke=WHITE)
-    elif k == 58:
-        label(im, (3, 67, 13, 93), 'Berry', INK, '#eee4dd', 1, turn=1)
-        label(im, (19, 67, 29, 93), 'Melon', INK, '#eee4dd', 1, turn=1)
-        label(im, (97, 93, 127, 116), 'ICE', '#ae1521', PAPER, 2)
 
 
 def hours(data, at):
@@ -637,11 +546,12 @@ def hours(data, at):
 
 
 ENDING = (1, 2, 4, 5, 7, 13)
-TILES = {7: ENDING, 17: ENDING, 26: (3,),
-         27: (1, 10, 11, 12, 13, 37, 40, 41, 42, 43, 50, 51, 58), 38: (8, 20)}
-EVENTS = (*range(21, 40), *range(47, 124), *range(158, 164), *range(166, 174),
-          176, 177, 178, 179, *range(182, 189), *range(191, 200), 202, 203, *range(206, 210),
-          216, 217, 218, 220)
+# Keep the Lawson storefront and the decorative sale, bin and ice artwork.
+TILES = {7: ENDING, 17: ENDING,
+         27: (1, 10, 11, 12, 13, 37, 40, 41, 51), 38: (8, 20)}
+EVENTS = (*range(22, 38), *range(47, 124), *range(158, 164), 166, 167, *range(169, 174),
+          *range(176, 180), *range(182, 186), 187, 188, *range(191, 200), 202, 203,
+          *range(206, 210), 216, 217, 218)
 
 def event(im, n):
     if n <= 170:

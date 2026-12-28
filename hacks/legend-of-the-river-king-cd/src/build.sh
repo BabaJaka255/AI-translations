@@ -3,7 +3,7 @@
 set -eu
 cd "$(dirname "$0")"
 TRACK="${KS_TRACK:-rom/Kawa no Nushitsuri - Shizen-ha (Japan) (Track 02).bin}"
-NAME=KawaNoNushiTsuriShizenha_EN_v1.0
+NAME=KawaNoNushiTsuriShizenha_EN_v1.0.1
 
 # Validate before writing any generated files, including the Japanese dump.
 python3 tools/track.py "$TRACK"

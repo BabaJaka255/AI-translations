@@ -1,4 +1,4 @@
-# Building Legend of the River King CD v1.0
+# Building Legend of the River King CD v1.0.1
 
 Run the commands from this `src/` directory with Python assertions enabled. The
 release build used Linux, Python 3.14.4, Pillow 13, NumPy 2.5.5 and xdelta3 3.0.11
@@ -26,11 +26,11 @@ runs the disc and CPU tests and exports the two TSVs. It uses the fixed basename
 
 | Output in `out_build/` | SHA-1 |
 |---|---|
-| `KawaNoNushiTsuriShizenha_EN_v1.0.ips` | `d2afa7138183313236ef1a1cf459e65946909589` |
-| `KawaNoNushiTsuriShizenha_EN_v1.0.xdelta` | `ac205215fa7a14e85c37b01d35d3708a95c114c3` |
-| `en_track02.bin` | `6d2ca1cb221b2b2db9fb1427dd460097eea5d48c` |
+| `KawaNoNushiTsuriShizenha_EN_v1.0.1.ips` | `7bd6deef780e21011d218d556c35d69431616402` |
+| `KawaNoNushiTsuriShizenha_EN_v1.0.1.xdelta` | `e800227e20d9fd0e16fc2ef5927218127796de57` |
+| `en_track02.bin` | `fcb8fe2f7ee7959eb925cd6f9ffa1856b1bb52ae` |
 
-The patched BIN is 7,832,160 bytes with CRC32 `D1B68B43`. Only the two patches
+The patched BIN is 7,832,160 bytes with CRC32 `F1D4003C`. Only the two patches
 under [patches](../patches/) are for distribution.
 
 ## Editing and verification

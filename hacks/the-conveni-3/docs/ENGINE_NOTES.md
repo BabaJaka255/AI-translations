@@ -1,6 +1,6 @@
 # ROM notes: The Conveni 3 (ザ・コンビニ3 ～あの町を独占せよ～), PS2
 
-## Current behavior in 0.9.8-beta
+## Current behavior in 0.9.9-beta
 
 Use [BUILD.md](../src/BUILD.md) for the release procedure. This section supersedes the earlier research where the two differ. Here addresses are EE virtual addresses unless marked as file offsets. Subtract `0x10f000` for the corresponding offset in `SLPM_623.22`.
 
@@ -36,7 +36,9 @@ The 66 alternate character codes use a `+0x1000` offset separate from the saved 
 
 ### Graphics and disc integrity
 
-`gfx/edits.json` tracks the texture edits. `c3_signs.py` paints English into selected areas of the player's images using their existing palettes. The set includes 140 of 201 event pictures, including both guest-manager and building-site variants. Event numbers are embedded in the filenames and can have several variants. Archive member indices 176–177 and 182–183 are useful spot checks. Look at the poster and airship in Advertising, both rows of the Store Hours editor, the Trophy Room header, the ending panels and the sale banners as well. The series logo, some brand marks and decorative packaging remain Japanese.
+`gfx/edits.json` tracks the texture edits. `c3_signs.py` paints English into selected areas of the player's images using their existing palettes. The set includes 134 of 201 event pictures, including both guest-manager and building-site variants. Event numbers are embedded in the filenames and can have several variants. Archive member indices 176–177 and 182–183 are useful spot checks. Look at the poster and airship in Advertising, both rows of the Store Hours editor, the Trophy Room header, the ending panels and the sale banners as well. The series logo, brand marks, decorative packaging and background signs retain the original artwork.
+
+The title subtitle in both copies of the illustration is confined to `c3_title.BOX`. ALLDATA member 26 and the TIMs at indices 42, 43, 50 and 58 in member 27 stay untouched. In ONETEX, panels 21, 38, 39, 168, 186 and 220 are now identical to the source. The verifier checks the complete background and product photos outside the main placards for panels 47–121 and 158–163. For other edited panels, including the tilted sign in 169, it checks the exposed portions of the storefront or window against the Japanese textures.
 
 `c3pac.MemberSums` associates the original size, sum and XOR triples with filenames. Identical images can have equal retail checksums and distinct records that must be updated separately. ALLDATA has two copies per member, ONETEX and CN3 one each. Preserve the unused retail `cn3.tmp` entry as it is. Check the full CN3 archive at `0x2839a4`, `0x34b114` and `0x34b264` and LAYOUT at `0x2839d4`.
 

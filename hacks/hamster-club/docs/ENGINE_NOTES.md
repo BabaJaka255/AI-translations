@@ -385,3 +385,12 @@ overlays handle scenes, animation poses and printer cards in v0.14.
   640 bytes form a 20 × 18 tile print with blank borders. The test checks
   the transmitted settings, checksums and image bytes. The ink menu only
   rewrites three tiles when toggled, so all choices use the same prefix.
+
+## Trick 44 cup art in v0.14.1
+
+The cup falls and rocks between two tilts. The four poses use tile banks
+at `0x140000` and `0x156E70`. The English reactions occupy separate tiles.
+Printer picture 44 starts at `0x89000` and stores the label in columns 6–9
+of tile rows 6 and 7, counting from zero. `check_english.py` compares both
+backgrounds and those eight printer tiles with the Japanese cartridge.
+Regenerate both `animations.ips` and `prints.ips` when changing this scene.

@@ -7,7 +7,7 @@ Coordinates below are half-open pixel rectangles inside the picture.
 from pathlib import Path
 from zlib import crc32
 
-from make_animations import GB, Sheet, bitmap, gfx, letter, patch, sleepy, styled, vanilla, word
+from make_animations import GB, Sheet, bitmap, gfx, letter, patch, sleepy, styled, word
 from sheet import warm
 
 TABLE = 0x32E8E
@@ -297,9 +297,7 @@ def more(i, p, rom):
             p.ink("WAD", (x, 0, x + 33, 18), 2, cap=11, weight=2.3, angle=-8)
             p.ink("DLE", (x + 32, 12, x + 64, 32), cap=11, weight=2.3, angle=9)
     elif i == 44:
-        # The print is based on the left-leaning cup.
-        p.fill(50, 51, 73, 63, 0)
-        vanilla(p, 49, 54, -1)
+        # Keep the original バニラ label. Translate the four reactions around it.
         for x, y in ((6, 24), (104, 24), (0, 80), (110, 80)):
             p.fill(x, y, x + 18, y + 24, 0)
             p.ink("OH", (x, y, x + 18, y + 12), cap=8, weight=2.05)
